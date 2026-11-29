@@ -2,7 +2,7 @@
 
 [All categories](../README.md) · [Browse on the website](https://bf26-deals.pages.dev/c/hardware-electronics/) · [Suggest a deal](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/new?template=deal.yml)
 
-**92 live deals**, 9 with promo codes. Biggest discounts first. Last built 2026-11-28.
+**93 live deals**, 9 with promo codes. Biggest discounts first. Last built 2026-11-29.
 
 - [Phones, Tablets & Computers](#phones-tablets--computers) (9)
 - [Audio](#audio) (11)
@@ -10,7 +10,7 @@
 - [Accessories & Peripherals](#accessories--peripherals) (40)
 - [Cameras & Drones](#cameras--drones) (6)
 - [Retailer Sales](#retailer-sales) (13)
-- [More](#more) (4)
+- [More](#more) (5)
 
 ## Phones, Tablets & Computers
 
@@ -136,5 +136,6 @@
 |---|---|---|---|---|---|
 | [Covert Instruments](https://covertinstruments.com/) |  | 20–30% off most tools plus free gifts |  | Dec 6 | [details](https://bf26-deals.pages.dev/deal/covertinstruments/) |
 | [Beelink](https://www.bee-link.com/pages/black-friday-cyber-monday) |  | Up to 17% off selected mini PCs and bundles | `BF495` | Nov 30 | [details](https://bf26-deals.pages.dev/deal/beelink/) |
+| [Grunz Box](https://grunzau.com) |  | Pre-order price $1,499 for the 64 GB local AI computer ($2,999 regular price) $20… |  |  | [details](https://bf26-deals.pages.dev/deal/grunzbox/) |
 | [PPE - ATLAS Relay Kit](https://store.physicalexploit.com/products/atlas-relay-kit) |  | $30 off ($199 → $169) |  | Dec 1 | [details](https://bf26-deals.pages.dev/deal/ppe/) |
 | [UPLIFT V2](https://www.upliftdesk.com/) |  | $100–$300 OFF tiered by spend ($999+/$1499+/$1999+/$2999+), code BF2026 (through Nov 29) | `BF2026` | Nov 29 | [details](https://bf26-deals.pages.dev/deal/upliftv2/) |

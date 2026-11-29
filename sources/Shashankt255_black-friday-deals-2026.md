@@ -1,12 +1,12 @@
 # 🔥 Awesome Black Friday & Cyber Monday Deals 2026
 
-[![Last Updated](https://img.shields.io/badge/Last%20Updated-November%2027%2C%202026-brightgreen)](#)
-[![Deals](https://img.shields.io/badge/Total%20Deals-779-blue)](#)
+[![Last Updated](https://img.shields.io/badge/Last%20Updated-November%2029%2C%202026-brightgreen)](#)
+[![Deals](https://img.shields.io/badge/Total%20Deals-796-blue)](#)
 [![Categories](https://img.shields.io/badge/Categories-12-orange)](#)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](#contributing)
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-The **largest curated collection** of Black Friday & Cyber Monday 2026 deals — 779 verified deals across 12 categories for developers, designers, cybersecurity professionals, gamers, and tech enthusiasts.
+The **largest curated collection** of Black Friday & Cyber Monday 2026 deals — 796 verified deals across 12 categories for developers, designers, cybersecurity professionals, gamers, and tech enthusiasts.
 
 > 🌐 **[Browse the deals on our website](https://shashankt255.github.io/black-friday-deals-2026/)** — searchable, filterable, mobile-friendly
 
@@ -36,6 +36,7 @@ The **largest curated collection** of Black Friday & Cyber Monday 2026 deals —
 
 ### 🆕 What's New (Updated Daily)
 
+- **Nov 29 (BF Weekend)** — Merged 18 community PRs (#179–#196): Context.dev, Bordfeed, refer.is, OpenComputer, Staxa, PhishStats, Beam, Atris, Notra, AI Architectures, Ghost, Aloud, Exhibit, Squish, AGNT, Galore, ATLAS 1 (new Techwear & Apparel subsection). Updated AdverseMonitor deadline (→ Jan 1 2027). Stripped tracking params from refer.is, Squish URLs. Flipped 2 deals ⏳→✅: Pluralsight (60% OFF individual plans, auto-applied, through Dec 6), Framer (50% OFF first year Pro, code `BLACKFRIDAY26`, ends Dec 1). 15 ⏳ still unconfirmed, 2 CM-only (CSA, TypeBoost). **796 total deals, 17 still ⏳.** Next: Cyber Monday Nov 30.
 - **Nov 27 (BLACK FRIDAY PM)** — Merged 6 community PRs (#173–#178): APXY, OSINTverse, SILVER, Fridge, Domenu, iKnow Suite, ScopeForge Studio. Stripped affiliate/tracking params from SILVER, Fridge, Domenu URLs. Flipped 2 more deals ⏳→✅: Canva Pro (50% OFF first 3 months, new subs), Capture One Pro (up to 30% OFF, ends today). **779 total deals, 19 still ⏳.** Next pass: Cyber Monday Nov 30.
 - **Nov 27 (BLACK FRIDAY)** — 🔥 **BF day flip pass:** 5 deals ⏳→✅ — TryHackMe (40% OFF Premium/MAX + certs, ends tonight!), Grammarly (50% OFF Pro, $72/yr), GOG.com (up to 95% OFF, 3K+ games), Kindle+ (fka Kindle Unlimited, $0.99/3 months), Calm (50% OFF first year). Merged 13 community PRs (#156–#168): Exit Loop, Java Libraries Vol 1&2, XeOS, Startup Buffer, VibeShield/CiteReady URL update, Sky OS AI, Channel Surfer, AI Teleprompter, PLANE.DEALS, Unmerge, BlueChimp, PageCub (new Kids & Family subsection), Voxipaw. Cleaned tracking params. **762 total deals, 21 still ⏳.** Next pass: Cyber Monday Nov 30.
 - **Nov 26 (BF Eve)** — 🔥 **Black Friday flip pass:** 6 deals ⏳→✅ — White Knight Labs (50% OFF certs, code `WKLBLACKFRIDAY26`), natbox (50% OFF for life VPS), Perisclaw (40% OFF), CVder (50% OFF, code `BF2026`), Packt (50% OFF eBooks + ExpertEdge, code `CIPHERS50`), Manning (45% OFF daily deals). Merged 8 community PRs (#148–#155): ImagineYourBook, Caddy Docs, Linguise, Cloudways update, Pixels71, Switchy, Scarlet Shark, PasteNotch. **749 total deals.** 26 still ⏳ — checking remaining on BF day.
@@ -273,6 +274,11 @@ The **largest curated collection** of Black Friday & Cyber Monday 2026 deals —
 | [Exit Loop](https://www.exitloop.app/black-friday) | Cancel flows and failed-payment recovery for SaaS companies that bill with Stripe | 💸 **50% OFF** first year of the yearly plan ($149 → $74.50) — code `BLACKFRIDAY50` (Nov 26 – Dec 1, new customers) | ✅ |
 | [Pake](https://pake.run/) | Turn any website into a lightweight desktop app for Mac, Windows and Linux | **20% OFF** one-time license ($19 → $15.20), no code needed (Nov 27 – Nov 30) | ✅ |
 | [APXY](https://apxy.dev/) | Local HTTP/HTTPS debugging proxy with CLI + MCP so coding agents can verify the real requests their code sends (macOS, Linux) | **30% OFF** Pro one-time licence for 3 devices ($99 → $69.30) — code `APXY2026` | ✅ |
+| [Context.dev](https://www.context.dev/pricing) | Web search, scraping and crawling APIs for AI agents and applications | **30% OFF** new purchases of paid plans for 1 year, auto-applied; Developer $20 → $14/mo (ends Dec 1) | ✅ |
+| [Bordfeed](https://bordfeed.com/black-friday) | Job data API and MCP server: 500k+ live jobs from company hiring pages, refreshed nightly, via REST API, webhooks or email digests | 💸 **50% OFF** first 3 months on Pro, Max or Ultra (Pro $79 → $39.50/mo) — code `BFCM50` (Nov 27 – Dec 4, new subs) | ✅ |
+| [refer.is](https://refer.is/pricing) | Link shortener with QR codes and click analytics | **30% OFF** all plans — code `BF2026` | ✅ |
+| [OpenComputer](https://opencomputer.dev/blog/black-friday-2026/) | Open-source cloud coding agent in Slack: give it a task, it works in its own cloud computer and opens a PR | 💸 **50% OFF** Pro ($20 → $10/mo) & Max ($200 → $100/mo) + double work minutes, no code needed — first 50 workspaces keep it 12 months (Nov 27 – Nov 30) | ✅ |
+| [Staxa](https://staxa.dev/#pricing) | Hosting for SaaS with an isolated app, database, subdomain and SSL per customer, set up from a dashboard or one API call | 💸 **50% OFF** first 3 months of Starter ($49 → $24.50/mo) or Growth ($199 → $99.50/mo) — code `STAXABF50` (Nov 27 – Nov 30) | ✅ |
 
 ## 🔒 Cybersecurity & Privacy
 
@@ -373,7 +379,7 @@ The **largest curated collection** of Black Friday & Cyber Monday 2026 deals —
 | [AdGuard Family Plan](https://adguard.com/) | Ad blocker & privacy protection | 💸 **91% OFF** lifetime $14.97 (reg $169.99) | ✅ |
 | [pCloud](https://www.pcloud.com/) | E2E encrypted cloud storage (Swiss) | 💸 **Up to 62% OFF** Lifetime plans | ✅ |
 | [Burp Bounty Server](https://bountysecurity.ai/pages/burp-bounty-server) | Standalone Go vulnerability scanner with REST API & MCP integration | **40% OFF** first year — code `BLACKFRIDAY26` (through Dec 3) | ✅ |
-| [AdverseMonitor](https://adversemonitor.com/black-friday) | Threat intelligence platform for MSSPs | **40–60% OFF** first year of yearly plans, auto-applied (through Nov 30) | ✅ |
+| [AdverseMonitor](https://adversemonitor.com/black-friday) | Threat intelligence platform for MSSPs | **40–60% OFF** first year of yearly plans, auto-applied for new subscribers (through Jan 1, 2027 UTC) | ✅ |
 | [DeleteMe](https://joindeleteme.com/) | Data broker removal & privacy service | **20% OFF** — code `BFCM2026` (through Nov 30) | ✅ |
 | [Incogni](https://incogni.com/) | Data broker removal service | 💸 **58% OFF** annual — code `BFCM26` (through Dec 4) | ✅ |
 | [SetLatch](https://setlatch.com/) | GDPR/CCPA privacy request management for web agencies | **30% OFF** first year — code `CYBER-AGENCY` (5 sites) or `CYBER-SITE` (1 site) (Nov 27 – Dec 4) | ✅ |
@@ -386,6 +392,7 @@ The **largest curated collection** of Black Friday & Cyber Monday 2026 deals —
 | [SimpleumSafe](https://simpleum.com/) | Encrypted file safe for Mac with AES-256 | **30% OFF** all plans | ✅ |
 | [Zero-Trace Ship Kit](https://zero-trace-ship-kit.zeus-lab-global.workers.dev/) | Git hooks that stop commit/push when leaked keys, home paths or emails are found, plus clean release ZIPs | ♾️ **40% OFF** Solo licence — code `FOUNDER10` (first 100 uses) | ✅ |
 | [OSINTverse](https://osintverse.com/pricing) | OSINT search across 17 sources from one box, with cases, a team graph, an API and an MCP server; pay per lookup | **10% OFF** any credit top-up, wallet credited the full amount — code `BLACKFRIDAY10` (through Nov 30, 23:59 UTC) | ✅ |
+| [PhishStats](https://phishstats.info/blackfriday) | Phishing URL database & real-time threat feed with API, brand monitoring and full historical download | **30% OFF** Enterprise first year ($99 → $69.30) — code `BF2026` (through Dec 1) | ✅ |
 
 ## ☁️ Cloud, Hosting & Domains
 
@@ -432,6 +439,7 @@ The **largest curated collection** of Black Friday & Cyber Monday 2026 deals —
 | [Zooku](https://www.zooku.ro/) | Budget EU web hosting | 💸 **70-90% OFF** — from €3/mo | ✅ |
 | [Database Mart](https://www.databasemart.com/) | VPS, GPU VPS & dedicated servers | **Linux VPS from $1.25/mo** — codes `TCRD4911` / `TCXR2333` (through Nov 28) | ✅ |
 | [natbox](https://my.natbox.io/products/nat-vps) | NAT VPS in EU — small Linux servers, root SSH, IPv6 | **50% OFF for life** yearly — code `BLACKFRIDAY` (Nov 27 only, 25 servers) | ✅ |
+| [Beam](https://www.beam.cloud/pricing) | Serverless GPUs, sandboxes & VMs for AI apps | **2x credits** — purchases matched 1:1, up to $100 free, auto-applied (Nov 27 – Nov 30) | ✅ |
 
 ### Domains
 
@@ -510,6 +518,7 @@ The **largest curated collection** of Black Friday & Cyber Monday 2026 deals —
 | [Meetily](https://meetily.ai/pricing) | Open-source, bot-free AI meeting assistant for macOS & Windows that transcribes on your device | 💸 **55% OFF** Annual Pro $120 → $54/license/year — code `BLACKFRIDAY55`, auto-applied at checkout (Nov 25 – Dec 2) | ✅ |
 | [ImagineYourBook](https://www.imagineyourbook.com/blackfriday) | AI book writer that plans and drafts full-length novels with a cover, export to Word, EPUB or Markdown (web) | **Pay-once novel credit packs**: Duet (2 novels) $59, Series (5 novels) $119 + 1 novel to give away, Library (10 novels) $199 + 1 novel to give away. Normal price $5 a credit, a novel up to 80,000 words is 16 credits, credits never expire, no code needed (until Nov 30, 11:59 pm PT) | ✅ |
 | [Sky OS AI](https://skyrunapp.com/) | AI that does the work on your own Mac: ask from your phone or the web, it uses your apps, files & browser and shows every step | **30% OFF** first month of any monthly plan (Pro: $14 first month, then $20/mo), auto-applied, no code (Nov 26 – Nov 30, 11:59 pm ET) | ✅ |
+| [Atris](https://atris.ai/black-friday) | AI team with monthly credits, team members, an agent computer & 60+ studio apps (macOS, web, text, CLI, MCP, ChatGPT) | 💸 **25–75% OFF** Pro Month 1 ($5–$15 vs $20/mo, negotiate in 5 turns, 25% off min guaranteed, no code, ends Dec 1) | ✅ |
 
 ### AI Image & Video
 
@@ -573,6 +582,7 @@ The **largest curated collection** of Black Friday & Cyber Monday 2026 deals —
 | [SharpAPI](https://sharpapi.com/en/pricing) | AI workflow automation API: product descriptions, resume parsing, SEO tags and more | **40% OFF** every plan for 12 months — code `BF2026` (ends Nov 30) | ✅ |
 | [Convika](https://convika.com/black-friday/) | Turn AI-generated HTML into shareable links with analytics + MCP server for Claude/Codex | **50% OFF** Pro yearly $108 → $54/yr, no code (Nov 23 – Dec 31) | ✅ |
 | [AltTextLab](https://alttextlab.com/black-friday) | AI alt text generator for every image on a site, 130+ languages, WordPress/Shopify/Webflow | **40% OFF** credit packs and first year of Pro annual — code `BF2026` (Nov 17 – Dec 1) | ✅ |
+| [Notra](https://www.usenotra.com/pricing) | AI visibility tracking: see whether ChatGPT, Claude, Gemini, Copilot & Google AI recommend your brand, track AI crawler & referral traffic, and write content that gets cited | **25% OFF** every paid plan for first 6 months (Starter $100 → $75/mo), new customers, no code (through Dec 2) | ✅ |
 
 ### No BF Deal Expected
 
@@ -590,7 +600,7 @@ GitHub Copilot, Cursor, Tabnine, Midjourney, OpenAI/ChatGPT, Anthropic/Claude, G
 | [DataCamp](https://www.datacamp.com/) | Data science, Python, R, SQL | **60% OFF** Premium annual — $132/yr (reg $330, through Nov 29) | ✅ |
 | [Educative.io](https://www.educative.io/) | Interactive text-based coding courses | **72% OFF** unlimited plans | ✅ |
 | [Codecademy Pro](https://www.codecademy.com/) | Interactive coding lessons | 💸 **60% OFF** Pro Annual & Student plans — code `BF2026` (Nov 19 – Dec 28) | ✅ |
-| [Pluralsight](https://www.pluralsight.com/) | Tech skills (cloud, security, dev) | ~50% OFF | ⏳ |
+| [Pluralsight](https://www.pluralsight.com/) | Tech skills (cloud, security, dev) | 💸 **60% OFF** new individual plans — auto-applied at checkout, excludes Tech Essentials (Nov 24 – Dec 6) | ✅ |
 | [MasterClass](https://www.masterclass.com/) | Celebrity-taught classes | **50% OFF** first year ($120 → $60), auto-applied (ends Nov 25 11:59 PM PT) | ✅ |
 | [ByteByteGo](https://bytebytego.com/) | System design interview prep by Alex Xu | **50% OFF** annual | ✅ |
 | [LabEx Pro (1 Year)](https://labex.io/checkout?type=2&coupon=2026BF30) | Browser-based hands-on labs for Linux, DevOps, Cybersecurity, and Cloud | **30% OFF** — **$69.90** with code `2026BF30` (active now; ends Dec 7) | ✅ |
@@ -672,6 +682,7 @@ GitHub Copilot, Cursor, Tabnine, Midjourney, OpenAI/ChatGPT, Anthropic/Claude, G
 | [daisyUI](https://daisyui.com/store/) | Tailwind CSS UI component library — official templates and themes | **Up to 45% OFF** — code `BF26TZXLP` (discount drops each day) | ✅ |
 | [A1](https://www.a1.gallery/pricing) | Hand-picked gallery of real, live websites for design inspiration, with sections, full pages, fonts and colours for each site | **33% OFF** Pro yearly $72 → $48/yr, kept while subscribed, no code needed (Nov 19 – Nov 30) | ✅ |
 | [SILVER: Black & White Camera](https://apps.apple.com/app/id6813106996) | Black-and-white film camera for iPhone and iPad with six free films and a private photo journal, no subscription | ♾️ **40% OFF** SILVER Pro one-time unlock $4.99 → $2.99 (US App Store), auto-applied (Nov 26 – Dec 1) | ✅ |
+| [AI Architectures](https://ai-architectures.com/pricing) | AI floor plans, CAD drawings, renders from sketches and virtual staging | **35% OFF** Starter yearly, $149 instead of $228, no code needed (Nov 24 – Dec 1) | ✅ |
 
 ### SEO & Marketing
 
@@ -791,6 +802,10 @@ GitHub Copilot, Cursor, Tabnine, Midjourney, OpenAI/ChatGPT, Anthropic/Claude, G
 | [Fridge: Lock Screen Notes](https://apps.apple.com/app/id6794317782) | Shopping list or to-do note on the iPhone Lock Screen, ticked off without unlocking and shareable with family | ♾️ **40% OFF** Fridge Plus Lifetime $4.99 → $2.99 (US App Store), auto-applied (Nov 26 – Dec 1) | ✅ |
 | [Domenu](https://domenu.kalifi.ai/recipe-app-no-subscription/) | Offline-first iOS recipe keeper, weekly meal planner & grocery list; saves from Instagram/TikTok captions & web, imports Paprika | **96% OFF** Lifetime IAP ($24.99 → **$0.99**), automatic in-app discount (Nov 24 – Nov 30) | ✅ |
 | [iKnow Suite: iKnowMyMac + iKnowMyDisplay](https://iknowmymac.com/#pricing) | Two Apple silicon menu bar apps on one key: Mac activity history + hidden display controls | **25% OFF** one-time $7.99 → $5.99, no code, while launch licences last (Nov 27 – Dec 1) | ✅ |
+| [Ghost](https://ghostformac.com/black-friday) | Mac app that takes over your Mac to do whole tasks from one sentence, and writes as you | 💸 **60% OFF** license, $249 → $99 once, no code (Nov 27 – Dec 1); plus an AI plan from $19/mo | ✅ |
+| [Aloud](https://aloudapp.app/black-friday/) | Native macOS app that reads selected text, PDFs, screenshots and web articles out loud | **30% OFF** — code `BF30` (Nov 27 – Dec 1) | ✅ |
+| [Exhibit](https://chatexhibit.me) | Native macOS app that exports iMessage, WhatsApp, Signal and more to one court-ready PDF | **30% OFF** — code `EXHIBITBF30` · Personal $19.99 → $13.99, Firm $59 → $41.30 (Nov 27 – Dec 1) | ✅ |
+| [Squish](https://apps.apple.com/app/apple-store/id6826825259) | Shrinks PDFs, scans and photos on iPhone and iPad to the exact size an upload form asks for, all on the device | ♾️ **40% OFF** Squish Pro one-time $4.99 → $2.99, Family $8.99 → $4.99 (US App Store), no code needed (Nov 26 – Dec 3) | ✅ |
 
 ### Automation
 
@@ -803,6 +818,7 @@ GitHub Copilot, Cursor, Tabnine, Midjourney, OpenAI/ChatGPT, Anthropic/Claude, G
 | [n8n](https://n8n.io/) | Advanced workflow automation with 400+ integrations | 💸 **50% OFF** Business annual plans | ✅ |
 | [Manychat](https://manychat.com/) | Automated chat marketing for WhatsApp, Instagram & SMS | 💸 **50% OFF** first 2 months of Pro | ✅ |
 | [WhatsTeam](https://whats.team/) | Shared WhatsApp inbox for sales and support teams on the official WhatsApp Business API, with campaigns and AI agents | **40% OFF** first 6 months of any monthly plan ($29 → $17.40/mo) — code `BLACKFRIDAY40` (Nov 22 – Dec 1, 2026, new subscriptions) | ✅ |
+| [AGNT](https://agnt.gg/pricing) | Desktop AI agent platform for agents and workflows on your computer or a cloud instance | **40% OFF** first year of yearly plans (Pro $290 → $174, Team $990 → $594) — code `BLACKFRIDAY` (Nov 18 – Nov 30) | ✅ |
 
 ### Email Marketing
 
@@ -872,7 +888,7 @@ GitHub Copilot, Cursor, Tabnine, Midjourney, OpenAI/ChatGPT, Anthropic/Claude, G
 | [Botsify](https://botsify.com/) | No-code AI agent builder | Lifetime plans from **$399** (Nov 15 – Dec 5) | ✅ |
 | [Omnisend](https://www.omnisend.com/) | Email & SMS for Shopify | **30% OFF** first 3 months | ✅ |
 | [Webflow](https://webflow.com/) | Visual web development | **Up to 50% OFF** annual | ⏳ |
-| [Framer](https://www.framer.com/) | Design-to-code website builder | 3 free months on annual Pro | ⏳ |
+| [Framer](https://www.framer.com/) | Design-to-code website builder | 💸 **50% OFF** first year Pro annual — code `BLACKFRIDAY26` (new subs only, ends Dec 1) | ✅ |
 | [Bubble](https://bubble.io/) | No-code full-stack builder | Discount expected | ⏳ |
 | [Clappia](https://www.clappia.com/) | AI no-code platform to build web, Android & iOS apps for field teams & workflows | 💸 **50% OFF** all annual plans — code `BLACKFRD` (new customers) | ✅ |
 | [Siter.io](https://siter.io/) | No-code website builder with visual editor | **35% OFF** — code `BLACKFRIDAY35` (through Dec 1) | ✅ |
@@ -1053,6 +1069,7 @@ GitHub Copilot, Cursor, Tabnine, Midjourney, OpenAI/ChatGPT, Anthropic/Claude, G
 | [AY Grants](https://grants.ayskilllab.com/#pricing) | Open government grants in the US, EU and UK in one list, by deadline, with saved searches and nightly alerts | 💸 **50% OFF** first month on the monthly plan — $9 → $4.50, auto-applied, no code, then normal price (Nov 22 – Nov 30) | ✅ |
 | [MoneyWiz](https://moneywiz.onfastspring.com/) | Personal finance tracker for Mac, iPhone & iPad | **20% OFF** first year — code `BFCM26` (Nov 13 – Dec 1) | ✅ |
 | [TotalFigures](https://totalfigures.app/) | Personal finance tracker & budget planner | 💸 ♾️ **88% OFF** Premium Lifetime ($9.59, reg ~$80) (Nov 21 – Dec 3) | ✅ |
+| [Galore](https://trygalore.com/) | Social investing app: turn a belief or any post into stock ideas, test on past prices, follow public trades of creators and investors, approve every trade yourself | **Free access** to entire platform now, plus **20% OFF** membership when it opens ($89.99/yr or $11.99/mo), code `BLACKFRIDAY` (Nov 28 – Dec 1) | ✅ |
 
 ## 🎬 Streaming & Entertainment
 
@@ -1151,6 +1168,12 @@ GitHub Copilot, Cursor, Tabnine, Midjourney, OpenAI/ChatGPT, Anthropic/Claude, G
 | [PageCub](https://pagecub.com/pricing) | Personalized illustrated children's storybook written around your child — 10 chapters, 20 custom illustrations, 49-page PDF by email in about an hour (web) | **25% OFF** the digital storybook ($19.99 → ~$14.99), applied automatically at checkout, no code (Nov 27 – Dec 25) | ✅ |
 | [Our Family Album](https://ourfamilyalbum.com/black-friday/) | Private family album for photos and videos (iPhone/iPad) | 💸 **50% OFF** Premium yearly ($49.99 → $24.99), no code (Nov 27 – Dec 1) | ✅ |
 | [ScopeForge Studio](https://tolga571.github.io/black-friday-2026.html) | Offline WBS risk estimator and SOW PDF/Excel generator for freelance devs (web) | 💸 **40–60% OFF** ($4.00 → $1.60 `FIRST10` first 10, $2.40 `SCOPE40`, Nov 27 – Dec 1) | ✅ |
+
+### Techwear & Apparel
+
+| Product | Description | Deal | Status |
+|---------|-------------|------|--------|
+| [ATLAS 1](https://atlas1.co/) | Online store for techwear and cyberpunk clothing, shoes and bags, free worldwide shipping and 30-day returns | **10% OFF** with code `BFCM2026` (through Dec 4) | ✅ |
 
 ---
 

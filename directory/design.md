@@ -2,7 +2,7 @@
 
 [All categories](../README.md) · [Browse on the website](https://bf26-deals.pages.dev/c/design/) · [Suggest a deal](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/new?template=deal.yml)
 
-**155 live deals**, 63 with promo codes. Biggest discounts first. Last built 2026-11-28.
+**155 live deals**, 62 with promo codes. Biggest discounts first. Last built 2026-11-29.
 
 - [UI Kits & Templates](#ui-kits--templates) (45)
 - [Icons, Fonts & Illustrations](#icons-fonts--illustrations) (8)
@@ -130,10 +130,10 @@
 |---|---|---|---|---|---|
 | [LS Graphics](https://www.ls.graphics/) | Browser mockup editor plus branding and device mockup bundles. | 50% off bundles, monthly and annual plans |  | Dec 1 | [details](https://bf26-deals.pages.dev/deal/lsgraphics/) |
 | [Screenshot Studio](https://appstorescreenshotstudio.com/?ref=Awesome-Black-Friday-Cyber-Monday) | Makes App Store screenshots from templates, localizes them and uploads them. | Up to 50% off first period, lifetime $89.99 → $59.99 |  | Dec 1 | [details](https://bf26-deals.pages.dev/deal/screenshotstudio/) |
+| [SnapTrellis](https://snaptrellis.com/) | Merges related Mac screenshots into one numbered, labeled image. | $10 off one-time unlock, $19.99 → $9.99 |  | Dec 1 | [details](https://bf26-deals.pages.dev/deal/snaptrellis/) |
 | [Textmock](https://textmock.com/pricing) | Creates iMessage-style chat mockups and exports them as images or videos. | 50% off Pro for 12 months, $5 → $2.50/mo | `TEXTMOCKBF26` | Dec 2 | [details](https://bf26-deals.pages.dev/deal/textmock/) |
 | [Pacdora](https://www.pacdora.com) | 3D packaging mockup and dieline tool. | 35% off the first year of annual plans | `BFCM35` | Nov 30 | [details](https://bf26-deals.pages.dev/deal/pacdora/) |
 | [AppScreenPro](https://appscreenpro.com/?utm_source=awesome-bf-2026) | Browser tool for making App Store and Google Play screenshots. | 30% off lifetime license, $29 → $20.30 | `30BF2026` | Dec 1 | [details](https://bf26-deals.pages.dev/deal/appscreenpro/) |
-| [SnapTrellis](https://apps.apple.com/us/app/snaptrellis-merge-screenshots/id6805266709) | Merges related Mac screenshots into one numbered, labeled image. | $10 off one-time unlock, $19.99 → $9.99 |  | Dec 2 | [details](https://bf26-deals.pages.dev/deal/snaptrellis/) |
 
 ## Stock Photos, Video & Music
 
@@ -187,8 +187,8 @@
 | [Jiggicons](https://jiggicons.com/?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026#pricing) |  | Up to 40% OFF lifetime licences (Personal $79 → $49, Team $199 → $129, Business $499 →… |  | Dec 7 | [details](https://bf26-deals.pages.dev/deal/jiggicons/) |
 | [Pagecloud](https://www.pagecloud.com/black-friday?utm_source=awesome-bfcm&utm_medium=github&utm_campaign=black-friday-2026) |  | 40% OFF the first year of any annual plan with code BLACKFRIDAY40: Launch $268 $160.80,… | `BLACKFRIDAY40` | Nov 30 | [details](https://bf26-deals.pages.dev/deal/pagecloud/) |
 | [Pixels71](https://www.pixels71.com/pricing?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) |  | 40% OFF the All-Access Pass, $59 once (was $99) |  | Dec 1 | [details](https://bf26-deals.pages.dev/deal/pixels71/) |
-| [Screen Studio](https://screen.studio/) |  | 40% OFF the first year with code BLACKFRIDAY26 | `BLACKFRIDAY26` | Nov 28 | [details](https://bf26-deals.pages.dev/deal/screenstudio/) |
 | [SILVER: Black & White Camera](https://apps.apple.com/app/id6813106996?pt=128535281&ct=bf26-awesome-bfcm) |  | 40% OFF SILVER Pro (one-time purchase): $4.99 $2.99 USD, until December 1, 2026 |  | Dec 1 | [details](https://bf26-deals.pages.dev/deal/silver/) |
+| [AI Architectures](https://ai-architectures.com/pricing?utm_source=awesome-bfcm&utm_medium=listing&utm_campaign=bf2026) |  | 35% OFF Starter yearly: $228 $149 a year (5,000 credits a month), no code needed, shown… |  | Dec 1 | [details](https://bf26-deals.pages.dev/deal/aiarchitectures/) |
 | [Backdrop](https://cindori.com/backdrop) |  | 30% OFF Lifetime $29.99 $20.99 one-time, no code needed, Nov 24 - Dec 1, 2026 |  | Dec 1 | [details](https://bf26-deals.pages.dev/deal/backdrop/) |
 | [Control](https://cntrl.site/black-friday-2026?utm_source=awesome-bf-tonydinh&utm_medium=deal-list&utm_campaign=bf2026) |  | 30% OFF the first year of yearly plans: Pro $228 $156, Studio $468 $324 | `PRBF30` `STBF30` | Dec 1 | [details](https://bf26-deals.pages.dev/deal/control/) |
 | [Krevaya](https://krevaya.com/black-friday/) |  | Lifetime deal for the first 100 buyers, one payment: Essentials $199 (regular… |  | Dec 4 | [details](https://bf26-deals.pages.dev/deal/krevaya/) |

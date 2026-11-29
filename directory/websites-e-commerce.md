@@ -2,11 +2,11 @@
 
 [All categories](../README.md) · [Browse on the website](https://bf26-deals.pages.dev/c/websites-e-commerce/) · [Suggest a deal](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/new?template=deal.yml)
 
-**203 live deals**, 76 with promo codes. Biggest discounts first. Last built 2026-11-28.
+**201 live deals**, 75 with promo codes. Biggest discounts first. Last built 2026-11-29.
 
 - [Website Builders & No-Code](#website-builders--no-code) (29)
-- [WordPress Themes & Plugins](#wordpress-themes--plugins) (127)
-- [Forms & Surveys](#forms--surveys) (18)
+- [WordPress Themes & Plugins](#wordpress-themes--plugins) (126)
+- [Forms & Surveys](#forms--surveys) (17)
 - [E-commerce & Payments](#e-commerce--payments) (27)
 - [More](#more) (2)
 
@@ -22,7 +22,7 @@
 | [Clappia](https://www.clappia.com/black-friday-offer?utm_source=github-tonybf&utm_medium=deal-listing&utm_campaign=bf26) | No-code platform for building business apps for field work, attendance and inspections. | 50% off annual plans for new customers | `BLACKFRD` | Dec 31 | [details](https://bf26-deals.pages.dev/deal/clappia/) |
 | [DJ-Extensions](https://dj-extensions.com/products) | Extensions for Joomla websites. | 50% off | `BFCM2026` | Dec 1 | [details](https://bf26-deals.pages.dev/deal/djextensions/) |
 | [FluxBuilder](https://FluxBuilder.com/lifetime) | Drag and drop AI app builder for Flutter apps. | 50% off all products incl. lifetime |  |  | [details](https://bf26-deals.pages.dev/deal/fluxbuilder/) |
-| [Framer](https://www.framer.com/black-friday) | Visual website builder for designing and publishing sites. | Double AI credits for the first month on Basic and Pro | `BLACKFRIDAY26` | Dec 1 | [details](https://bf26-deals.pages.dev/deal/framer/) |
+| [Framer](https://www.framer.com/) | Visual website builder for designing and publishing sites. | Double AI credits for the first month on Basic and Pro | `BLACKFRIDAY26` | Dec 1 | [details](https://bf26-deals.pages.dev/deal/framer/) |
 | [JoomShaper](https://www.joomshaper.com/pricing) | SP Page Builder, EasyStore and templates for Joomla. | 50% off page builder, online store and template library |  |  | [details](https://bf26-deals.pages.dev/deal/joomshaper/) |
 | [Placester](https://buff.ly/tkhlhd8) | Real estate agent websites and marketing. | 50% off the first year of annual plans |  |  | [details](https://bf26-deals.pages.dev/deal/placester/) |
 | [Sitely 8](https://sitely.app) | Visual and AI website builder for Mac and iPad with MCP support. | 50% off one-time purchase, 30% off subscriptions |  | Dec 8 | [details](https://bf26-deals.pages.dev/deal/sitely8/) |
@@ -74,7 +74,6 @@
 | [ThemeAtelier](https://themeatelier.net/) | Premium WordPress plugins and themes. | 40% off yearly, 60% off lifetime |  | Dec 15 | [details](https://bf26-deals.pages.dev/deal/themeatelier/) |
 | [Thrive Themes](https://thrivethemes.com/) | WordPress themes and conversion-focused plugins. | Up to 60% off |  | Dec 1 | [details](https://bf26-deals.pages.dev/deal/thrivethemes/) |
 | [Wholesale Suite](https://wholesalesuiteplugin.com/bundle/) | Wholesale pricing and ordering plugins for WooCommerce. | Up to 60% off unlimited licenses |  | Dec 2 | [details](https://bf26-deals.pages.dev/deal/wholesalesuite/) |
-| [WP Rocket](https://wp-rocket.me/) | Caching and performance plugin for WordPress. | 40% off 1 year, 60% off 3 years | `black-friday-3y` | Nov 28 | [details](https://bf26-deals.pages.dev/deal/wprocket/) |
 | [CartFlows](https://cartflows.com/) | WordPress plugin for sales funnels and WooCommerce checkout pages. | Up to 56% off plans from $79/yr, plus free add-ons |  |  | [details](https://bf26-deals.pages.dev/deal/cartflows/) |
 | [WP Adminify](https://wpadminify.com/pricing/) | WordPress plugin for customizing the admin dashboard. | Up to 55% off yearly plans | `BFCM20` | Nov 30 | [details](https://bf26-deals.pages.dev/deal/wpadminify/) |
 | [WP Spotlight](https://wpspotlight.pro/) | WordPress plugin that adds a quick search command bar to the admin. | 50% to 55% off | `BFCM50` | Nov 30 | [details](https://bf26-deals.pages.dev/deal/wpspotlight/) |
@@ -191,7 +190,6 @@
 | [Fluent Forms Pro](https://fluentforms.com) | WordPress form builder plugin. | Up to 40% off |  |  | [details](https://bf26-deals.pages.dev/deal/fluentformspro/) |
 | [FormBold](https://formbold.com/pricing) | Form backend API that sends submissions to email, Slack, Notion and more. | 40% off all paid plans, every renewal | `BLFCM2026` | Dec 1 | [details](https://bf26-deals.pages.dev/deal/formbold/) |
 | [Gravity Forms](https://www.gravityforms.com/) | Form builder plugin for WordPress. | 40% off Elite, $259 → $149 |  | Dec 1 | [details](https://bf26-deals.pages.dev/deal/gravityforms/) |
-| [SurveySparrow](https://surveysparrow.com/) | Survey and customer experience management platform. | 35% off survey plans |  | Nov 28 | [details](https://bf26-deals.pages.dev/deal/surveysparrow/) |
 | [Quiz Maker](https://quiz-plugin.com/) | Quiz builder plugin for WordPress. | 30% off |  | Dec 5 | [details](https://bf26-deals.pages.dev/deal/quizmaker/) |
 | [SEA Post Purchase Survey Quiz](https://seacommerce.io/?utm_source=github&utm_medium=bfcm26&utm_campaign=deal_list#pricing) | Post-purchase surveys for Shopify stores with automated follow-up workflows. | 30% off any plan for 3 months | `BFCMSEA30` | Dec 7 | [details](https://bf26-deals.pages.dev/deal/seapostpurchasesurveyquiz/) |
 | [WS Form](https://wsform.com/offer/black-friday/) | Form builder plugin for WordPress. | 30% off | `BF30` | Dec 4 | [details](https://bf26-deals.pages.dev/deal/wsform/) |

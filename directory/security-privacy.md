@@ -2,14 +2,14 @@
 
 [All categories](../README.md) · [Browse on the website](https://bf26-deals.pages.dev/c/security-privacy/) · [Suggest a deal](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/new?template=deal.yml)
 
-**102 live deals**, 29 with promo codes. Biggest discounts first. Last built 2026-11-28.
+**104 live deals**, 30 with promo codes. Biggest discounts first. Last built 2026-11-29.
 
 - [VPN](#vpn) (22)
 - [Password Managers](#password-managers) (8)
 - [Antivirus & Security Suites](#antivirus--security-suites) (29)
 - [Privacy & Data Removal](#privacy--data-removal) (20)
 - [Secure Email & Storage](#secure-email--storage) (13)
-- [More](#more) (10)
+- [More](#more) (12)
 
 ## VPN
 
@@ -137,6 +137,8 @@
 | [ShieldFive](https://shieldfive.com/pricing?utm_source=github&utm_medium=listing&utm_campaign=mrs-bf-2026) |  | Up to 50% off the first year of annual plans |  | Dec 7 | [details](https://bf26-deals.pages.dev/deal/shieldfive/) |
 | [SpyAlert](https://spyalert.acgao.com/?ref=bfdeals&utm_source=bfdeals&utm_medium=app-index&utm_campaign=bfcm-2026) |  | 40% off, $10 → $6 | `BF26-SPYALERT` | Dec 1 | [details](https://bf26-deals.pages.dev/deal/spyalert/) |
 | [HOL Guard](https://hol.org/guard) |  | 30% off with code PROTECT-YOUR-AGENT | `PROTECT-YOUR-AGENT` |  | [details](https://bf26-deals.pages.dev/deal/holguard/) |
+| [PhishStats](https://phishstats.info/blackfriday) |  | 30% OFF Enterprise first year ($99 → $69.30), code BF2026 (through Dec 1) | `BF2026` | Dec 1 | [details](https://bf26-deals.pages.dev/deal/phishstats/) |
+| [StoryPass](https://apps.apple.com/us/app/id6782490698) |  | 20% off ($9.79 → $7.79), one-time purchase |  | Nov 30 | [details](https://bf26-deals.pages.dev/deal/storypass/) |
 | [August Cyber](https://august.so?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) |  | 24 free cloud sandbox hours (Small & Default VMs, auto-applied, no credit card) |  | Dec 1 | [details](https://bf26-deals.pages.dev/deal/augustcyber/) |
 | [Browserling](https://www.browserling.com/web-testing/pricing) |  | przeglądarka w chmurze - 50% taniej |  |  | [details](https://bf26-deals.pages.dev/deal/browserling/) |
 | [Mastering Binary Files](https://hackarcana.com/workshop-session/2026-mbf/join) |  | kurs o analizie plików binarnych - z kodem MBF-BLACK-FRIDAY 15% taniej | `MBF-BLACK-FRIDAY` |  | [details](https://bf26-deals.pages.dev/deal/masteringbinaryfiles/) |

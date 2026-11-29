@@ -2,16 +2,16 @@
 
 [All categories](../README.md) · [Browse on the website](https://bf26-deals.pages.dev/c/health-lifestyle/) · [Suggest a deal](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/new?template=deal.yml)
 
-**199 live deals**, 69 with promo codes. Biggest discounts first. Last built 2026-11-28.
+**201 live deals**, 70 with promo codes. Biggest discounts first. Last built 2026-11-29.
 
-- [Fitness & Workouts](#fitness--workouts) (32)
+- [Fitness & Workouts](#fitness--workouts) (31)
 - [Health & Mental Wellbeing](#health--mental-wellbeing) (42)
 - [Food & Nutrition](#food--nutrition) (11)
 - [Travel & Navigation](#travel--navigation) (17)
 - [Family, Kids & Relationships](#family-kids--relationships) (15)
 - [Hobbies & Home](#hobbies--home) (34)
 - [Weather & Misc](#weather--misc) (7)
-- [More](#more) (41)
+- [More](#more) (44)
 
 ## Fitness & Workouts
 
@@ -39,7 +39,6 @@
 | [Exxentric](https://x.com/go_exxentric) | Flywheel training equipment. | 30% off Active and Go systems, 15% off sitewide |  |  | [details](https://bf26-deals.pages.dev/deal/exxentric/) |
 | [Fit For Golf](https://x.com/dpbrumley) | Golf fitness training app. | 30% off, $140/yr ($11/mo) |  |  | [details](https://bf26-deals.pages.dev/deal/fitforgolf/) |
 | [Science of Rowing](https://x.com/ScienceofRowing) | Rowing training memberships and conferences. | 30% off memberships and conferences |  |  | [details](https://bf26-deals.pages.dev/deal/scienceofrowing/) |
-| [SOKU](https://x.com/SOKUGear) | Table tennis paddles. | 25% off the PRO 1 Series |  | Nov 28 | [details](https://bf26-deals.pages.dev/deal/soku/) |
 | [JumboMax](https://x.com/jumbomaxgrips) | Oversized golf grips. | 20% off every grip, free putter grip over $100 | `BFCM26` | Nov 30 | [details](https://bf26-deals.pages.dev/deal/jumbomax/) |
 | [Baseball Flows](https://x.com/BaseballFlowsHQ) | Mobility training for baseball athletes. | 15% off annual membership |  |  | [details](https://bf26-deals.pages.dev/deal/baseballflows/) |
 | [Cycloscape Pro](https://x.com/cycloscapepro) | Indoor cycling trainer app with 3D routes. | 1 month free, first 100 riders, no card | `BLACKFRIDAY26` |  | [details](https://bf26-deals.pages.dev/deal/cycloscapepro/) |
@@ -228,6 +227,7 @@
 | [ShadowCoach Boxing](https://www.yuzool.com/apps/shadowcoach/) |  | 50% OFF ShadowCoach Premium (one-time): $59.99 $29.99 US, no code (App Store price) |  | Dec 2 | [details](https://bf26-deals.pages.dev/deal/shadowcoachboxing/) |
 | [Undersleep](https://apps.apple.com/app/apple-store/id6803688584?pt=129192922&ct=bf26-gh-tr&mt=8) |  | Black Friday: 50% OFF the one-time unlock: $24.99 $12.49 US, local prices vary |  | Dec 7 | [details](https://bf26-deals.pages.dev/deal/undersleep/) |
 | [Water Fasting: Beyond](https://apps.apple.com/us/app/id6786837206) |  | 50% off Plus: Yearly, first year $39.99 → $19.99 | `BLACKWEEK` | Nov 30 | [details](https://bf26-deals.pages.dev/deal/waterfasting/) |
+| [Wellness Project](https://wellnessproject.ai/black-friday) |  | 50% off the first year of Pro. $49.99 USD, then $99.99/year |  | Nov 30 | [details](https://bf26-deals.pages.dev/deal/wellnessproject/) |
 | [You Become: Daily Motivation](https://apps.apple.com/us/app/id6798391117) |  | 50% off Premium: Yearly, first year $19.99 → $9.99 | `BLACKWEEK` | Nov 30 | [details](https://bf26-deals.pages.dev/deal/youbecome/) |
 | [Command Reopen](https://apps.apple.com/redeem?ctx=offercodes&id=6829358606&code=PIXELPETBF40) |  | 40% off lifetime: $3.49 (was $5.90) via App Store offer code PIXELPETBF40 | `PIXELPETBF40` | Nov 30 | [details](https://bf26-deals.pages.dev/deal/commandreopen/) |
 | [Lappr](https://lappr.app/?ref=bfdeals&utm_source=bfdeals&utm_medium=app-index&utm_campaign=bfcm-2026) |  | 40% off, $19 → $11.40 | `BF26-LAPPR` | Dec 1 | [details](https://bf26-deals.pages.dev/deal/lappr/) |
@@ -238,11 +238,13 @@
 | [PLANE.DEALS](https://plane.deals/black-friday) |  | First month free on monthly plans, or 25% off the first year of annual plans | `BFMONTHFREE` `BLACKFRIDAY25` | Nov 30 | [details](https://bf26-deals.pages.dev/deal/planedeals/) |
 | [Triple Double](https://apps.apple.com/us/app/triple-double-basketball-games/id1096351621) |  | 25% off the yearly plan |  | Dec 1 | [details](https://bf26-deals.pages.dev/deal/tripledouble/) |
 | [RepSquad](https://www.escapethematrix.app/products/ai-rep-counter/) |  | 20% OFF Lifetime (one-time purchase): $49.99 $39.99 USD with code REP60 (redeem) | `REP60` | Apr 29 | [details](https://bf26-deals.pages.dev/deal/repsquad/) |
+| [ATLAS 1](https://atlas1.co/) |  | 10% OFF with code BFCM2026 (through Dec 4) | `BFCM2026` | Dec 4 | [details](https://bf26-deals.pages.dev/deal/atlas1/) |
 | [BabyAnalytic: Baby Tracker](https://apps.apple.com/app/id6824100558?pt=129529936&ct=github-mrs-bf&mt=8) |  | Pro Lifetime $49.99 → $24.99 |  | Dec 1 | [details](https://bf26-deals.pages.dev/deal/babyanalytic/) |
 | [Boothly](https://apps.apple.com/us/app/boothly-retro-photo-strips/id6804359059) |  | Boothly Pro, one-time $2.99 $1.49 |  | Dec 2 | [details](https://bf26-deals.pages.dev/deal/boothly/) |
 | [Core: Interval & HIIT Timer](https://foca.work/core.html) |  | Lifetime access $14.99 $7.99 (US App Store) |  | Dec 1 | [details](https://bf26-deals.pages.dev/deal/core/) |
 | [GLP-1 Companion](https://apps.apple.com/us/app/glp-1-companion-shot-tracker/id6791031500) |  | Pro, one-time $14.99 $7.49 |  | Dec 2 | [details](https://bf26-deals.pages.dev/deal/glp1companion/) |
 | [Goodnight Kitty](https://apps.apple.com/app/id6815070161) |  | Free Lifetime unlock scheduled Nov 27–30, 2026 (regular price returns Dec 1, annual… |  | Dec 1 | [details](https://bf26-deals.pages.dev/deal/goodnightkitty/) |
+| [GrowSpot: Plant Care & Light](https://growspotapp.com/lifetime/?from=lifetime-mrs) |  | Lifetime Plus free with a code until Dec 21, while codes last |  | Dec 21 | [details](https://bf26-deals.pages.dev/deal/growspot/) |
 | [Home Pet Monitor](https://apps.apple.com/redeem?ctx=offercodes&id=6781214388&code=BW2026) |  | SomaVibe+ Lifetime $19.99 with App Store code BW2026 | `BW2026` | Dec 1 | [details](https://bf26-deals.pages.dev/deal/homepetmonitor/) |
 | [intropi](https://intropi.app/black-friday) |  | Premium Lifetime $89.99 once (regularly $189.99 on iPhone/web, $149.99 on Android) | `2026-12-01` | Dec 1 | [details](https://bf26-deals.pages.dev/deal/intropi/) |
 | [Omni Brain](https://omnibraingames.com) |  | Lifetime Premium $39.99, paid once: the price of one year of Premium |  | Dec 1 | [details](https://bf26-deals.pages.dev/deal/omnibrain/) |

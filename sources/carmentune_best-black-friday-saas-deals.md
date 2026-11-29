@@ -45,6 +45,8 @@ Welcome to the curated directory for the **best Black Friday SaaS deals 2026**. 
 | **Tantra** | AI-first GTM outreach across email, LinkedIn, WhatsApp, and Google Calendar with a unified inbox and flat company pricing. | [**50% off for life** on Pro and Scale with code `TANTRA50`, Nov 23 – Dec 1](https://deals.usetantra.com/?ref=Awesome-Black-Friday-Cyber-Monday) |
 | **Expandi** | LinkedIn and email outreach automation in one campaign, with a dedicated IP for each LinkedIn account. | [Up to 77% off for 12 months: $79 → $53 per LinkedIn account/mo billed yearly, down to $23 at 50+ accounts, no code, Nov 20 – Dec 4](https://expandi.io/bfcm-promo/?utm_source=github-carmentune&utm_medium=referral&utm_campaign=bfcm-2026) |
 | **BlueChimp** | Warm B2B lead finder that matches buyer intent signals with your LinkedIn network, with an MCP server for ChatGPT and Claude. | [50% off Growth and Dealflow plans for 6 months on monthly or 1 year on annual with code `BFIntent`, Nov 27 – Nov 29](https://www.blue-chimp.com/pricing) |
+| **Loudwell** | Mac app for small brands: plans a week of social posts from your own photos and clips, writes captions with your own AI key, and posts only what you approve. | [40% off the first year of either plan with code `BF40` (Solo £49.99 → £29.99 a year), new customers, Nov 27 – Dec 1](https://loudwell.app/black-friday/?s=bf-carm) |
+| **refer.is** | Link shortener with QR codes and click analytics | [30% off all plans with code `BF2026`, Nov 27 - Dec 1, 2026](https://refer.is/pricing?utm_source=github&utm_medium=deal-list&utm_campaign=bfcm-2026&utm_content=carmentune) |
 
 ## 🛒 E-commerce & Dropshipping
 
@@ -77,6 +79,8 @@ Welcome to the curated directory for the **best Black Friday SaaS deals 2026**. 
 | **Miget** | Cloud platform for apps, databases and workers on one compute plan, with no per-app fees. | [33% off a new workspace for 12 months with code `BLACKFRIDAY26`, Nov 27 - Nov 30](https://miget.com/plans?utm_source=carmentune&utm_medium=deal-list&utm_campaign=bf2026) |
 | **Faivelo** | Email hosting for your own domain with unlimited mailboxes, aliases and domains. | [80% off: $12 for the year instead of $60, first 500 new accounts, until Dec 1](https://faivelo.com/black-friday) |
 | **12happy** | Uptime monitoring and status pages. | [3 months of Pro free with code `BLACKFRIDAY`, no card, first 100 accounts, until Dec 1 (23:59 UTC)](https://www.12hpy.com/deals/black-friday?utm_source=carmentune&utm_medium=deal-list&utm_campaign=black-friday-2026) |
+| **Staxa** | Multi-tenant SaaS hosting: every customer gets an isolated app, database, subdomain and SSL, from a dashboard or one API call. | [50% off the first 3 months of Starter or Growth with code `STAXABF50` (new monthly subscriptions, first 100 customers), through Nov 30](https://staxa.dev/#pricing) |
+| **Beam** | Serverless GPUs, sandboxes and VMs for AI apps and agents, billed by usage. | [Double your credits: purchases matched 1:1 up to $100 free, auto-applied, new and existing accounts, Nov 27 - Nov 30](https://www.beam.cloud/pricing) |
 
 ## 🔍 SEO, Analytics & Advertising
 
@@ -94,6 +98,7 @@ Welcome to the curated directory for the **best Black Friday SaaS deals 2026**. 
 | **Toplify** | App Store chart monitoring for developers across 175 countries (iOS and macOS). | [$49.99 for Pro Lifetime (reg. $89.99), App Store code `BLKFR2026`, Nov 15 – Dec 1](https://toplify.app/) |
 | **KittyTrace** | Self-hosted error tracking for web and backend apps that works with the Sentry SDK, on your own Cloudflare account or a Docker server. | [34% off the one-time license with code `BF2026` ($29 -> $19, no subscription), Nov 17 - Dec 1](https://kittytrace.com/?utm_source=carmentune&utm_campaign=bf2026) |
 | **AI Tool Trek** | AI tools directory where makers list their AI tool for discovery and dofollow backlinks. | [50% off Fast Track listing ($24.90 → $12.45) with code `BLACKFRIDAY50` (auto-applied), Unlimited Pack $39.90/mo locked for life, Nov 24 – Nov 30](https://aitooltrek.com/submit) |
+| **Notra** | AI visibility (GEO) tracking: see whether ChatGPT, Claude, Gemini, Copilot and Google AI recommend your brand, track AI crawler and referral traffic, and write content that gets cited. | [25% off every paid plan for the first 6 months (from $75/mo, normally $100), new customers on monthly billing, no code needed, through Dec 2](https://www.usenotra.com/pricing) |
 
 ## 🎨 Design & Video Creators
 
@@ -208,7 +213,7 @@ Welcome to the curated directory for the **best Black Friday SaaS deals 2026**. 
 |---|---|---|
 | **Coursera** | Professional certificates and university-accredited degree courses. | [40% off first year of Coursera Plus annual ($239/yr vs. $399), through Nov 30.](https://coursera.pxf.io/EaYa0n) |
 | **Udemy** | Massive marketplace for tech, business, and development courses. | [Up to 85% off Udemy courses](https://trk.udemy.com/homepage) |
-| **Domestika** | Curated practical courses for designers, illustrators, and creatives. | [*Deal TBA*](https://domestika.sjv.io/eKxENX) |
+| **Domestika** | Curated practical courses for designers, illustrators, and creatives. | [Domestika Plus annual for 49,99€ and discounted courses](https://domestika.sjv.io/eKxENX) |
 | **LearnWorlds** | Platform to create, market, and sell online courses easily. | [Up to 39% off first year on Pro Trainer, Learning Center & Learning Center + Mobile (annual billing), ends Nov 27](https://get.learnworlds.com/coupon) |
 | **VibeShield** | Read-only 6-phase pre-launch security scanner (116 checks) for AI-built & modern web apps (Next.js, Vercel, Lovable, Bolt, Cursor, Supabase): detects JS bundle secret leaks, missing security headers, weak CSP & Supabase RLS gaps with zero signup. | [78% OFF one-time ($9 → $2) · 83% OFF 3-App Suite ($29 → $5), auto-applied](https://vibe-checker.appwrite.network/) |
 

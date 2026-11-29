@@ -2,7 +2,7 @@
 
 [All categories](../README.md) · [Browse on the website](https://bf26-deals.pages.dev/c/business-finance/) · [Suggest a deal](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/new?template=deal.yml)
 
-**204 live deals**, 97 with promo codes. Biggest discounts first. Last built 2026-11-28.
+**207 live deals**, 99 with promo codes. Biggest discounts first. Last built 2026-11-29.
 
 - [Personal Finance & Investing](#personal-finance--investing) (48)
 - [Accounting & Invoicing](#accounting--invoicing) (18)
@@ -10,7 +10,7 @@
 - [Team & Operations](#team--operations) (39)
 - [Startup & Indie Tools](#startup--indie-tools) (23)
 - [Legal & Documents](#legal--documents) (15)
-- [More](#more) (34)
+- [More](#more) (37)
 
 ## Personal Finance & Investing
 
@@ -239,9 +239,12 @@
 | [Autentique](https://www.autentique.com.br/en) |  | 30% OFF the annual Professional plan ($179 → $119/year), no code needed | `BFF61H8` | Nov 30 | [details](https://bf26-deals.pages.dev/deal/autentique/) |
 | [Capitally](https://www.mycapitally.com/?ref=bf-trung&discount=BLACK26) |  | 30% OFF yearly and 5-year Navigator and Captain plans with code BLACK26: Navigator €150… | `BLACK26` | Dec 7 | [details](https://bf26-deals.pages.dev/deal/capitally/) |
 | [Ticketdesk AI](https://ticketdesk.ai/?ref=Awesome-Black-Friday-Cyber-Monday) |  | 30% OFF with code BF2026, until Dec 1, 2026: Basic $29 $20.3, Pro $79 $55.3, Business… | `BF2026` | Dec 1 | [details](https://bf26-deals.pages.dev/deal/ticketdeskai/) |
+| [Drops Bot](https://dropstab.com/products/drops-bot/subscription) |  | 28% OFF yearly plans vs the regular yearly price (Advanced $289 → $209/year), applied… |  | Dec 3 | [details](https://bf26-deals.pages.dev/deal/dropsbot/) |
 | [BrassWell](https://brasswell.app/black-friday) |  | 25% OFF the first year of Pro yearly with code BLACKFRIDAY25: $299 $224.25 | `BLACKFRIDAY25` | Nov 30 | [details](https://bf26-deals.pages.dev/deal/brasswell/) |
 | [EarlyLore](https://earlylore.com/pricing) |  | 25% OFF Annual (Year 1): Pro $144 $108/yr ($9/mo), Max $384 $288/yr ($24/mo) | `BF2026` | Nov 30 | [details](https://bf26-deals.pages.dev/deal/earlylore/) |
+| [Small-Business Income & Expense Workbook](https://firstmoverprojects.gumroad.com/l/qzkgfo/CYBER26?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) |  | 25% OFF | `CYBER26` | Nov 30 | [details](https://bf26-deals.pages.dev/deal/smallbusinessincomeexpenseworkbook/) |
 | [StockPortfolio.pro](https://www.stockportfolio.pro/pricing?utm_source=github&utm_medium=referral&utm_campaign=awesome_bf_2026) |  | 25% OFF the first payment, no code needed: Monthly $79.99 $59.99 first month, Annual… |  | Nov 30 | [details](https://bf26-deals.pages.dev/deal/stockportfoliopro/) |
+| [Unedited Photo Checklist for Etsy Sellers](https://firstmoverprojects.gumroad.com/l/lnfgc/CYBER26?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) |  | 25% OFF | `CYBER26` | Nov 30 | [details](https://bf26-deals.pages.dev/deal/uneditedphotochecklistforetsysellers/) |
 | [Chartbrew](https://chartbrew.com) |  | 20% OFF for one year with code CB6BFCM, Nov 2 – Dec 1, 2026 | `CB6BFCM` | Dec 1 | [details](https://bf26-deals.pages.dev/deal/chartbrew/) |
 | [Galore](https://trygalore.com/black-friday?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) |  | 20% OFF membership when it opens ($89.99 → $71.99/yr, $11.99 → $9.59/mo) | `BLACKFRIDAY` | Dec 1 | [details](https://bf26-deals.pages.dev/deal/galore/) |
 | [Rouliva](https://appsumo.com/products/rouliva/?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) |  | 10% OFF lifetime for one user ($46 → $41.40) on AppSumo |  | Dec 1 | [details](https://bf26-deals.pages.dev/deal/rouliva/) |

@@ -2,14 +2,14 @@
 
 [All categories](../README.md) · [Browse on the website](https://bf26-deals.pages.dev/c/photo-video-audio/) · [Suggest a deal](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/new?template=deal.yml)
 
-**244 live deals**, 83 with promo codes. Biggest discounts first. Last built 2026-11-28.
+**242 live deals**, 83 with promo codes. Biggest discounts first. Last built 2026-11-29.
 
 - [Video Editing](#video-editing) (41)
 - [Screen Recording](#screen-recording) (34)
 - [Photo Editing](#photo-editing) (33)
 - [Music & Audio Production](#music--audio-production) (90)
 - [Podcasts & Transcription](#podcasts--transcription) (22)
-- [More](#more) (24)
+- [More](#more) (22)
 
 ## Video Editing
 
@@ -282,5 +282,3 @@
 | [Doc2Video](https://doc2vid.com/?utm_source=mrsbf#pricing) |  | Lifetime license with unlimited updates for $119.97 a seat, paid once (a normal license… |  | Dec 6 | [details](https://bf26-deals.pages.dev/deal/doc2video/) |
 | [Mutebot](https://apps.apple.com/app/id1018611817?pt=283056&ct=bf-github&mt=8) |  | Mutebot Pro is half price until December 1: $0.99 in the US, then $1.99 again. |  | Dec 1 | [details](https://bf26-deals.pages.dev/deal/mutebot/) |
 | [OneTune](https://apps.apple.com/app/id6789659103) |  | Free Lifetime unlock scheduled Nov 27–30, 2026 (regular price returns Dec 1, annual… |  | Dec 1 | [details](https://bf26-deals.pages.dev/deal/onetune/) |
-| [PresentCam: PDF Video Maker](https://apps.apple.com/us/app/presentcam-pdf-video-maker/id6792493471) |  | U.S |  | Nov 28 | [details](https://bf26-deals.pages.dev/deal/presentcam/) |
-| [SpeedPlayer: Play Slow & Fast](https://apps.apple.com/us/app/speedplayer-play-slow-fast/id6762168595) |  | U.S |  | Nov 28 | [details](https://bf26-deals.pages.dev/deal/speedplayer/) |

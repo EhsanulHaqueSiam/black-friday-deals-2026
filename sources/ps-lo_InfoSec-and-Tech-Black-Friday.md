@@ -13,9 +13,9 @@ Even if something makes the list, do your due diligence so you aren't getting sc
 
 **Legend:** 💖 training I've taken and liked · ✨ gear or services I've used · ~~struck through~~ means the deal has ended
 
-**145 active deals** of 148 listed
+**147 active deals** of 151 listed
 
-_Last updated: Nov 28, 2026 05:07 PST_
+_Last updated: Nov 29, 2026 06:51 PST_
 
 _Building something with this list? There's a [JSON feed](#machine-readable-feed)._
 
@@ -45,6 +45,7 @@ _Building something with this list? There's a [JSON feed](#machine-readable-feed
 | [Noviscan](https://secufor.net/black-week/) | 30-day free trial of Noviscan® Premium, then €9.90 a month | `BLACKFRIDAY26` | Nov 23 – Nov 30 | Blue | Face recognition for your IP cameras. Faces are analysed on your computer, and Noviscan warns you when a face it does not know shows up. Windows, macOS or Linux. New Premium subscribers, once per account, monthly plan. A card is asked at sign-up; nothing is charged during the trial. Cancel before it ends to pay nothing. · via [@ludovic767](https://github.com/ludovic767) |
 | [OffSeq Mirage](https://mirage.offseq.com/pricing) | 50% off the first 3 months of any plan | `BFCM2026` | Nov 30 | Blue | Real-time honeypot threat intelligence with attacker attribution and STIX/MISP exports. Free plan (1 honeypot) plus the free CC BY 4.0 Mirage Feed. · via [@thistehneisen](https://github.com/thistehneisen) |
 | [OSINTverse](https://osintverse.com/pricing) | 10% off any credit top-up (wallet credited the full amount) | `BLACKFRIDAY10` | Nov 30 (23:59 UTC) | Blue | OSINT investigation platform: search an email, username, phone, domain, name, IP, image or crypto wallet across 17 sources from one box, keep results in cases, map them in a team graph, or run it from the API and MCP server. Pay per lookup, no subscription. |
+| [12happy](https://www.12hpy.com/pricing#bf40) | 40% off the first year of Pro (yearly) | `BF40` | Dec 1 | Dev / Blue | uptime monitoring and public status pages for websites, APIs, and cron jobs. · via [@elfbrg](https://github.com/elfbrg) |
 | [DarkWebSonar](https://darkwebsonar.io/pricing) | 3 months free on any yearly plan (12 months for the price of 9) | `CYBERSALE26` | Nov 28 – Dec 1 (23:59 UTC) | Blue | Dark web monitoring and threat intelligence: alerts when your company, domains or emails show up in breaches, stealer logs or ransomware leak sites; tracks thousands of threat actors, with API and MCP access on Pro. Starter $490 → $441/yr, Growth $990 → $891/yr, Pro $1,990 → $1,791/yr. · via [@DarkWebSonar](https://github.com/DarkWebSonar) |
 | [Doppelgänger ATLAS](https://store.physicalexploit.com/products/atlas) | 50% off the ATLAS license for one year ($39 → $19.50 for one device, $69 → $34.50 for two) | — | Nov 27 – Dec 1 (11:59 PM ET) | Red / Physical | Android app for authorized physical security assessments: RFID card work with a Proxmark or Chameleon Ultra, Doppelgänger reader capture, an operational map and evidence capture. Applies at checkout, no code. [Documentation](https://atlas.mwgroup.io/). · via [@tweathers-sec](https://github.com/tweathers-sec) |
 | [Guard by OffSeq](https://guard.report/monitoring) | 50% off the full report and the first month of monitoring | — | Dec 1 | Blue | Website security and NIS2/GDPR compliance scanning with continuous monitoring. Free scan, results in minutes. · via [@thistehneisen](https://github.com/thistehneisen) |
@@ -65,6 +66,7 @@ _Building something with this list? There's a [JSON feed](#machine-readable-feed
 | [Akev](https://akev.dev/pricing) | 30% off the Pro licence (one-time, $49 → $34.30) | `BLACKFRIDAY` | Dec 6 (23:59 UTC) | Dev | Open-source HTTP(S) debugging proxy for intercepting, mocking and rewriting traffic from browsers, apps, phones and containers. · via [@akevdev](https://github.com/akevdev) |
 | [Hex-Rays](https://hex-rays.com/cyber-week-2026) | 50% off IDA Pro (individuals), 30% off IDA Pro (companies) | `CYBER50`<br>`CYBER30` | Dec 6 | Red / Blue | IDA Pro Disassembler · via [@h0ng10](https://github.com/h0ng10) |
 | [Scanify](https://scanify.to/pricing?code=BFPRO) | 50% off Pro for 3 months ($10/mo instead of $20) | `BFPRO` | Dec 9 | Blue | Link, file, QR code and IP checker with 95+ antivirus engines, domain age, redirects and a sandbox screenshot. Renews at $20/mo, cancel anytime. · via [@techkar1m](https://github.com/techkar1m) |
+| [ProWebLook](https://proweblook.com/pricing) | 30% off API credit packs and subscriptions. | `BFCM2026` | Dec 16 | Blue / OSINT / Dev | OSINT and verification APIs + 19 tool remote MCP server. · via [@dubeychandan996](https://github.com/dubeychandan996) |
 | [ExposureDrift](https://exposuredrift.com) | Early-user pre-launch offer: 50% off for a full year for the first 100 users + 15-day risk-free trial. Launches Dec 14 (end date is a placeholder) | — | Dec 30 | Blue | Continuous attack surface management - JS secret scanning, outside-in API inventory and exposure monitoring. Free DNS, headers/TLS audits and CVE/ransomware trackers available now. · via [@rxrsec](https://github.com/rxrsec) |
 | [AppSecD](https://dedsecops.com/pricing) | 30% off all paid plans — Starter $20 → $14/mo, Team $50 → $35/mo, Premium $200 → $140/mo, Scale $500 → $350/mo; plus a free 14-day evaluation, no card | — | Nov 17 – Dec 31 | Blue | All-in-one application security — SAST (20+ languages), DAST, SCA, secret scanning, IaC/container/Kubernetes/API testing, deduplicated with AI triage and gated in the pull request. Auto-applied at checkout, no code. · via [@ssecurityy](https://github.com/ssecurityy) |
 | [Vulnsy](https://www.vulnsy.com/) | 50% off Pro for 6 months | `BLACKFRIDAY` | Dec 31 | Red |  |
@@ -75,7 +77,6 @@ _Building something with this list? There's a [JSON feed](#machine-readable-feed
 
 | Vendor | Deal | Code | Dates | Focus | Notes |
 |---|---|---|---|---|---|
-| [Whizlabs](https://www.whizlabs.com/black-friday/) | Up to 60% off Premium and Elite plans | — | Nov 28 (11:59 PM IST) | Cloud | Cloud and IT certification prep with practice tests and hands-on labs. No code. |
 | [13Cubed](https://training.13cubed.com/) | $100 off all courses | `BLACKFRIDAY2026` | Nov 30 | Blue | DFIR and memory forensics courses by Richard Davis. |
 | [Blu Raven](https://academy.bluraven.io/courses) | Up to 40% off Courses | — | Nov 30 | Blue | Detection engineering and threat hunting courses, KQL-heavy. |
 | [Blue Cape Security](https://bluecapesecurity.com/training-tracks/) 💖 | $700 off HERO bundle | — | Nov 30 | Blue | Incident response training and certification. |
@@ -129,6 +130,7 @@ _Building something with this list? There's a [JSON feed](#machine-readable-feed
 | [AppSec.training](https://appsec.training) | 50% off | `blackfriday` | Dec 31 | Security | via [@GHULI3V](https://github.com/GHULI3V) |
 | [OffSec](https://portal.offsec.com/checkout/?view=learn-one) 💖 | $550 off Learn One Courses | — | Jan 4, 2027 | Red / Blue / AI | Learn One is a year of access to one course with 2 exam attempts. [OffSec Promo Page](https://learn.offsec.com/level-20-promo). |
 | [Antisyphon Training](https://www.antisyphontraining.com/events/category/pay-forward-what-you-can/list/) 💖 | Not a black Friday Sale, but pay what you can on select courses year round | — | Ongoing | Red/Blue/AI | Live courses from the Black Hills InfoSec and others. Pay what you can on select classes, year-round. |
+| ~~[Whizlabs](https://www.whizlabs.com/black-friday/)~~ | ~~Up to 60% off Premium and Elite plans~~ | — | Ended Nov 28 | Cloud | Cloud and IT certification prep with practice tests and hands-on labs. No code. |
 
 ## Practical Labs
 
@@ -165,6 +167,7 @@ _Building something with this list? There's a [JSON feed](#machine-readable-feed
 | [PPE - Paxton P200 Dual Mode Reader](https://store.physicalexploit.com/products/paxton-p200-dual-mode-data-interpreter) | Free one-year ATLAS license ($39 value) with the reader | — | Nov 27 – Dec 1 (11:59 PM ET) | Red / Physical | One free license per order. No code. · via [@tweathers-sec](https://github.com/tweathers-sec) |
 | [Covert Instruments](https://covertinstruments.com/) | 20–30% off most tools plus free gifts | — | Dec 6 |  | Lockpicking and physical entry tools |
 | [ORICO](https://oricotechs.com/pages/black-friday-2026) | 15-20% off NAS and DAS, plus spend-more tiers | — | Dec 7 (11:59 PM PST) |  | Storage enclosures and small NAS units for homelab builds. No code. Cart-tier discounts don't apply to NAS or enclosures. |
+| [Grunz Box](https://grunzau.com) | Pre-order price $1,499 for the 64 GB local AI computer ($2,999 regular price) $20 refundable reservation. | — | Ongoing |  | Pre-order, chip, performance, and ship dates are not yet published. · via [@behrnt-slatgng](https://github.com/behrnt-slatgng) |
 | ~~[System76](https://system76.com/)~~ | ~~Up to $200 off selected models~~ | — | Ended Nov 23 |  | Linux laptops and desktops. US customers only. |
 
 ## 3D Printing & Maker
@@ -240,6 +243,8 @@ Code (scripts, workflows) is [MIT](LICENSE). The list content and everything in 
 
 ## Credits
 
+- [@dubeychandan996](https://github.com/dubeychandan996)
+- [@elfbrg](https://github.com/elfbrg)
 - [@h0ng10](https://github.com/h0ng10)
 - [@greenspark0](https://github.com/greenspark0)
 - [@rxrsec](https://github.com/rxrsec)
@@ -269,6 +274,7 @@ Code (scripts, workflows) is [MIT](LICENSE). The list content and everything in 
 - [@ZephrFish](https://github.com/ZephrFish)
 - [@noblevk21](https://github.com/noblevk21)
 - [@abhaybhargav](https://github.com/abhaybhargav)
+- [@behrnt-slatgng](https://github.com/behrnt-slatgng)
 - [@vanani11](https://github.com/vanani11)
 - [@ethannschwartz](https://github.com/ethannschwartz)
 - [@tomaslau](https://github.com/tomaslau)

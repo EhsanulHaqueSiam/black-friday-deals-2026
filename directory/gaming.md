@@ -2,11 +2,11 @@
 
 [All categories](../README.md) · [Browse on the website](https://bf26-deals.pages.dev/c/gaming/) · [Suggest a deal](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/new?template=deal.yml)
 
-**73 live deals**, 9 with promo codes. Biggest discounts first. Last built 2026-11-28.
+**72 live deals**, 9 with promo codes. Biggest discounts first. Last built 2026-11-29.
 
 - [Game Stores & Sales](#game-stores--sales) (15)
 - [Game Subscriptions](#game-subscriptions) (2)
-- [Games & Apps](#games--apps) (39)
+- [Games & Apps](#games--apps) (38)
 - [More](#more) (17)
 
 ## Game Stores & Sales
@@ -50,7 +50,6 @@
 | [Pershaland games bundle](https://x.com/pershaland) | Award-nominated indie games on itch.io. | 75% off, 3-game bundle $3 |  |  | [details](https://bf26-deals.pages.dev/deal/pershalandgamesbundle/) |
 | [ATLUS games](https://x.com/Atlus_West) | Games like Persona 5 Royal and SMT V. | Up to 70% off on Steam |  | Nov 30 | [details](https://bf26-deals.pages.dev/deal/atlusgames/) |
 | [CrazTemplates](https://craztemplates.com/) | Roblox game templates and asset packs. | Up to 70% off, packs from $3 and templates from $7.50 |  |  | [details](https://bf26-deals.pages.dev/deal/craztemplates/) |
-| [Acram Digital board games](https://x.com/acramdigital) | Digital editions of board games like Charterstone and Concordia. | Up to 60% off digital board games |  | Nov 28 | [details](https://bf26-deals.pages.dev/deal/acramdigitalboardgames/) |
 | [Atavism](https://www.atavismonline.com/) | MMORPG creation framework for Unity. | **Soon.** $149.70 perpetual license, $199 with maintenance and icons |  | Nov 30 | [details](https://bf26-deals.pages.dev/deal/atavism/) |
 | [Chess.com](https://www.chess.com/membership) | Online chess with lessons, puzzles and analysis. | 50% off all subscriptions |  | Dec 4 | [details](https://bf26-deals.pages.dev/deal/chess/) |
 | [Dragon's Gambit: Chess](https://apps.apple.com/app/id6768390263) | Offline chess with story mode, historical scenarios and 2,500 puzzles. | 50% off on iOS and Android |  | Dec 26 | [details](https://bf26-deals.pages.dev/deal/dragonsgambit/) |

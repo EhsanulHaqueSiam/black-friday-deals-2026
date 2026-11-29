@@ -2,14 +2,14 @@
 
 [All categories](../README.md) · [Browse on the website](https://bf26-deals.pages.dev/c/hosting-cloud/) · [Suggest a deal](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/new?template=deal.yml)
 
-**95 live deals**, 30 with promo codes. Biggest discounts first. Last built 2026-11-28.
+**93 live deals**, 29 with promo codes. Biggest discounts first. Last built 2026-11-29.
 
 - [Domains](#domains) (9)
 - [Web & WordPress Hosting](#web--wordpress-hosting) (40)
 - [PaaS & Serverless](#paas--serverless) (2)
-- [VPS & Cloud Servers](#vps--cloud-servers) (26)
+- [VPS & Cloud Servers](#vps--cloud-servers) (25)
 - [Databases](#databases) (1)
-- [Cloud Storage & Backup](#cloud-storage--backup) (8)
+- [Cloud Storage & Backup](#cloud-storage--backup) (7)
 - [Email Hosting](#email-hosting) (3)
 - [More](#more) (6)
 
@@ -101,7 +101,6 @@
 | [Contabo](https://contabo.com/) | Low-cost cloud VPS hosting in the EU, US and Asia. | 20% off Cloud VPS, 4 vCPU/8GB $5.28/mo |  | Nov 30 | [details](https://bf26-deals.pages.dev/deal/contabo/) |
 | [bodHOST](https://www.bodhost.com) | VPS and web hosting provider. | 15% off VPS hosting |  |  | [details](https://bf26-deals.pages.dev/deal/bodhost/) |
 | [PerLod](https://x.com/Perlod_official) | VPS and server hosting. | **Soon.** 10% off every server on every renewal |  | Dec 1 | [details](https://bf26-deals.pages.dev/deal/perlod/) |
-| [Database Mart](https://www.databasemart.com/) | VPS, GPU servers and dedicated servers. | Linux VPS from $1.25/mo | `TCRD4911` `TCXR2333` | Nov 28 | [details](https://bf26-deals.pages.dev/deal/databasemart/) |
 | [DediRock](https://dedirock.com/) | Budget VPS and storage servers billed yearly. | VPS from $9.88/yr |  |  | [details](https://bf26-deals.pages.dev/deal/dedirock/) |
 | [DigitalOcean](https://www.digitalocean.com/) | Cloud VPS, managed databases and app hosting. | $200 free credit for 60 days |  |  | [details](https://bf26-deals.pages.dev/deal/digitalocean/) |
 | [Linode (Akamai)](https://www.linode.com/) | Cloud VPS and compute from Akamai. | $100 free credit for 60 days |  |  | [details](https://bf26-deals.pages.dev/deal/linode/) |
@@ -121,7 +120,6 @@
 | Product | What it is | Offer | Code | Ends | |
 |---|---|---|---|---|---|
 | [Icedrive](https://icedrive.net/) | Encrypted cloud storage service. | 80% off first year of Pro, 1 TB $14.38 |  | Dec 5 | [details](https://bf26-deals.pages.dev/deal/icedrive/) |
-| [pCloud](https://www.pcloud.com/) | Encrypted Swiss cloud storage with lifetime plans. | Up to 60% off lifetime storage, 500 GB $279 → $159 |  | Nov 28 | [details](https://bf26-deals.pages.dev/deal/pcloud/) |
 | [Koofr](https://koofr.eu/) | Privacy-focused EU cloud storage. | 55% off yearly plans, 250GB to 5TB |  | Nov 30 | [details](https://bf26-deals.pages.dev/deal/koofr/) |
 | [Infinite Uploads](https://infiniteuploads.com/wordpress-black-friday-deals/) | Cloud storage and CDN for WordPress media files. | 50% off first year of annual plans | `BFCM50OFF` `BFCM30OFF` | Dec 5 | [details](https://bf26-deals.pages.dev/deal/infiniteuploads/) |
 | [uncompressed.io](https://uncompressed.io/black-friday) | Film hosting, client review, delivery and sales for filmmakers without re-encoding. | 30% off yearly plans, every renewal |  | Nov 30 | [details](https://bf26-deals.pages.dev/deal/uncompressed/) |

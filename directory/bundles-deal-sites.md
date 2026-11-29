@@ -2,7 +2,7 @@
 
 [All categories](../README.md) · [Browse on the website](https://bf26-deals.pages.dev/c/bundles-deal-sites/) · [Suggest a deal](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/new?template=deal.yml)
 
-**11 live deals**, 5 with promo codes. Biggest discounts first. Last built 2026-11-28.
+**11 live deals**, 5 with promo codes. Biggest discounts first. Last built 2026-11-29.
 
 - [Bundles](#bundles) (6)
 - [More](#more) (5)

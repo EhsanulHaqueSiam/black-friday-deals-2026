@@ -2,17 +2,17 @@
 
 [All categories](../README.md) · [Browse on the website](https://bf26-deals.pages.dev/c/ai-tools/) · [Suggest a deal](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/new?template=deal.yml)
 
-**277 live deals**, 113 with promo codes. Biggest discounts first. Last built 2026-11-28.
+**278 live deals**, 115 with promo codes. Biggest discounts first. Last built 2026-11-29.
 
 - [Chat & Assistants](#chat--assistants) (27)
 - [Writing & Content](#writing--content) (37)
-- [Image & Video](#image--video) (81)
+- [Image & Video](#image--video) (80)
 - [Voice & Audio](#voice--audio) (29)
-- [Coding & Agents](#coding--agents) (23)
+- [Coding & Agents](#coding--agents) (22)
 - [Automation & Workflows](#automation--workflows) (20)
 - [Research & Learning](#research--learning) (13)
 - [AI APIs & Credits](#ai-apis--credits) (3)
-- [More](#more) (44)
+- [More](#more) (47)
 
 ## Chat & Assistants
 
@@ -99,7 +99,6 @@
 | [Seedeo](https://seedeo.ai/black-friday) | Generates video, images, music and voice across many AI models on one balance. | 64% off Pro annual, 62% off credits | `bf26_pack99` |  | [details](https://bf26-deals.pages.dev/deal/seedeo/) |
 | [ClipTalk](https://www.cliptalk.pro) | Generates short-form AI videos for TikTok, Reels and Shorts from a prompt. | 61% off Pro for life, $99 → $39/mo |  | Dec 2 | [details](https://bf26-deals.pages.dev/deal/cliptalk/) |
 | [PixVerse](https://motivaiprivatelimited.sjv.io/promo) | AI video generator from text and images. | Up to 59% off annual plans |  | Dec 1 | [details](https://bf26-deals.pages.dev/deal/pixverse/) |
-| [MVLAND](https://x.com/MVLAND_AI) | AI music video generator. | Up to 55% off annual plus 1 month bonus credits |  | Nov 28 | [details](https://bf26-deals.pages.dev/deal/mvland/) |
 | [ReelFlow](https://x.com/Reelflow_AI) | AI video studio with 26 video models. | Up to 55% off, plans from $11.70/mo |  |  | [details](https://bf26-deals.pages.dev/deal/reelflow/) |
 | [Synthesia](https://www.synthesia.io/pricing) | AI avatar video maker for training, sales and explainer videos. | Pro from $19 first month, up to 51% off yearly |  | Dec 7 | [details](https://bf26-deals.pages.dev/deal/synthesia/) |
 | [Tagshop.ai](https://tagshop.ai/) | Generates UGC-style video ads from a product URL with AI. | Up to 51% off yearly plans |  |  | [details](https://bf26-deals.pages.dev/deal/tagshop/) |
@@ -216,7 +215,6 @@
 | [1DevTool](https://1devtool.com/pricing?utm_source=tonybf) | Desktop workbench for running several AI coding agent CLIs side by side. | 50% off one-time Pro license, from $29 → $14.50 | `BFDEALS50` | Nov 29 | [details](https://bf26-deals.pages.dev/deal/1devtool/) |
 | [Atelier](https://appsbymo.app/atelier/?ref=bf-deals) | Mac workspace that keeps tasks, releases and memory for your AI coding sessions. | 50% off, regularly $19.99 | `BLACKFRIDAY` | Dec 1 | [details](https://bf26-deals.pages.dev/deal/atelier/) |
 | [Chalk](https://getchalk.dev/#pricing) | Whiteboard beside your terminal where Claude Code draws its plan and you edit it visually. | 50% off, $24 → $12 one-time |  | Dec 1 | [details](https://bf26-deals.pages.dev/deal/chalk/) |
-| [Coderick AI (SiteGround)](https://www.siteground.com/coderick-ai) | SiteGround's AI tool for generating website code. | 50% off annual plans, Essential $100 → $50 |  | Nov 28 | [details](https://bf26-deals.pages.dev/deal/coderickai/) |
 | [Emergent Labs](https://get.emergent.sh/promo-code) | AI agent platform that builds apps and automations from prompts. | 50% off all plans (Standard $100/yr, Pro $1,000/yr, Team $1,500/yr) with code… | `BLACKFRIDAY50` |  | [details](https://bf26-deals.pages.dev/deal/emergentlabs/) |
 | [Fixa](https://fixa.dev/black-friday?utm_source=trungdq88&utm_medium=deal-list&utm_campaign=bf2026) | AI software engineer that runs your code in the cloud and opens fixes from issues. | 50% off first year of yearly plans, from $96 → $48 | `BLACKFRIDAY` | Dec 1 | [details](https://bf26-deals.pages.dev/deal/fixa/) |
 | [Skillry](https://skillry.dev/pricing) | Agent skills for Claude Code, Codex and Cursor that make slides, sites and videos. | 50% off Pro, lifetime $249 → $169 |  | Nov 30 | [details](https://bf26-deals.pages.dev/deal/skillry/) |
@@ -291,6 +289,7 @@
 
 | Product | What it is | Offer | Code | Ends | |
 |---|---|---|---|---|---|
+| [FlowDraw](https://flowdraw.com/black-friday) |  | Up to 80% OFF lifetime plans, no code needed |  | Dec 8 | [details](https://bf26-deals.pages.dev/deal/flowdraw/) |
 | [ONE Personal Assistant](https://brazn.one/en) |  | Up to 80% OFF Personal $1/month billed annually (list $5) |  | Nov 30 | [details](https://bf26-deals.pages.dev/deal/onepersonalassistant/) |
 | [SupaCV](https://supacv.com/pricing?interval=month&utm_source=github_bf_list&utm_medium=referral&utm_campaign=bf2026) |  | 80% OFF your first payment on every plan, applied at checkout (no code needed): Pro… |  | Dec 31 | [details](https://bf26-deals.pages.dev/deal/supacv/) |
 | [Atris](https://atris.ai/black-friday?utm_source=mrsbf&utm_campaign=bf2026) |  | 25% to 75% off Pro Month 1 ($20 -> $5 to $15), Black Friday & Cyber Monday Orb negotiation |  | Dec 1 | [details](https://bf26-deals.pages.dev/deal/atris/) |
@@ -304,6 +303,7 @@
 | [Convika](https://convika.com/black-friday/?utm_source=tonybf&utm_campaign=bf2026) |  | 50% OFF the first year of Pro yearly, no code needed: $108 $54/year |  | Dec 31 | [details](https://bf26-deals.pages.dev/deal/convika/) |
 | [Elaichi](https://elaichi.ai/pricing/?utm_source=awesome-bfcm&utm_medium=deal-list&utm_campaign=bf2026) |  | 50% OFF the first year of any yearly plan with code BLACKFRIDAY: Gold $120 $60/user/yr,… | `BLACKFRIDAY` | Dec 7 | [details](https://bf26-deals.pages.dev/deal/elaichi/) |
 | [memecub](https://memecub.com/pricing?utm_source=mrs-bf&utm_campaign=bf2026) |  | 50% off your first payment on any plan: Hobby $3 $1.50 first month, Pro yearly $90 $45… |  | Dec 2 | [details](https://bf26-deals.pages.dev/deal/memecub/) |
+| [OpenLLM](https://openllm.sh/pricing) |  | 50% OFF the first 2 months of OpenLLM Pro, no code needed: $30 $15/mo |  | Dec 4 | [details](https://bf26-deals.pages.dev/deal/openllm/) |
 | [Refinar](https://refinar.ai/en/pricing?utm_source=awesome-bfcm&utm_campaign=bf2026) |  | 50% OFF for 12 months on monthly plans, no code needed (applied at checkout): $25… |  | Dec 2 | [details](https://bf26-deals.pages.dev/deal/refinar/) |
 | [Smart Headshots AI](https://www.smartheadshots.ai) |  | 50% off all plans |  | Nov 30 | [details](https://bf26-deals.pages.dev/deal/smartheadshotsai/) |
 | [TIMEACTOR](https://checkout.time.actor/pricing?lang=en) |  | 50% OFF all membership plans (Monthly $6.99 → $3.50, Yearly $59.99 → $30.00) and credit… | `BLACKFRIDAY26` | Dec 2 | [details](https://bf26-deals.pages.dev/deal/timeactor/) |
@@ -319,6 +319,7 @@
 | [LATW AI Translation Plugins](https://latw.ai/black-week/) |  | 33% OFF your first year on all Pro plans with code BW33: Pro (1 site) $49 $32.83, Pro 2… | `BW33` | Dec 2 | [details](https://bf26-deals.pages.dev/deal/latwaitranslationplugins/) |
 | [APXY](https://apxy.dev/?utm_source=github&utm_medium=bf_list&utm_campaign=bfcm2026) |  | 30% OFF APXY Pro one-time licence for 3 devices ($99 → $69.30) | `APXY2026` | Dec 1 | [details](https://bf26-deals.pages.dev/deal/apxy/) |
 | [AxiomAI](https://axiom.stream/join?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) |  | 30% OFF |  | Dec 2 | [details](https://bf26-deals.pages.dev/deal/axiomai/) |
+| [Draw3D](https://draw3d.online/pricing) |  | 30% OFF all plans with code CYBER30 (auto-applied at checkout) | `CYBER30` | Dec 1 | [details](https://bf26-deals.pages.dev/deal/draw3d/) |
 | [Grai](https://grai.page) |  | 30% OFF your first billing cycle with code BF2026: Solo Offline $79 $55.30/yr, Agency… | `BF2026` | Nov 30 | [details](https://bf26-deals.pages.dev/deal/grai/) |
 | [LocalVoice](https://tidyware.app/localvoice/?utm_source=mrsbf) |  | 30% off: $19 → $13.30, one-time purchase | `BF2026` | Dec 1 | [details](https://bf26-deals.pages.dev/deal/localvoice/) |
 | [NotePorter](https://tidyware.app/noteporter/?utm_source=mrsbf) |  | 30% off: $15 → $10.50, one-time purchase | `BF2026` | Dec 1 | [details](https://bf26-deals.pages.dev/deal/noteporter/) |
@@ -329,9 +330,9 @@
 | [Whizi](https://whizi.io/pricing/?utm_source=mrs-bf-deals&utm_medium=deal-list&utm_campaign=bf2026) |  | 30% off the first year of any annual plan |  | Dec 24 | [details](https://bf26-deals.pages.dev/deal/whizi/) |
 | [FlowLister](https://flowlister.com/black-friday/?utm_source=mrsbf&utm_campaign=bf2026) |  | About 25% off a full year paid once (Starter $239.88 → $179.99, Pro $599.88 → $449.99)… |  | Dec 1 | [details](https://bf26-deals.pages.dev/deal/flowlister/) |
 | [VoiceLeap](https://voiceleap.ai) |  | 25% OFF Standard annual ($29 $21.75/year) and Standard Lifetime ($49 $36.75 once) with… | `HOLIDAY_26` | Jan 3 | [details](https://bf26-deals.pages.dev/deal/voiceleap/) |
+| [Raymera Chat](https://raymera.com/business-website-chatbot/?utm_source=awesome-bfcm&utm_medium=github&utm_campaign=bf2026) |  | 20% OFF your first payment + 15-day free trial ($0 today) with code BLACKFRIDAY… | `BLACKFRIDAY` | Dec 1 | [details](https://bf26-deals.pages.dev/deal/raymerachat/) |
 | [Screenpipe](https://screenpipe.com/black-friday?utm_source=github&utm_medium=deal-list&utm_campaign=black_friday_2026&utm_content=trungdq88) |  | 20% OFF the first year of annual plans: Basic $250 $200, Business $500 $400/seat,… |  | Nov 30 | [details](https://bf26-deals.pages.dev/deal/screenpipe/) |
 | [Kollab](https://kollab.im/black-friday) |  | Annual Pro $168/yr (reg. $216), Max $1,680/yr (reg. $2,160), plus 15% off all credit packs |  | Nov 30 | [details](https://bf26-deals.pages.dev/deal/kollab/) |
 | [ClaudeKit](https://claudekit.app/pricing?utm_source=awesome-bfcm&utm_medium=github&utm_campaign=bf-2026) |  | $8 OFF the first year of Pro annual: $28 $20/year, no code needed, applied at checkout… |  | Dec 1 | [details](https://bf26-deals.pages.dev/deal/claudekit/) |
-| [Eagerness](https://eagerness.ai/?ref=mariuslandwehr) |  | Launch price $69 once (then $99) |  | Dec 2 | [details](https://bf26-deals.pages.dev/deal/eagerness/) |
 | [Meboki](https://meboki.com/?ref=mrs-bf-deals#pricing) |  | $10 off the one-time license ($39 → $29 for 1 Mac) |  | Dec 1 | [details](https://bf26-deals.pages.dev/deal/meboki/) |
 | [OnBuzz](https://onbuzz.loxia.ai/surprise/lULhJM9vUvF0MY9vIEcNAWj-?utm_source=mrsbf&utm_campaign=bf2026) |  | Black Friday gift box: every signed-in account opens one free surprise gift (800 in… |  | Dec 4 | [details](https://bf26-deals.pages.dev/deal/onbuzz/) |

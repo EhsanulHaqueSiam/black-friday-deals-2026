@@ -2,17 +2,17 @@
 
 [All categories](../README.md) · [Browse on the website](https://bf26-deals.pages.dev/c/developer-tools/) · [Suggest a deal](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/new?template=deal.yml)
 
-**202 live deals**, 121 with promo codes. Biggest discounts first. Last built 2026-11-28.
+**203 live deals**, 124 with promo codes. Biggest discounts first. Last built 2026-11-29.
 
 - [Databases & API Clients](#databases--api-clients) (10)
 - [Git, CI & DevOps](#git-ci--devops) (13)
 - [Testing & Debugging](#testing--debugging) (21)
 - [Editors & Terminals](#editors--terminals) (12)
-- [Mac Dev Utilities](#mac-dev-utilities) (23)
+- [Mac Dev Utilities](#mac-dev-utilities) (20)
 - [Boilerplates & Starter Kits](#boilerplates--starter-kits) (27)
 - [Backend, APIs & Infra](#backend-apis--infra) (24)
 - [Monitoring & Analytics](#monitoring--analytics) (20)
-- [More](#more) (52)
+- [More](#more) (56)
 
 ## Databases & API Clients
 
@@ -95,7 +95,6 @@
 | Product | What it is | Offer | Code | Ends | |
 |---|---|---|---|---|---|
 | [DevUtils](https://devutils.com/?utm_source=mrsbf) | Offline toolbox of developer utilities for Mac, such as formatters, converters and decoders. | 60% off all plans | `BLACKFRIDAY2026` | Dec 30 | [details](https://bf26-deals.pages.dev/deal/devutils/) |
-| [Needling](https://andretan0.gumroad.com/l/leqnw/BLACKFRIDAY) | Shows your AI coding agent's activity and usage limits around the MacBook notch. | 60% off, $3.82 |  | Nov 28 | [details](https://bf26-deals.pages.dev/deal/needling/) |
 | [Devkito](https://devkito.com/pricing?ref=Awesome-Black-Friday-Cyber-Monday) | Offline desktop app with 122 dev tools: JSON, JWT, regex, hashes, HTTP client and more. | 50% off one-time licenses, from $5 | `BF2026` | Dec 2 | [details](https://bf26-deals.pages.dev/deal/devkito/) |
 | [Foyer](https://foyer.pinweb.io/) | Menu bar app that keeps local dev servers and Ollama models running. | $6 → $3 for a lifetime license for up to 3 Macs | `BLACKFRIDAY` |  | [details](https://bf26-deals.pages.dev/deal/foyer/) |
 | [KeygenGo](https://keygengo.5km.tech/black-friday?utm_source=gh-mrs&utm_medium=github&utm_campaign=bf2026) | Native Mac client for managing Keygen.sh products, licenses and machines. | 50% off, lifetime $39.99 → $19.99 | `BF2026YEAR` | Dec 6 | [details](https://bf26-deals.pages.dev/deal/keygengo/) |
@@ -106,7 +105,6 @@
 | [DevWorkspace Pro](https://devworkspacepro.com/?ref=Awesome-Black-Friday-Cyber-Monday) | Desktop workspace that groups each project's files, terminals, services and logs. | 40% off all plans | `BLACKFRIDAY40OFF` | Dec 10 | [details](https://bf26-deals.pages.dev/deal/devworkspacepro/) |
 | [Diffacto](https://diffacto.com/#pricing) | Compares two versions of files or folders on Mac, from code to images and video. | 40% off Pro, $149 → $89.40 one-time |  | Dec 1 | [details](https://bf26-deals.pages.dev/deal/diffacto/) |
 | [DMGKit](https://dmgkit.app) | Builds, signs and notarizes custom DMG and PKG installers for Mac apps. | 40% off the one-time license | `DMGKIT40BF` |  | [details](https://bf26-deals.pages.dev/deal/dmgkit/) |
-| [FinderPeek](https://apps.apple.com/us/app/finderpeek-quick-code-viewer/id6761670824?mt=12) | Quick Look syntax highlighter and JSON/XML inspector for Finder. | 40% off, now $2.99 |  | Nov 28 | [details](https://bf26-deals.pages.dev/deal/finderpeek/) |
 | [LLM Radar](https://llm-radar-eta.vercel.app/?utm_source=awesome-black-friday&utm_medium=deal-list&utm_campaign=bf2026) | Shows which local AI models are loaded in RAM, by which app, and their disk use on Mac. | 40% off Pro, 1 Mac $9.99 → $5.99 | `BF2026` | Dec 1 | [details](https://bf26-deals.pages.dev/deal/llmradar/) |
 | [Warplet](https://warplet.app/) | Mac app connecting hosted AI chat clients to your local MCP servers in one click. | 40% off first year of Annual, $14.99 → $8.99 | `BLACKFRIDAY2026` | Dec 1 | [details](https://bf26-deals.pages.dev/deal/warplet/) |
 | [Spacewise](https://spacewisemac.in/) | Cleans developer caches and build files to free disk space. | 25% off lifetime, $7.99 → $5.99 | `BLACKFRI25` | Jan 7 | [details](https://bf26-deals.pages.dev/deal/spacewise/) |
@@ -114,7 +112,6 @@
 | [Stratos](https://stratosapp.dev/buy/) | Native macOS local dev stack for PHP, Laravel and Node, with tunnels and an MCP bridge. | 20% off, Founder lifetime $89 → $71.20 | `BFCM20` | Nov 30 | [details](https://bf26-deals.pages.dev/deal/stratos/) |
 | [MacVisor](https://scaleninja.com/macvisor/) | Runs macOS, Windows, Linux and FreeBSD virtual machines on Mac with automatic setup. | 15% off | `BLACKFRIDAY15` | Nov 30 | [details](https://bf26-deals.pages.dev/deal/macvisor/) |
 | [Looq](https://parcse.com/looq?utm_source=awesome-black-friday) | Quick Look upgrade for previewing Markdown, code, SQLite and more on Mac. | 10% off, Single $10 → $9 | `PARCSEBLACKFRIDAY` | Dec 1 | [details](https://bf26-deals.pages.dev/deal/looq/) |
-| [GIS Quick Viewer](https://apps.apple.com/us/app/gis-quick-viewer/id6762661962?mt=12) | Quick Look viewer for GIS files with map, attributes and features. | $3.99 instead of $5.99 |  | Nov 28 | [details](https://bf26-deals.pages.dev/deal/gisquickviewer/) |
 | [KloudUtils](https://kloudutils.com/?utm_source=trungdq88-blackfriday) | Toolbox of 55+ developer utilities for code, APIs, files, secrets and AI agents. | $30 off Pro license, $79 → $49 | `BFCM2026_PRO` `BFCM2026_STD` | Dec 6 | [details](https://bf26-deals.pages.dev/deal/kloudutils/) |
 | [Latent](https://latentmac.com) | Mac disk cleaner that understands leftovers from coding agents, Xcode and Docker. | $9.99 instead of $12.99 |  |  | [details](https://bf26-deals.pages.dev/deal/latent/) |
 
@@ -223,6 +220,7 @@
 | [Mailbox](https://apps.apple.com/app/mailbox-local-smtp/id6760924337) |  | 50% off ($49.99 → $24.99), one-time purchase |  | Dec 1 | [details](https://bf26-deals.pages.dev/deal/mailbox/) |
 | [MatchDNS](https://www.matchdns.com/promo/2026-blackfriday) |  | 50% OFF recurring on annual plans with code BF2026: Pro $19.90 $9.95/yr (50M… | `BF2026` `2026-blackfriday` | Dec 1 | [details](https://bf26-deals.pages.dev/deal/matchdns/) |
 | [Mopup](https://mopup.online/?ref=blackfriday-awesome) |  | 50% OFF lifetime: $19.99 $9.99 one-time for every Mac you own, code BF2026 applied… | `BF2026` | Nov 30 | [details](https://bf26-deals.pages.dev/deal/mopup/) |
+| [NumberOTP](https://www.numberotp.com/blog/cheap-otp-numbers) |  | 20% OFF every OTP number (e.g. $0.34 $0.27) and 50% OFF number rentals, applied… |  | Dec 1 | [details](https://bf26-deals.pages.dev/deal/numberotp/) |
 | [OpenComputer](https://opencomputer.dev/blog/black-friday-2026/) |  | 50% OFF + 2x minutes, no code needed: Pro $20 → $10/mo with 4,000 work minutes… |  | Nov 30 | [details](https://bf26-deals.pages.dev/deal/opencomputer/) |
 | [PublicAPIs.io](https://publicapis.io/black-friday?utm_source=bfcm-twf&utm_medium=referral&utm_campaign=bfcm2026) |  | 50% OFF Pro listing, $99 → $49.50, or the first 3 months of a sponsorship ($699 →… | `BLACKFRIDAY50` | Dec 1 | [details](https://bf26-deals.pages.dev/deal/publicapis/) |
 | [Shinphony: SSH Terminal](https://shinphony.app/) |  | 50% off Pro Lifetime: $19.99 → $9.99 |  | Nov 30 | [details](https://bf26-deals.pages.dev/deal/shinphony/) |
@@ -236,6 +234,8 @@
 | [Monitorable](https://monitorable.io/?utm_source=github&utm_medium=deal-list&utm_campaign=bf2026#pricing) |  | 40% OFF for as long as you stay subscribed with code BF2026: Pro $9 $5.40/mo, Scale $29… | `BF2026` | Dec 1 | [details](https://bf26-deals.pages.dev/deal/monitorable/) |
 | [OneHostBox](https://onehostbox.com/pricing/?utm_source=awesome-bfcm&utm_medium=deal-list&utm_campaign=bf2026) |  | 40% OFF the first 3 months of monthly plans (Starter $9 $5.40/mo, Pro $19 $11.40/mo,… |  | Dec 1 | [details](https://bf26-deals.pages.dev/deal/onehostbox/) |
 | [ScrapingRabbit](https://scrapingrabbit.com/pricing) |  | 40% OFF the first payment with code BLACKFRIDAY40 (applied automatically at checkout),… | `BLACKFRIDAY40` | Dec 1 | [details](https://bf26-deals.pages.dev/deal/scrapingrabbit/) |
+| [ShadcnDeck - Premium Landing Page Templates & Admin](https://www.shadcndeck.com/all-access-bundle) |  | Get 40% OFF sitewide | `BLACKFRIDAY40` | Dec 4 | [details](https://bf26-deals.pages.dev/deal/shadcndeck/) |
+| [VedIntel™ AstroAPI](https://vedintelastroapi.com) |  | 40% OFF a full year of the Developer plan: ₹7,990 ₹4,794 with code BLACKFRIDAY40 | `BLACKFRIDAY40` | Dec 2 | [details](https://bf26-deals.pages.dev/deal/vedintelastroapi/) |
 | [Vibe Island](https://vibeisland.app/?ref=awesome-black-friday) |  | 40% off 1 Mac ($19.99 → $11.99), 2 Macs $21.99, 3 Macs $31.99 |  | Dec 1 | [details](https://bf26-deals.pages.dev/deal/vibeisland/) |
 | [VimNinja](https://www.vimninja.com/upgrade?ref=Awesome-Black-Friday-Cyber-Monday) |  | 34% OFF lifetime Pro: $29 $19, one payment, no code needed (applied automatically) |  | Nov 30 | [details](https://bf26-deals.pages.dev/deal/vimninja/) |
 | [Miget](https://miget.com/plans?utm_source=awesome-bfcm&utm_medium=deal-list&utm_campaign=bf2026) |  | 33% OFF for 12 months on a new workspace with code BLACKFRIDAY26: Hobby 2 vCPU / 2 GiB… | `BLACKFRIDAY26` | Nov 30 | [details](https://bf26-deals.pages.dev/deal/miget/) |
@@ -245,6 +245,7 @@
 | [AppRankHero](https://apprankhero.com/pricing?utm_source=gh-trungdq88&utm_medium=deal&utm_campaign=black_friday_2026) |  | 30% OFF annual Pro and Studio plans with code BLACKFRIDAY30: Pro $49.99 $34.99, Studio… | `BLACKFRIDAY30` | Dec 1 | [details](https://bf26-deals.pages.dev/deal/apprankhero/) |
 | [ASO Atlas](https://asoatlas.com/?ref=Awesome-Black-Friday-Cyber-Monday) |  | 30% OFF the first year of the Yearly plan ($100 $70), applied automatically at checkout… | `BLACKWEEK30` | Nov 30 | [details](https://bf26-deals.pages.dev/deal/asoatlas/) |
 | [Indie Kit](https://indiekit.pro/#pricing) |  | 30% OFF everything, no code needed: Pro $79 → $55.30, Full kit $169 → $118.30, Launch… |  | Nov 30 | [details](https://bf26-deals.pages.dev/deal/indiekit/) |
+| [ProWebLook](https://proweblook.com/black-friday?utm_source=awesome-bfcm&utm_medium=deal-list&utm_campaign=bf2026) |  | 30% OFF all one-time credit packs & subscriptions with code BFCM2026 (WhatsApp 500… | `BFCM2026` | Dec 16 | [details](https://bf26-deals.pages.dev/deal/proweblook/) |
 | [push&](https://pushand.com/pricing?utm_source=mariuslandwehr&utm_medium=listing&utm_campaign=bw2026) |  | 30% off ($99 → $69.30 Pro, $199 → $139.30 Unlimited) |  | Dec 22 | [details](https://bf26-deals.pages.dev/deal/push/) |
 | [SocialAPIs](https://socialapis.io/pricing?utm_source=github&utm_medium=deal-list&utm_campaign=bf2026&utm_content=trungdq88) |  | 30% OFF the first 3 months of monthly plans with code BLACKDATA30: Pro $4.99 $3.49/mo,… | `BLACKDATA30` | Dec 1 | [details](https://bf26-deals.pages.dev/deal/socialapis/) |
 | [GitCMS](https://gitcms.dev/?utm_source=tonybf&utm_medium=deal-list&utm_campaign=bf26#pricing) |  | 25% OFF lifetime site licenses for agencies buying 5+ sites, with code BF26: $89 $66.75… | `BF26` | Nov 30 | [details](https://bf26-deals.pages.dev/deal/gitcms/) |
