@@ -2,12 +2,12 @@
 
 [All categories](../README.md) · [Browse on the website](https://bf26-deals.pages.dev/c/entertainment/) · [Suggest a deal](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/new?template=deal.yml)
 
-**66 live deals**, 16 with promo codes. Biggest discounts first. Last built 2026-11-29.
+**65 live deals**, 16 with promo codes. Biggest discounts first. Last built 2026-11-30.
 
 - [Streaming Video](#streaming-video) (31)
 - [Music](#music) (18)
 - [Audiobooks & Reading](#audiobooks--reading) (6)
-- [News & Magazines](#news--magazines) (11)
+- [News & Magazines](#news--magazines) (10)
 
 ## Streaming Video
 
@@ -84,7 +84,6 @@
 | Product | What it is | Offer | Code | Ends | |
 |---|---|---|---|---|---|
 | [Autism Parenting Magazine](https://x.com/AutismParentMag) | Magazine for parents of autistic children. | 85% off, $39.99 annual with starter pack |  |  | [details](https://bf26-deals.pages.dev/deal/autismparentingmagazine/) |
-| [National Mortgage News](https://sbrew.link/ggLc2AAc) | Mortgage industry news. | 60% off a subscription |  | Nov 29 | [details](https://bf26-deals.pages.dev/deal/nationalmortgagenews/) |
 | [The Economist](https://www.economist.com/subscribe/black-friday) | Weekly magazine on world news, business and politics. | 60% off a subscription |  |  | [details](https://bf26-deals.pages.dev/deal/theeconomist/) |
 | [Prog Magazine](https://magazinesdirect.com/PRG/PQ53V) | Progressive rock music magazine. | Up to 50% off a subscription |  |  | [details](https://bf26-deals.pages.dev/deal/progmagazine/) |
 | [After Dinner Conversation](https://x.com/AfterDinnerCon) | Philosophical short story magazine. | 40% off annual subscription, $29.97 |  |  | [details](https://bf26-deals.pages.dev/deal/afterdinnerconversation/) |

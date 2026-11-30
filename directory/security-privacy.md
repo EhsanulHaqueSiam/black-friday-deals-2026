@@ -2,12 +2,12 @@
 
 [All categories](../README.md) · [Browse on the website](https://bf26-deals.pages.dev/c/security-privacy/) · [Suggest a deal](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/new?template=deal.yml)
 
-**104 live deals**, 30 with promo codes. Biggest discounts first. Last built 2026-11-29.
+**103 live deals**, 30 with promo codes. Biggest discounts first. Last built 2026-11-30.
 
 - [VPN](#vpn) (22)
 - [Password Managers](#password-managers) (8)
 - [Antivirus & Security Suites](#antivirus--security-suites) (29)
-- [Privacy & Data Removal](#privacy--data-removal) (20)
+- [Privacy & Data Removal](#privacy--data-removal) (19)
 - [Secure Email & Storage](#secure-email--storage) (13)
 - [More](#more) (12)
 
@@ -101,7 +101,6 @@
 | [anon.li](https://anon.li/pricing) | Open-source privacy suite with email aliases, encrypted file sharing and encrypted forms. | 40% off all paid plans for 12 months | `BLKFRI40` | Dec 6 | [details](https://bf26-deals.pages.dev/deal/anonli/) |
 | [Safe Screen Share](https://www.safescreenshare.com) | Browser extension that blurs emails, API keys and customer data while screen sharing. | 40% off lifetime license | `BF2026` | Dec 2 | [details](https://bf26-deals.pages.dev/deal/safescreenshare/) |
 | [Zero Note - Share One Time Secrets](https://apps.apple.com/us/app/zero-note-self-destruct-notes/id6760115126) | Share encrypted notes that self-destruct after being read. | 40% off lifetime plan |  | Nov 30 | [details](https://bf26-deals.pages.dev/deal/zeronote/) |
-| [Proxy-Cheap](https://x.com/ProxyCheap) | Residential, ISP and datacenter proxies. | 30% off static residential proxies |  | Nov 29 | [details](https://bf26-deals.pages.dev/deal/proxycheap/) |
 | [DeleteMe](https://joindeleteme.com/) | Removes your personal data from data broker sites. | 20% off | `BFCM2026` | Nov 30 | [details](https://bf26-deals.pages.dev/deal/deleteme/) |
 | [Optery](https://get.optery.com/promo) | Removes your personal data from people search sites. | 20% off, plus 17% off annual plans |  |  | [details](https://bf26-deals.pages.dev/deal/optery/) |
 | [Paperweight](https://www.paperweight.email/pricing#black-friday) | Local-first app that maps your accounts from your inbox and helps close old ones. | Lifetime Pro $149 one-time |  | Dec 1 | [details](https://bf26-deals.pages.dev/deal/paperweight/) |

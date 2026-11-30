@@ -168,6 +168,14 @@
   "deal": "30% OFF all recurring plans for 12 months with code BFCM2026 (Starter $66 $46.20/yr, Pro $228 $159.60/yr, Scale $564 $394.80/yr). Nov 27 - Dec 16, 2026"
  },
  {
+  "id": "align",
+  "name": "Align",
+  "url": "https://alignbynetlco.com/",
+  "section": "Productivity > Image, Video & Audio Editing Tools",
+  "about": "Measure and tune any sound system with a mic and a laptop: RTA, SPL meter, delay finder, crossover and EQ with a reason for every filter. Opens in Chrome or Edge. RTA and SPL meter free, no account.",
+  "deal": "10% OFF Align Pro, one payment, no subscription: US$199 US$179, no code needed. Cyber Week. · 2026-12-06"
+ },
+ {
   "id": "alliedhealthcarejobs",
   "name": "Allied Healthcare Jobs",
   "url": "https://alliedhealthcarejobs.com/membership",
@@ -254,6 +262,14 @@
   "section": "🤖 AI Coding Agents & MCP Tools > ",
   "about": "Local HTTP/HTTPS debugging proxy with a CLI and MCP server, so coding agents can verify the real requests their code sends. Also mock, replay and diff requests. macOS & Linux.",
   "deal": "30% OFF APXY Pro one-time licence for 3 devices ($99 → $69.30) · code APXY2026 · 🟢 Nov 27, 2026 - Dec 1, 2026"
+ },
+ {
+  "id": "arabicforkids",
+  "name": "Arabic for Kids - Alphabet",
+  "url": "https://apps.apple.com/app/apple-store/id6467179976?pt=117778472&ct=github-bf26&mt=8",
+  "section": "🎓 Reference & Education > ",
+  "about": "Teaches children the Arabic alphabet through play, with native voices, guided tracing, games and a progress report for parents. No ads.",
+  "deal": "Cyber Monday lifetime access for USD 9.99, regularly USD 29.99 · Free download. One lifetime in-app purchase for this app; no code needed. This offer is one payment, not a subscription. US pricing; local prices vary. · Nov 27 – Dec 2"
  },
  {
   "id": "asoatlas",
@@ -536,14 +552,6 @@
   "deal": "Flat 50% OFF all plans, on every bill (not just the first), with code BLACKFRIDAY2026: Pro yearly $144 $72/year, Pro monthly $15 $7.50/month, for as long as you stay subscribed. Nov 23 – Dec 2, 2026 (11:59 PM PT)"
  },
  {
-  "id": "bluechimp",
-  "name": "BlueChimp",
-  "url": "https://www.blue-chimp.com/pricing?utm_source=mrsbf&utm_campaign=bf2026",
-  "section": "🌈 Marketing Software > ",
-  "about": "Warm B2B lead finder: matches buyer intent signals with your LinkedIn network to show the warmest path into high-intent accounts, with an MCP server for ChatGPT and Claude.",
-  "deal": "50% off Growth and Dealflow plans (Growth $699 → $349.50/mo, Dealflow $1,200 → $600/mo) · BFIntent · Growth and Dealflow only. 6 months on a monthly plan or 1 year on an annual plan. Enter the code at checkout. · Nov 27 – Nov 29"
- },
- {
   "id": "bodyvitals",
   "name": "Body Vitals",
   "url": "https://www.escapethematrix.app/products/body-vitals/",
@@ -775,6 +783,14 @@
   "deal": "Official clean.email/plans?start=yearly&c=BLACKFRIDAY-2026 (Nov 26 evening America/New_York, Chrome): NEW LIVE. Visible coupon copy with the official BLACKFRIDAY-2026 parameter applied: “Clear the Black Friday clutter, 30% off your first ye"
  },
  {
+  "id": "cleanhouse",
+  "name": "Clean House",
+  "url": "https://cleanhousemac.com/?utm_source=mac-black-friday#pricing",
+  "section": "Deals > Launch Deals",
+  "about": "Mac storage cleaner that explains every file before it goes: what made it, if it comes back, if it's safe. Trash-only, with undo.",
+  "deal": "Launch price $6.99 · Pro (one-time) $6.99 (regular $9.99) · One-time purchase, no subscription. Free to scan; first 5 GB of cleaning free. macOS 15+ · until Dec 1"
+ },
+ {
   "id": "cleanstorage",
   "name": "CleanStorage: Swipe & Clean",
   "url": "https://apps.apple.com/app/id6823254083?pt=129529936&ct=github-mrs-bf&mt=8",
@@ -797,14 +813,6 @@
   "section": "📈 Business Software > ",
   "about": "Spreadsheet for freelancers and small studios: clients, projects, invoices, part payments and follow-ups on one dashboard. Pay once, no macros. Tested in LibreOffice Calc; built with AI assistance.",
   "deal": "50% off: US$12.99 → $6.49, one-time purchase · No code needed: the price applies automatically on itch.io. Ends 1 Dec 13:59 UTC. · until Dec 1"
- },
- {
-  "id": "clino",
-  "name": "Clino",
-  "url": "https://clino.ch/en",
-  "section": "Miscellaneous > All",
-  "about": "Employ your cleaner, nanny or carer legally in Switzerland: employment contract, monthly payslips and the social-insurance (AHV/AVS) paperwork, prepared for every canton.",
-  "deal": "20% OFF the annual plan: CHF 238.80 CHF 191 (instead of 12 × CHF 19.90), no code needed · 2026-11-29"
  },
  {
   "id": "clipkeyboard",
@@ -909,6 +917,14 @@
   "section": "🤖 AI Tools > ✨ Other AI tools",
   "about": "Turn the HTML your AI made (ChatGPT, Claude, Gemini) into a link anyone can open on a phone. Forms, visitor analytics and custom domains included, plus an MCP server so Claude Code and Codex publish pages for you. Free plan available.",
   "deal": "50% OFF the first year of Pro yearly, no code needed: $108 $54/year. New customers, Nov 23 - Dec 31, 2026"
+ },
+ {
+  "id": "copyfern",
+  "name": "Copyfern",
+  "url": "https://codethere.gumroad.com/l/Copyfern/CPFBF2026",
+  "section": "🎛 Utility Software > ",
+  "about": "Native Mac clipboard manager that restarts capture if it stalls, with OCR search and secret detection.",
+  "deal": "35% off the lifetime licence ($19.99 → $12.99) · CPFBF2026 · macOS 14+. One-time lifetime licence, 2 Macs, 7-day trial, 14-day refund. · until Dec 4"
  },
  {
   "id": "core",
@@ -1239,6 +1255,14 @@
   "deal": "50% OFF the first year of any yearly plan with code BLACKFRIDAY: Gold $120 $60/user/yr, Black $216 $108/user/yr. New customers, Nov 25 - Dec 7, 2026"
  },
  {
+  "id": "englishforkids",
+  "name": "English for Kids - Alphabet",
+  "url": "https://apps.apple.com/app/apple-store/id6752038460?pt=117778472&ct=github-bf26&mt=8",
+  "section": "🎓 Reference & Education > ",
+  "about": "Teaches children the English alphabet through play, with native American or British voices, guided tracing, games and a progress report for parents. No ads.",
+  "deal": "Cyber Monday lifetime access for USD 9.99, regularly USD 29.99 · Free download. One lifetime in-app purchase for this app; no code needed. This offer is one payment, not a subscription. US pricing; local prices vary. · Nov 27 – Dec 2"
+ },
+ {
   "id": "etkimagecompressorpro",
   "name": "ETK Image Compressor Pro",
   "url": "https://shakster24.gumroad.com/l/fcnkut?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026",
@@ -1469,6 +1493,14 @@
   "section": "🎓 Reference & Education > ",
   "about": "Downloadable gaming guides, planners and printables. The site also has free browser tools.",
   "deal": "50% off all paid guides and packs · BLACKFRIDAY50 · Code BLACKFRIDAY50 at checkout; paid guides and packs only · Nov 26 – Nov 30"
+ },
+ {
+  "id": "frenchforkids",
+  "name": "French for Kids - Alphabet",
+  "url": "https://apps.apple.com/app/apple-store/id6754666024?pt=117778472&ct=github-bf26&mt=8",
+  "section": "🎓 Reference & Education > ",
+  "about": "Teaches children the French alphabet through play, with native voices, guided tracing, games and a progress report for parents. No ads.",
+  "deal": "Cyber Monday lifetime access for USD 9.99, regularly USD 29.99 · Free download. One lifetime in-app purchase for this app; no code needed. This offer is one payment, not a subscription. US pricing; local prices vary. · Nov 27 – Dec 2"
  },
  {
   "id": "fresiblemusic",
@@ -1826,9 +1858,9 @@
   "id": "hinokoe",
   "name": "Hinokoe",
   "url": "https://apps.apple.com/app/id6824444380",
-  "section": "📌 Productivity Software > ",
+  "section": "Productivity > 🛠 Productivity Tools & Services",
   "about": "Tap your Apple Watch to record your day. Your iPhone transcribes it on device, tells who said what, and writes each day as one page of a book. Audio is never uploaded to our servers.",
-  "deal": "Full Version, one-time purchase: $9.99 → $4.99 · Applied automatically in the App Store, no code needed. 7-day free trial; recording and on-device transcription stay free. · Nov 27 – Nov 30"
+  "deal": "50% OFF the Full Version, one-time purchase: $9.99 $4.99 USD. Auto-applied in the App Store, no code needed. 7-day free trial; recording and transcription stay free. Nov 27 – Nov 30, 2026"
  },
  {
   "id": "hisoyaka",
@@ -1933,6 +1965,14 @@
   "section": "🎛 Utility Software > ",
   "about": "Mac mouse controls, supported peripherals, DualSense Edge paddle/profile tools, gameplay recording and replay, with Companion for quick access while gaming.",
   "deal": "$9.99 instead of $14.99 USD, one-time Mac 1.x license · No code needed; automatically applied to new checkouts. Two personal Macs, Mac 1.x updates. Ends Dec 2, 2026 at 11:59 p.m. Central. Tax may apply. Apple silicon, macOS 14+. Submitted b"
+ },
+ {
+  "id": "image3d",
+  "name": "Image3D",
+  "url": "https://image3d.io/christmas-deal/",
+  "section": "AI Tools > Developer Tools",
+  "about": "Single-image and text to watertight 3D mesh (Z-up flat-base STL, 3MF, GLB, OBJ) for 3D printing & game assets.",
+  "deal": "60% OFF, $79 one-time (reg. $199) for 8,000 permanent non-expiring credits + Ultra unlocked · 2026-12-27"
  },
  {
   "id": "inboxpurge",
@@ -2215,6 +2255,14 @@
   "deal": "40% OFF the first year of annual billing with code BLACKFRIDAY40Y (Team $29 $17.40/agent/mo), or 33% OFF 12 months of monthly billing with code BLACKFRIDAY33M ($35 $23.45/agent/mo). Until Dec 15, 2026"
  },
  {
+  "id": "loadtide",
+  "name": "Loadtide",
+  "url": "https://macappkit.com/loadtide/",
+  "section": "🎛 Utility Software > ",
+  "about": "Fast download manager for Mac: up to 32 connections per file, resumes broken downloads and takes over browser downloads. Free for files; Pro adds Site Grabber, batch patterns and schedules.",
+  "deal": "40% off Loadtide Pro: lifetime $8.99 instead of $14.99, or the first year $4.19 instead of $6.99 · BF2026 · Lifetime or yearly (first year only); enter the code at checkout; 7-day free Pro trial in the app · Nov 29 – Dec 3"
+ },
+ {
   "id": "localcommander",
   "name": "Local Commander",
   "url": "https://localcmd.app/?utm_source=awesome-bfcm&utm_medium=deal-list&utm_campaign=bf2026",
@@ -2243,7 +2291,7 @@
   "name": "Lockabulary",
   "url": "https://apps.apple.com/app/id6827322789",
   "section": "Deals > Launch Deals",
-  "about": "Learn European Portuguese, Spanish or French vocabulary without opening an app: your Mac blurs the screen now and then for a short quiz, and on iPhone the apps you pick stay locked until you answer.",
+  "about": "Every so often your Mac blurs the screen until you answer a few words in European Portuguese, Spanish or French; on iPhone the apps you pick stay locked the same way. Spaced repetition (FSRS), no account, no ads.",
   "deal": "Launch price $12.99 · Lifetime (one-time) $12.99 (regular $19.99) · App Store price, no code. 14-day free trial; one purchase covers Mac and iPhone. Yearly plan not discounted. Local prices vary · until Dec 1"
  },
  {
@@ -2269,6 +2317,22 @@
   "section": "🔍 SEO Tools > ",
   "about": "Improve your SEO and AI visibility, get more signups from Google and ChatGPT with content written in your voice, monitor and resolve SEO and AEO health of your website",
   "deal": "50% OFF on Growth and Scale plans for first month. Growth ($99 → $49.50): 40 pages a month, 3 sites. Scale ($299 → $149.50): 60 pages a month, 10 sites, every page reviewed by our team and priority support. Use code FRIDAY50. Nov 26 to Dec "
+ },
+ {
+  "id": "lumozai",
+  "name": "LumozAI",
+  "url": "https://lumozai.com/pricing",
+  "section": "🤖 AI Tools > ",
+  "about": "Unified pay-as-you-go AI API, MCP server, and Web Studio for 78+ image, video, audio, vision, and language models on one balance with no monthly subscription.",
+  "deal": "Up to +40% bonus credits on top-ups (+15% on $10+, +25% on $25+, +35% on $50+, +40% on $100+) · Bonus credits are applied automatically, no code needed. Max $100 bonus per account; credits valid for 1 year from reload. · Nov 27 – Dec 3"
+ },
+ {
+  "id": "lyricist",
+  "name": "Lyricist",
+  "url": "https://getlyricist.com/?ref=bfdeals",
+  "section": "🎛 Utility Software > ",
+  "about": "Time-synced lyrics for Spotify and Apple Music in a floating card or your MacBook's notch. Words light up as they're sung.",
+  "deal": "50% off: $9.99 $4.99 lifetime, applied automatically · One-time purchase, no subscription. 48-hour free trial. macOS 14+, Apple Silicon. · Nov 28 – Dec 5"
  },
  {
   "id": "lyricsmove",
@@ -2598,6 +2662,14 @@
   "deal": "50% off Unlock All: Unlock All (lifetime) $19.99 → $9.99 · Yearly, first year $14.99 → $7.49 · Unlock All and coin packs: no code, the deal shows in the game. Yearly: redeem code BLACKWEEK with this link. · Nov 22 – Nov 30"
  },
  {
+  "id": "nexapilot",
+  "name": "NexaPilot",
+  "url": "https://nexapilot.xyz/pricing?utm_source=github&utm_medium=referral&utm_campaign=awesome_bf_2026",
+  "section": "Finance Tools > ",
+  "about": "Accounts-receivable & automated payment reminder SaaS with live Xero & QuickBooks Online AR sync, AI payment-promise tracking, customer pay portals, and multi-channel follow-ups (Email, WhatsApp, SMS).",
+  "deal": "40% OFF all monthly & yearly plans with code CYBER40 (Starter $19 $11.40/mo or $190 $114/yr, Growth $49 $29.40/mo, Business $99 $59.40/mo). 14-day free trial, no credit card required. Nov 29 – Dec 7, 2026"
+ },
+ {
   "id": "ninetydays",
   "name": "Ninety Days: Habit Tracker",
   "url": "https://ninety-days.app/en/",
@@ -2684,6 +2756,14 @@
   "section": "Developer Tools > APIs, Tools & SaaS",
   "about": "Pay-per-use virtual phone numbers for receiving SMS/OTP codes when testing your own sign-up flows: REST API, SDKs (Node/TS, Python, Go, PHP), CLI and MCP server, automatic refund if no SMS arrives.",
   "deal": "20% OFF every OTP number (e.g. $0.34 $0.27) and 50% OFF number rentals, applied automatically, no code needed. · 2026-12-01"
+ },
+ {
+  "id": "offgridaipro",
+  "name": "Off Grid AI Pro",
+  "url": "https://getoffgridai.co/pro/?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026",
+  "section": "📝 AI Assistants & Writing > ",
+  "about": "Private AI that runs on your own computer and phone: bot-free meeting notes, dictation into any app, writing assistant, screen memory, clipboard history, password vault, local AI chat and images.",
+  "deal": "66% OFF lifetime licence ($119 → $39.99) · auto-applied, no code · up to 5 devices · 🟢 Nov 27, 2026 - Dec 1, 2026"
  },
  {
   "id": "ogsec",
@@ -3150,14 +3230,6 @@
   "deal": "$1,000 off the in-person Practical Physical Exploitation course ($3,000 → $2,000) · Nov 27 – Dec 1 (11:59 PM ET) · Hands-on physical security assessment training covering RFID and access control, bypass techniques and reporting. Applies at "
  },
  {
-  "id": "produktly",
-  "name": "Produktly",
-  "url": "https://produktly.com",
-  "section": "🚀 Startup SaaS/Tools > ",
-  "about": "Guide, engage and hear from users inside your web app: product tours, checklists, smart tips, announcements, changelogs, roadmaps, feedback widgets and NPS surveys in one tool. No code needed.",
-  "deal": "35% OFF all plans with code BF2026. Until Nov 29, 2026"
- },
- {
   "id": "promaxdisplay",
   "name": "ProMax Display",
   "url": "https://promaxdisplay.com/?utm_source=mRs-Black-Friday-Deals",
@@ -3590,6 +3662,14 @@
   "deal": "50% OFF ShadowCoach Premium (one-time): $59.99 $29.99 US, no code (App Store price). Nov 25 – Dec 2, 2026."
  },
  {
+  "id": "shakefit",
+  "name": "ShakeFit",
+  "url": "https://shakefit.app/download",
+  "section": "🕹 Games > ",
+  "about": "Camera motion games for iPhone, iPad and Android. Punch, kick, jump and dodge through 27 mini games with your body as the controller. No console and no extra gear.",
+  "deal": "Lifetime unlock $59.99 → $29.99 · One-time in-app purchase, applied automatically in the app. Prices vary by region. · until Dec 4"
+ },
+ {
   "id": "shepetal",
   "name": "shepetal",
   "url": "https://shepetal.app/pricing?ref=awesome-bf",
@@ -3652,6 +3732,14 @@
   "section": "🎥 Video Software > ",
   "about": "Stream the movies, shows, music, and photos you already own from a Mac to your Apple devices. Buy it once and keep that version; the Player is free.",
   "deal": "40% off, $99 → $59.40 · BF26-SHOWSHARK · one-time purchase · Nov 24 – Dec 1"
+ },
+ {
+  "id": "shymea",
+  "name": "Shymea: Birth Chart Astrology",
+  "url": "https://www.shymea.com/pricing/",
+  "section": "🎯 Miscellaneous > ",
+  "about": "Western astrology app for iPhone and Android. Computes your exact birth chart from NASA JPL's DE442 ephemeris, with compatibility (synastry), horary, astrocartography across 390 cities, and an AI astrologer that reads your full chart. Free to download; your birth chart stays free. App Store · Google Play",
+  "deal": "33% OFF the first year of Premium yearly: $89.99 $59.99 first year on iPhone ($60.29 on Android), then $89.99/year. New subscribers, applied automatically in the App Store and Google Play, no code needed. Until Dec 2, 2026. US pricing; loca"
  },
  {
   "id": "sidekick",
@@ -3814,6 +3902,14 @@
   "deal": "25% off Spaceclear Pro ($7.99 → $5.99 USD) · Automatically applied on the App Store; no code needed; free download and scan, Spaceclear Pro is a one-time in-app purchase, no subscription; iPhone and iPad, iOS 18+; local prices vary · Nov 27"
  },
  {
+  "id": "spanishforkids",
+  "name": "Spanish for Kids - Alphabet",
+  "url": "https://apps.apple.com/app/apple-store/id6754665969?pt=117778472&ct=github-bf26&mt=8",
+  "section": "🎓 Reference & Education > ",
+  "about": "Teaches children the Spanish alphabet through play, with native voices, guided tracing, games and a progress report for parents. No ads.",
+  "deal": "Cyber Monday lifetime access for USD 9.99, regularly USD 29.99 · Free download. One lifetime in-app purchase for this app; no code needed. This offer is one payment, not a subscription. US pricing; local prices vary. · Nov 27 – Dec 2"
+ },
+ {
   "id": "speakmac",
   "name": "Speakmac",
   "url": "https://www.speakmac.app/buy?utm_source=github_trungdq88&utm_medium=deal_list&utm_campaign=bf2026",
@@ -3934,12 +4030,12 @@
   "deal": "25% OFF the first payment, no code needed: Monthly $79.99 $59.99 first month, Annual $649.99 $487.49 first year. Renews at list price; first payment refundable in full within 7 days. Nov 23 – Nov 30, 2026 (11:59 p.m. ET)"
  },
  {
-  "id": "stoicsoftbundles",
-  "name": "StoicSoft Bundles",
-  "url": "https://stoicsoft.com/pricing",
-  "section": "🎁 Bundles > ",
-  "about": "Bundles of StoicSoft apps for development, design, marketing and productivity. StoicSoft Complete includes all 12 apps.",
-  "deal": "30% off any bundle, including StoicSoft Complete ($199 → $139.30) · BFDEALSBUNDLE30 · Enter the code at checkout for a bundle purchase. · until Nov 29"
+  "id": "storeshotpreflight",
+  "name": "Store Shot Preflight",
+  "url": "https://itch.io/s/227947/store-shot-preflight-black-friday-offer?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026",
+  "section": "📸 Photo, Image & Screenshot > ",
+  "about": "Offline batch checker for App Store screenshots: dimensions, transparency and missing localized shots",
+  "deal": "75% OFF one-time ($19 → $4.75) · auto-applied, no code · 🟢 Nov 30, 2026 - Dec 2, 2026"
  },
  {
   "id": "storypass",
@@ -3948,6 +4044,14 @@
   "section": "🎩 Security Software > ",
   "about": "Mac menu-bar app that turns each password into a tiny story you can picture: a character, an action and a place.",
   "deal": "20% off ($9.79 → $7.79), one-time purchase · Applied automatically on the Mac App Store. macOS 13.5+. · until Nov 30"
+ },
+ {
+  "id": "sudos",
+  "name": "Sudos",
+  "url": "https://sudos.com/pricing",
+  "section": "💻 Software > ",
+  "about": "",
+  "deal": "25% off all subscription payments (no code) · Dates: Through Dec 31, 2026 · Domain portfolio management, marketplace listing sync, and for-sale landing pages. New subscribers only; discount applies automatically at checkout and to every sub"
  },
  {
   "id": "supacv",
@@ -3988,6 +4092,14 @@
   "section": "Productivity > Miscellaneous Productivity Apps",
   "about": "Email for Mac, iPhone and iPad that reads like a chat, with on-device summaries and reply help. Works with your existing accounts over IMAP; your mail stays with your provider.",
   "deal": "50% OFF the one-time unlock for all devices: $19.99 $9.99 US, no code (App Store price). Nov 25 – Dec 2, 2026. Free download with a 14-day trial."
+ },
+ {
+  "id": "sweepvault",
+  "name": "Sweepvault",
+  "url": "https://macappkit.com/sweepvault/",
+  "section": "🎛 Utility Software > ",
+  "about": "An honest Mac cleaner: removes only what is certainly safe and keeps a 30-day undo vault, no scare tactics. Cleaning is free; Pro adds file recovery and Time Machine search.",
+  "deal": "40% off Sweepvault Pro: lifetime $17.99 instead of $29.99, or the first year $7.79 instead of $12.99 · BF2026 · Lifetime or yearly (first year only); enter the code at checkout; 7-day free Pro trial in the app · Nov 29 – Dec 3"
  },
  {
   "id": "swept",
@@ -4137,9 +4249,9 @@
   "id": "thecyberinstructor",
   "name": "The Cyber Instructor",
   "url": "https://learn.thecyberinstructor.com/",
-  "section": "📚 Training & Courses > ",
-  "about": "",
-  "deal": "Sitewide sale incl. the 6-week live AI for Cybersecurity bootcamp (AI red teaming, securing LLM apps, agents, governance) and the self-paced TCI Pro subscription · Bootcamp price holds through Dec 4. Also covers 1:1 career sessions. · 30% o"
+  "section": "👩‍🎓 Courses and Videos > ",
+  "about": "Cybersecurity training: a 6-week live AI for Cybersecurity bootcamp (AI red teaming, securing LLM apps, agents, governance) and the self-paced TCI Pro subscription.",
+  "deal": "30% off everything, including the AI for Cybersecurity bootcamp ($2,099 → $1,469) · BF30 · Sitewide, including TCI Pro and 1:1 career sessions; ends Nov 30, 11:59 PM PT. Bootcamp price holds through Dec 4. · Nov 23 – Nov 30"
  },
  {
   "id": "theeverythingbundle",
@@ -4373,12 +4485,12 @@
   "deal": "60% OFF the first year of Yearly: $14.99 $5.99, then $14.99/year. Code UNTILNXTBF26 (redeem). New subscribers. US pricing; local prices may vary. November 23 – December 1, 2026."
  },
  {
-  "id": "upliftv2",
-  "name": "UPLIFT V2",
-  "url": "https://www.upliftdesk.com/",
-  "section": "🏋 Health, Fitness & Lifestyle > Standing Desks & Chairs",
-  "about": "Electric standing desk",
-  "deal": "$100–$300 OFF tiered by spend ($999+/$1499+/$1999+/$2999+), code BF2026 (through Nov 29)"
+  "id": "uptend",
+  "name": "Uptend",
+  "url": "https://macappkit.com/uptend/",
+  "section": "🎛 Utility Software > ",
+  "about": "Finds and installs updates for Mac apps installed from anywhere, not just the App Store, and shows which of your apps are ready for macOS 28. Free to scan; Pro installs.",
+  "deal": "40% off Uptend Pro: first year $5.99 instead of $9.99 · BF2026 · Pro yearly plan, discount applies to the first year; enter the code at checkout · Nov 29 – Dec 3"
  },
  {
   "id": "uptimecheck",

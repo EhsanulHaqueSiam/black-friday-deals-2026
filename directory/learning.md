@@ -2,16 +2,16 @@
 
 [All categories](../README.md) · [Browse on the website](https://bf26-deals.pages.dev/c/learning/) · [Suggest a deal](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/new?template=deal.yml)
 
-**262 live deals**, 103 with promo codes. Biggest discounts first. Last built 2026-11-29.
+**259 live deals**, 102 with promo codes. Biggest discounts first. Last built 2026-11-30.
 
-- [Online Course Platforms](#online-course-platforms) (51)
-- [Programming & Tech](#programming--tech) (37)
+- [Online Course Platforms](#online-course-platforms) (50)
+- [Programming & Tech](#programming--tech) (35)
 - [Cybersecurity Certs & Training](#cybersecurity-certs--training) (72)
-- [Cloud & DevOps Certs](#cloud--devops-certs) (11)
-- [Languages](#languages) (20)
-- [Books & Ebooks](#books--ebooks) (31)
+- [Cloud & DevOps Certs](#cloud--devops-certs) (10)
+- [Languages](#languages) (19)
+- [Books & Ebooks](#books--ebooks) (29)
 - [Communities & Newsletters](#communities--newsletters) (8)
-- [More](#more) (32)
+- [More](#more) (36)
 
 ## Online Course Platforms
 
@@ -65,7 +65,6 @@
 | [HamPrep](https://x.com/HamPrep) | Ham radio license exam prep courses. | 3-course License Pass $79 plus a free course |  |  | [details](https://bf26-deals.pages.dev/deal/hamprep/) |
 | [Octane Fundamentals](https://www.motionpunk-courses.com/p/octane-fundamentals) | Cinema 4D Octane render course. | Discount with code, free updates for life | `BF2026` |  | [details](https://bf26-deals.pages.dev/deal/octanefundamentals/) |
 | [Product School](https://productschool.com) | Live product management and AI courses. | $1,000 off all courses |  |  | [details](https://bf26-deals.pages.dev/deal/productschool/) |
-| [Productside](https://x.com/productside_) | Product management training and certification. | PM certification from $995 |  | Nov 29 | [details](https://bf26-deals.pages.dev/deal/productside/) |
 | [Shooting The Blues](https://www.udemy.com/course/shooting-the-blues/?couponCode=BLUEFRIDAY) | Course on blue hour, long exposure and night city photography. | $34.99 → $12.99 for the night photography course | `BLUEFRIDAY` |  | [details](https://bf26-deals.pages.dev/deal/shootingtheblues/) |
 | [SMWW](https://SMWW.com) | Sports management online courses. | $300 off a course | `CYBER` |  | [details](https://bf26-deals.pages.dev/deal/smww/) |
 
@@ -82,7 +81,6 @@
 | [Zero To Mastery](https://join.zerotomastery.io/bfcm26/) | Online academy with coding, AI and tech career courses. | 66% off annual membership, $588 → $199 | `BFCM26` | Dec 1 | [details](https://bf26-deals.pages.dev/deal/zerotomastery/) |
 | [Certificates.dev](https://certificates.dev/black-friday) | Proctored developer certifications for Vue, React, Angular, JavaScript and more. | All Access Pass $5,000 → $999, bundles up to 60% off |  | Dec 2 | [details](https://bf26-deals.pages.dev/deal/certificates/) |
 | [Codemia](https://codemia.io/pricing?via=javarevisited) | System design interview practice platform. | 60% off lifetime plan |  |  | [details](https://bf26-deals.pages.dev/deal/codemia/) |
-| [DataCamp](https://www.datacamp.com/) | Interactive courses in data science, Python, R and SQL. | 60% off Premium annual, $330 → $132/yr |  | Nov 29 | [details](https://bf26-deals.pages.dev/deal/datacamp/) |
 | [HyperionDev](https://x.com/HypDev) | Coding bootcamps and tech courses with mentor support. | Up to 60% off selected courses |  |  | [details](https://bf26-deals.pages.dev/deal/hyperiondev/) |
 | [LLM Master](https://apps.apple.com/app/id6769785318) | Study app that explains how large language models work. | About 60% off, now $8.99 |  | Dec 3 | [details](https://bf26-deals.pages.dev/deal/llmmaster/) |
 | [Unlearn](https://unlearn.dev/pricing) | Courses and agent skills teaching developers to build and ship with AI agents. | 56% off Plus lifetime, $899 → $399 |  | Dec 2 | [details](https://bf26-deals.pages.dev/deal/unlearn/) |
@@ -97,7 +95,6 @@
 | [CodeFast](https://codefa.st) | Short video course that teaches beginners to code and ship SaaS apps fast. | $299 → $169 for the course, $648 → $299 with a starter kit |  |  | [details](https://bf26-deals.pages.dev/deal/codefast/) |
 | [AzamSharp School](https://azamsharp.school) | SwiftUI, iOS, SwiftData and AI courses and books. | 40% off all courses and books | `BLACKFRIDAY2026` | Nov 30 | [details](https://bf26-deals.pages.dev/deal/azamsharpschool/) |
 | [Master.dev (Frontend Masters)](https://master.dev/pricing) | In-depth frontend and full-stack courses from expert teachers, formerly Frontend Masters. | 40% off membership |  |  | [details](https://bf26-deals.pages.dev/deal/master/) |
-| [Scrimba](https://scrimba.com/pricing) | Interactive coding courses with screencasts you can edit and run. | 40% off Pro, monthly and annual |  | Nov 29 | [details](https://bf26-deals.pages.dev/deal/scrimba/) |
 | [The Layout Maestro](https://thelayoutmaestro.com/) | Course on modern CSS layout by Ahmad Shadeed. | 40% off the CSS layout course, team licenses available |  |  | [details](https://bf26-deals.pages.dev/deal/thelayoutmaestro/) |
 | [TheCodeMan courses](https://x.com/TheCodeMan__) | .NET and AI courses for developers. | 40% off all courses, design patterns course $19.79 | `BF26` |  | [details](https://bf26-deals.pages.dev/deal/thecodemancourses/) |
 | [Baeldung](https://www.baeldung.com/learn-spring-course?affcode=22136_bkwjs9xa) | Online Java and Spring courses. | 33% off courses | `22136_bkwjs9xa` |  | [details](https://bf26-deals.pages.dev/deal/baeldung/) |
@@ -198,7 +195,6 @@
 | [Cisco U.](https://cs.co/6018BycrrK) | Cisco networking training and certification prep. | 40% off Essentials and new CCNA and AI bundles |  | Dec 1 | [details](https://bf26-deals.pages.dev/deal/ciscou/) |
 | [Linux Foundation](https://training.linuxfoundation.org/) | Linux and Kubernetes training and certification exams such as CKA and LFCS. | 40% off sitewide | `40KUBE26CT` |  | [details](https://bf26-deals.pages.dev/deal/linuxfoundation/) |
 | [Packet Coders](https://x.com/packetcoders) | Network automation, AI agents and telemetry training. | 40% off a yearly membership | `BLACKFRIDAY40` | Nov 30 | [details](https://bf26-deals.pages.dev/deal/packetcoders/) |
-| [CWNP](https://zurl.co/Op1Jw) | Wi-Fi networking certifications. | 30% off bundles and kits, 35% off certifications | `BLACKFRIDAY30` `BLACKFRIDAY35` | Nov 29 | [details](https://bf26-deals.pages.dev/deal/cwnp/) |
 | [Boson NetSim](https://x.com/BosonSoftware) | Cisco network simulator for certification practice. | 30% off 1-year subscriptions |  |  | [details](https://bf26-deals.pages.dev/deal/bosonnetsim/) |
 | [Thinkcloudly](https://x.com/Thinkcloudly) | IT courses in cloud, cybersecurity and DevOps. | Buy one course, get one free, or 30% off any IT course |  |  | [details](https://bf26-deals.pages.dev/deal/thinkcloudly/) |
 | [FinOps Foundation](https://learn.finops.org/path/finops-certified-practitioner-self-paced) | FinOps certifications on cloud cost management. | 20% off FinOps certifications | `COMTECHIES_20` |  | [details](https://bf26-deals.pages.dev/deal/finopsfoundation/) |
@@ -219,7 +215,6 @@
 | [Nihongo](https://nihongo-app.com/) | Japanese dictionary and study app for words you come across. | 50% off Pro lifetime, $179.99 → $89.99 |  | Dec 2 | [details](https://bf26-deals.pages.dev/deal/nihongo/) |
 | [Nihongo Lessons](https://lessons.nihongo-app.com/) | Japanese vocabulary and grammar lessons with sentence-based flashcards. | 50% off lifetime, $299.99 → $149.99 |  | Dec 2 | [details](https://bf26-deals.pages.dev/deal/nihongolessons/) |
 | [Fix My Japanese](https://fixmyjapanese.com/upgrade) | Checks Japanese grammar, particles and keigo and explains each correction. | 40% off Pro annual, $29.99 → $17.99/yr | `BLACKFRIDAY2026` | Dec 1 | [details](https://bf26-deals.pages.dev/deal/fixmyjapanese/) |
-| [Learn Hot English](https://pocketmags.com/learn-hot-english-magazine) | English learning magazine. | Over 40% off an annual digital subscription |  | Nov 29 | [details](https://bf26-deals.pages.dev/deal/learnhotenglish/) |
 | [Lingoda](https://www.lingoda.com/) | Live online language classes with certified teachers. | Up to 40% off your first month, new students |  | Dec 8 | [details](https://bf26-deals.pages.dev/deal/lingoda/) |
 | [WinkLingo](https://winklingo.com/en/black-friday) | Search movie and YouTube clips by quote to learn how phrases are used. | 40% off annual Pro, $49.99 → $29.99 |  | Dec 3 | [details](https://bf26-deals.pages.dev/deal/winklingo/) |
 | [Babbel](https://www.babbel.com/prices) | Language learning app with short lessons in over a dozen languages. | Up to 33% off lifetime, all languages |  |  | [details](https://bf26-deals.pages.dev/deal/babbel/) |
@@ -247,7 +242,6 @@
 | [macOS App Development: The SwiftUI Way](https://gracehuang.gumroad.com/l/macos-app-dev-swiftui/BLACKFRIDAY26) | Practical guide to building macOS apps with SwiftUI. | 40% off | `BLACKFRIDAY26` |  | [details](https://bf26-deals.pages.dev/deal/macosappdevelopment/) |
 | [Microsoft Press Store](https://www.microsoftpressstore.com/promotions/happy-booksgiving-buy-1-save-40-or-buy-2-save-55-on-142354) | Microsoft Press technical books and ebooks. | 40% off Windows books | `BOOKSGIVING` |  | [details](https://bf26-deals.pages.dev/deal/microsoftpressstore/) |
 | [Nail A Coding Interview: Six-Step Mental Framework](https://gracehuang.gumroad.com/l/coding-interview/BLACKFRIDAY26) | Guide with a six-step framework for solving coding interview problems. | 40% off | `BLACKFRIDAY26` |  | [details](https://bf26-deals.pages.dev/deal/nailacodinginterview/) |
-| [No Starch Press](https://nostarch.com/) | Publisher of security, Linux, Python and hacking books. | 40% off sitewide |  | Nov 29 | [details](https://bf26-deals.pages.dev/deal/nostarchpress/) |
 | [Histria Books](https://x.com/HistriaBooks) | Independent book publisher. | **Soon.** 35% off sitewide |  | Nov 30 | [details](https://bf26-deals.pages.dev/deal/histriabooks/) |
 | [Cornell University Press (MNG Bookshop)](https://mngbookshop.co.uk/black-friday-sale/) | Academic books from Cornell University Press. | 30% off university press books | `BLACKFRIDAY26` | Nov 30 | [details](https://bf26-deals.pages.dev/deal/cornelluniversitypress/) |
 | [Crave Books](https://x.com/Crave_Books) | Book promotion service for authors. | 30% off book blog promotions |  |  | [details](https://bf26-deals.pages.dev/deal/cravebooks/) |
@@ -262,7 +256,6 @@
 | [Black Bottom Bred (memoir)](https://payhip.com/b/SW81d) | Memoir ebook with a companion mindset guide. | $9.99 memoir ebook with a free companion ebook |  | Nov 30 | [details](https://bf26-deals.pages.dev/deal/blackbottombred/) |
 | [Bogie (Go book)](https://a.co/d/0hC8cOKB) | Book on building Go APIs the Rails way. | Kindle $9.99 → $4.99 |  | Nov 30 | [details](https://bf26-deals.pages.dev/deal/bogie/) |
 | [Rodologia](https://blog-daneosobowe.pl/produkt/rodologia-ebook/) | Polish ebook on personal data protection and GDPR. | Data protection ebook 250 PLN, presale |  |  | [details](https://bf26-deals.pages.dev/deal/rodologia/) |
-| [Shades (ebook)](https://buy.bookfunnel.com/1yseh154vd) | Fiction ebook by indie author A.L. Hawke. | $5.99 → $0.99 for the ebook |  | Nov 29 | [details](https://bf26-deals.pages.dev/deal/shades/) |
 | [Zagrajmy jeszcze raz](https://alt.pl/zagrajmy-jeszcze-raz-arkadiusz-kaminski/) | Polish book on the history of gaming in Poland. | Preorder for 59.99 PLN |  |  | [details](https://bf26-deals.pages.dev/deal/zagrajmyjeszczeraz/) |
 
 ## Communities & Newsletters
@@ -301,16 +294,20 @@
 | [ZephrSec](https://malwareless.training/) |  | 13.37% off the Malwareless course | `GUISING1337` | Nov 30 | [details](https://bf26-deals.pages.dev/deal/zephrsec/) |
 | [ogSec](https://ogsec.co.uk/) |  | Up to 35% off courses |  | Nov 30 | [details](https://bf26-deals.pages.dev/deal/ogsec/) |
 | [Level Effect](https://www.leveleffect.com/pricing) |  | About 17% off the first year of Adventurer ($243.60) or Guardian ($663.60) |  | Dec 7 | [details](https://bf26-deals.pages.dev/deal/leveleffect/) |
-| [The Cyber Instructor](https://learn.thecyberinstructor.com/) |  | Sitewide sale incl. the 6-week live AI for Cybersecurity bootcamp (AI red teaming,… | `BF30` | Nov 30 | [details](https://bf26-deals.pages.dev/deal/thecyberinstructor/) |
+| [The Cyber Instructor](https://learn.thecyberinstructor.com/) |  | 30% off everything, including the AI for Cybersecurity bootcamp ($2,099 → $1,469) | `BF30` | Dec 4 | [details](https://bf26-deals.pages.dev/deal/thecyberinstructor/) |
 | [Xintra](https://www.xintra.org/courses) |  | 30% off courses |  | Nov 30 | [details](https://bf26-deals.pages.dev/deal/xintra/) |
 | [Applied Network Defense](https://networkdefense.io) |  | 25% off courses |  | Dec 1 | [details](https://bf26-deals.pages.dev/deal/appliednetworkdefense/) |
 | [Altered Security](https://www.alteredsecurity.com/) |  | 20% off all courses and bootcamps, plus an extra 5% when you buy 2 or more items |  | Dec 6 | [details](https://bf26-deals.pages.dev/deal/alteredsecurity/) |
 | [13Cubed](https://training.13cubed.com/) |  | $100 off all courses | `BLACKFRIDAY2026` | Nov 30 | [details](https://bf26-deals.pages.dev/deal/13cubed/) |
+| [Arabic for Kids - Alphabet](https://apps.apple.com/app/apple-store/id6467179976?pt=117778472&ct=github-bf26&mt=8) |  | Cyber Monday lifetime access for USD 9.99, regularly USD 29.99 |  | Dec 2 | [details](https://bf26-deals.pages.dev/deal/arabicforkids/) |
 | [Build Your Own Coding Agent ebook](https://leanpub.com/build-your-own-coding-agent/c/BFCM2026) |  | US$15.99 for the ebook | `BFCM2026` | Dec 4 | [details](https://bf26-deals.pages.dev/deal/buildyourowncodingagentebook/) |
 | [Build Your Own Coding Agent written course](https://leanpub.com/c/leanpub/build-your-own-coding-agent/c/BFCM2026) |  | US$79 for the written course | `BFCM2026` | Dec 4 | [details](https://bf26-deals.pages.dev/deal/buildyourowncodingagentwrittencourse/) |
 | [Code With Mosh](https://codewithmosh.com/) |  | Lifetime access $199 (reg $499), single courses also discounted (ends ~Dec 1) |  | Dec 1 | [details](https://bf26-deals.pages.dev/deal/codewithmosh/) |
+| [English for Kids - Alphabet](https://apps.apple.com/app/apple-store/id6752038460?pt=117778472&ct=github-bf26&mt=8) |  | Cyber Monday lifetime access for USD 9.99, regularly USD 29.99 |  | Dec 2 | [details](https://bf26-deals.pages.dev/deal/englishforkids/) |
+| [French for Kids - Alphabet](https://apps.apple.com/app/apple-store/id6754666024?pt=117778472&ct=github-bf26&mt=8) |  | Cyber Monday lifetime access for USD 9.99, regularly USD 29.99 |  | Dec 2 | [details](https://bf26-deals.pages.dev/deal/frenchforkids/) |
 | [Jireh](https://getjireh.com/?ref=bf26-mrs) |  | First year of Jireh Plus Yearly for $14.99 USD, then $29.99 a year | `JIREHBF26` | Nov 30 | [details](https://bf26-deals.pages.dev/deal/jireh/) |
 | [Math Daily: Mental Math Games](https://apps.apple.com/app/id6817184750?pt=129529936&ct=github-mrs-bf&mt=8) |  | First year of Pro Yearly $29.99 → $14.99 |  | Dec 1 | [details](https://bf26-deals.pages.dev/deal/mathdaily/) |
 | [Mission Infosec](https://devsecopspro.com/devsecops-pro-bfcm-2026) |  | Free access for 60 days - full course + labs |  | Nov 30 | [details](https://bf26-deals.pages.dev/deal/missioninfosec/) |
 | [Practical Physical Exploitation (PPE)](https://physicalexploit.com/training/in-person) |  | $1,000 off the in-person Practical Physical Exploitation course ($3,000 → $2,000) |  | Dec 1 | [details](https://bf26-deals.pages.dev/deal/practicalphysicalexploitation/) |
 | [ReadySetSay](https://apps.apple.com/us/app/readysetsay/id6769089999) |  | Full Access, the other nine games, one-time purchase ($4.99 $1.99) |  | Nov 30 | [details](https://bf26-deals.pages.dev/deal/readysetsay/) |
+| [Spanish for Kids - Alphabet](https://apps.apple.com/app/apple-store/id6754665969?pt=117778472&ct=github-bf26&mt=8) |  | Cyber Monday lifetime access for USD 9.99, regularly USD 29.99 |  | Dec 2 | [details](https://bf26-deals.pages.dev/deal/spanishforkids/) |

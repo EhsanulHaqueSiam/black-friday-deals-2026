@@ -2,12 +2,12 @@
 
 [All categories](../README.md) · [Browse on the website](https://bf26-deals.pages.dev/c/gaming/) · [Suggest a deal](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/new?template=deal.yml)
 
-**72 live deals**, 9 with promo codes. Biggest discounts first. Last built 2026-11-29.
+**73 live deals**, 9 with promo codes. Biggest discounts first. Last built 2026-11-30.
 
 - [Game Stores & Sales](#game-stores--sales) (15)
 - [Game Subscriptions](#game-subscriptions) (2)
 - [Games & Apps](#games--apps) (38)
-- [More](#more) (17)
+- [More](#more) (18)
 
 ## Game Stores & Sales
 
@@ -97,6 +97,7 @@
 | [OneRound](https://apps.apple.com/app/id6793760650) |  | Free Lifetime unlock scheduled Nov 27–30, 2026 (regular price returns Dec 1, annual… |  | Dec 1 | [details](https://bf26-deals.pages.dev/deal/oneround/) |
 | [Pawlitics: Election Simulator](https://apps.apple.com/app/id6821216840?pt=129529936&ct=github-mrs-bf&mt=8) |  | Full Game $4.99 → $2.99 |  | Dec 1 | [details](https://bf26-deals.pages.dev/deal/pawlitics/) |
 | [Plorp](https://apps.apple.com/app/apple-store/id6758669786?pt=283056&ct=bf-github&mt=8) |  | Remove Ads is half price until December 1: $2.49 in the US, then $4.99 again. |  | Dec 1 | [details](https://bf26-deals.pages.dev/deal/plorp/) |
+| [ShakeFit](https://shakefit.app/download) |  | Lifetime unlock $59.99 → $29.99 |  | Dec 4 | [details](https://bf26-deals.pages.dev/deal/shakefit/) |
 | [Simply Spider](https://apps.apple.com/app/apple-store/id6825126894?pt=1709347&mt=8&ct=bf26-mariuslist) |  | $0.99 instead of $2.99, applied automatically on the App Store |  | Nov 30 | [details](https://bf26-deals.pages.dev/deal/simplyspider/) |
 | [Simply Sudoku](https://apps.apple.com/app/apple-store/id6826326321?pt=1709347&mt=8&ct=bf26-mariuslist-sudoku) |  | $0.99 instead of $2.99, applied automatically on the App Store |  | Nov 30 | [details](https://bf26-deals.pages.dev/deal/simplysudoku/) |
 | [Squishu: Squishy Dumpling Game](https://apps.apple.com/app/id6821216303?pt=129529936&ct=github-mrs-bf&mt=8) |  | Squishu+ $4.99 → $2.99 |  | Dec 1 | [details](https://bf26-deals.pages.dev/deal/squishu/) |

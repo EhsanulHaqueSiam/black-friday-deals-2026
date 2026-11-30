@@ -2,10 +2,10 @@
 
 [All categories](../README.md) · [Browse on the website](https://bf26-deals.pages.dev/c/developer-tools/) · [Suggest a deal](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/new?template=deal.yml)
 
-**203 live deals**, 124 with promo codes. Biggest discounts first. Last built 2026-11-29.
+**202 live deals**, 123 with promo codes. Biggest discounts first. Last built 2026-11-30.
 
 - [Databases & API Clients](#databases--api-clients) (10)
-- [Git, CI & DevOps](#git-ci--devops) (13)
+- [Git, CI & DevOps](#git-ci--devops) (12)
 - [Testing & Debugging](#testing--debugging) (21)
 - [Editors & Terminals](#editors--terminals) (12)
 - [Mac Dev Utilities](#mac-dev-utilities) (20)
@@ -35,7 +35,6 @@
 |---|---|---|---|---|---|
 | [Babelize](https://www.babelize.co/?ref=Awesome-Black-Friday-Cyber-Monday#pricing) | Turns hardcoded text in React or Next.js apps into translated i18n pull requests. | 50% off first year of Pro, $84 → $42 | `BLACKFRIDAY26` | Dec 1 | [details](https://bf26-deals.pages.dev/deal/babelize/) |
 | [Bifrost (NativePHP)](https://bifrost.nativephp.com/newsletter) | Builds, signs and uploads iOS apps from the cloud, no Mac needed. | Up to 50% off cloud builds for iOS apps |  |  | [details](https://bf26-deals.pages.dev/deal/bifrost/) |
-| [Server Compass](https://servercompass.app?utm_source=mrsbf&utm_campaign=bf2026) | Desktop app that deploys repos to your own VPS with SSL, rollbacks and zero downtime. | 50% off Pro license, $29 → $14.50 one-time | `BFDEALS50` | Nov 29 | [details](https://bf26-deals.pages.dev/deal/servercompass/) |
 | [Tower](https://www.git-tower.com/) | Git client for Mac and Windows. | 50% off new licenses | `BF2026` |  | [details](https://bf26-deals.pages.dev/deal/tower/) |
 | [Git On The Go](https://gitonthego.com/) | Git client for iPad and iPhone with Git LFS, a commit graph and Files app repos. | 40% off, $9.99 → $5.99 |  | Dec 1 | [details](https://bf26-deals.pages.dev/deal/gitonthego/) |
 | [JuxtaCode](https://juxtacode.app/black-friday/) | Mac app for comparing Git branches and resolving merge conflicts. | 40% off | `BLACKFRIDAY26` | Dec 1 | [details](https://bf26-deals.pages.dev/deal/juxtacode/) |

@@ -1,7 +1,7 @@
 > [!NOTE]
 > - 本清單為 [trungdq88/Awesome-Black-Friday-Cyber-Monday](https://github.com/trungdq88/Awesome-Black-Friday-Cyber-Monday) 的中文翻譯，僅供輔助閱讀。
 > - 翻譯由 Claude Sonnet 5.5（`claude-sonnet-5-5`）自動產生，建議搭配原版查看，如有歧異以原版為準。
-> - 中文版最後更新：2026-11-29 18:01（UTC+8）
+> - 中文版最後更新：2026-11-30 09:11（UTC+8）
 
 <!-- translation-body -->
 
@@ -188,6 +188,8 @@
 | 🐰 | [ScrapingRabbit](https://scrapingrabbit.com/pricing) | 適用於 YouTube、TikTok、Instagram、X、Amazon、Google 與 SEO 資料的網路資料 API，註冊即贈 100 點免費點數，無需信用卡。只有在呼叫回傳資料時才會扣除點數。這是我做的。 | 使用折扣碼 **BLACKFRIDAY40** 享 **40% OFF the first payment**（結帳時自動套用），月繳或年繳皆適用：Starter 首月 ~~$19~~ **$11.40**，或首年 ~~$190~~ **$114**（每月 10,000 點），Pro ~~$49~~ **$29.40** 或 ~~$490~~ **$294**，Scale ~~$99~~ **$59.40** 或 ~~$990~~ **$594**。限新訂閱，至 12/1, 2026（23:59 UTC） |
 | 🔮 | [VedIntel™ AstroAPI](https://vedintelastroapi.com) | 為開發者打造的吠陀占星 API：kundli、D1–D60 分盤、Vimshottari/Yogini/Char dasha 與行運，採用已取得商業授權的 Swiss Ephemeris。免費試用：7 天內 500 次呼叫，無需信用卡。 | 開發者方案整年 **40% OFF**：~~₹7,990~~ **₹4,794**，使用折扣碼 **BLACKFRIDAY40**。優惠至 2026 年 12 月 2 日。 |
 | 🛡️ | [AdverseMonitor](https://adversemonitor.com/black-friday?utm_source=github&utm_medium=referral&utm_campaign=bfcm2026&utm_content=trungdq88) | 當勒索軟體洩密網站或 Telegram 貼文點名您所監控的網域時，立即收到警示。MSSP 方案包含白標客戶報告。 | 新年繫訂閱用戶**首年 40–60% off**。Analyst：~~$390~~ **$234**。MSSP Pro（最多 50 位客戶）：~~$3,490~~ **$1,396**。續約時按標準年費計價。自動套用，至 2027 年 1 月 1 日 23:59 UTC。 |
+| 🔍 | [ProWebLook](https://proweblook.com/black-friday?utm_source=awesome-bfcm&utm_medium=deal-list&utm_campaign=bf2026) | 開發者驗證與情報 API 套件：WhatsApp 號碼檢查器、電話驗證器、電子郵件驗證器、來電顯示、62 個清單的 DNSBL 黑名單檢查器、10 毫秒以內的邊緣 IP 地理定位、社群爬蟲（Reddit/X/LinkedIn），以及遠端 MCP 伺服器（19 種工具）。一次性點數永不過期。 | 所有一次性點數包與訂閱方案使用折扣碼 **BFCM2026** 享 **30% OFF**（WhatsApp 500 ~~$9.99~~ **$6.99**，電子郵件 10K ~~$29~~ **$20.30**，電話 10K ~~$15~~ **$10.50**，無限邊緣 GeoIP ~~$4.99~~ **$3.49**/月）。11/29 – 12/16，2026 |
+| 🌐 | [Wasmer Pro](https://wasmer.io/black-friday-2026) | 適用於網站、API 與網頁應用程式的雲端主機服務，支援 GitHub 部署、自訂網域、SSH 與 SFTP。 | 使用折扣碼 **BLACKFRIDAY26** 享 **12 個月 50% OFF**：年繳第一年 ~~$100~~ **$50**，之後每年 $100；月繳 ~~$10~~ **$5**/月，持續 12 個月，之後每月 $10。僅限首次購買的客戶；僅適用於 Pro 基本訂閱，計量用量另計。請於 **2026 年 11/30 太平洋時間晚上 11:59** 前兌換。 |
 
 
 ⬆️ | [回到頂端](#目錄)
@@ -344,6 +346,7 @@
 | 🔥 | [KillSwitch](https://killswitch.prodigysolutions.tech/?utm_source=tonydinh) | 一鍵啟用的原生 macOS 專注封鎖工具，沒有暫停按鈕、無法繞過，也不需設定黑名單／白名單。只封鎖讓人分心的內容（社群、影片、成人、遊戲），同時保持工作、AI、文件和開發工具可用。7 天免費試用（無需信用卡）。 | 永久授權享 **30% OFF**：Solo ~~$49~~ **$34.30** 或 Duo ~~$79~~ **$55.30**（一次付費，永久使用），使用折扣碼 **BLACKFRIDAY2026**。**2026 年 11/25 – 12/1** |
 | 🌗 | [HazeOver](https://hazeover.com/buynow.html) | 將背景視窗調暗以突顯使用中的視窗，讓你隨時知道自己在哪裡打字，螢幕其餘部分也不再搶奪你的注意力。原生 macOS 應用程式。 | 買斷制 **60% OFF**（$4.99 → $1.99），適用於 Mac App Store 和 hazeover.com，不需折扣碼。2026 年 11/27 - 12/1 |
 | 🍅 | [Foca](https://foca.work/) | 適用於 iPhone 和 Mac 的寧靜番茄鐘計時器，附有環境音效和引導式伸展休息。Foca for iPhone 和 Foca for Mac 是分開的終身版購買項目。 | 終身使用權 ~~$14.99~~ **$7.99** USD，**2026 年 11 月 27 日 – 12 月 1 日**。為美國 App Store 價格；各地區價格不同。自動套用，不需折扣碼。 |
+| 🔒 | [Lockabulary](https://arturwitkowski.com/lockabulary/) | 你的 Mac 每隔一段時間就會模糊螢幕，直到你回答幾個歐洲葡萄牙語、西班牙語或法語單字為止；在 iPhone 上，你選擇的應用程式也會以同樣方式被鎖定。採用間隔重複（FSRS），無需帳號，沒有廣告。 | **終身版 35% OFF**，一次性購買：在 Mac App Store 與 App Store 上 ~~$19.99~~ **$12.99**，無需折扣碼；各地區價格可能不同。**2026 年 11/26 – 12/1** |
 
 ⬆️ | [回到頂端](#目錄)
 
@@ -460,6 +463,7 @@
 | 🎙️ | [Spiik](https://spiik.io/promos/BLACKFRIDAY26) | 適用於 iPhone、iPad 與 Mac 的 AI 錄音應用程式：可錄製並轉錄 100+ 種語言的會議與講座，標示說話者，並將錄音轉換為 AI 筆記、摘要、測驗與字卡。 | 使用折扣碼 **BLACKFRIDAY26**，**Pro 年繳首年享 35% OFF**，**2026 年 11 月 27 日 – 12 月 1 日**。美國價格：**$59.99 → $38.99 USD**；各地區價格不同。連結會開啟 App Store 並自動填入折扣碼。 |
 | 🗜️ | [Squish](https://yetanotherengineer.com/apps/squish/?ref=Awesome-Black-Friday-Cyber-Monday) | 在 iPhone 與 iPad 上將 PDF、掃描檔和照片壓縮到上傳表單要求的確切大小（2 MB、500 KB 或你輸入的任何數字），並保持清晰可讀。所有處理都在裝置上進行：無需帳號、不上傳、不追蹤。提供 7 天免費試用。 | **Squish Pro 40% OFF**（一次性購買，無訂閱），**11/26 – 12/3, 2026**。美國定價：**$4.99 → $2.99 USD**；Squish Pro Family **$8.99 → $4.99 USD**；各地區價格不同。無需折扣碼，App Store 價格會自動降低。 |
 | 📓 | [ZenJournal](https://thezenjournal.com) | 適用於 iPhone 和 iPad 的極簡日記，開啟後就是一行空白：想法、語音筆記和照片都在同一條時間軸上，支援裝置端轉錄與 iCloud 同步。 | **40% OFF**，至 **2026 年 12 月 7 日**。美國定價：終身版 ~~$99.99~~ **$59.99 USD**，使用折扣碼 **ZEN40LIFE**；年訂閱首年 ~~$29.99~~ **$17.99 USD**，使用折扣碼 **ZEN40**（新訂閱者及已過期的訂閱者）。各地區價格可能不同。 |
+| 🔔 | [Yoohoo](https://yoohoo.buzz/?ref=bf-trungdq88) | 整合你所使用的應用程式與服務的通知，支援 iPhone、Android 與網頁。 | Plus 年繳方案**第一年 40% OFF**：~~$14.99~~ **$8.99**，之後每年 $14.99。僅限新訂閱者。自動套用，無需折扣碼。**2026 年 11/27 – 12/1**（網頁版至 11/30）。 |
 
 
 ⬆️ | [回到頂端](#目錄)
@@ -496,6 +500,7 @@
 | 🧩 | [Widgets for Notion](https://widgetsfornotion.com/premium?ref=gh-bfcm) | 100+ 個可嵌入 Notion 頁面的免費小工具：時鐘、倒數計時、日曆，以及習慣、心情與目標追蹤器。進階小工具可加入您即時的 Google 或 Outlook 日曆、含工作時間的專屬世界時鐘，以及照片願景板。 | 使用折扣碼 **BLACKFRIDAY**，終身版享 **50% OFF**：~~$19~~ **$9.50** 一次性購買，包含日後新增的所有進階小工具。至 11/30, 2026 止。 |
 | 🕒 | [Timesheet](https://timesheet.io/en/pricing) | 適用於 iPhone、iPad、Android 和網頁的自由工作者與團隊時間追蹤工具，具備離線計時器、發票、報表、團隊與人資工具，以及供 AI 助理使用的 MCP 伺服器。 | 網頁、App Store 和 Google Play 上所有年度方案的**首年 50% OFF**，無需折扣碼，僅限新客戶：Plus（$59.99 → $29.99）、Pro（每位使用者 $99.99 → $49.99）、Business（每位使用者 $179.99 → $89.99）。為美國價格，各地價格不同。11/23 – 11/30, 2026。 |
 | 🎥 | [ScreenCursor](https://screencursor.com/?ref=Awesome-Black-Friday-Cyber-Monday) | Chrome 擴充功能螢幕錄影工具，錄製時會對每次點擊、拖曳和按鍵自動放大，讓示範和教學看起來像剪輯過，卻不必剪輯。不會上傳任何內容。 | 使用折扣碼 `Black`，終身授權享 **70% OFF**：$49 → **$14.70** 一次性付費。至 11/30, 2026 |
+| ⌚ | [Hinokoe](https://apps.apple.com/app/id6824444380) | 輕觸你的 Apple Watch 即可記錄你的一天。你的 iPhone 會在裝置上進行轉錄，辨識誰說了什麼，並將每一天寫成一本書的一頁。音訊絕不會上傳到我們的伺服器。 | 完整版 **50% OFF**，一次性購買：~~$9.99~~ **$4.99 USD**。在 App Store 自動套用，無需折扣碼。7 天免費試用；錄音與轉錄功能仍然免費。**2026 年 11/27 – 11/30** |
 ⬆️ | [回到頂端](#目錄)
 
 
@@ -591,6 +596,7 @@
 | 🎤 | [VoiceLeap](https://voiceleap.ai) | 適用於 Mac 的近即時語音對語音翻譯應用程式。通話、影片或節目的內容，稍後就會以您的語言說出來，需要時還可顯示即時字幕。 | 標準年訂閱（~~$29~~ $21.75/年）與標準終身版（~~$49~~ $36.75 一次性）**25% OFF**，使用折扣碼 **HOLIDAY_26**，至 2027/1/3。7 天免費試用，無需信用卡。Apple Silicon，macOS 26.2+。 |
 | 🔌 | [OpenLLM](https://openllm.sh/pricing) | 只需連結一次您的 AI 訂閱、本機模型和 API 金鑰，即可在任何機器上的任何應用程式中使用。支援 macOS、Linux 和網頁。 | OpenLLM Pro 前 2 個月 **50% OFF**，無需折扣碼：~~$30~~ $15/月。適用於新帳號和免費帳號，11/27 – 12/4, 2026（23:59 UTC） |
 | 💬 | [Raymera Chat](https://raymera.com/business-website-chatbot/?utm_source=awesome-bfcm&utm_medium=github&utm_campaign=bf2026) | 為中小企業和網站代理商打造的 24/7 AI 網站助理。只需 1 行程式碼即可嵌入任何網站，嚴格以您自己的頁面和 PDF 進行訓練，用於回答問題、收集潛在客戶、觸發 webhook，並透過 RBAC 管理工作區。 | 首次付款 **20% OFF** + **15 天免費試用**（今天 $0），使用折扣碼 **BLACKFRIDAY**（結帳時自動套用，可與年繳方案 20% 折扣疊加）。月繳首次付款：Basic ~~$29~~ **$23.20**，Standard ~~$49~~ **$39.20**，Premium ~~$69~~ **$55.20**。11/23 – 12/1, 2026（23:00 UTC） |
+| 🎨 | [Draw3D](https://draw3d.online/pricing) | 網頁版 AI 2D 與 3D 工作室：在空白畫布上放置帶有標籤的空間區域方框、上傳粗略草圖，或匯入 3D 白模，即可渲染出擬真的視覺效果與電影級影片，並精確控制位置。 | 所有方案使用折扣碼 **CYBER30** 享 **30% OFF**（結帳時自動套用）。月繳：Starter ~~$9~~ **$6.30/月**，Basic ~~$15~~ **$10.50/月**，Pro ~~$39~~ **$27.30/月**（也適用於年繳方案）。至 2026 年 12/1 |
 
 
 ⬆️ | [回到頂端](#目錄)
@@ -884,6 +890,8 @@
 | 🧹 | [Filerev](https://filerev.com/pricing/?utm_source=github&utm_medium=referral&utm_campaign=cyber30) | 清理 Google 雲端硬碟：找出重複、大型和過舊的檔案並批次刪除，還有儲存空間分析工具，顯示哪些資料夾佔用最多空間。提供免費方案。 | 任何方案的第一個計費週期 **30% OFF**，使用折扣碼 **CYBER30**，**2026/11/28 – 12/4**。年繳：Basic ~~$48~~ **$33.60**，Standard ~~$96~~ **$67.20**，Premium ~~$144~~ **$100.80**（第一年）。月繳：~~$10/$20/$30~~ **$7/$14/$21**（第一個月）。 |
 | 🎚️ | [Sound Contour](https://novafieldstudio.com/soundcontour/) | 適用於 Mac 的系統級等化器，無需安裝音訊驅動程式：低音與高音、10 頻段圖形等化器與參數等化器、42 組預設、每副耳機及每個應用程式各自的預設（可同時用於兩個應用程式）。附 iPhone 和 iPad 遙控功能。macOS 14.4+。 | 一次性 Pro 解鎖 **20% OFF**：在 Mac App Store 為 ~~$9.99~~ **$7.99** USD，無需折扣碼（各地區價格可能不同）。7 天免費試用，無需信用卡。**2026/11/27 – 11/30** |
 | 📸 | [SnapTrellis](https://snaptrellis.com/) | 將多張 Mac 螢幕截圖合成一張清晰的圖片：依序排列、加入編號步驟、標籤和箭頭，然後複製或分享成果。原生 Mac 應用程式，macOS 14+。無需訂閱。 | Mac App Store 一次性解鎖 **50% OFF**，無需折扣碼：~~$19.99~~ **$9.99 USD**，**11/27 – 12/1, 2026**。免費下載；前五次合併免費。 |
+| 🎬 | [CineNotch](https://cinenotch.cam/?ref=trungdq88-bf) | 將子母畫面停靠在你的 MacBook 瀏海中，讓影片不會擋住你的工作內容。看向鏡頭時它會滑出；看回來時它就會隱藏。原生 macOS 應用程式，72 小時免費試用，之後一次性 $14.99。 | 一次性授權 **30% OFF**：使用折扣碼 **BLACKFRIDAY30**，~~$14.99~~ **$10.49**。**2026 年 11/29 – 11/30**。由開發者提交。 |
+| 🐒 | [Slap Alert](https://slapalert.com/?ref=awesome-bf) | 專為創業者打造的 Mac 選單列應用程式：每有一筆銷售，就會有一隻像素猴子在螢幕上拍一張便利貼。免費使用，7 天後提供付費升級。 | 解鎖版 **50% OFF**：使用折扣碼 **BLACKFRIDAY50**，~~US$19~~ **US$9.50**，適用地區另加稅金/VAT。**2026 年 11/27 – 11/30（美東時間晚上 11:59）**。 |
 
 ⬆️ | [回到頂端](#目錄)
 
@@ -968,5 +976,6 @@
 | 🕰️ | [Clock Widget+](https://apps.apple.com/us/app/clock-widget/id6664064747) · [Android](https://play.google.com/store/apps/details?id=com.progressiostudio.clockwidgetplus) | 適用於 iPhone 與 iPad 主畫面及鎖定畫面的時鐘小工具：40 多種錶面，從復古到極簡風格，另有錶面編輯器、世界時間與全螢幕桌面時鐘。也支援 Android。 | App Store 與 Google Play 上的**終身版 50% OFF**（一次性購買），**2026 年 11/27–30**。美國定價：**$19.99 → $9.99 USD**；各地區價格不同。自動套用，無需折扣碼。 |
 | 🎬 | [Teleprompter AI](https://teleprompter.so/promos/BLACKFRIDAY26) | 適用於 iPhone、iPad 和 Mac 的提詞機，在您用相機錄影時捲動講稿、跟隨您的聲音，並為影片加上字幕。 | **Pro 年繳方案第一年 35% OFF**，使用折扣碼 **BLACKFRIDAY26**，**2026 年 11/27 – 12/1**。美國定價：**$59.99 → $38.99 USD**；各地區價格不同。連結會開啟附有 App Store 兌換按鈕的優惠頁面。 |
 | 📖 | [Simply Fluent](https://www.simplyfluent.com/offer/BLACKFRIDAY30/) | 適用於 iOS 和 Android 的語言學習者閱讀應用程式。點選單字即可在頁面上看到翻譯，儲存的單字也會在之後的書籍中陪伴您。 | Premium 第一年 **30% OFF**（~~€59.99~~ **€41.99**），之後為 €59.99/年。折扣碼 **BLACKFRIDAY30**。至 2026 年 11/30。 |
+| 🌙 | [Shymea: Birth Chart Astrology](https://www.shymea.com/pricing/) | 適用於 iPhone 和 Android 的西洋占星應用程式。根據 NASA JPL 的 DE442 星曆表計算您精確的出生星盤，並提供合盤（synastry）、時辰占星（horary）、涵蓋 390 座城市的占星地圖（astrocartography），以及能解讀您完整星盤的 AI 占星師。可免費下載；您的出生星盤永久免費。[App Store](https://apps.apple.com/app/id6767671795) · [Google Play](https://play.google.com/store/apps/details?id=com.shymea.app) | Premium 年訂方案**首年 33% OFF**：~~$89.99~~ **$59.99** 首年（iPhone），Android 為 **$60.29**，之後每年 $89.99。適用於新訂閱者，於 App Store 和 Google Play 自動套用，無需折扣碼。**活動至 2026 年 12/2。** 為美國定價；各地區價格可能不同。 |
 
 ⬆️ | [回到頂端](#目錄)

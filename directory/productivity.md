@@ -2,16 +2,16 @@
 
 [All categories](../README.md) · [Browse on the website](https://bf26-deals.pages.dev/c/productivity/) · [Suggest a deal](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/new?template=deal.yml)
 
-**354 live deals**, 160 with promo codes. Biggest discounts first. Last built 2026-11-29.
+**352 live deals**, 157 with promo codes. Biggest discounts first. Last built 2026-11-30.
 
 - [Notes & Writing](#notes--writing) (40)
-- [Tasks & Projects](#tasks--projects) (36)
+- [Tasks & Projects](#tasks--projects) (34)
 - [Calendar & Time Tracking](#calendar--time-tracking) (24)
 - [Focus & Habits](#focus--habits) (16)
 - [Reading & Knowledge](#reading--knowledge) (20)
 - [Email & Communication](#email--communication) (19)
-- [Documents & PDFs](#documents--pdfs) (22)
-- [More](#more) (177)
+- [Documents & PDFs](#documents--pdfs) (20)
+- [More](#more) (179)
 
 ## Notes & Writing
 
@@ -72,9 +72,7 @@
 | [GoodTask](https://goodtaskapp.com) | Apple Reminders and Calendar task manager with boards and bulk actions. | 50% off, now $19.99 |  | Dec 1 | [details](https://bf26-deals.pages.dev/deal/goodtask/) |
 | [Memento](https://www.getmemento.ca) | Apple Reminders as color-coded cards on iPhone, iPad, Mac and Watch. | **Soon.** 50% off, now $3.99 |  | Nov 30 | [details](https://bf26-deals.pages.dev/deal/memento/) |
 | [Nagbar](https://nagbar.app) | Reminders that escalate from menu bar to full screen until done. | 50% off, now $10 | `NAGBAR50` | Nov 30 | [details](https://bf26-deals.pages.dev/deal/nagbar/) |
-| [Pika Notion](https://www.pikanotion.com/templates) | Premium Notion templates for business, CRM and creators. | 50% off all premium Notion templates | `PIKA50` | Nov 29 | [details](https://bf26-deals.pages.dev/deal/pikanotion/) |
 | [Starlie](https://starlie.app/?ref=Awesome-Black-Friday-Cyber-Monday) | Native Mac client for Jira Cloud and self-hosted Jira. | 50% off lifetime, $49.99 → $24.99 |  | Dec 1 | [details](https://bf26-deals.pages.dev/deal/starlie/) |
-| [Superlist](https://www.superlist.com/blackfriday2026) | Tasks, notes and AI meeting notes with real-time shared lists. | 50% off first year, Super $199 → $99.50 | `SUPERFRIDAY2026` | Nov 29 | [details](https://bf26-deals.pages.dev/deal/superlist/) |
 | [t0ggles](https://t0ggles.com/) | Project management for teams and AI agents with one board, notes, forms and MCP server. | 50% off first year, $2.50 per user/mo |  | Nov 30 | [details](https://bf26-deals.pages.dev/deal/t0ggles/) |
 | [Wick](https://appsbymo.app/wick/?ref=bf-deals) | Shows deadlines on your Mac as burning wicks counting down. | 50% off, Mac App Store $15.99 → $7.99 | `BLACKFRIDAY` | Dec 1 | [details](https://bf26-deals.pages.dev/deal/wick/) |
 | [Forma](https://useforma.app) | Free-form canvas for daily tasks and planning with markdown cards and checklists. | 47% off lifetime Pro, $14.99 → $7.99 | `BLACKFRIDAY50` | Dec 1 | [details](https://bf26-deals.pages.dev/deal/forma/) |
@@ -184,7 +182,7 @@
 | [GIFBarn](https://gifbarn.com/) | GIF search and favorites app for Mac menu bar, iPhone and iPad. | 50% off Pro, now $4.99 |  | Dec 1 | [details](https://bf26-deals.pages.dev/deal/gifbarn/) |
 | [Newoldstamp](https://newoldstamp.com/) | Email signature generator and manager. | **Soon.** 50% off annual, recurring, for new users | `BF2026NOS` | Dec 5 | [details](https://bf26-deals.pages.dev/deal/newoldstamp/) |
 | [SyncSignature](https://syncsignature.com/?utm_source=trungdq88&utm_medium=bf-listicle&utm_campaign=bfcm26) | Manages email signatures and banner campaigns for Google Workspace and Microsoft 365. | 2 years of Teams for the price of 1, $360 → $180 |  | Dec 4 | [details](https://bf26-deals.pages.dev/deal/syncsignature/) |
-| [Yoohoo](https://yoohoo.buzz/?ref=bf-twf&utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | Collects alerts from your apps and services in one place. | 40% off first year of Plus, $14.99 → $8.99 |  | Dec 1 | [details](https://bf26-deals.pages.dev/deal/yoohoo/) |
+| [Yoohoo](https://yoohoo.buzz/?ref=bf-trungdq88) | Collects alerts from your apps and services in one place. | 40% off first year of Plus, $14.99 → $8.99 |  | Dec 1 | [details](https://bf26-deals.pages.dev/deal/yoohoo/) |
 | [MuteDeck](https://mutedeck.com/pricing?ref=abfcm) | One-press mute, camera and share controls across Zoom, Teams, Meet and more. | 35% off lifetime license, $14 → $9.10 | `BFCM2026` | Dec 5 | [details](https://bf26-deals.pages.dev/deal/mutedeck/) |
 | [bytemail](https://bytemailapp.com/black-friday?ref=awesome-bf) | Native Mac email app with unified inbox, rules, an AI assistant and MCP support. | 30% off lifetime license, $99 → $69 |  | Dec 7 | [details](https://bf26-deals.pages.dev/deal/bytemail/) |
 | [Courant Mail](https://apps.apple.com/app/id6819963477) | Native email client for Mac. | 30% off, now $34.99 |  | Nov 30 | [details](https://bf26-deals.pages.dev/deal/courantmail/) |
@@ -206,14 +204,12 @@
 | [BookletMaker](https://bookletmaker.app/black-friday/) | Turns any PDF into a booklet that prints, folds and staples in the right order. | 50% off lifetime, $49.99 → $24.99 |  | Dec 1 | [details](https://bf26-deals.pages.dev/deal/bookletmaker/) |
 | [DoxFlowy](https://x.com/DoxFlowy) | Document workflows with PDF editing and approvals. | 50% off for life on yearly Core and Team |  |  | [details](https://bf26-deals.pages.dev/deal/doxflowy/) |
 | [Jobscan](https://www.jobscan.co/pricing) | Resume scanner that matches your resume to a job description and applicant tracking systems. | 50% off Jobscan Premium |  |  | [details](https://bf26-deals.pages.dev/deal/jobscan/) |
-| [myPDF](https://apps.apple.com/app/id6751173174) | PDF editor for Apple silicon Macs that edits real text, fills forms and compares versions. | 50% off Premium, now $3.49 |  | Nov 29 | [details](https://bf26-deals.pages.dev/deal/mypdf/) |
 | [PDF Protector](https://www.witt-software.com/black-friday-2026/) | Password-protect PDFs one at a time or a whole folder at once. | 50% off Mac license, $9.99 → $5 |  | Nov 30 | [details](https://bf26-deals.pages.dev/deal/pdfprotector/) |
 | [QRGenie](https://qrgenie.app/black-friday) | QR code generator for iPhone, iPad and Mac with codes that never expire. | 50% off lifetime, $19.99 → $9.99 |  | Dec 4 | [details](https://bf26-deals.pages.dev/deal/qrgenie/) |
 | [Reopen](https://apps.microsoft.com/detail/9PJB82W27F50?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | Converts PDFs to Excel and Word locally and checks columns against printed totals. | 50% off one-time purchase |  | Nov 30 | [details](https://bf26-deals.pages.dev/deal/reopen/) |
 | [Tria](https://tria.lyn.cat/en?utm_source=mrs-bf&utm_medium=referral&utm_campaign=tria-blackfriday) | Mac app that reads, renames and files documents by rules you write in plain language. | 50% off one-time unlock, €9.99 → €4.99 |  | Nov 30 | [details](https://bf26-deals.pages.dev/deal/tria/) |
 | [Unraster](https://unraster.ai/pricing) | Converts slide and chart screenshots into editable PowerPoint or SVG. | 45% off 150-credit pack, $79.90 → $43.95 | `BLACKFRIDAY45` | Dec 1 | [details](https://bf26-deals.pages.dev/deal/unraster/) |
 | [Mosaic314 template packs](https://mosaic314.gumroad.com/l/hzufgg) | Template packs for teachers, realtors and freelancers. | 40% off templates, teacher pack $7.79 and realtor $10.79 | `BF40` | Dec 1 | [details](https://bf26-deals.pages.dev/deal/mosaic314templatepacks/) |
-| [Poynerize](https://poynerize.gumroad.com) | Printable organizers, logs and meal planners. | 40% off everything | `BLACKFRIDAY40` | Nov 29 | [details](https://bf26-deals.pages.dev/deal/poynerize/) |
 | [Bibliome Library](https://apps.apple.com/app/apple-store/id6786826590?pt=128973943&ct=bf26-mrs&mt=12) | Mac PDF library that files, searches and answers questions about documents on device. | 33% off, $29.99 → $19.99 |  | Dec 1 | [details](https://bf26-deals.pages.dev/deal/bibliomelibrary/) |
 | [Ray Scan](https://apps.apple.com/app/id6804876091) | Document scanner app with OCR and AI features. | 33% off lifetime, now $39.99 |  | Nov 30 | [details](https://bf26-deals.pages.dev/deal/rayscan/) |
 | [DataCheck](https://datacheck.cc/en/pricing) | Rule-based checks for duplicates and anomalies in research data tables. | 30% off one-time packs and desktop licenses |  | Dec 5 | [details](https://bf26-deals.pages.dev/deal/datacheck/) |
@@ -276,6 +272,7 @@
 | [Fresible Music](https://music.fresible.com/) |  | 50% off |  |  | [details](https://bf26-deals.pages.dev/deal/fresiblemusic/) |
 | [Game Dev Jobs](https://gamedevjobs.com/membership?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) |  | 50% OFF lifetime Premium membership for job seekers | `BF26` | Nov 30 | [details](https://bf26-deals.pages.dev/deal/gamedevjobs/) |
 | [Hex-Rays](https://hex-rays.com/cyber-week-2026) |  | 50% off IDA Pro (individuals), 30% off IDA Pro (companies) | `CYBER50` `CYBER30` | Dec 6 | [details](https://bf26-deals.pages.dev/deal/hexrays/) |
+| [Hinokoe](https://apps.apple.com/app/id6824444380) |  | 50% OFF the Full Version, one-time purchase: $9.99 $4.99 USD |  | Nov 30 | [details](https://bf26-deals.pages.dev/deal/hinokoe/) |
 | [Hisoyaka](https://apps.apple.com/app/id6837352208) |  | 50% off: $5.99 → $2.99 |  | Nov 30 | [details](https://bf26-deals.pages.dev/deal/hisoyaka/) |
 | [HVAC Industry Jobs](https://hvacindustryjobs.com/membership) |  | 50% OFF lifetime Premium Membership for job seekers with code BF26, first 50 buyers,… | `BF26` | Nov 30 | [details](https://bf26-deals.pages.dev/deal/hvacindustryjobs/) |
 | [KineticSprint Launch Video Code Kit](https://kineticsprint-studio.vercel.app/kit.html) |  | 50% OFF Lifetime ($149 → $79), auto-applied (Nov 24 – Nov 30, 2026) |  | Nov 30 | [details](https://bf26-deals.pages.dev/deal/kineticsprintlaunchvideocodekit/) |
@@ -340,6 +337,7 @@
 | [Hourbloom: Time Tracker](https://apps.apple.com/app/apple-store/id6822326955?pt=129608947&ct=bf-trungdq88&mt=8) |  | 33% OFF Pro Lifetime, a one-time in-app purchase: $59.99 $39.99 in the Mac App Store… |  | Dec 1 | [details](https://bf26-deals.pages.dev/deal/hourbloom/) |
 | [Jutsu](https://jutsu.ai/cyberweek?ref=Awesome-Black-Friday-Cyber-Monday) |  | 33% OFF annual plans, e.g |  | Dec 4 | [details](https://bf26-deals.pages.dev/deal/jutsu/) |
 | [Pizazoo](https://pizazoo.com) |  | Up to 33% OFF Pizazoo Pro (one-time purchase) | `BLACKFRIDAY30` | Dec 1 | [details](https://bf26-deals.pages.dev/deal/pizazoo/) |
+| [Shymea: Birth Chart Astrology](https://www.shymea.com/pricing/) |  | 33% OFF the first year of Premium yearly: $89.99 $59.99 first year on iPhone ($60.29 on… |  | Dec 2 | [details](https://bf26-deals.pages.dev/deal/shymea/) |
 | [Sidekick](https://heysidekick.app/black-friday/?utm_source=awesome-bfcm&utm_medium=directory&utm_campaign=black-friday-2026) |  | 33% OFF Premium, paid once: $9 $6 with code BLACKFRIDAY | `BLACKFRIDAY` | Dec 4 | [details](https://bf26-deals.pages.dev/deal/sidekick/) |
 | [The Cross Stitch Pattern Maker](https://thecrossstitchpatternmaker.com/pricing) |  | 32% off Lifetime Pro: $40.12 once (regular $59) |  | Nov 30 | [details](https://bf26-deals.pages.dev/deal/thecrossstitchpatternmaker/) |
 | [Adblock Plus](https://adblockplus.org/premium) |  | Official adblockplus.org/premium (Nov 24): NEW LIVE. “Black Friday 30% off your first… |  | Nov 30 | [details](https://bf26-deals.pages.dev/deal/adblockplus/) |
@@ -369,7 +367,7 @@
 | [DueHush](https://duehush.useglowlink.com/?utm_source=github&utm_medium=listing&utm_campaign=bf2026) |  | 25% off with code DUEHUSH-BF25 through Nov 30 (normally $29) | `DUEHUSH-BF25` | Nov 30 | [details](https://bf26-deals.pages.dev/deal/duehush/) |
 | [GlowLink](https://useglowlink.com/) |  | 25% OFF: All 10 for $149 through Nov 30 (normally $199) |  | Nov 30 | [details](https://bf26-deals.pages.dev/deal/glowlink/) |
 | [ONTRK](https://ontrk.app/pricing?ref=Awesome-Black-Friday-Cyber-Monday) |  | 25% OFF your first month on any monthly plan with code BLACKFRIDAY25, new customers only | `BLACKFRIDAY25` | Nov 30 | [details](https://bf26-deals.pages.dev/deal/ontrk/) |
-| [Clino](https://clino.ch/en) |  | 20% OFF the annual plan: CHF 238.80 CHF 191 (instead of 12 × CHF 19.90), no code needed |  | Nov 29 | [details](https://bf26-deals.pages.dev/deal/clino/) |
+| [Sudos](https://sudos.com/pricing) |  | 25% off all subscription payments (no code) |  | Dec 31 | [details](https://bf26-deals.pages.dev/deal/sudos/) |
 | [GlidePrompt](https://apps.microsoft.com/detail/9P5QVX0SN0CL?cid=awesomebf) |  | 20% OFF one-time purchase on the Microsoft Store: $9.99 $7.99, no code needed |  | Dec 2 | [details](https://bf26-deals.pages.dev/deal/glideprompt/) |
 | [HackCloth](https://www.hackcloth.com/) |  | Free shipping + Buy 2 get 20% off storewide |  | Dec 31 | [details](https://bf26-deals.pages.dev/deal/hackcloth/) |
 | [holoform](https://holoform.cc/pricing?promo=BLACKFRIDAY) |  | 20% off all AI credit packs + 10% extra bonus credits | `BLACKFRIDAY` | Dec 1 | [details](https://bf26-deals.pages.dev/deal/holoform/) |
@@ -381,6 +379,7 @@
 | [ANT - Advanced Network Toolkit](https://www.anttoolkit.com/#pricing) |  | Launch price $34.30 | `BLACKFRIDAY26` | Dec 1 | [details](https://bf26-deals.pages.dev/deal/ant/) |
 | [Cadence](https://apps.apple.com/us/app/cadence-weekly-planner/id6788758180) |  | Mac $19.99 $9.99, iPhone and iPad $9.99 $4.99 |  | Dec 2 | [details](https://bf26-deals.pages.dev/deal/cadence/) |
 | [Chestly](https://www.chestly.app/) |  | Lifetime Plus US$4.99 (usually $59.99) with BLACKFRIDAY2026 | `BLACKFRIDAY2026` | Dec 5 | [details](https://bf26-deals.pages.dev/deal/chestly/) |
+| [Clean House](https://cleanhousemac.com/?utm_source=mac-black-friday#pricing) |  | Launch price $6.99 |  | Dec 1 | [details](https://bf26-deals.pages.dev/deal/cleanhouse/) |
 | [Coffee](https://coffeetext.app/#pricing) |  | Launch price $24.50 | `14-day` | Dec 8 | [details](https://bf26-deals.pages.dev/deal/coffee/) |
 | [Dayfold](https://foca.work/dayfold.html) |  | Lifetime access $14.99 $7.99 USD, November 27 – December 1, 2026 |  | Dec 1 | [details](https://bf26-deals.pages.dev/deal/dayfold/) |
 | [DepthField Photo](https://depthfield.photo/?ref=mariuslandwehr&utm_source=mariuslandwehr&utm_medium=deals&utm_campaign=blackfriday) |  | $29 (down from $69) lifetime license |  | Dec 31 | [details](https://bf26-deals.pages.dev/deal/depthfieldphoto/) |
@@ -392,7 +391,6 @@
 | [Foca](https://foca.work/) |  | Lifetime access $14.99 $7.99 USD, November 27 – December 1, 2026 |  | Dec 1 | [details](https://bf26-deals.pages.dev/deal/foca/) |
 | [FolioSort](https://www.foliosort.app/pricing?utm_source=trungdq88&utm_medium=deals&utm_campaign=bf2026) |  | €10 OFF Elite one-time license: €39.99 €29.99 with code BLACKFRIDAY (applied… | `BLACKFRIDAY` | Nov 30 | [details](https://bf26-deals.pages.dev/deal/foliosort/) |
 | [Grayhat Warfare](https://grayhatwarfare.com/packages) |  | Get premium for €160 for the first year, down from €300, or Enterprise for €450 for the… |  | Nov 30 | [details](https://bf26-deals.pages.dev/deal/grayhatwarfare/) |
-| [Hinokoe](https://apps.apple.com/app/id6824444380) |  | Full Version, one-time purchase: $9.99 → $4.99 |  | Nov 30 | [details](https://bf26-deals.pages.dev/deal/hinokoe/) |
 | [Inky Habits](https://apps.apple.com/app/id6788409678) |  | Free Lifetime unlock scheduled Nov 27–30, 2026 (regular price returns Dec 1, annual… |  | Dec 1 | [details](https://bf26-deals.pages.dev/deal/inkyhabits/) |
 | [Java Specialists](https://javaspecialists.teachable.com/p/superpack?affcode=92815_johrd7r8) |  | Java Specialists Superpack (Code: BLACK-FRIDAY-25) | `BLACK-FRIDAY-25` `92815_johrd7r8` |  | [details](https://bf26-deals.pages.dev/deal/javaspecialists/) |
 | [Lockabulary](https://apps.apple.com/app/id6827322789) |  | Launch price $12.99 | `14-day` | Dec 1 | [details](https://bf26-deals.pages.dev/deal/lockabulary/) |

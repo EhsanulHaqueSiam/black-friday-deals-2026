@@ -2,14 +2,14 @@
 
 [All categories](../README.md) · [Browse on the website](https://bf26-deals.pages.dev/c/mac-desktop-utilities/) · [Suggest a deal](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/new?template=deal.yml)
 
-**317 live deals**, 185 with promo codes. Biggest discounts first. Last built 2026-11-29.
+**318 live deals**, 187 with promo codes. Biggest discounts first. Last built 2026-11-30.
 
-- [Menu Bar & Dock](#menu-bar--dock) (58)
+- [Menu Bar & Dock](#menu-bar--dock) (57)
 - [Windows & Screens](#windows--screens) (44)
-- [Clipboard, Launchers & Keyboard](#clipboard-launchers--keyboard) (56)
-- [Files, Storage & System](#files-storage--system) (87)
+- [Clipboard, Launchers & Keyboard](#clipboard-launchers--keyboard) (55)
+- [Files, Storage & System](#files-storage--system) (85)
 - [Browser Extensions](#browser-extensions) (12)
-- [More](#more) (60)
+- [More](#more) (65)
 
 ## Menu Bar & Dock
 
@@ -55,7 +55,6 @@
 | [PeakHour](https://peakhour.app) | Real-time network, Wi-Fi and bandwidth monitor in the Mac menu bar. | 30% off lifetime, $49.99 → $34.99 |  | Dec 1 | [details](https://bf26-deals.pages.dev/deal/peakhour/) |
 | [SleepFade](https://apps.edelkees.com/sleepfade/) | Fades Mac volume and dims the screen when the show you fell asleep to ends. | 30% off, now $6.99 | `BLACKFRIDAY2026` | Dec 1 | [details](https://bf26-deals.pages.dev/deal/sleepfade/) |
 | [SpatialTap](https://spatialtap.com) | Menu bar app that enables spatial audio with head tracking for any Mac app. | 30% off, $9.99 → $6.99 one-time | `BLACKFRIDAY26` | Nov 30 | [details](https://bf26-deals.pages.dev/deal/spatialtap/) |
-| [Wavebug](https://wavebug.app) | Mac Wi-Fi monitor with signal, speed and latency stats. | 30% off | `WAVEBUG_BLACKFRIDAY` | Nov 29 | [details](https://bf26-deals.pages.dev/deal/wavebug/) |
 | [Widgetter](https://apps.apple.com/app/id1553223588) | Custom home screen widget maker for iPhone. | 30% off Lifetime Premium |  | Nov 30 | [details](https://bf26-deals.pages.dev/deal/widgetter/) |
 | [DuoBar](https://www.teekamsuthar.com/duobar?utm_source=tonydinh-bf&utm_medium=referral&utm_campaign=black-friday-2026) | Merges Mac menu bar status icons into one icon to save space. | 29% off Pro one-time, $6.99 → $4.99 |  | Dec 1 | [details](https://bf26-deals.pages.dev/deal/duobar/) |
 | [ThermPort](https://thermport.com/) | Menu bar monitor for Apple Silicon temperatures, fans, memory and power. | 29% off, $6.99 → $4.99 one-time | `BF2026` | Dec 1 | [details](https://bf26-deals.pages.dev/deal/thermport/) |
@@ -169,7 +168,6 @@
 | [SuperTab 7](https://noteifyapp.com/supertab/) | Mac panel for switching apps and windows and browsing clipboard history. | 30% off, $19.99 → $13.99, lifetime $34.99 | `MACPLUSBLACKFRIDAY26` | Nov 30 | [details](https://bf26-deals.pages.dev/deal/supertab7/) |
 | [Tab Finder 2](https://noteifyapp.com/tab-finder/) | Searchable list of open tabs across Safari, Chrome, Brave and Opera. | 30% off, lifetime $39.99 → $27.99 | `MACPLUSBLACKFRIDAY26` | Nov 30 | [details](https://bf26-deals.pages.dev/deal/tabfinder2/) |
 | [Vehla](https://vehla.app) | Mac command center with window management, clipboard history, screenshots and automation. | 30% off, now $20.99 |  | Nov 30 | [details](https://bf26-deals.pages.dev/deal/vehla/) |
-| [ActionClip](https://actionclip.app/black-friday-deal) | Floating action menu for selected text on Mac, with custom actions built by AI. | 25% off lifetime license, $12 → $9 |  | Nov 29 | [details](https://bf26-deals.pages.dev/deal/actionclip/) |
 | [Rapidfire](https://deposombe.com/rapidfire/) | Keyboard launcher that shows the keys for apps, files, sites and deep links. | 25% off, now $15 for 3 Macs | `BLACKFRIDAY` | Dec 6 | [details](https://bf26-deals.pages.dev/deal/rapidfire/) |
 | [Expando](https://expando.app) | Mac text expander with fill-in forms, date math and scripts. | 20% off, $33 → $26.40 | `EXPANDO20` | Dec 1 | [details](https://bf26-deals.pages.dev/deal/expando/) |
 | [Footman](https://getfootman.com) | Mac keyboard launcher that runs Alfred workflow bundles unmodified. | 20% off, $33 → $26.40; lifetime $55 → $44 | `FOOTMAN20` | Dec 1 | [details](https://bf26-deals.pages.dev/deal/footman/) |
@@ -200,8 +198,6 @@
 | [Ubidrop](https://www.ubidrop.com/?ref=Awesome-Black-Friday-Cyber-Monday) | AirDrop-style local Wi-Fi file transfer between a Mac and Android or iPhone. | 60% off, 1 Mac $29 → $11.60 | `BLACKFRIDAY2026` | Dec 1 | [details](https://bf26-deals.pages.dev/deal/ubidrop/) |
 | [Klarity Disk](https://apps.apple.com/app/apple-store/id6758895498?pt=128521164&ct=bf26&mt=8) | Mac disk usage treemap colored by file age, with a largest files list. | 57% off, $6.99 → $2.99 one-time |  | Dec 1 | [details](https://bf26-deals.pages.dev/deal/klaritydisk/) |
 | [Pack](https://apps.apple.com/app/pack-archive-manager/id6765527835) | Archive manager for Mac, iPhone and iPad that opens RAR, 7Z, ISO and more. | 51% off Pro lifetime, $34.99 → $16.99 |  | Dec 1 | [details](https://bf26-deals.pages.dev/deal/pack/) |
-| [1FileTool](https://1filetool.com?utm_source=mrsbf&utm_campaign=bf2026) | Offline toolkit of about 300 tools for PDFs, images and Office files, with MCP access. | 50% off Pro license, $29 → $14.50 | `BFDEALS50` | Nov 29 | [details](https://bf26-deals.pages.dev/deal/1filetool/) |
-| [1MachineTool](https://1machinetool.com?utm_source=mrsbf&utm_campaign=bf2026) | Eleven system utilities on one hotkey to find out why a computer is slow, hot or full. | 50% off Pro license, $29 → $14.50 one-time | `BFDEALS50` | Nov 29 | [details](https://bf26-deals.pages.dev/deal/1machinetool/) |
 | [Almighty](https://indiegoodies.com/almighty) | Mac app bundling over 100 system tweaks and utilities, from hidden settings to notch actions. | 50% off lifetime license, $14.99 → $7.49 | `INDIEGOODIESBF26` | Nov 30 | [details](https://bf26-deals.pages.dev/deal/almighty/) |
 | [Apparent Software](https://x.com/apparentsoft) | Mac apps from Apparent Software. | 50% off lifetime options |  | Nov 30 | [details](https://bf26-deals.pages.dev/deal/apparentsoftware/) |
 | [ByteSweep](https://bytesweep.app/) | Disk cleaner that shows what fills your drive and lets you undo any clean for 7 days. | 50% off one-time purchase, $29.99 → $15 |  | Dec 31 | [details](https://bf26-deals.pages.dev/deal/bytesweep/) |
@@ -236,7 +232,7 @@
 | [DedupX](https://maheepk.net/projects/dedupx/) | Duplicate file and photo finder for Mac that protects edited, Live and RAW photos. | 30% off yearly and lifetime | `DEDUPX30OFF` | Dec 1 | [details](https://bf26-deals.pages.dev/deal/dedupx/) |
 | [Eagle](https://eagle.cool) | Asset manager for images, designs and references with AI search. | **Soon.** 30% off new asset manager licenses and extra seats |  | Dec 1 | [details](https://bf26-deals.pages.dev/deal/eagle/) |
 | [Epubor](https://www.epubor.com/promotion/black-friday.html) | Converters for ebooks and audiobooks on Mac and Windows. | 30% off, Ultimate lifetime $109.99 → $76.99 |  |  | [details](https://bf26-deals.pages.dev/deal/epubor/) |
-| [Folder Preview Pro](https://anybox.ltd/folder-preview-pro) | Quick Look previews of folder and archive contents on Mac. | 30% off |  |  | [details](https://bf26-deals.pages.dev/deal/folderpreviewpro/) |
+| [Folder Preview Pro](https://anybox.ltd/folder-preview-pro) | Quick Look previews of folder and archive contents on Mac. | 30% off | `BFF2026` | Dec 4 | [details](https://bf26-deals.pages.dev/deal/folderpreviewpro/) |
 | [Folia Files](https://foliafiles.com/) | Native Mac file manager with side-by-side panes, ten views and in-document search. | 30% off, now $34.99 |  | Dec 1 | [details](https://bf26-deals.pages.dev/deal/foliafiles/) |
 | [How to Convert](https://howtoconvert.co?ref=aitoolsfyi) | Desktop app that converts thousands of file types. | 30% off |  |  | [details](https://bf26-deals.pages.dev/deal/howtoconvert/) |
 | [Iruka](https://iruka.sh/black-friday?ref=Awesome-Black-Friday-Cyber-Monday) | Mac file manager with tabs, dual panes, previews, batch rename and cloud mounts. | 30% off licenses, Personal $19.99 → $13.99 | `BF30` | Dec 3 | [details](https://bf26-deals.pages.dev/deal/iruka/) |
@@ -306,6 +302,7 @@
 | [Desktop Goods](https://desktopgoods.app/?utm_source=mrsbf&utm_campaign=bf2026) |  | 50% off every app ($4.99 $2.49) and the Toolbox with all 7 apps ($19 $9.50) | `BLACKFRIDAY` | Dec 1 | [details](https://bf26-deals.pages.dev/deal/desktopgoods/) |
 | [HEIC to JPG – Pics2PDF](https://apps.apple.com/app/id6748744676) |  | 50% OFF Lifetime unlock, $9.99 → $4.99 |  |  | [details](https://bf26-deals.pages.dev/deal/heictojpg/) |
 | [Infinity Monitor](https://apps.apple.com/app/id894419406) |  | 50% off on the Mac App Store ($0.99 → $0.49) |  | Dec 1 | [details](https://bf26-deals.pages.dev/deal/infinitymonitor/) |
+| [Lyricist](https://getlyricist.com/?ref=bfdeals) |  | 50% off: $9.99 $4.99 lifetime, applied automatically |  | Dec 5 | [details](https://bf26-deals.pages.dev/deal/lyricist/) |
 | [noswitch](https://www.nosub.dev/noswitch?utm_source=github-mrs&utm_medium=deal&utm_campaign=bf2026) |  | 50% off, $7.49 instead of $14.99 |  | Nov 30 | [details](https://bf26-deals.pages.dev/deal/noswitch/) |
 | [Pass Maker - Wallet Pass](https://apps.apple.com/us/app/pass-maker-wallet-pass/id6469374653) |  | 50% off Lifetime Pro: $39.99 $19.99 |  | Dec 6 | [details](https://bf26-deals.pages.dev/deal/passmaker/) |
 | [Resizable Calculator Pro](https://apps.apple.com/app/id1421995280) |  | 50% off on the Mac App Store ($1.99 → $0.99) |  | Dec 1 | [details](https://bf26-deals.pages.dev/deal/resizablecalculatorpro/) |
@@ -315,10 +312,14 @@
 | [BetterTouchTool](https://folivora.ai/black-friday/?utm_source=mrsbf) |  | Up to 40% off: Lifetime $25 → $15, Standard $15 → $10.50 |  | Nov 30 | [details](https://bf26-deals.pages.dev/deal/bettertouchtool/) |
 | [ByteByson](https://bytebyson.acgao.com/?ref=bfdeals&utm_source=bfdeals&utm_medium=app-index&utm_campaign=bfcm-2026) |  | 40% off, $8 → $4.80 | `BF26-BYTEBYSON` | Dec 1 | [details](https://bf26-deals.pages.dev/deal/bytebyson/) |
 | [Deface: Blur Faces in Video](https://apps.apple.com/us/app/deface-blur-faces-in-video/id6767766955) |  | 40% OFF Pro Lifetime: $24.99 $14.99 one-time in-app purchase, no code needed, the sale… |  | Dec 2 | [details](https://bf26-deals.pages.dev/deal/deface/) |
+| [Loadtide](https://macappkit.com/loadtide/) |  | 40% off Loadtide Pro: lifetime $8.99 instead of $14.99, or the first year $4.19 instead… | `BF2026` | Dec 3 | [details](https://bf26-deals.pages.dev/deal/loadtide/) |
 | [Moodsk](https://apps.apple.com/us/app/id6752535811) |  | All Access Lifetime in-app purchase: $49.99 to $29.99 (40% off) |  | Dec 2 | [details](https://bf26-deals.pages.dev/deal/moodsk/) |
 | [Paste Formatter](https://paste-formatter.app/?utm_source=bf2026-shortlisted) |  | 40% OFF one-time purchase (€4.99 → €2.99) | `BLACKFRIDAY` | Nov 30 | [details](https://bf26-deals.pages.dev/deal/pasteformatter/) |
 | [ShotScreen](https://shotscreen.app/?utm_source=mRs-Black-Friday-Deals&utm_medium=deal-list&utm_campaign=bf26) |  | 40% off Pro (€8.99 → €5.39) | `BLACKFRIDAY` | Nov 30 | [details](https://bf26-deals.pages.dev/deal/shotscreen/) |
 | [Speedify](https://speedify.com/store/) |  | EXTRA 40% OFF 1-year and 3-year Individual and Family plans, no code needed (applied at… |  | Dec 4 | [details](https://bf26-deals.pages.dev/deal/speedify/) |
+| [Sweepvault](https://macappkit.com/sweepvault/) |  | 40% off Sweepvault Pro: lifetime $17.99 instead of $29.99, or the first year $7.79… | `BF2026` | Dec 3 | [details](https://bf26-deals.pages.dev/deal/sweepvault/) |
+| [Uptend](https://macappkit.com/uptend/) |  | 40% off Uptend Pro: first year $5.99 instead of $9.99 | `BF2026` | Dec 3 | [details](https://bf26-deals.pages.dev/deal/uptend/) |
+| [Copyfern](https://codethere.gumroad.com/l/Copyfern/CPFBF2026) |  | 35% off the lifetime licence ($19.99 → $12.99) | `CPFBF2026` | Dec 4 | [details](https://bf26-deals.pages.dev/deal/copyfern/) |
 | [Rotara](https://getrotara.app/?ref=bfcm) |  | About 35% off, one-time purchase: Standard $19 (normally $29), Lifetime $32 (normally $49) |  | Dec 31 | [details](https://bf26-deals.pages.dev/deal/rotara/) |
 | [TONO](https://tonoaudio.app/#pricing) |  | 34% OFF the yearly plan with code BF2026, applied automatically from the pricing page:… | `BF2026` | Nov 30 | [details](https://bf26-deals.pages.dev/deal/tono/) |
 | [Dimmer Switch](https://dimmerswitch.app/?ref=black-friday-deals) |  | 33% off the one-time licence ($9 → $6) | `BLACKFRIDAY` | Dec 1 | [details](https://bf26-deals.pages.dev/deal/dimmerswitch/) |

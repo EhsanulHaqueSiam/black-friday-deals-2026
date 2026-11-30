@@ -2,12 +2,12 @@
 
 [All categories](../README.md) · [Browse on the website](https://bf26-deals.pages.dev/c/hosting-cloud/) · [Suggest a deal](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/new?template=deal.yml)
 
-**93 live deals**, 29 with promo codes. Biggest discounts first. Last built 2026-11-29.
+**91 live deals**, 29 with promo codes. Biggest discounts first. Last built 2026-11-30.
 
-- [Domains](#domains) (9)
+- [Domains](#domains) (8)
 - [Web & WordPress Hosting](#web--wordpress-hosting) (40)
 - [PaaS & Serverless](#paas--serverless) (2)
-- [VPS & Cloud Servers](#vps--cloud-servers) (25)
+- [VPS & Cloud Servers](#vps--cloud-servers) (24)
 - [Databases](#databases) (1)
 - [Cloud Storage & Backup](#cloud-storage--backup) (7)
 - [Email Hosting](#email-hosting) (3)
@@ -23,7 +23,6 @@
 | [RenewRoster](https://renewroster.com/pricing?utm_source=tonybf) | Tracks domain and SSL expiry for agency clients, with team alerts before renewal. | 50% off annual plans, from $150 → $75/yr |  | Dec 2 | [details](https://bf26-deals.pages.dev/deal/renewroster/) |
 | [Atom.com](https://www.atom.com/black-friday-sale) | Domain marketplace and registrar for premium and standard names. | .com $16.20 → $5, 25% off premium domains |  | Dec 7 | [details](https://bf26-deals.pages.dev/deal/atom/) |
 | [CreatedNames](https://CreatedNames.com) | Marketplace of premium brandable domain names. | 25% off premium domains |  |  | [details](https://bf26-deals.pages.dev/deal/creatednames/) |
-| [Trabilo](https://x.com/trabilodotcom) | Brandable domain name marketplace. | 10% off every domain |  | Nov 29 | [details](https://bf26-deals.pages.dev/deal/trabilo/) |
 | [GoDaddy.com](https://www.godaddy.com/domains/discount-domain-club) | Domain registrar; Discount Domain Club lowers .com prices. | .com $12.99 → $9.19 first year |  |  | [details](https://bf26-deals.pages.dev/deal/godaddy/) |
 | [XYZ domains](https://gen.xyz/blog/blackfriday2026) | .xyz domain registry. | .xyz domains from $1.50 the first year |  |  | [details](https://bf26-deals.pages.dev/deal/xyzdomains/) |
 
@@ -54,7 +53,7 @@
 | [SimpleSource Hosting](https://getsimple.net/news/hosting/black-friday-hosting-sale-2026/) | Web hosting with renewal prices shown up front. | 50% off the first year of new annual hosting with code BLACKFRIDAY2026 through Dec 6 | `BLACKFRIDAY2026` | Dec 6 | [details](https://bf26-deals.pages.dev/deal/simplesourcehosting/) |
 | [SiteEurope](https://x.com/SiteEurope) | Web hosting and website builder. | 50% off the first year of new hosting or builder | `BLACKFRIDAY50` | Nov 30 | [details](https://bf26-deals.pages.dev/deal/siteeurope/) |
 | [VernalWeb](https://www.vernalweb.com) | Web, BDIX and cloud hosting. | 50% off web, BDIX and cloud hosting | `BF50` | Nov 30 | [details](https://bf26-deals.pages.dev/deal/vernalweb/) |
-| [Wasmer Pro](https://frontend-edge-ka9bydxry-wasmer.vercel.app/black-friday-2026?utm_source=github_mrs&utm_medium=community&utm_campaign=black_friday_2026) | Cloud hosting for sites, APIs and web apps with GitHub deploys and SSH. | 50% off for 12 months, $10 → $5/mo | `BLACKFRIDAY26` | Nov 30 | [details](https://bf26-deals.pages.dev/deal/wasmerpro/) |
+| [Wasmer Pro](https://wasmer.io/black-friday-2026) | Cloud hosting for sites, APIs and web apps with GitHub deploys and SSH. | 50% off for 12 months, $10 → $5/mo | `BLACKFRIDAY26` | Nov 30 | [details](https://bf26-deals.pages.dev/deal/wasmerpro/) |
 | [WHMCS Global Services](https://whmcsglobalservices.com) | WHMCS modules, themes and order forms for hosting companies. | 50% off all modules, themes and order forms |  |  | [details](https://bf26-deals.pages.dev/deal/whmcsglobalservices/) |
 | [Wordify](https://wordify.com/black-friday/?utm_source=github-trungdq88&utm_medium=deals-list&utm_campaign=black-friday-2026) | Managed WordPress hosting with SSH, Git, staging, backups and safe updates. | 50% off for 6 months, Starter $15 → $7.50/mo | `BF50` | Dec 1 | [details](https://bf26-deals.pages.dev/deal/wordify/) |
 | [HostWP.io](https://hostwp.io/pricing/) | Managed WordPress hosting. | 40% off | `BFCM40` | Dec 5 | [details](https://bf26-deals.pages.dev/deal/hostwp/) |
@@ -87,7 +86,6 @@
 | [ScalaHosting](https://www.scalahosting.com/) | Managed cloud VPS and web hosting. | Up to 71% off |  | Dec 1 | [details](https://bf26-deals.pages.dev/deal/scalahosting/) |
 | [OVHcloud](https://www.ovhcloud.com/) | Cloud provider for VPS, dedicated servers and hosting. | Dedicated servers from $16.60/mo, up to 65% off |  | Dec 1 | [details](https://bf26-deals.pages.dev/deal/ovhcloud/) |
 | [Shockbyte](https://shockbyte.com) | Game server hosting for Minecraft, Rust and 80+ games. | Up to 60% off annual game servers, locked for life |  | Dec 7 | [details](https://bf26-deals.pages.dev/deal/shockbyte/) |
-| [VeryGames](https://www.verygames.com) | Game server hosting. | 60% off the first month of a new game server |  | Nov 29 | [details](https://bf26-deals.pages.dev/deal/verygames/) |
 | [VM6 Networks](https://www.vm6.co.uk/promotions) | UK VPS hosting. | 55% off yearly VPS, from £27/yr |  |  | [details](https://bf26-deals.pages.dev/deal/vm6networks/) |
 | [BreezeHost](https://x.com/breezehostIO) | VPS and bare metal server hosting. | VPS 20-50% off, Bare Metal 30% off month one |  |  | [details](https://bf26-deals.pages.dev/deal/breezehost/) |
 | [Fluxorus Networks](https://fluxorus.com) | Game servers, VPS and dedicated server hosting. | 50% off the first month of any hosting service |  |  | [details](https://bf26-deals.pages.dev/deal/fluxorusnetworks/) |

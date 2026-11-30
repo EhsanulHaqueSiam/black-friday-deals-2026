@@ -2,14 +2,14 @@
 
 [All categories](../README.md) · [Browse on the website](https://bf26-deals.pages.dev/c/photo-video-audio/) · [Suggest a deal](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/new?template=deal.yml)
 
-**242 live deals**, 83 with promo codes. Biggest discounts first. Last built 2026-11-29.
+**241 live deals**, 82 with promo codes. Biggest discounts first. Last built 2026-11-30.
 
 - [Video Editing](#video-editing) (41)
-- [Screen Recording](#screen-recording) (34)
-- [Photo Editing](#photo-editing) (33)
-- [Music & Audio Production](#music--audio-production) (90)
+- [Screen Recording](#screen-recording) (33)
+- [Photo Editing](#photo-editing) (32)
+- [Music & Audio Production](#music--audio-production) (89)
 - [Podcasts & Transcription](#podcasts--transcription) (22)
-- [More](#more) (22)
+- [More](#more) (24)
 
 ## Video Editing
 
@@ -64,7 +64,6 @@
 | [MacSuite](https://x.com/sohailhusn) | Bundle of 14 Mac apps incl. Screen Bolt, Gubb, Pixfinch and Bytepliers. | 85% off all 14 Mac apps |  | Nov 30 | [details](https://bf26-deals.pages.dev/deal/macsuite/) |
 | [Recorder.app](https://apps.apple.com/app/apple-store/id6740995613?pt=551454&ct=bfcm26-gh-trungdq88&mt=8) | Mac recorder that captures screen, camera, mic and system audio to separate files. | 60% off lifetime, $44.99 → $17.99 |  | Dec 1 | [details](https://bf26-deals.pages.dev/deal/recorder/) |
 | [ScreenSage Pro](https://screensage.pro/bf2026?ref=tonybf2026) | Mac screen recorder and editor for demos, with auto cursor zoom and camera layouts. | Up to 53% off, lifetime $449 → $209.90 | `BFS2026L` `BFS2026P` | Dec 15 | [details](https://bf26-deals.pages.dev/deal/screensagepro/) |
-| [1ShowcaseTool](https://1showcasetool.com?utm_source=mrsbf&utm_campaign=bf2026) | Records a product flow and turns it into a guide, video, 3D mockup or click-through demo. | 50% off Pro license, $29 → $14.50 one-time | `BFDEALS50` | Nov 29 | [details](https://bf26-deals.pages.dev/deal/1showcasetool/) |
 | [Clipture](https://apps.apple.com/app/id6787685075?utm_source=mrsbf) | Lightweight screenshot tool for macOS. | 50% off lifetime unlock |  | Nov 30 | [details](https://bf26-deals.pages.dev/deal/clipture/) |
 | [FletchShot](https://fletchshot.app/?src=bf-list) | Screenshot capture and annotation app for Mac, built for Skitch users. | 50% off full unlock, $9.99 → $4.99 |  | Nov 30 | [details](https://bf26-deals.pages.dev/deal/fletchshot/) |
 | [Fotilo](https://fotilo.app) | Mac screenshots and screen recording with multi-shot canvases and voice dubbing. | 50% off lifetime, now $29.50 | `BF2026` | Dec 1 | [details](https://bf26-deals.pages.dev/deal/fotilo/) |
@@ -108,7 +107,6 @@
 | [BabaPic](https://www.babapic.cc/) | Local batch image compressor, converter, resizer and renamer for Mac. | 50% off Pro one-time, $19 → $9.50 | `BABAPIC2026` | Dec 31 | [details](https://bf26-deals.pages.dev/deal/babapic/) |
 | [BatchMark](https://batchmark.dispatchcat.com/holiday-sale/) | Batch watermarks, frames and photo stories for up to 100 photos at once, on device. | 50% off lifetime, $79.99 → $39.99 |  | Jan 1 | [details](https://bf26-deals.pages.dev/deal/batchmark/) |
 | [Darkroom](https://darkroom.co/black-friday) | Photo and video editor for iPhone, iPad and Mac. | 50% off | `BLACKFRIDAY` | Dec 3 | [details](https://bf26-deals.pages.dev/deal/darkroom/) |
-| [DxO](https://www.dxo.com/) | Photo editing apps including PhotoLab, Nik Collection and PureRAW. | Up to 50% off all five apps and upgrades |  | Nov 29 | [details](https://bf26-deals.pages.dev/deal/dxo/) |
 | [FloatViewer](https://apps.apple.com/app/id6768883420?utm_source=mrs-bf&utm_medium=github&utm_campaign=bf2026) | Borderless floating image viewer for Mac with RAW, PSD, EXIF and OCR support. | 50% off lifetime license, $29.99 → $14.99 | `BF2026` | Dec 1 | [details](https://bf26-deals.pages.dev/deal/floatviewer/) |
 | [ImageFramer](https://imageframer.net/?utm_source=github&utm_medium=referral&utm_campaign=black_friday_2026&utm_content=mrs_black_friday_deals) | Adds frames, mats and borders to photos and artwork. | 50% off one-time purchase |  | Nov 30 | [details](https://bf26-deals.pages.dev/deal/imageframer/) |
 | [Misuro](https://apps.apple.com/app/id6824880160?pt=95020085&ct=bf-mrs&mt=12) | Mac app to batch resize, crop, convert and watermark photos offline. | 50% off, €9.99 → €4.99 one-time |  | Dec 6 | [details](https://bf26-deals.pages.dev/deal/misuro/) |
@@ -186,7 +184,6 @@
 | [Slime Green Beats](https://slimegreenbeats.com/collections/vst-plugins) | VST plugins, drum kits and producer ebooks. | 50% off all plugins, drum kits and production ebooks |  | Nov 30 | [details](https://bf26-deals.pages.dev/deal/slimegreenbeats/) |
 | [Splice](https://splice.com/) | Royalty-free sample library and tools for music producers. | First year of Creator annual for $120 (50% off) |  |  | [details](https://bf26-deals.pages.dev/deal/splice/) |
 | [The Drum Broker](https://hiphopdrumsamples.com/) | Hip-hop drum kits, breaks and sample packs. | 50% off drums, then 40% off | `BF26` `CM26` | Dec 4 | [details](https://bf26-deals.pages.dev/deal/thedrumbroker/) |
-| [UVI](https://www.uvi.net/) | Falcon synth, instruments and soundware. | 50% off, extra 10% on two |  | Nov 29 | [details](https://bf26-deals.pages.dev/deal/uvi/) |
 | [VirSyn](https://x.com/VirSyn) | iOS synth and music apps like Tera Pro and Poseidon Synth. | Up to 50% off iOS music apps |  | Dec 1 | [details](https://bf26-deals.pages.dev/deal/virsyn/) |
 | [Vochlea](https://vochlea.com/products) | Maker of Dubler voice-to-MIDI software and mic. | Up to 50% off bundles |  |  | [details](https://bf26-deals.pages.dev/deal/vochlea/) |
 | [APU Software](https://apu.software/) | Audio plugin developer. | 40% off sitewide |  | Nov 30 | [details](https://bf26-deals.pages.dev/deal/apusoftware/) |
@@ -261,6 +258,7 @@
 | Product | What it is | Offer | Code | Ends | |
 |---|---|---|---|---|---|
 | [Not My Tempo: Voice Metronome](https://apps.apple.com/us/app/not-my-tempo-voice-metronome/id6781537149) |  | 75–80% off the first subscription period |  | Dec 4 | [details](https://bf26-deals.pages.dev/deal/notmytempo/) |
+| [Store Shot Preflight](https://itch.io/s/227947/store-shot-preflight-black-friday-offer?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) |  | 75% OFF one-time ($19 → $4.75) |  | Dec 2 | [details](https://bf26-deals.pages.dev/deal/storeshotpreflight/) |
 | [JiffyRecord](https://jiffyrecord.com/pricing?utm_source=mrs-bfdeals&utm_medium=github&utm_campaign=bf2026&ref=mrs-bfdeals) |  | About 69% off per Mac: was $79 for 1 Mac, now $49 for a 2-Mac license ($24.50 per Mac) | `BLACKFRIDAY` | Dec 1 | [details](https://bf26-deals.pages.dev/deal/jiffyrecord/) |
 | [ETK Image Compressor Pro](https://shakster24.gumroad.com/l/fcnkut?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) |  | 66% OFF lifetime licence ($30 → $10.20) | `ETKBF66` | Dec 2 | [details](https://bf26-deals.pages.dev/deal/etkimagecompressorpro/) |
 | [PulseLite Complete: 408 Game UI Sounds](https://bigshadex.itch.io/pulselite-complete) |  | 60% off: US$13.99 → $5.60, one-time purchase |  | Dec 13 | [details](https://bf26-deals.pages.dev/deal/pulselitecomplete/) |
@@ -278,6 +276,7 @@
 | [ABContents](https://abcontents.com/?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) |  | 30% OFF every video and API pack | `BLACKFRIDAY` | Dec 1 | [details](https://bf26-deals.pages.dev/deal/abcontents/) |
 | [Narva](https://narva.app/#pricing) |  | 30% off the first month of any plan: Starter $29 → $20.30, Creator $79 → $55.30, Pro… | `NARVA30` | Nov 30 | [details](https://bf26-deals.pages.dev/deal/narva/) |
 | [Useful Studio Pro](https://theusefulmedia.com/studio?ref=mrs-bf) |  | 30% off, $349 $244 | `STUDIOBF` | Dec 1 | [details](https://bf26-deals.pages.dev/deal/usefulstudiopro/) |
+| [Align](https://alignbynetlco.com/) |  | 10% OFF Align Pro, one payment, no subscription: US$199 US$179, no code needed |  | Dec 6 | [details](https://bf26-deals.pages.dev/deal/align/) |
 | [BlendCue](https://blendcue.com/?ref=bf-mrs) |  | Founding price: Solo $49 $29, Pro (2 computers) $79 $49, one-time purchase | `FOUNDINGSOLO` `FOUNDINGPRO` | Dec 31 | [details](https://bf26-deals.pages.dev/deal/blendcue/) |
 | [Doc2Video](https://doc2vid.com/?utm_source=mrsbf#pricing) |  | Lifetime license with unlimited updates for $119.97 a seat, paid once (a normal license… |  | Dec 6 | [details](https://bf26-deals.pages.dev/deal/doc2video/) |
 | [Mutebot](https://apps.apple.com/app/id1018611817?pt=283056&ct=bf-github&mt=8) |  | Mutebot Pro is half price until December 1: $0.99 in the US, then $1.99 again. |  | Dec 1 | [details](https://bf26-deals.pages.dev/deal/mutebot/) |

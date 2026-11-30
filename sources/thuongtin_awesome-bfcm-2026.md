@@ -2,13 +2,13 @@
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![Updated daily](https://img.shields.io/badge/updated-daily-brightgreen)](https://github.com/thuongtin/awesome-bfcm-2026)
-[![Deals](https://img.shields.io/badge/deals-3236-blue)](https://github.com/thuongtin/awesome-bfcm-2026)
-[![Last updated](https://img.shields.io/badge/last%20updated-2026--11--29-orange)](https://github.com/thuongtin/awesome-bfcm-2026/commits/main)
+[![Deals](https://img.shields.io/badge/deals-3392-blue)](https://github.com/thuongtin/awesome-bfcm-2026)
+[![Last updated](https://img.shields.io/badge/last%20updated-2026--11--30-orange)](https://github.com/thuongtin/awesome-bfcm-2026/commits/main)
 [![License: CC0](https://img.shields.io/badge/license-CC0-lightgrey.svg)](LICENSE)
 
 > A curated, categorized list of **Black Friday 2026** and **Cyber Monday 2026** (BFCM 2026) deals: AI & developer tools, software & SaaS, hosting & cloud, electronics, hardware & gadgets, courses, games, and more.
 
-**3236 deals** currently listed · Last updated: **2026-11-29** (Asia/Saigon, UTC+7)
+**3392 deals** currently listed · Last updated: **2026-11-30** (Asia/Saigon, UTC+7)
 
 Community-sourced from **Reddit, GitHub, Facebook, and X** → Notion → published here as tables for fast scanning.
 
@@ -18,33 +18,33 @@ The list is split by category, and inside each category by what the product is f
 
 | Category | Deals |
 | --- | ---: |
-| [AI & Dev Tools](ai-dev-tools.md) | 562 |
-| [Software & SaaS](software-saas.md) | 1672 |
-| [Hosting & Cloud](hosting-cloud.md) | 124 |
-| [Electronics](electronics.md) | 242 |
-| [Hardware/Gadgets](hardware-gadgets.md) | 235 |
-| [Courses & Learning](courses-learning.md) | 217 |
+| [AI & Dev Tools](ai-dev-tools.md) | 589 |
+| [Software & SaaS](software-saas.md) | 1779 |
+| [Hosting & Cloud](hosting-cloud.md) | 131 |
+| [Electronics](electronics.md) | 245 |
+| [Hardware/Gadgets](hardware-gadgets.md) | 237 |
+| [Courses & Learning](courses-learning.md) | 226 |
 | [Games](games.md) | 121 |
-| [Other](other.md) | 63 |
-| **Total** | **3236** |
+| [Other](other.md) | 64 |
+| **Total** | **3392** |
 
 ## Contents
 
-- [AI & Dev Tools](ai-dev-tools.md) (562)
-  - [AI Image, Video & Design](ai-image-video-design.md) (119) · [AI Audio, Voice & Music](ai-audio-voice-music.md) (39) · [AI Writing & Content](ai-writing-content.md) (28) · [AI Marketing & SEO](ai-marketing-seo.md) (19) · [AI Meetings, Notes & Productivity](ai-meetings-productivity.md) (25) · [AI Chatbots & Agents](ai-chatbots-agents.md) (25) · [AI Data, Research & Analytics](ai-data-research.md) (5) · [AI Coding, Models & APIs](ai-coding-models.md) (93) · [AI Security & Testing](ai-security-testing.md) (7) · [Developer Tools](dev-tools.md) (60) · [Other AI & Dev Tools](ai-other.md) (142)
-- [Software & SaaS](software-saas.md) (1672)
-  - [VPN, Security & Privacy](software-vpn-security.md) (83) · [Finance, Billing & Accounting](software-finance-billing.md) (50) · [Marketing & SEO](software-marketing-seo.md) (109) · [Social Media & Creators](software-social-media.md) (42) · [Streaming, Media & Entertainment](software-streaming-entertainment.md) (29) · [Design, Photo & Video Tools](software-design-creative.md) (238) · [CRM, Sales & Support](software-crm-sales-support.md) (17) · [Ecommerce & Online Business](software-ecommerce-business.md) (17) · [Email & Communication](software-email-communication.md) (47) · [HR, Hiring & Team](software-hr-team.md) (7) · [Productivity & Project Management](software-productivity-project.md) (154) · [Mac & Desktop Apps, Utilities](software-mac-desktop.md) (364) · [Personal, Family & Learning Apps](software-personal.md) (21) · [Other Software & SaaS](software-other.md) (494)
-- [Hosting & Cloud](hosting-cloud.md) (124)
-  - [VPS & Dedicated Servers](hosting-vps-dedicated.md) (44) · [Domains](hosting-domains.md) (36) · [Cloud Storage, Backup & CDN](hosting-cloud-storage.md) (6) · [Shared & WordPress Hosting](hosting-shared-wordpress.md) (23) · [Other Hosting & Cloud](hosting-other.md) (15)
-- [Electronics](electronics.md) (242)
-  - [Monitors, TVs & Projectors](electronics-monitors-tvs.md) (63) · [Computers & Components](electronics-computers-components.md) (69) · [Phones & Tablets](electronics-phones-tablets.md) (27) · [Audio, Headphones & Speakers](electronics-audio.md) (12) · [Cameras & Drones](electronics-cameras-drones.md) (16) · [Wearables & Smartwatches](electronics-wearables.md) (18) · [Smart Home & Appliances](electronics-smart-home.md) (2) · [Other Electronics](electronics-other.md) (35)
-- [Hardware/Gadgets](hardware-gadgets.md) (235)
-  - [PC Parts & Components](hardware-pc-parts.md) (29) · [Phone & Tablet Accessories](hardware-phone-accessories.md) (11) · [Storage, Drives & Memory](hardware-storage-memory.md) (24) · [Gaming Gear & Accessories](hardware-gaming-gear.md) (17) · [Power Stations, Solar & Batteries](hardware-power-solar.md) (13) · [Keyboards, Mice & Peripherals](hardware-peripherals.md) (22) · [Home, Travel & Everyday Gadgets](hardware-home-gadgets.md) (55) · [Other Hardware & Gadgets](hardware-other.md) (64)
-- [Courses & Learning](courses-learning.md) (217)
-  - [Programming, Tech & Certifications](courses-programming-tech.md) (128) · [Business, Marketing & Finance](courses-business-marketing.md) (6) · [Design, Photo, Video & Music](courses-design-creative.md) (5) · [Language & Exam Prep](courses-language-exams.md) (19) · [Other Courses & Learning](courses-other.md) (59)
+- [AI & Dev Tools](ai-dev-tools.md) (589)
+  - [AI Image, Video & Design](ai-image-video-design.md) (126) · [AI Audio, Voice & Music](ai-audio-voice-music.md) (42) · [AI Writing & Content](ai-writing-content.md) (29) · [AI Marketing & SEO](ai-marketing-seo.md) (20) · [AI Meetings, Notes & Productivity](ai-meetings-productivity.md) (26) · [AI Chatbots & Agents](ai-chatbots-agents.md) (28) · [AI Data, Research & Analytics](ai-data-research.md) (5) · [AI Coding, Models & APIs](ai-coding-models.md) (96) · [AI Security & Testing](ai-security-testing.md) (7) · [Developer Tools](dev-tools.md) (61) · [Other AI & Dev Tools](ai-other.md) (149)
+- [Software & SaaS](software-saas.md) (1779)
+  - [VPN, Security & Privacy](software-vpn-security.md) (89) · [Finance, Billing & Accounting](software-finance-billing.md) (50) · [Marketing & SEO](software-marketing-seo.md) (119) · [Social Media & Creators](software-social-media.md) (43) · [Streaming, Media & Entertainment](software-streaming-entertainment.md) (30) · [Design, Photo & Video Tools](software-design-creative.md) (249) · [CRM, Sales & Support](software-crm-sales-support.md) (18) · [Ecommerce & Online Business](software-ecommerce-business.md) (18) · [Email & Communication](software-email-communication.md) (49) · [HR, Hiring & Team](software-hr-team.md) (8) · [Productivity & Project Management](software-productivity-project.md) (160) · [Mac & Desktop Apps, Utilities](software-mac-desktop.md) (386) · [Personal, Family & Learning Apps](software-personal.md) (22) · [Other Software & SaaS](software-other.md) (538)
+- [Hosting & Cloud](hosting-cloud.md) (131)
+  - [VPS & Dedicated Servers](hosting-vps-dedicated.md) (48) · [Domains](hosting-domains.md) (36) · [Cloud Storage, Backup & CDN](hosting-cloud-storage.md) (6) · [Shared & WordPress Hosting](hosting-shared-wordpress.md) (24) · [Other Hosting & Cloud](hosting-other.md) (17)
+- [Electronics](electronics.md) (245)
+  - [Monitors, TVs & Projectors](electronics-monitors-tvs.md) (64) · [Computers & Components](electronics-computers-components.md) (70) · [Phones & Tablets](electronics-phones-tablets.md) (27) · [Audio, Headphones & Speakers](electronics-audio.md) (12) · [Cameras & Drones](electronics-cameras-drones.md) (16) · [Wearables & Smartwatches](electronics-wearables.md) (19) · [Smart Home & Appliances](electronics-smart-home.md) (2) · [Other Electronics](electronics-other.md) (35)
+- [Hardware/Gadgets](hardware-gadgets.md) (237)
+  - [PC Parts & Components](hardware-pc-parts.md) (29) · [Phone & Tablet Accessories](hardware-phone-accessories.md) (11) · [Storage, Drives & Memory](hardware-storage-memory.md) (24) · [Gaming Gear & Accessories](hardware-gaming-gear.md) (17) · [Power Stations, Solar & Batteries](hardware-power-solar.md) (14) · [Keyboards, Mice & Peripherals](hardware-peripherals.md) (22) · [Home, Travel & Everyday Gadgets](hardware-home-gadgets.md) (56) · [Other Hardware & Gadgets](hardware-other.md) (64)
+- [Courses & Learning](courses-learning.md) (226)
+  - [Programming, Tech & Certifications](courses-programming-tech.md) (133) · [Business, Marketing & Finance](courses-business-marketing.md) (7) · [Design, Photo, Video & Music](courses-design-creative.md) (6) · [Language & Exam Prep](courses-language-exams.md) (20) · [Other Courses & Learning](courses-other.md) (60)
 - [Games](games.md) (121)
   - [Bundles & Subscriptions](games-bundles-subscriptions.md) (22) · [Console Games](games-console.md) (18) · [PC Games](games-pc.md) (50) · [Other Games](games-other.md) (31)
-- [Other](other.md) (63)
+- [Other](other.md) (64)
 - [How this list is maintained](#how-this-list-is-maintained)
 - [Contributing](#contributing)
 - [Disclaimer](#disclaimer)

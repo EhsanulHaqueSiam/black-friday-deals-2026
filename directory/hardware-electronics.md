@@ -2,15 +2,15 @@
 
 [All categories](../README.md) · [Browse on the website](https://bf26-deals.pages.dev/c/hardware-electronics/) · [Suggest a deal](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/new?template=deal.yml)
 
-**93 live deals**, 9 with promo codes. Biggest discounts first. Last built 2026-11-29.
+**89 live deals**, 8 with promo codes. Biggest discounts first. Last built 2026-11-30.
 
 - [Phones, Tablets & Computers](#phones-tablets--computers) (9)
 - [Audio](#audio) (11)
 - [Smart Home](#smart-home) (9)
-- [Accessories & Peripherals](#accessories--peripherals) (40)
+- [Accessories & Peripherals](#accessories--peripherals) (39)
 - [Cameras & Drones](#cameras--drones) (6)
-- [Retailer Sales](#retailer-sales) (13)
-- [More](#more) (5)
+- [Retailer Sales](#retailer-sales) (11)
+- [More](#more) (4)
 
 ## Phones, Tablets & Computers
 
@@ -89,7 +89,6 @@
 | [Yubico](https://www.yubico.com/store/2026/black-friday-sale/) | YubiKey hardware security keys for two-factor login. | 15% off security keys, up to 4 keys |  | Nov 30 | [details](https://bf26-deals.pages.dev/deal/yubico/) |
 | [Arduino](https://store-usa.arduino.cc/) | Microcontroller boards and IoT kits for electronics projects. | Daily rotating discounts |  | Nov 30 | [details](https://bf26-deals.pages.dev/deal/arduino/) |
 | [Bambu Lab](https://us.store.bambulab.com/) | Consumer and prosumer 3D printers and filament. | Discounts on all printers |  | Dec 1 | [details](https://bf26-deals.pages.dev/deal/bambulab/) |
-| [Creality](https://store.creality.com/pages/sale) | 3D printers, filament and accessories. | Daily discounts on 3D printers and accessories |  | Nov 29 | [details](https://bf26-deals.pages.dev/deal/creality/) |
 | [FlexiSpot](https://www.flexispot.com/) | Electric sit-stand desks and office chairs. | $499 → about $300 |  |  | [details](https://bf26-deals.pages.dev/deal/flexispot/) |
 | [Klucze Yubikey](https://www.yubico.com/pl/store/2026/black-friday-sale/) | YubiKey hardware security keys for two-factor login. | Discounts on security keys |  |  | [details](https://bf26-deals.pages.dev/deal/kluczeyubikey/) |
 | [NuPhy Halo IO](https://bit.ly/black_friday_2026_x) | Mechanical keyboards. | Buy one, get one free |  |  | [details](https://bf26-deals.pages.dev/deal/nuphyhaloio/) |
@@ -119,13 +118,11 @@
 | [AliExpress](https://www.aliexpress.com/) | Online marketplace selling tech, home goods and fashion from China. | Up to 90% off tech, home and fashion |  | Dec 3 | [details](https://bf26-deals.pages.dev/deal/aliexpress/) |
 | [Back Market](https://www.backmarket.com/en-us/e/black-friday) | Marketplace for refurbished phones, laptops and other tech. | Up to 70% off refurbished tech |  | Dec 1 | [details](https://bf26-deals.pages.dev/deal/backmarket/) |
 | [Amazon](https://www.amazon.com/blackfriday) | Online retailer selling electronics, home goods, fashion and more. | Up to 60% off electronics, beauty, fashion and toys |  | Nov 30 | [details](https://bf26-deals.pages.dev/deal/amazon/) |
-| [Target](https://www.target.com/) | Retailer selling electronics, toys, home goods and more. | Up to 50% off gifts, up to $100 off Apple devices |  | Nov 29 | [details](https://bf26-deals.pages.dev/deal/target/) |
 | [Store Pickup Alert](https://storepickupalert.com/) | Phone alerts when sold-out iPhones, consoles or GPUs appear for store pickup. | 20% off your first month | `BLACKFRIDAY20` | Dec 4 | [details](https://bf26-deals.pages.dev/deal/storepickupalert/) |
 | [Best Buy](https://www.bestbuy.com/black-friday) | US electronics retailer with sales on laptops, TVs and appliances. | Doorbusters like MacBook Air M5 $1,049, save $250 |  | Dec 6 | [details](https://bf26-deals.pages.dev/deal/bestbuy/) |
 | [Costco](https://www.costco.com/o/-/black-friday) | Membership warehouse store selling electronics, home goods and more. | Member deals like an RTX 5060 gaming PC $300 off |  | Nov 30 | [details](https://bf26-deals.pages.dev/deal/costco/) |
 | [Micro Center](https://www.microcenter.com/) | US computer retailer selling PC parts, laptops and Macs. | Deals on gaming laptops, GPUs, CPUs and Macs |  | Dec 6 | [details](https://bf26-deals.pages.dev/deal/microcenter/) |
 | [Newegg](https://www.newegg.com/Black-Friday-Sale/EventSaleStore/ID-42) | Online retailer of PC parts, laptops and gaming gear. | Daily doorbusters on PC parts, laptops and gaming |  | Dec 6 | [details](https://bf26-deals.pages.dev/deal/newegg/) |
-| [RobotShop](https://www.robotshop.com/collections/on-sale) | Store for robotics, electronics parts, kits and tools. | Daily changing discounts on robotics parts |  | Nov 29 | [details](https://bf26-deals.pages.dev/deal/robotshop/) |
 | [Samsung](https://www.samsung.com/us/offer/black-friday/) | Samsung's US store for TVs, monitors, phones and appliances. | Up to $1,500 off OLED TVs, $720 off monitor |  | Nov 30 | [details](https://bf26-deals.pages.dev/deal/samsung/) |
 | [Sapsan](https://sapsan-sklep.pl/collections/black-week) | Polish shop for physical security products. | Free shipping on orders from 350 PLN |  |  | [details](https://bf26-deals.pages.dev/deal/sapsan/) |
 | [Walmart](https://www.walmart.com/shop/deals) | Walmart's online and in-store Black Friday sale. | Storewide discounts, Walmart+ early access |  | Dec 2 | [details](https://bf26-deals.pages.dev/deal/walmart/) |
@@ -138,4 +135,3 @@
 | [Beelink](https://www.bee-link.com/pages/black-friday-cyber-monday) |  | Up to 17% off selected mini PCs and bundles | `BF495` | Nov 30 | [details](https://bf26-deals.pages.dev/deal/beelink/) |
 | [Grunz Box](https://grunzau.com) |  | Pre-order price $1,499 for the 64 GB local AI computer ($2,999 regular price) $20… |  |  | [details](https://bf26-deals.pages.dev/deal/grunzbox/) |
 | [PPE - ATLAS Relay Kit](https://store.physicalexploit.com/products/atlas-relay-kit) |  | $30 off ($199 → $169) |  | Dec 1 | [details](https://bf26-deals.pages.dev/deal/ppe/) |
-| [UPLIFT V2](https://www.upliftdesk.com/) |  | $100–$300 OFF tiered by spend ($999+/$1499+/$1999+/$2999+), code BF2026 (through Nov 29) | `BF2026` | Nov 29 | [details](https://bf26-deals.pages.dev/deal/upliftv2/) |

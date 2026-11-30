@@ -13,9 +13,9 @@ Even if something makes the list, do your due diligence so you aren't getting sc
 
 **Legend:** 💖 training I've taken and liked · ✨ gear or services I've used · ~~struck through~~ means the deal has ended
 
-**147 active deals** of 151 listed
+**144 active deals** of 152 listed
 
-_Last updated: Nov 29, 2026 06:51 PST_
+_Last updated: Nov 30, 2026 05:14 PST_
 
 _Building something with this list? There's a [JSON feed](#machine-readable-feed)._
 
@@ -71,6 +71,7 @@ _Building something with this list? There's a [JSON feed](#machine-readable-feed
 | [AppSecD](https://dedsecops.com/pricing) | 30% off all paid plans — Starter $20 → $14/mo, Team $50 → $35/mo, Premium $200 → $140/mo, Scale $500 → $350/mo; plus a free 14-day evaluation, no card | — | Nov 17 – Dec 31 | Blue | All-in-one application security — SAST (20+ languages), DAST, SCA, secret scanning, IaC/container/Kubernetes/API testing, deduplicated with AI triage and gated in the pull request. Auto-applied at checkout, no code. · via [@ssecurityy](https://github.com/ssecurityy) |
 | [Vulnsy](https://www.vulnsy.com/) | 50% off Pro for 6 months | `BLACKFRIDAY` | Dec 31 | Red |  |
 | [Scarlet Shark](https://scarletshark.com/promo/cybermonday2026.html) | 100% OFF Basic plan for 5 months | `CyberMonday2026` | Nov 24 – Jan 30, 2027 | Blue / Security | via [@greenspark0](https://github.com/greenspark0) |
+| [HOL Guard](https://hol.org/guard) | 30% off with code PROTECT-YOUR-AGENT | `PROTECT-YOUR-AGENT` | Ongoing | Blue / AI | Firewall for any AI agent: checks agent tool calls before they run and blocks destructive deletes, malicious package installs, and leaks of private keys and credentials. Year-round code, no published end date. Submitted by the HOL team. · via [@wondermuse](https://github.com/wondermuse) |
 | ~~[Tenable Nessus](https://www.tenable.com/products/nessus)~~ | ~~35% off Tenable Nessus Professional~~ | ~~`takehalf`~~ | Ended Nov 27 |  | Vulnerability scanning solution for SMB and consultants · via [@ashu2188](https://github.com/ashu2188) |
 
 ## Courses & Training
@@ -137,10 +138,10 @@ _Building something with this list? There's a [JSON feed](#machine-readable-feed
 | Vendor | Deal | Code | Dates | Focus | Notes |
 |---|---|---|---|---|---|
 | [AppSecEngineer](https://www.appsecengineer.com/individuals/pricing) | 40% off Pro Plus annual plans and Bootcamps | `LEVELUP40` | Nov 30 | Security / AI | Hands-on AI security labs for securing AI agents and LLM apps, plus AppSec, cloud, Kubernetes and threat modeling tracks. · via [@abhaybhargav](https://github.com/abhaybhargav) |
-| [GenAI Security Lab](https://genaisecuritylab.com/pricing) | 40% off the yearly plan and the 4-Month Pass | `BLACKFRIDAY40` | Nov 30 (23:59 UTC) | Security / AI | 200+ hands-on AI security labs (prompt injection, RAG, agents, MCP). Code applies automatically at checkout. |
 | [Iximiuz Labs](https://labs.iximiuz.com/) 💖 | Discounted Lifetime and Annual Subscriptions | — | Nov 30 | General | Browser-based playgrounds for Linux, containers, Kubernetes and networking. |
 | [SecDim](https://secdim.com/pricing) | Professional 35% off ($155.92/yr, was $239.88); Team 25% off ($261/user/yr, was $348) | `APPSECONABUDGET2026`<br>`APPSECTEAM2026` | Nov 30 (end date not published, recheck) | Dev / AppSec | Secure-coding labs. First code is for Professional, second for Team. |
 | [PentesterLab](https://pentesterlab.com/pro) | PRO 27% off, Student and Code Review for $699 | — | Dec 2 | Red / Dev | via [@noblevk21](https://github.com/noblevk21) |
+| [GenAI Security Lab](https://genaisecuritylab.com/pricing) | Get 40% OFF the 4-Month Pass and the first year of the Yearly Plan, plus receive one FREE GSCP certification attempt (worth $199) with your Yearly Plan. | `BLACKFRIDAY40` | Dec 7 (23:59 UTC) | Security / AI | 200+ hands-on AI security labs (prompt injection, RAG, agents, MCP). Code applies automatically at checkout. |
 | [LabEx Pro (1 Year)](https://labex.io/checkout?type=2&coupon=2026BF30) | 30% off one-year membership | `2026BF30` | Dec 7 | Security / Linux / DevOps / Cloud | Browser-based hands-on labs. Available to new and existing users; code is active now. |
 | [LabEx Pro (2 Years)](https://labex.io/checkout?type=4&coupon=2026BF50) | 50% off two-year membership | `2026BF50` | Dec 7 | Security / Linux / DevOps / Cloud | Browser-based hands-on labs. Available to new and existing users; code is active now. |
 | ~~[TryHackMe](https://tryhackme.com/black-friday)~~ | ~~40% off annual Premium, annual MAX and certifications~~ | — | Ended Nov 27 | Red / Blue | Auto-applied at checkout for individual accounts; certification bundles and business/education plans excluded, discount covers year one. |
@@ -174,8 +175,6 @@ _Building something with this list? There's a [JSON feed](#machine-readable-feed
 
 | Vendor | Deal | Code | Dates | Notes |
 |---|---|---|---|---|
-| [Creality](https://store.creality.com/pages/sale) | Discount varies daily, see site | — | Nov 29 | 3D printers and accessories. |
-| [RobotShop](https://www.robotshop.com/collections/on-sale) ✨ | Discount varies daily, see site | — | Nov 29 | Robotics and electronics parts, kits and tools. |
 | [Arduino](https://store-usa.arduino.cc/collections/black-friday) ✨ | Discount varies daily, see site | — | Nov 30 |  |
 | [OpenELAB](https://openelab.io/) | €5/€10/€15 off orders over €150/€200/€300, plus sale prices (Livox Mid-360L LiDAR 30% off) | — | Nov 15 – Nov 30 (23:59 CET) | Electronics, dev boards and robotics parts. EU store, no code. |
 | [Prusa](https://www.prusa3d.com/p/black-friday-2026/) | Up to $960 in free gifts with printers, up to 40% off Prusament | — | Nov 30 (11:59 PM PST) | Extras rather than price cuts. Free shipping over $200. |
@@ -183,21 +182,23 @@ _Building something with this list? There's a [JSON feed](#machine-readable-feed
 | [SparkFun](https://www.sparkfun.com/november_deals) ✨ | Weekly deals (GNSS Nov 9–15, dev boards Nov 16–22), then 15% off SparkFun Originals Nov 23–30, max $150 off | `BFCM2026` | Nov 30 |  |
 | [Bambu Lab](https://us.store.bambulab.com/) | Black Friday pricing on all printers, no code needed | — | Dec 1 (2:00 AM ET) | 30-day price protection on eligible items, so buying early is low risk. |
 | [Elegoo](https://us.elegoo.com/pages/elegoo-black-friday) | Centauri Carbon 2 Combo $369, Saturn 4 Ultra 16K $399, up to 54% off accessories | — | Dec 1 (3 AM EST) | US prices match Elegoo's Halloween sale, so not a new low. |
+| ~~[Creality](https://store.creality.com/pages/sale)~~ | ~~Discount varies daily, see site~~ | — | Ended Nov 29 | 3D printers and accessories. |
+| ~~[RobotShop](https://www.robotshop.com/collections/on-sale)~~ ✨ | ~~Discount varies daily, see site~~ | — | Ended Nov 29 | Robotics and electronics parts, kits and tools. |
 
 ## Books
 
 | Vendor | Deal | Code | Dates | Notes |
 |---|---|---|---|---|
-| [No Starch Press](https://nostarch.com/) | 40% off sitewide | — | Nov 24 – Nov 29 | 40% off site wide |
 | [The CloudSec Engineer](https://engineer.cloudsecbooks.com/) | 20% off | `CYBERNOVEMBER26` | Nov 30 | Book on cloud security engineering. |
+| ~~[No Starch Press](https://nostarch.com/)~~ | ~~40% off sitewide~~ | — | Ended Nov 29 | 40% off site wide |
 
 ## Wearables
 
 | Vendor | Deal | Code | Dates | Notes |
 |---|---|---|---|---|
-| [Geeksoutfit](https://www.geeksoutfit.com/) | multiple codes 10% - 30% off + free gifts | `BF10`<br>`BF20`<br>`BF30` | Nov 29 |  |
 | [Allow Some Deny All](https://shop.allowsomedenyall.com) | 10% off orders of $20–$25; 20% off orders over $25 | — | Dec 31 | Discounts apply automatically at checkout. Free standard shipping on orders over $25; $2 otherwise. Cybersecurity, hacker culture, wardriving, privacy, and biohacking stickers. |
 | [HackCloth](https://www.hackcloth.com/) | Free shipping + Buy 2 get 20% off storewide | — | Dec 31 |  |
+| ~~[Geeksoutfit](https://www.geeksoutfit.com/)~~ | ~~multiple codes 10% - 30% off + free gifts~~ | ~~`BF10`~~<br>~~`BF20`~~<br>~~`BF30`~~ | Ended Nov 29 |  |
 
 ## Games
 
@@ -262,6 +263,7 @@ Code (scripts, workflows) is [MIT](LICENSE). The list content and everything in 
 - [@ashu2188](https://github.com/ashu2188)
 - [@MatchDNS](https://github.com/MatchDNS)
 - [@DarkWebSonar](https://github.com/DarkWebSonar)
+- [@wondermuse](https://github.com/wondermuse)
 - [@chad-butler-git](https://github.com/chad-butler-git)
 - [@oripka](https://github.com/oripka)
 - [@GHULI3V](https://github.com/GHULI3V)

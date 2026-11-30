@@ -2,15 +2,15 @@
 
 [All categories](../README.md) · [Browse on the website](https://bf26-deals.pages.dev/c/marketing-sales/) · [Suggest a deal](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/new?template=deal.yml)
 
-**278 live deals**, 140 with promo codes. Biggest discounts first. Last built 2026-11-29.
+**275 live deals**, 138 with promo codes. Biggest discounts first. Last built 2026-11-30.
 
 - [SEO](#seo) (57)
 - [Email Marketing & Newsletters](#email-marketing--newsletters) (32)
-- [Social Media](#social-media) (44)
-- [Ads, Leads & Outreach](#ads-leads--outreach) (58)
+- [Social Media](#social-media) (43)
+- [Ads, Leads & Outreach](#ads-leads--outreach) (57)
 - [CRM & Sales](#crm--sales) (13)
 - [Web Analytics](#web-analytics) (22)
-- [More](#more) (52)
+- [More](#more) (51)
 
 ## SEO
 
@@ -118,7 +118,6 @@
 | [Atelier Social](https://ateliersocial.io/black-friday) | AI social media studio that adapts one post per platform and publishes for many brands. | 83% off the first year, from $158 |  | Dec 31 | [details](https://bf26-deals.pages.dev/deal/ateliersocial/) |
 | [SocialBee](https://socialbee.com/) | Social media scheduling with AI post generation across major networks. | Up to 70% off monthly or 50% off annual | `SOCIALBEEBF26` |  | [details](https://bf26-deals.pages.dev/deal/socialbee/) |
 | [MagicPost](https://magicpost.in/blog/magicpost-black-friday) | Writes and schedules LinkedIn posts. | Up to 60% off with yearly billing |  | Dec 6 | [details](https://bf26-deals.pages.dev/deal/magicpost/) |
-| [1MarketingTool](https://1marketingtool.com?utm_source=mrsbf&utm_campaign=bf2026) | Local-first desktop app for AI campaigns, posting to 17 networks, site audits and SEO tracking. | 50% off Pro one-time license, $29 → $14.50 | `BFDEALS50` | Nov 29 | [details](https://bf26-deals.pages.dev/deal/1marketingtool/) |
 | [Circleboom](https://circleboom.com) | X and social media management tools. | 50% off |  |  | [details](https://bf26-deals.pages.dev/deal/circleboom/) |
 | [ContentStudio](https://contentstudio.io/black-friday) | Social media scheduling, content discovery and analytics. | Up to 50% off, Standard $29 → $19/mo |  | Nov 30 | [details](https://bf26-deals.pages.dev/deal/contentstudio/) |
 | [HighAdvocacy](https://highadvocacy.com/pricing/) | Employee advocacy platform for sharing company content on social media. | Up to 50% off yearly plans |  | Dec 4 | [details](https://bf26-deals.pages.dev/deal/highadvocacy/) |
@@ -176,7 +175,6 @@
 | [AdCreative.ai](https://www.adcreative.ai/) | Generates ad creatives and banners with AI for social and display campaigns. | 50% off all annual plans | `BLACKFRIDAY50` |  | [details](https://bf26-deals.pages.dev/deal/adcreative/) |
 | [AIHunt](https://aihunt.io/) | Directory of AI tools with paid listings for makers. | 50% off all paid listing plans | `BFCM2026` | Dec 11 | [details](https://bf26-deals.pages.dev/deal/aihunt/) |
 | [BearConnect](https://bearconnect.io/pricing/) | LinkedIn outreach automation for lead generation. | 50% off for 6 months | `50OFFBC` |  | [details](https://bf26-deals.pages.dev/deal/bearconnect/) |
-| [ClearoutPhone](https://clearoutphone.io/) | Phone number validation for lead lists. | Up to 50% off PAYG and annual plans |  | Nov 29 | [details](https://bf26-deals.pages.dev/deal/clearoutphone/) |
 | [FeedBoss](https://feedboss.ai/) | AI optimization of product feeds for Google Shopping and ad channels. | 50% off all plans | `BFCM2026` | Dec 15 | [details](https://bf26-deals.pages.dev/deal/feedboss/) |
 | [FirstPromoter](https://firstpromoter.com/?fpr=9riekb) | Affiliate and referral program software for SaaS. | 50% off for 6 months |  |  | [details](https://bf26-deals.pages.dev/deal/firstpromoter/) |
 | [Gethookd](https://x.com/gethookdai) | Ad library and creative research tool. | 50% off team and agency annual plans, 2x credits |  | Dec 1 | [details](https://bf26-deals.pages.dev/deal/gethookd/) |
@@ -281,7 +279,6 @@
 | [AI Tool Trek](https://aitooltrek.com/submit) |  | 50% off Fast Track listing ($24.90 → $12.45) | `BLACKFRIDAY50` | Nov 30 | [details](https://bf26-deals.pages.dev/deal/aitooltrek/) |
 | [BacklinkGenie](https://backlinkgenie.com/pricing/?utm_source=tonybf&utm_medium=deal&utm_campaign=bfcm2026) |  | 30% OFF monthly or 50% OFF yearly, kept for as long as you stay subscribed, applied… | `BFCM30` `BFCM50` | Dec 31 | [details](https://bf26-deals.pages.dev/deal/backlinkgenie/) |
 | [BetterMerge](https://bettermerge.com/pricing?billing=year&utm_source=awesome-bf-trungdq88&utm_medium=deal-list&utm_campaign=blackfriday2026) |  | 50% OFF the first year of any yearly plan, no code needed (applied at checkout): Lite… |  | Nov 30 | [details](https://bf26-deals.pages.dev/deal/bettermerge/) |
-| [BlueChimp](https://www.blue-chimp.com/pricing?utm_source=mrsbf&utm_campaign=bf2026) |  | 50% off Growth and Dealflow plans (Growth $699 → $349.50/mo, Dealflow $1,200 → $600/mo) | `BFIntent` | Nov 29 | [details](https://bf26-deals.pages.dev/deal/bluechimp/) |
 | [CrawlRaven](https://crawlraven.com/pricing?utm_source=tonybf) |  | 50% OFF every lifetime plan with code CRBFCM50: Starter $190 $95 (1 site), Pro $390… | `CRBFCM50` | Nov 30 | [details](https://bf26-deals.pages.dev/deal/crawlraven/) |
 | [GEO Grader](https://geo.nxtg.ai/pricing?src=bfcm-awesome) |  | 50% OFF your first 3 months ($44.50/mo instead of $89/mo | `GEOCYBER50` | Nov 30 | [details](https://bf26-deals.pages.dev/deal/geograder/) |
 | [HeyNews](https://heynews.co/pricing) |  | 50% OFF any plan for 12 months with code BLACKFRIDAY50, monthly plans and add-ons… | `BLACKFRIDAY50` | Nov 30 | [details](https://bf26-deals.pages.dev/deal/heynews/) |

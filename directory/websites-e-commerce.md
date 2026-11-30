@@ -2,10 +2,10 @@
 
 [All categories](../README.md) · [Browse on the website](https://bf26-deals.pages.dev/c/websites-e-commerce/) · [Suggest a deal](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/new?template=deal.yml)
 
-**201 live deals**, 75 with promo codes. Biggest discounts first. Last built 2026-11-29.
+**198 live deals**, 73 with promo codes. Biggest discounts first. Last built 2026-11-30.
 
-- [Website Builders & No-Code](#website-builders--no-code) (29)
-- [WordPress Themes & Plugins](#wordpress-themes--plugins) (126)
+- [Website Builders & No-Code](#website-builders--no-code) (28)
+- [WordPress Themes & Plugins](#wordpress-themes--plugins) (124)
 - [Forms & Surveys](#forms--surveys) (17)
 - [E-commerce & Payments](#e-commerce--payments) (27)
 - [More](#more) (2)
@@ -42,7 +42,6 @@
 | [Weblium](https://weblium.com/) | No-code website builder. | 30% off annual plans, 15% off domains |  | Dec 2 | [details](https://bf26-deals.pages.dev/deal/weblium/) |
 | [Durable](https://durable.com/pricing) | AI website builder with CRM and booking tools for small businesses. | Save 15% with annual billing |  |  | [details](https://bf26-deals.pages.dev/deal/durable/) |
 | [ClickFunnels](https://www.clickfunnels.com/pricing?aff=plans) | Sales funnel and landing page builder. | Scale plan $99 for 3 months |  |  | [details](https://bf26-deals.pages.dev/deal/clickfunnels/) |
-| [Fimo](https://x.com/fimoai) | AI agents that build and maintain your website. | Starter $99 → $59/mo for 3 months | `FIMOFRIDAY26` | Nov 29 | [details](https://bf26-deals.pages.dev/deal/fimo/) |
 
 ## WordPress Themes & Plugins
 
@@ -132,7 +131,6 @@
 | [WebberZone Pro plugins](https://webberzone.com/plugins/) | WordPress plugins for related posts, popular posts and user retention. | 40% off the first year of every Pro plugin | `BF2026` | Nov 30 | [details](https://bf26-deals.pages.dev/deal/webberzoneproplugins/) |
 | [Wombat Plugins](https://www.studiowombat.com/) | WooCommerce plugins including Advanced Product Fields and product search. | 30% to 40% off everything |  |  | [details](https://bf26-deals.pages.dev/deal/wombatplugins/) |
 | [WPManageNinja](https://wpmanageninja.com/) | Maker of WordPress plugins Fluent Forms, FluentCRM and Ninja Tables. | Up to 40% off |  |  | [details](https://bf26-deals.pages.dev/deal/wpmanageninja/) |
-| [WPMozo](https://wpmozo.com) | WooCommerce plugins for wishlist, swatches, mini cart and checkout. | 40% off all plugins, free plugin for first 100 buyers |  | Nov 29 | [details](https://bf26-deals.pages.dev/deal/wpmozo/) |
 | [ZealDen](https://zealden.com/offer/) | WooCommerce plugins for payments, licenses, tracking and media. | 40% off for life on tracking and offload plugins |  | Dec 31 | [details](https://bf26-deals.pages.dev/deal/zealden/) |
 | [ConvertPro](https://convertpro.net/) | WordPress popup and opt-in form builder. | Up to 38% off |  |  | [details](https://bf26-deals.pages.dev/deal/convertpro/) |
 | [Content Framework](https://contentframework.io/) | WordPress plugin for structured content and simpler client editing. | 35% off |  | Nov 30 | [details](https://bf26-deals.pages.dev/deal/contentframework/) |
@@ -154,7 +152,6 @@
 | [ThemeXriver](https://x.com/themexriver_) | Premium WordPress themes. | 30% off all themes and All Access |  |  | [details](https://bf26-deals.pages.dev/deal/themexriver/) |
 | [TranslatePress](https://translatepress.com/) | WordPress plugin for translating a site from the front end. | 30% off all plans | `BF2026` |  | [details](https://bf26-deals.pages.dev/deal/translatepress/) |
 | [Unblock](https://unblockwp.com/pricing/) | Turns AI prompts into editable Gutenberg blocks in WordPress. | 30% off every plan incl. lifetime |  | Dec 1 | [details](https://bf26-deals.pages.dev/deal/unblock/) |
-| [Wbcom Designs](https://wbcomdesigns.com/black-friday/) | BuddyPress and community themes and plugins for WordPress. | **Soon.** 30% off | `WBBLACKFRIDAY26` | Nov 29 | [details](https://bf26-deals.pages.dev/deal/wbcomdesigns/) |
 | [WebToffee](https://www.webtoffee.com/plugins/) | WooCommerce plugins for import/export, invoices, gift cards and coupons. | 30% off yearly plugin licenses and bundles | `EBFCM4026` | Nov 30 | [details](https://bf26-deals.pages.dev/deal/webtoffee/) |
 | [WP Zinc](https://www.wpzinc.com/) | WordPress plugins including Page Generator Pro and WordPress to Buffer. | 30% off Pro plugins | `BF2026` | Nov 30 | [details](https://bf26-deals.pages.dev/deal/wpzinc/) |
 | [GeneratePress](https://generatepress.com/) | Lightweight WordPress theme with premium modules. | Up to 25% off |  |  | [details](https://bf26-deals.pages.dev/deal/generatepress/) |

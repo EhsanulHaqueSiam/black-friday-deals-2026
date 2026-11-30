@@ -2,14 +2,14 @@
 
 [All categories](../README.md) · [Browse on the website](https://bf26-deals.pages.dev/c/health-lifestyle/) · [Suggest a deal](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/new?template=deal.yml)
 
-**201 live deals**, 70 with promo codes. Biggest discounts first. Last built 2026-11-29.
+**198 live deals**, 68 with promo codes. Biggest discounts first. Last built 2026-11-30.
 
 - [Fitness & Workouts](#fitness--workouts) (31)
 - [Health & Mental Wellbeing](#health--mental-wellbeing) (42)
 - [Food & Nutrition](#food--nutrition) (11)
 - [Travel & Navigation](#travel--navigation) (17)
-- [Family, Kids & Relationships](#family-kids--relationships) (15)
-- [Hobbies & Home](#hobbies--home) (34)
+- [Family, Kids & Relationships](#family-kids--relationships) (14)
+- [Hobbies & Home](#hobbies--home) (32)
 - [Weather & Misc](#weather--misc) (7)
 - [More](#more) (44)
 
@@ -141,7 +141,6 @@
 | [Meanwhile: Couple & BFF Widget](https://www.tappect.com/get/meanwhile) | Shares hourly photos to a partner's or friend's home screen widget. | First year of Pro $49.99 → $7.99 |  | Dec 31 | [details](https://bf26-deals.pages.dev/deal/meanwhile/) |
 | [Calm My Dog](https://calmmydog.app/?utm_source=github&utm_medium=referral&utm_campaign=black_friday_2026&utm_content=mrs_black_friday_deals) | Daily desensitization exercises to ease a dog's separation anxiety. | 50% off one-time purchase |  | Nov 30 | [details](https://bf26-deals.pages.dev/deal/calmmydog/) |
 | [Commitr](https://x.com/CommitrApp) | College baseball recruiting tool. | 50% off your first Pro payment |  |  | [details](https://bf26-deals.pages.dev/deal/commitr/) |
-| [Giftwise](https://x.com/getgiftwise) | Gift list and budget planner app. | 50% off the first year of Premium | `BLACKFRIDAY` | Nov 29 | [details](https://bf26-deals.pages.dev/deal/giftwise/) |
 | [Long Distance: Your Couple App](https://apps.apple.com/app/id6757593531) | Couples app that shares photos and doodles to a partner's widget, plus notes and quizzes. | 50% off first year of Shared Premium, $49.99 → $24.99 | `BLACKFRIDAY` | Dec 31 | [details](https://bf26-deals.pages.dev/deal/longdistance/) |
 | [mhm](https://apps.apple.com/app/mhm-you-too/id6826873538) | App for two close people to set private emoji signals, shown only when both match. | 50% off lifetime, $49.99 → $24.99 | `BFCM26` | Dec 2 | [details](https://bf26-deals.pages.dev/deal/mhm/) |
 | [Our Family Album](https://ourfamilyalbum.com/) | Private sharing of children's photos with family, with read-only browser links. | 50% off yearly, $49.99 → $24.99 |  | Dec 1 | [details](https://bf26-deals.pages.dev/deal/ourfamilyalbum/) |
@@ -160,7 +159,6 @@
 |---|---|---|---|---|---|
 | [FretShed](https://fretshed.dcbl.app/black-friday.html) | Generates guitar solos over backing tracks in your chosen genre, key and tempo to learn by ear. | 80% off first year, $149.99 → $29.99 | `SOLOFRIDAY` | Dec 1 | [details](https://bf26-deals.pages.dev/deal/fretshed/) |
 | [Afolio](https://afolio.app/#black-friday) | LEGO collection tracker with a catalog of sets, minifigures and parts, synced over iCloud. | 70% off Pro one-time, $19.99 → $5.99 | `BF26` | Dec 1 | [details](https://bf26-deals.pages.dev/deal/afolio/) |
-| [Ultimate Guard](https://x.com/UltimateGuard) | Trading card deck boxes, sleeves and playmats. | Up to 60% off |  | Nov 29 | [details](https://bf26-deals.pages.dev/deal/ultimateguard/) |
 | [ARchitect: Room Scan & Design](https://mesutdokumaci1.github.io/ARchitectPocket/blackfriday.html) | iPhone app that scans rooms into floor plans and previews paint, floors and furniture. | 50% off first year of Pro, $39.99 → $19.99 | `BLACKFRIDAY` | Dec 1 | [details](https://bf26-deals.pages.dev/deal/architect/) |
 | [Digital Photo Frame](https://digitalphotoframeapp.com/) | Turns an iPhone, iPad, Mac or Apple TV into a photo frame slideshow. | 50% off yearly, $19.99 → $9.99 |  | Dec 1 | [details](https://bf26-deals.pages.dev/deal/digitalphotoframe/) |
 | [Hero Forge](https://www.heroforge.com) | Custom tabletop miniatures, printed or as STL files. | 20% off physical minis, 50% off STLs |  |  | [details](https://bf26-deals.pages.dev/deal/heroforge/) |
@@ -172,7 +170,6 @@
 | [CarcassTag](https://x.com/CarcassTag) | Reusable waterproof hunting carcass tags. | **Soon.** 45% off |  | Nov 30 | [details](https://bf26-deals.pages.dev/deal/carcasstag/) |
 | [Becoming](https://becoming.pics/#plus) | Android app that aligns progress photos into a steady timelapse. | 40% off Plus Forever, $39.99 → $23.99 | `BF2026` | Dec 1 | [details](https://bf26-deals.pages.dev/deal/becoming/) |
 | [Fern](https://elevenapril.com/staghornpal) | Plant growth journal with photo timelines, care logs and lineage trees. | 30% off lifetime, $49.99 → $34.99 | `BLACKFRIDAY` | Nov 30 | [details](https://bf26-deals.pages.dev/deal/fern/) |
-| [Geeksoutfit](https://www.geeksoutfit.com/) | Apparel and gifts for programmers and geeks. | 10-30% off plus free gifts | `BF10` `BF20` `BF30` | Nov 29 | [details](https://bf26-deals.pages.dev/deal/geeksoutfit/) |
 | [IKEA](https://www.ikea.com/us/en/campaigns/black-friday/) | Furniture and home goods retailer. | Up to 30% off sofas for members, then $10 off per $100 |  | Nov 30 | [details](https://bf26-deals.pages.dev/deal/ikea/) |
 | [ImageToPES](https://imagetopes.com/#pricing) | Converts PNG, JPG and SVG images into machine embroidery files like PES and DST. | 30% off all one-time credit packs |  | Nov 30 | [details](https://bf26-deals.pages.dev/deal/imagetopes/) |
 | [Silhouette America](http://SilhouetteAmerica.com) | Cutting machines, design software and materials. | 20% off software, 30% off mats, blades and tools |  | Nov 30 | [details](https://bf26-deals.pages.dev/deal/silhouetteamerica/) |

@@ -2,13 +2,13 @@
 
 [All categories](../README.md) · [Browse on the website](https://bf26-deals.pages.dev/c/design/) · [Suggest a deal](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/new?template=deal.yml)
 
-**155 live deals**, 62 with promo codes. Biggest discounts first. Last built 2026-11-29.
+**151 live deals**, 59 with promo codes. Biggest discounts first. Last built 2026-11-30.
 
 - [UI Kits & Templates](#ui-kits--templates) (45)
-- [Icons, Fonts & Illustrations](#icons-fonts--illustrations) (8)
-- [Design & Prototyping Tools](#design--prototyping-tools) (45)
+- [Icons, Fonts & Illustrations](#icons-fonts--illustrations) (7)
+- [Design & Prototyping Tools](#design--prototyping-tools) (43)
 - [Mockups & Screenshots](#mockups--screenshots) (6)
-- [Stock Photos, Video & Music](#stock-photos-video--music) (36)
+- [Stock Photos, Video & Music](#stock-photos-video--music) (35)
 - [More](#more) (15)
 
 ## UI Kits & Templates
@@ -69,7 +69,6 @@
 | [Lineicons](https://lineicons.com/pricing) | 30,000+ icons in 10 styles as SVG, JSX, TSX and PNG. | 40% off all plans, kept on renewal | `BLFCM2026` | Dec 1 | [details](https://bf26-deals.pages.dev/deal/lineicons/) |
 | [Animation Icons](https://www.mingcute.com/animation?utm_source=mrsbf) | Set of 120+ animated icons from MingCute. | 30% off, $25 → $17.50 | `BF2026` | Dec 5 | [details](https://bf26-deals.pages.dev/deal/animationicons/) |
 | [MingCute ICONS](https://mgc.mingcute.com/?utm_source=mrsbf) | Pack of 27,000+ vector icons. | 30% off, $59 → $41 | `BF2026` | Dec 5 | [details](https://bf26-deals.pages.dev/deal/mingcuteicons/) |
-| [MonoLisa – font follows function](https://www.monolisa.dev/) | Monospaced typeface for code and interface design. | 30% off any plan |  | Nov 29 | [details](https://bf26-deals.pages.dev/deal/monolisa/) |
 | [Weather Icons](https://mgcweather.framer.website/?utm_source=mrsbf) | Set of 120 weather icons. | 30% off, $25 → $17.50 | `BF2026` | Dec 5 | [details](https://bf26-deals.pages.dev/deal/weathericons/) |
 | [Font Bundles](https://fontbundles.net/ultimate-dollar-deal) | Marketplace for fonts, SVGs and craft files. | **Soon.** Fonts and SVGs $1 each, Unlimited $12.50 |  | Dec 1 | [details](https://bf26-deals.pages.dev/deal/fontbundles/) |
 | [Icons8](https://icons8.com/black-friday?utm_campaign=bf2026&utm_content=github-bf-deals) | Icons, illustrations, photos and music in matching styles, plus AI image tools. | Yearly plan $228 → $149 first year |  | Nov 30 | [details](https://bf26-deals.pages.dev/deal/icons8/) |
@@ -81,8 +80,6 @@
 | [Ripplix](https://x.com/ripplix_) | Motion design references with AI prompts, Figma plugin and MCP server. | 70% off lifetime Pro for motion design references |  |  | [details](https://bf26-deals.pages.dev/deal/ripplix/) |
 | [Krumzi](https://www.krumzi.com/pricing) | Web app that turns a one-line prompt into editable flyers, posts and videos. | 60% off first year, Starter $190 → $76 |  | Dec 1 | [details](https://bf26-deals.pages.dev/deal/krumzi/) |
 | [Mockplus](https://www.mockplus.com/black-friday-deals-2026) | Prototyping and design collaboration tools. | Up to 60% off all products |  |  | [details](https://bf26-deals.pages.dev/deal/mockplus/) |
-| [1DesignTool](https://1designtool.com/?utm_source=tonybf#pricing) | Local design studio that coding agents drive to make slides, app screens, 3D and brand kits. | 50% off Pro one-time license, $29 → $14.50 | `BFDEALS50` | Nov 29 | [details](https://bf26-deals.pages.dev/deal/1designtool/) |
-| [Atmos](https://atmos.style/?utm_source=twf-nikhila&utm_campaign=bf2026) | Color palette tool that builds accessible UI shades and syncs them to Figma. | 50% off lifetime | `BF2026` | Nov 29 | [details](https://bf26-deals.pages.dev/deal/atmos/) |
 | [Canva Pro](https://www.canva.com/) | Online design tool with templates and AI image generation. | About 50% off the first 3 months |  | Dec 4 | [details](https://bf26-deals.pages.dev/deal/canvapro/) |
 | [Codia](https://codia.ai/ai-ui-design-generator) | AI Figma plugins for screenshot to design, UI generation and slides. | Up to 50% off upgrades, slide plugin $120 for year one |  |  | [details](https://bf26-deals.pages.dev/deal/codia/) |
 | [Hyper3D Rodin](https://hyper3d.ai/) | AI generator that turns text and images into 3D models. | 50% off the first year of Creator or Business |  | Dec 8 | [details](https://bf26-deals.pages.dev/deal/hyper3drodin/) |
@@ -149,7 +146,6 @@
 | [Mirabilis 2D assets](https://itch.io/s/222657/black-friday-exclusive-70-deal-) | 2D game art assets. | 70% off all items on itch.io |  |  | [details](https://bf26-deals.pages.dev/deal/mirabilis2dassets/) |
 | [Freepik](https://www.freepik.com/pricing) | Stock images, vectors and AI image tools. | Up to 62% off annual plans plus bonus credits |  | Dec 1 | [details](https://bf26-deals.pages.dev/deal/freepik/) |
 | [3D Scan Store](https://www.3dscanstore.com/) | Store of 3D scanned heads, bodies and skin textures for character artists. | 55% off personal 3D scans, 25% off commercial licenses |  | Nov 30 | [details](https://bf26-deals.pages.dev/deal/3dscanstore/) |
-| [3D Sets](https://3dsets.com/blog/black-friday-2026-more-info/) | 3D models of cars, trucks and boats for rendering and games. | Buy one 3D model, get the second 50% off | `BF2026` | Nov 29 | [details](https://bf26-deals.pages.dev/deal/3dsets/) |
 | [A9Desire avatar assets](https://x.com/A9Desire) | VRChat avatar assets sold on Jinxxy and Gumroad. | 50% off storewide | `BLACKFRIDAY` | Nov 30 | [details](https://bf26-deals.pages.dev/deal/a9desireavatarassets/) |
 | [Envato Elements](https://elements.envato.com/) | Unlimited downloads of stock assets, templates, fonts and music. | Up to 50% off annual plans |  |  | [details](https://bf26-deals.pages.dev/deal/envatoelements/) |
 | [HDRI Hub](https://www.hdri-hub.com/shop/hdri?discount=BLACK50&utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | HDRI skies, domes, backplates and 3D people for architectural and product rendering. | 50% off everything, bundles included | `BLACK50` | Dec 1 | [details](https://bf26-deals.pages.dev/deal/hdrihub/) |
