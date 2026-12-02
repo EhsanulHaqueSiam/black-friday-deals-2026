@@ -2,14 +2,13 @@
 
 [All categories](../README.md) · [Browse on the website](https://bf26-deals.pages.dev/c/security-privacy/) · [Suggest a deal](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/new?template=deal.yml)
 
-**73 live deals**, 20 with promo codes. Biggest discounts first. Last built 2026-12-02.
+**74 live deals**, 20 with promo codes. Biggest discounts first. Last built 2026-12-02.
 
-- [VPN](#vpn) (16)
-- [Password Managers](#password-managers) (5)
-- [Antivirus & Security Suites](#antivirus--security-suites) (21)
-- [Privacy & Data Removal](#privacy--data-removal) (11)
-- [Secure Email & Storage](#secure-email--storage) (9)
-- [More](#more) (11)
+- [VPN](#vpn) (20)
+- [Password Managers](#password-managers) (6)
+- [Antivirus & Security Suites](#antivirus--security-suites) (26)
+- [Privacy & Data Removal](#privacy--data-removal) (12)
+- [Secure Email & Storage](#secure-email--storage) (10)
 
 ## VPN
 
@@ -23,13 +22,17 @@
 | [Private Internet Access](https://www.privateinternetaccess.com/) | VPN with WireGuard and servers in 91 countries. | 84% off long-term plan, $1.89/mo plus free months |  |  | [details](https://bf26-deals.pages.dev/deal/privateinternetaccess/) |
 | [AdGuard VPN](https://adguard-vpn.com/) | VPN service from AdGuard for desktop, mobile and browsers. | 83% off 2-year plan |  |  | [details](https://bf26-deals.pages.dev/deal/adguardvpn/) |
 | [CyberGhost](https://www.cyberghostvpn.com/) | VPN with over 11,000 servers in 100 countries. | 83% off 28-month plan, $2.19/mo |  |  | [details](https://bf26-deals.pages.dev/deal/cyberghost/) |
+| [CyberGhost VPN](https://www.cyberghostvpn.com/en_US/pricing) | VPN service for computers, phones and browsers. | 83% off |  |  | [details](https://bf26-deals.pages.dev/deal/cyberghostvpn/) |
 | [NordVPN](https://nordvpn.com/black-friday/) | VPN service for private browsing across devices. | Up to 78% off 2-year plans plus 3 extra months |  | Dec 9 | [details](https://bf26-deals.pages.dev/deal/nordvpn/) |
 | [AirVPN](https://airvpn.org/) | VPN service built on OpenVPN and WireGuard with no-log policy. | Up to 74% off vs the monthly plan |  | Dec 3 | [details](https://bf26-deals.pages.dev/deal/airvpn/) |
 | [Norton VPN](https://us.norton.com/products/norton-vpn) | VPN service from Norton for private browsing, including on public Wi-Fi. | Up to 72% off plus 3 months free, from $2.59/mo |  |  | [details](https://bf26-deals.pages.dev/deal/nortonvpn/) |
 | [Proton VPN](https://protonvpn.com/black-friday) | Open-source Swiss VPN service. | 70% off VPN Plus 1-year, $2.99/mo |  |  | [details](https://bf26-deals.pages.dev/deal/protonvpn/) |
 | [TunnelBear](https://www.tunnelbear.com/) | Simple VPN service for desktop, mobile and browsers. | 70% off all plans |  |  | [details](https://bf26-deals.pages.dev/deal/tunnelbear/) |
+| [Speedify](https://speedify.com/store/) | Bonding VPN that combines Wi-Fi, cellular and Ethernet into one connection. | EXTRA 40% OFF 1-year and 3-year Individual and Family plans, no code needed (applied at… |  | Dec 4 | [details](https://bf26-deals.pages.dev/deal/speedify/) |
 | [Hide.me](https://hide.me/) | VPN service for desktop and mobile with a no-logs policy. | $2.33/mo for 24 months plus 6 months free |  |  | [details](https://bf26-deals.pages.dev/deal/hideme/) |
+| [hide.me Premium](https://hide.me/en/) | No-logs VPN service for computers and phones. | Price: $69.99 (was $2.33) |  |  | [details](https://bf26-deals.pages.dev/deal/hidemepremium/) |
 | [IPVanish](https://www.ipvanish.com/) | VPN with unlimited simultaneous device connections. | From $2.19/mo on the 2-year plan |  |  | [details](https://bf26-deals.pages.dev/deal/ipvanish/) |
+| [Surfshark One](https://surfshark.com/pricing) | VPN bundled with antivirus, breach alerts and private search. | $2.49/mo (2 years + 3 months, $67.23) |  |  | [details](https://bf26-deals.pages.dev/deal/surfsharkone/) |
 | [The VPN App](https://x.com/TheVpnApp) | Mobile VPN app. | Premium VPN for $1 a week | `BVDEAL` |  | [details](https://bf26-deals.pages.dev/deal/thevpnapp/) |
 
 ## Password Managers
@@ -39,6 +42,7 @@
 | [XenArmor](https://zurl.co/KbV2i) | Password recovery and Windows security software. | Up to 90% off plus an extra 30% off |  |  | [details](https://bf26-deals.pages.dev/deal/xenarmor/) |
 | [Passwork](https://passwork.pro/blog/passwork-black-friday-2026/) | Business password manager, self-hosted or cloud. | Self-hosted up to 67% off, cloud top-ups doubled |  | Dec 7 | [details](https://bf26-deals.pages.dev/deal/passwork/) |
 | [RoboForm](https://roboform.com/) | Cross-platform password manager with form filling. | 64% off annual |  |  | [details](https://bf26-deals.pages.dev/deal/roboform/) |
+| [Keeper, Cyber Week Sale](https://www.keepersecurity.com/affiliate/cyber-week-sale/) | Password manager with breach alerts and secure file storage. | 60% off Personal and Family plans and 30% off Business Starter (5+ users) |  | Dec 5 | [details](https://bf26-deals.pages.dev/deal/keepercyberweeksale/) |
 | [NordPass](https://nordpass.com/black-friday/) | Password and passkey manager with autofill. | Up to 50% off plus 3 extra months | `BF20OFF` | Dec 9 | [details](https://bf26-deals.pages.dev/deal/nordpass/) |
 | [Dashlane](https://www.dashlane.com/pricing) | Password manager with passkeys, secure sharing and dark web monitoring. | 25% off Premium, $4.06/mo |  |  | [details](https://bf26-deals.pages.dev/deal/dashlane/) |
 
@@ -46,6 +50,8 @@
 
 | Product | What it is | Offer | Code | Ends | |
 |---|---|---|---|---|---|
+| [Osto](https://www.osto.one/?utm_source=gostudio-curated-deals&utm_medium=github&utm_campaign=bfcm2026) | Cybersecurity and compliance platform for startups. | 100% Off on Osto’s Security, Compliance |  |  | [details](https://bf26-deals.pages.dev/deal/osto/) |
+| [Scarlet Shark](https://scarletshark.com/promo/cybermonday2026.html?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | Cyber threat intelligence platform for investigating threats and malicious actors. | 100% OFF the Basic plan for 5 months | `cybermonday2026` | Jan 30 | [details](https://bf26-deals.pages.dev/deal/scarletshark/) |
 | [OmniForge Launch Suite](https://api.shipbastion.com/checkout) | Audits for website security, SPF and DMARC email records and llms.txt. | 82% off, suite $29 → $5 |  | Dec 2 | [details](https://bf26-deals.pages.dev/deal/omniforgelaunchsuite/) |
 | [Bitdefender](https://www.bitdefender.com/) | Antivirus suite with VPN and password manager. | Up to 78% off, Premium from $12.99 |  |  | [details](https://bf26-deals.pages.dev/deal/bitdefender/) |
 | [Norton 360](https://us.norton.com/products) | Antivirus suite with VPN, password manager and identity protection. | Up to 76% off, from $29.99 first year |  |  | [details](https://bf26-deals.pages.dev/deal/norton360/) |
@@ -63,15 +69,19 @@
 | [Vulnsy](https://www.vulnsy.com/) | Vulnerability scanning and security testing platform. | 50% off Pro for 6 months | `BLACKFRIDAY` | Dec 31 | [details](https://bf26-deals.pages.dev/deal/vulnsy/) |
 | [Burp Bounty Pro](https://bountysecurity.ai/products/burp-bounty) | Burp Suite extension that automates vulnerability scanning. | 40% off first year of yearly plan | `BLACKFRIDAY26` | Dec 3 | [details](https://bf26-deals.pages.dev/deal/burpbountypro/) |
 | [Burp Bounty Server](https://bountysecurity.ai/pages/burp-bounty-server) | Standalone vulnerability scanner with a REST API and MCP integration. | 40% off first year | `BLACKFRIDAY26` | Dec 3 | [details](https://bf26-deals.pages.dev/deal/burpbountyserver/) |
+| [Jutsu](https://jutsu.ai/cyberweek?ref=Awesome-Black-Friday-Cyber-Monday) | Cybersecurity platform with threat detection, pentesting and SOC 2 readiness. | 33% OFF annual plans, e.g |  | Dec 4 | [details](https://bf26-deals.pages.dev/deal/jutsu/) |
 | [OkayTab](https://okaytab.app/) | Browser extension that blocks fake shops, phishing and scam sites before you type. | 30% off your first period, yearly $16.09 | `BLACKFRIDAY2026` | Dec 5 | [details](https://bf26-deals.pages.dev/deal/okaytab/) |
 | [TinyShield](https://tinyshield.proxyman.com/pricing) | App firewall and network monitor for macOS. | 30% off all plans, lifetime $69 → $48.30 | `BF2026` | Dec 3 | [details](https://bf26-deals.pages.dev/deal/tinyshield/) |
 | [Exploit Pack](https://www.exploitpack.com/products/exploit-pack) | Exploit development and penetration testing framework with 46,000+ exploits. | 20% off plus lifetime upgrade, €1,200 → €960 | `LIFETIME` |  | [details](https://bf26-deals.pages.dev/deal/exploitpack/) |
+| [Passware Kit Ultimate](https://www.passware.com/) | Password recovery and digital forensics toolkit. | 20% off | `BFCM2026` | Dec 7 | [details](https://bf26-deals.pages.dev/deal/passwarekitultimate/) |
 | [Alias Robotics CSI PRO](https://x.com/AliasRobotics) | Cybersecurity AI for security testing. | Monthly 350 → 199 EUR first month | `BLACKFRIDAY` `BLACKYEAR` |  | [details](https://bf26-deals.pages.dev/deal/aliasroboticscsipro/) |
+| [Malwarebytes Black Friday](https://www.malwarebytes.com/black-friday) | Antivirus and malware protection with an optional VPN. | Standard for $29.99 (3 devices) or Plus with VPN for $39.99 for the first year. ($29.99) |  |  | [details](https://bf26-deals.pages.dev/deal/malwarebytesblackfriday/) |
 
 ## Privacy & Data Removal
 
 | Product | What it is | Offer | Code | Ends | |
 |---|---|---|---|---|---|
+| [YouPlay AdBlock Video Browser](https://apps.apple.com/app/youplayblock/id6751497996) | Video browser that blocks ads on YouTube and YouTube Music. | 100% off lifetime premium |  |  | [details](https://bf26-deals.pages.dev/deal/youplayadblockvideobrowser/) |
 | [AdGuard Family Plan](https://adguard.com/) | Ad blocker and tracker protection for every device in the family. | 91% off lifetime, $169.99 → $14.97 |  |  | [details](https://bf26-deals.pages.dev/deal/adguardfamilyplan/) |
 | [AdGuard Family Plan lifetime](https://www.neowin.net/deals/early-black-friday-deal-a-lifetime-of-adguard-family-at-91-off/) | Ad and tracker blocker for all your family's devices. | 91% off lifetime family plan, $169.99 → $14.97 |  |  | [details](https://bf26-deals.pages.dev/deal/adguardfamilyplanlifetime/) |
 | [Aura Identity Protection](https://www.aura.com/) | Identity theft protection with credit monitoring and insurance. | Up to 66% off, individual from $8/mo |  |  | [details](https://bf26-deals.pages.dev/deal/auraidentityprotection/) |
@@ -93,23 +103,8 @@
 | [Proton](https://proton.me) | Encrypted email, VPN, password manager and cloud storage. | 50% off 1-year Mail Plus and Unlimited | `BF2026NEW` |  | [details](https://bf26-deals.pages.dev/deal/proton/) |
 | [Proton Mail](https://proton.me/mail/black-friday) | End-to-end encrypted email and calendar based in Switzerland. | 50% off annual plan | `BF2026NEW` |  | [details](https://bf26-deals.pages.dev/deal/protonmail/) |
 | [Proton Unlimited](https://proton.me/pricing) | Bundle of Proton Mail, VPN, Drive and Pass with end-to-end encryption. | 50% off 1-year plan, $6.49/mo |  |  | [details](https://bf26-deals.pages.dev/deal/protonunlimited/) |
+| [ShieldFive](https://shieldfive.com/pricing?utm_source=github&utm_medium=listing&utm_campaign=mrs-bf-2026) | Cloud storage that encrypts every file on your device before upload. | Up to 50% off the first year of annual plans |  | Dec 7 | [details](https://bf26-deals.pages.dev/deal/shieldfive/) |
 | [Vault: Photos, Videos & Files](https://apps.apple.com/us/app/vault-photos-videos-files/id6826777976) | Encrypted offline photo and file vault with no ads or tracking. | 50% off Lifetime Pro |  |  | [details](https://bf26-deals.pages.dev/deal/vault/) |
 | [Proton Workspace](https://now.getproton.me/4fqhzkz1ve4y-ojmzz6) | Encrypted email, calendar, drive and VPN for businesses. | 40% off all annual subscriptions |  |  | [details](https://bf26-deals.pages.dev/deal/protonworkspace/) |
 | [SimpleumSafe](https://simpleum.com/en/safe/buy/?utm_source=bf26-trung) | Encrypted vault for private photos and documents on Mac, iPhone and iPad. | 30% off, Mac $99.99 → $69.99 |  | Dec 6 | [details](https://bf26-deals.pages.dev/deal/simpleumsafe/) |
 | [Hushmail](https://www.hushmail.com) | HIPAA-compliant encrypted email and forms for healthcare. | 25% off the first year for new customers |  | Dec 4 | [details](https://bf26-deals.pages.dev/deal/hushmail/) |
-
-## More
-
-| Product | What it is | Offer | Code | Ends | |
-|---|---|---|---|---|---|
-| [Osto](https://www.osto.one/?utm_source=gostudio-curated-deals&utm_medium=github&utm_campaign=bfcm2026) |  | 100% Off on Osto’s Security, Compliance |  |  | [details](https://bf26-deals.pages.dev/deal/osto/) |
-| [Scarlet Shark](https://scarletshark.com/promo/cybermonday2026.html?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) |  | 100% OFF the Basic plan for 5 months | `cybermonday2026` | Jan 30 | [details](https://bf26-deals.pages.dev/deal/scarletshark/) |
-| [YouPlay AdBlock Video Browser](https://apps.apple.com/app/youplayblock/id6751497996) |  | 100% off lifetime premium |  |  | [details](https://bf26-deals.pages.dev/deal/youplayadblockvideobrowser/) |
-| [CyberGhost VPN](https://www.cyberghostvpn.com/en_US/pricing) |  | 83% off |  |  | [details](https://bf26-deals.pages.dev/deal/cyberghostvpn/) |
-| [Keeper, Cyber Week Sale](https://www.keepersecurity.com/affiliate/cyber-week-sale/) |  | 60% off Personal and Family plans and 30% off Business Starter (5+ users) |  | Dec 5 | [details](https://bf26-deals.pages.dev/deal/keepercyberweeksale/) |
-| [ShieldFive](https://shieldfive.com/pricing?utm_source=github&utm_medium=listing&utm_campaign=mrs-bf-2026) |  | Up to 50% off the first year of annual plans |  | Dec 7 | [details](https://bf26-deals.pages.dev/deal/shieldfive/) |
-| [Browserling](https://www.browserling.com/web-testing/pricing) |  | przeglądarka w chmurze - 50% taniej |  |  | [details](https://bf26-deals.pages.dev/deal/browserling/) |
-| [Malwarebytes Black Friday](https://www.malwarebytes.com/black-friday) |  | Standard for $29.99 (3 devices) or Plus with VPN for $39.99 for the first year. ($29.99) |  |  | [details](https://bf26-deals.pages.dev/deal/malwarebytesblackfriday/) |
-| [Surfshark One](https://surfshark.com/pricing) |  | $2.49/mo (2 years + 3 months, $67.23) |  |  | [details](https://bf26-deals.pages.dev/deal/surfsharkone/) |
-| [Things](https://culturedcode.com/things/sale/) |  | aplikacja todo na urządzenia Apple - 30% taniej |  |  | [details](https://bf26-deals.pages.dev/deal/things/) |
-| [Videopoint](https://videopoint.pl/promocja/24963) |  | kursy video - z kodem BLACK każdy kurs 38,90 PLN | `BLACK` |  | [details](https://bf26-deals.pages.dev/deal/videopoint/) |

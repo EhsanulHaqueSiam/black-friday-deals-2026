@@ -1,0 +1,2168 @@
+{
+  "libasblackfriday": {
+    "category": "Health & Lifestyle",
+    "subcategory": "Hobbies & Home",
+    "platforms": [
+      "physical"
+    ],
+    "pricing": "physical",
+    "description": "Indian ethnic wear brand selling kurta sets, anarkalis and sarees."
+  },
+  "life360tilebluetoothtracker4pack": {
+    "category": "Hardware & Electronics",
+    "subcategory": "Accessories & Peripherals",
+    "platforms": [
+      "physical"
+    ],
+    "pricing": "physical",
+    "description": "Bluetooth trackers for finding keys and items, with SOS via the Life360 app."
+  },
+  "linuxfoundationexams": {
+    "category": "Learning",
+    "subcategory": "Cloud & DevOps Certs",
+    "platforms": [
+      "web"
+    ],
+    "pricing": "one-time",
+    "description": "Certification exams for Kubernetes, Linux and cloud native skills."
+  },
+  "liteserver": {
+    "category": "Hosting & Cloud",
+    "subcategory": "VPS & Cloud Servers",
+    "platforms": [
+      "web"
+    ],
+    "pricing": "subscription",
+    "description": "VPS hosting with Ryzen servers in the Netherlands."
+  },
+  "liveagent": {
+    "category": "Business & Finance",
+    "subcategory": "Customer Support & Chat",
+    "platforms": [
+      "web"
+    ],
+    "pricing": "subscription",
+    "description": "Help desk with live chat, email, phone and social inbox plus AI agents."
+  },
+  "loadtide": {
+    "category": "Mac & Desktop Utilities",
+    "subcategory": "Files, Storage & System",
+    "platforms": [
+      "mac"
+    ],
+    "pricing": "one-time",
+    "description": "Download manager for Mac with multi-connection, resumable downloads."
+  },
+  "localinbox": {
+    "category": "Productivity",
+    "subcategory": "Email & Communication",
+    "platforms": [
+      "mac",
+      "windows",
+      "linux",
+      "ios"
+    ],
+    "pricing": "subscription",
+    "description": "Native email client that unifies accounts with on-device AI sorting and drafts."
+  },
+  "logitechflipfoliokeyboardcase13inchforipadproandair": {
+    "category": "Hardware & Electronics",
+    "subcategory": "Accessories & Peripherals",
+    "platforms": [
+      "physical"
+    ],
+    "pricing": "physical",
+    "description": "Keyboard case for the 13-inch iPad Pro and iPad Air from Logitech."
+  },
+  "logitechgblackfriday": {
+    "category": "Hardware & Electronics",
+    "subcategory": "Accessories & Peripherals",
+    "platforms": [
+      "physical"
+    ],
+    "pricing": "physical",
+    "description": "Gaming mice, headsets and racing wheels from Logitech G."
+  },
+  "logitechgproxsuperlight2sewirelessgamingmouse": {
+    "category": "Hardware & Electronics",
+    "subcategory": "Accessories & Peripherals",
+    "platforms": [
+      "physical"
+    ],
+    "pricing": "physical",
+    "description": "Lightweight wireless gaming mouse from Logitech G."
+  },
+  "logitechmxanywhere3smacwirelessmouse": {
+    "category": "Hardware & Electronics",
+    "subcategory": "Accessories & Peripherals",
+    "platforms": [
+      "physical"
+    ],
+    "pricing": "physical",
+    "description": "Compact wireless mouse for Mac from Logitech."
+  },
+  "logitechmxmaster4wirelessmouse": {
+    "category": "Hardware & Electronics",
+    "subcategory": "Accessories & Peripherals",
+    "platforms": [
+      "physical"
+    ],
+    "pricing": "physical",
+    "description": "Ergonomic wireless mouse from Logitech."
+  },
+  "logitechmxmasterwirelessmouse": {
+    "category": "Hardware & Electronics",
+    "subcategory": "Accessories & Peripherals",
+    "platforms": [
+      "physical"
+    ],
+    "pricing": "physical",
+    "description": "Ergonomic wireless mouse with an 8K DPI sensor that tracks on glass."
+  },
+  "lottiefiles": {
+    "category": "Design",
+    "subcategory": "Design & Prototyping Tools",
+    "platforms": [
+      "web"
+    ],
+    "pricing": "subscription",
+    "description": "Platform for creating, editing and shipping Lottie animations."
+  },
+  "luceteailab": {
+    "category": "Learning",
+    "subcategory": "Books & Ebooks",
+    "platforms": [
+      "web"
+    ],
+    "pricing": "one-time",
+    "description": "Guide to thinking critically about answers from AI tools."
+  },
+  "lucideseo": {
+    "category": "Marketing & Sales",
+    "subcategory": "SEO",
+    "platforms": [
+      "web"
+    ],
+    "pricing": "subscription",
+    "description": "AI content writer that grows search and AI visibility in your voice."
+  },
+  "lululemonblackfriday": {
+    "category": "Health & Lifestyle",
+    "subcategory": "Hobbies & Home",
+    "platforms": [
+      "physical"
+    ],
+    "pricing": "physical",
+    "description": "Athletic apparel and accessories brand."
+  },
+  "lumina": {
+    "category": "Mac & Desktop Utilities",
+    "subcategory": "Menu Bar & Dock",
+    "platforms": [
+      "mac"
+    ],
+    "pricing": "one-time",
+    "description": "Control Center style menu bar panel with system stats and utilities for Mac."
+  },
+  "lumozai": {
+    "category": "AI Tools",
+    "subcategory": "AI APIs & Credits",
+    "platforms": [
+      "web"
+    ],
+    "pricing": "credits",
+    "description": "Pay-as-you-go API and studio for image, video, audio and language models."
+  },
+  "lymowoneplus": {
+    "category": "Hardware & Electronics",
+    "subcategory": "Smart Home",
+    "platforms": [
+      "physical"
+    ],
+    "pricing": "physical",
+    "description": "Robotic lawn mower for large yards."
+  },
+  "lyricist": {
+    "category": "Entertainment",
+    "subcategory": "Music",
+    "platforms": [
+      "mac"
+    ],
+    "pricing": "one-time",
+    "description": "Time-synced lyrics for Spotify and Apple Music in a floating card or the notch."
+  },
+  "macandiosblackfridaydeals": {
+    "category": "Bundles & Deal Sites",
+    "subcategory": "Lifetime Deal Marketplaces",
+    "platforms": [
+      "web"
+    ],
+    "pricing": "one-time",
+    "description": "NOT A DEAL: list of other deals, no specific offer."
+  },
+  "macbookneo": {
+    "category": "Hardware & Electronics",
+    "subcategory": "Phones, Tablets & Computers",
+    "platforms": [
+      "physical"
+    ],
+    "pricing": "physical",
+    "description": "Entry-level MacBook laptop from Apple."
+  },
+  "macdraftpro": {
+    "category": "Design",
+    "subcategory": "Design & Prototyping Tools",
+    "platforms": [
+      "mac"
+    ],
+    "pricing": "one-time",
+    "description": "2D CAD and drafting app for Mac for floor plans and technical drawings."
+  },
+  "macosappsstepbystepandescapefromtutorialhell": {
+    "category": "Learning",
+    "subcategory": "Books & Ebooks",
+    "platforms": [
+      "web"
+    ],
+    "pricing": "one-time",
+    "description": "Self-published books on Swift and macOS app development."
+  },
+  "macysblackfriday": {
+    "category": "Hardware & Electronics",
+    "subcategory": "Retailer Sales",
+    "platforms": [
+      "physical"
+    ],
+    "pricing": "physical",
+    "description": "Department store selling apparel, jewelry, footwear and home goods."
+  },
+  "madeinblackfriday": {
+    "category": "Health & Lifestyle",
+    "subcategory": "Hobbies & Home",
+    "platforms": [
+      "physical"
+    ],
+    "pricing": "physical",
+    "description": "Professional-quality cookware brand."
+  },
+  "magicdock": {
+    "category": "Mac & Desktop Utilities",
+    "subcategory": "Menu Bar & Dock",
+    "platforms": [
+      "mac"
+    ],
+    "pricing": "one-time",
+    "description": "Dock customization utility for Mac."
+  },
+  "makerkit": {
+    "category": "Developer Tools",
+    "subcategory": "Boilerplates & Starter Kits",
+    "platforms": [
+      "web"
+    ],
+    "pricing": "one-time",
+    "description": "SaaS starter kits for Next.js, React Router and TanStack Start."
+  },
+  "malwarebytesblackfriday": {
+    "category": "Security & Privacy",
+    "subcategory": "Antivirus & Security Suites",
+    "platforms": [
+      "mac",
+      "windows",
+      "ios",
+      "android"
+    ],
+    "pricing": "subscription",
+    "description": "Antivirus and malware protection with an optional VPN."
+  },
+  "marathon": {
+    "category": "Gaming",
+    "subcategory": "Games & Apps",
+    "platforms": [
+      "windows"
+    ],
+    "pricing": "one-time",
+    "description": "Sci-fi extraction shooter from Bungie."
+  },
+  "markofthedeep": {
+    "category": "Gaming",
+    "subcategory": "Games & Apps",
+    "platforms": [
+      "windows"
+    ],
+    "pricing": "one-time",
+    "description": "Pirate action-adventure Metroidvania game."
+  },
+  "marksspencerindiablackfriday": {
+    "category": "Hardware & Electronics",
+    "subcategory": "Retailer Sales",
+    "platforms": [
+      "physical"
+    ],
+    "pricing": "physical",
+    "description": "Retailer selling clothing, lingerie, home and food products."
+  },
+  "masteringlaraveltesting": {
+    "category": "Learning",
+    "subcategory": "Programming & Tech",
+    "platforms": [
+      "web"
+    ],
+    "pricing": "one-time",
+    "description": "Video course on testing Laravel applications."
+  },
+  "mastersoftheuniversechronicles2026moviebattlecatfigure": {
+    "category": "Health & Lifestyle",
+    "subcategory": "Hobbies & Home",
+    "platforms": [
+      "physical"
+    ],
+    "pricing": "physical",
+    "description": "Deluxe Battle Cat collectible figure from Masters of the Universe."
+  },
+  "mastersoftheuniversepowerswordslashhemanfigure": {
+    "category": "Health & Lifestyle",
+    "subcategory": "Hobbies & Home",
+    "platforms": [
+      "physical"
+    ],
+    "pricing": "physical",
+    "description": "He-Man action figure with Power Sword from the 2026 movie."
+  },
+  "mdashmarkdowntopdf": {
+    "category": "Productivity",
+    "subcategory": "Documents & PDFs",
+    "platforms": [
+      "mac"
+    ],
+    "pricing": "one-time",
+    "description": "Mac app that turns Markdown into clean, print-ready PDFs."
+  },
+  "mdbbootstrapprobundle": {
+    "category": "Design",
+    "subcategory": "UI Kits & Templates",
+    "platforms": [
+      "web"
+    ],
+    "pricing": "one-time",
+    "description": "Bootstrap 5 UI component library with Material Design styling."
+  },
+  "meetgeek": {
+    "category": "Photo, Video & Audio",
+    "subcategory": "Podcasts & Transcription",
+    "platforms": [
+      "web"
+    ],
+    "pricing": "subscription",
+    "description": "AI meeting recorder that transcribes calls and writes summaries."
+  },
+  "meetily": {
+    "category": "Photo, Video & Audio",
+    "subcategory": "Podcasts & Transcription",
+    "platforms": [
+      "mac",
+      "windows"
+    ],
+    "pricing": "subscription",
+    "description": "Open-source AI meeting assistant that records and transcribes locally."
+  },
+  "mejironetwork": {
+    "category": "Hosting & Cloud",
+    "subcategory": "VPS & Cloud Servers",
+    "platforms": [
+      "web"
+    ],
+    "pricing": "subscription",
+    "description": "VPS hosting in Hong Kong and Singapore."
+  },
+  "memecub": {
+    "category": "AI Tools",
+    "subcategory": "Image & Video",
+    "platforms": [
+      "web"
+    ],
+    "pricing": "subscription",
+    "description": "Meme search engine with AI meme placement, plus MCP, API and CLI."
+  },
+  "menuglide": {
+    "category": "Mac & Desktop Utilities",
+    "subcategory": "Menu Bar & Dock",
+    "platforms": [
+      "mac"
+    ],
+    "pricing": "one-time",
+    "description": "Menu bar utility for Mac from Koingo Software."
+  },
+  "metaquest3s": {
+    "category": "Hardware & Electronics",
+    "subcategory": "Accessories & Peripherals",
+    "platforms": [
+      "physical"
+    ],
+    "pricing": "physical",
+    "description": "Standalone VR headset from Meta."
+  },
+  "metaraybanwayfarergen2aiglasses": {
+    "category": "Hardware & Electronics",
+    "subcategory": "Cameras & Drones",
+    "platforms": [
+      "physical"
+    ],
+    "pricing": "physical",
+    "description": "Smart glasses with a 12MP camera, speakers and Meta AI."
+  },
+  "metroiddread": {
+    "category": "Gaming",
+    "subcategory": "Games & Apps",
+    "platforms": [],
+    "pricing": "one-time",
+    "description": "2D action-exploration Metroid game for Nintendo Switch."
+  },
+  "microgrid": {
+    "category": "Gaming",
+    "subcategory": "Games & Apps",
+    "platforms": [
+      "windows"
+    ],
+    "pricing": "one-time",
+    "description": "Racing team management sim game."
+  },
+  "microcenter9800x3d": {
+    "category": "Hardware & Electronics",
+    "subcategory": "Accessories & Peripherals",
+    "platforms": [
+      "physical"
+    ],
+    "pricing": "physical",
+    "description": "PC build bundle with Ryzen 7 9800X3D, motherboard and 32GB DDR5."
+  },
+  "microesim": {
+    "category": "Health & Lifestyle",
+    "subcategory": "Travel & Navigation",
+    "platforms": [
+      "ios",
+      "android"
+    ],
+    "pricing": "one-time",
+    "description": "Travel eSIM data plans for international trips."
+  },
+  "microsoftstoreblackfriday": {
+    "category": "Hardware & Electronics",
+    "subcategory": "Retailer Sales",
+    "platforms": [
+      "physical"
+    ],
+    "pricing": "physical",
+    "description": "Microsoft's store for Surface devices, Xbox and PC accessories."
+  },
+  "microsoftsurfacelaptop": {
+    "category": "Hardware & Electronics",
+    "subcategory": "Phones, Tablets & Computers",
+    "platforms": [
+      "physical"
+    ],
+    "pricing": "physical",
+    "description": "Snapdragon X Elite laptop from Microsoft."
+  },
+  "microsoftwindows11homeprolifetimelicense": {
+    "category": "Mac & Desktop Utilities",
+    "subcategory": "Files, Storage & System",
+    "platforms": [
+      "windows"
+    ],
+    "pricing": "one-time",
+    "description": "Lifetime license for Windows 11 Home or Pro."
+  },
+  "mieleguardl1allfloor": {
+    "category": "Health & Lifestyle",
+    "subcategory": "Hobbies & Home",
+    "platforms": [
+      "physical"
+    ],
+    "pricing": "physical",
+    "description": "Canister vacuum cleaner from Miele for all floor types."
+  },
+  "milestones": {
+    "category": "Productivity",
+    "subcategory": "Tasks & Projects",
+    "platforms": [
+      "mac"
+    ],
+    "pricing": "one-time",
+    "description": "Project management app built around timelines and milestones."
+  },
+  "milkshake": {
+    "category": "Websites & E-commerce",
+    "subcategory": "Website Builders & No-Code",
+    "platforms": [
+      "ios",
+      "android"
+    ],
+    "pricing": "subscription",
+    "description": "Builds a website or link-in-bio page from your phone."
+  },
+  "mingcute": {
+    "category": "Design",
+    "subcategory": "Icons, Fonts & Illustrations",
+    "platforms": [
+      "web"
+    ],
+    "pricing": "one-time",
+    "description": "Open source icon library with a Pro set and a Figma UI kit."
+  },
+  "minisforum": {
+    "category": "Hardware & Electronics",
+    "subcategory": "Phones, Tablets & Computers",
+    "platforms": [
+      "physical"
+    ],
+    "pricing": "physical",
+    "description": "Compact mini PCs and NAS boxes for homelabs and workstations."
+  },
+  "mintmobile": {
+    "category": "Hardware & Electronics",
+    "subcategory": "Phones, Tablets & Computers",
+    "platforms": [
+      "physical"
+    ],
+    "pricing": "subscription",
+    "description": "Prepaid US mobile carrier with low-cost phone plans."
+  },
+  "mivocloud": {
+    "category": "Hosting & Cloud",
+    "subcategory": "VPS & Cloud Servers",
+    "platforms": [
+      "web"
+    ],
+    "pricing": "subscription",
+    "description": "VPS hosting provider with servers in Europe."
+  },
+  "mokobarablackfridaysale": {
+    "category": "Health & Lifestyle",
+    "subcategory": "Travel & Navigation",
+    "platforms": [
+      "physical"
+    ],
+    "pricing": "physical",
+    "description": "Suitcases, backpacks and travel bags brand."
+  },
+  "molyin": {
+    "category": "AI Tools",
+    "subcategory": "Image & Video",
+    "platforms": [
+      "web"
+    ],
+    "pricing": "subscription",
+    "description": "AI studio for generating video, images and music with top models."
+  },
+  "monosblackfriday": {
+    "category": "Health & Lifestyle",
+    "subcategory": "Travel & Navigation",
+    "platforms": [
+      "physical"
+    ],
+    "pricing": "physical",
+    "description": "Luggage and travel accessories brand."
+  },
+  "moodsk": {
+    "category": "Mac & Desktop Utilities",
+    "subcategory": "Files, Storage & System",
+    "platforms": [
+      "mac"
+    ],
+    "pricing": "one-time",
+    "description": "Mac customization app for wallpapers, folder icons, widgets and cursors."
+  },
+  "motorolablackfridaydeals": {
+    "category": "Hardware & Electronics",
+    "subcategory": "Phones, Tablets & Computers",
+    "platforms": [
+      "physical"
+    ],
+    "pricing": "physical",
+    "description": "Unlocked razr and moto g smartphones from Motorola."
+  },
+  "motorolamotogpower2026prepaidsmartphone": {
+    "category": "Hardware & Electronics",
+    "subcategory": "Phones, Tablets & Computers",
+    "platforms": [
+      "physical"
+    ],
+    "pricing": "physical",
+    "description": "Prepaid Android smartphone from Motorola."
+  },
+  "motorolamotogstylus": {
+    "category": "Hardware & Electronics",
+    "subcategory": "Phones, Tablets & Computers",
+    "platforms": [
+      "physical"
+    ],
+    "pricing": "physical",
+    "description": "Unlocked Android smartphone with a built-in stylus."
+  },
+  "motorolamotogstylus5g2025prepaid": {
+    "category": "Hardware & Electronics",
+    "subcategory": "Phones, Tablets & Computers",
+    "platforms": [
+      "physical"
+    ],
+    "pricing": "physical",
+    "description": "Prepaid 5G Android phone with stylus for Straight Talk."
+  },
+  "mozaracingblackfriday": {
+    "category": "Hardware & Electronics",
+    "subcategory": "Accessories & Peripherals",
+    "platforms": [
+      "physical"
+    ],
+    "pricing": "physical",
+    "description": "Sim racing wheel bases, wheels and pedals."
+  },
+  "msiaegisgamingdesktop": {
+    "category": "Hardware & Electronics",
+    "subcategory": "Phones, Tablets & Computers",
+    "platforms": [
+      "physical"
+    ],
+    "pricing": "physical",
+    "description": "Gaming desktop PC from MSI."
+  },
+  "msicodexgamingdesktop": {
+    "category": "Hardware & Electronics",
+    "subcategory": "Phones, Tablets & Computers",
+    "platforms": [
+      "physical"
+    ],
+    "pricing": "physical",
+    "description": "Prebuilt gaming desktop with Ryzen 7 and RTX 5060 Ti."
+  },
+  "msicodexz2gamingdesktop": {
+    "category": "Hardware & Electronics",
+    "subcategory": "Phones, Tablets & Computers",
+    "platforms": [
+      "physical"
+    ],
+    "pricing": "physical",
+    "description": "Prebuilt gaming desktop PC from MSI."
+  },
+  "msicodexz2cgamingdesktop": {
+    "category": "Hardware & Electronics",
+    "subcategory": "Phones, Tablets & Computers",
+    "platforms": [
+      "physical"
+    ],
+    "pricing": "physical",
+    "description": "Compact prebuilt gaming desktop from MSI."
+  },
+  "msicrosshairgaminglaptop": {
+    "category": "Hardware & Electronics",
+    "subcategory": "Phones, Tablets & Computers",
+    "platforms": [
+      "physical"
+    ],
+    "pricing": "physical",
+    "description": "16-inch gaming laptop with Ryzen 9 and RTX 5070."
+  },
+  "msimag272urdfae1627inch4kuhd320hzipsgamingmonitor": {
+    "category": "Hardware & Electronics",
+    "subcategory": "Accessories & Peripherals",
+    "platforms": [
+      "physical"
+    ],
+    "pricing": "physical",
+    "description": "27-inch 4K 320Hz IPS gaming monitor from MSI."
+  },
+  "msimaga650gnii650wgamingpowersupply": {
+    "category": "Hardware & Electronics",
+    "subcategory": "Accessories & Peripherals",
+    "platforms": [
+      "physical"
+    ],
+    "pricing": "physical",
+    "description": "650W ATX power supply from MSI."
+  },
+  "msimaga750glspcie5750wpsu": {
+    "category": "Hardware & Electronics",
+    "subcategory": "Accessories & Peripherals",
+    "platforms": [
+      "physical"
+    ],
+    "pricing": "physical",
+    "description": "750W 80 Plus Gold modular ATX 3.1 power supply."
+  },
+  "msimpga1000gs1000wpowersupply": {
+    "category": "Hardware & Electronics",
+    "subcategory": "Accessories & Peripherals",
+    "platforms": [
+      "physical"
+    ],
+    "pricing": "physical",
+    "description": "1000W ATX power supply from MSI."
+  },
+  "msimpgcoreliquidp13360": {
+    "category": "Hardware & Electronics",
+    "subcategory": "Accessories & Peripherals",
+    "platforms": [
+      "physical"
+    ],
+    "pricing": "physical",
+    "description": "360mm AIO liquid cooler with an LCD pump display."
+  },
+  "msiprestige16aicopilotlaptop": {
+    "category": "Hardware & Electronics",
+    "subcategory": "Phones, Tablets & Computers",
+    "platforms": [
+      "physical"
+    ],
+    "pricing": "physical",
+    "description": "16-inch OLED Copilot+ laptop with Intel Core Ultra."
+  },
+  "msirtx5060ti16gventus2xocblackplus": {
+    "category": "Hardware & Electronics",
+    "subcategory": "Accessories & Peripherals",
+    "platforms": [
+      "physical"
+    ],
+    "pricing": "physical",
+    "description": "GeForce RTX 5060 Ti 16GB graphics card from MSI."
+  },
+  "msistealth16rtx5070tigaminglaptop": {
+    "category": "Hardware & Electronics",
+    "subcategory": "Phones, Tablets & Computers",
+    "platforms": [
+      "physical"
+    ],
+    "pricing": "physical",
+    "description": "16-inch OLED gaming laptop with RTX 5070 Ti."
+  },
+  "msix870egamingpluswifimotherboard": {
+    "category": "Hardware & Electronics",
+    "subcategory": "Accessories & Peripherals",
+    "platforms": [
+      "physical"
+    ],
+    "pricing": "physical",
+    "description": "AM5 X870E motherboard with Wi-Fi from MSI."
+  },
+  "mycosis": {
+    "category": "Gaming",
+    "subcategory": "Games & Apps",
+    "platforms": [
+      "windows"
+    ],
+    "pricing": "one-time",
+    "description": "Indie PC game on Steam."
+  },
+  "myntrablackfridaysale": {
+    "category": "Hardware & Electronics",
+    "subcategory": "Retailer Sales",
+    "platforms": [
+      "physical"
+    ],
+    "pricing": "physical",
+    "description": "Indian online fashion and lifestyle retailer."
+  },
+  "namecheapblackfriday2026domaindeals": {
+    "category": "Hosting & Cloud",
+    "subcategory": "Domains",
+    "platforms": [
+      "web"
+    ],
+    "pricing": "subscription",
+    "description": "Domain registrar and web hosting provider."
+  },
+  "nativeinstruments": {
+    "category": "Photo, Video & Audio",
+    "subcategory": "Music & Audio Production",
+    "platforms": [
+      "mac",
+      "windows"
+    ],
+    "pricing": "one-time",
+    "description": "Virtual instruments, sample libraries and audio effects."
+  },
+  "navicat": {
+    "category": "Developer Tools",
+    "subcategory": "Databases & API Clients",
+    "platforms": [
+      "mac",
+      "windows",
+      "linux"
+    ],
+    "pricing": "one-time",
+    "description": "Desktop database client for MySQL, PostgreSQL, MongoDB and more."
+  },
+  "needle": {
+    "category": "Mac & Desktop Utilities",
+    "subcategory": "Menu Bar & Dock",
+    "platforms": [
+      "mac"
+    ],
+    "pricing": "one-time",
+    "description": "NOT A DEAL: free open-source app, no offer."
+  },
+  "needlz": {
+    "category": "Business & Finance",
+    "subcategory": "Team & Operations",
+    "platforms": [
+      "ios"
+    ],
+    "pricing": "subscription",
+    "description": "Studio management iPhone app for independent tattoo artists."
+  },
+  "neewer": {
+    "category": "Hardware & Electronics",
+    "subcategory": "Cameras & Drones",
+    "platforms": [
+      "physical"
+    ],
+    "pricing": "physical",
+    "description": "Photo and video lights, tripods and studio accessories."
+  },
+  "neverwinternights2enhancededition": {
+    "category": "Gaming",
+    "subcategory": "Games & Apps",
+    "platforms": [
+      "windows"
+    ],
+    "pricing": "one-time",
+    "description": "Dungeons & Dragons role-playing game."
+  },
+  "newegg100giftcard": {
+    "category": "Hardware & Electronics",
+    "subcategory": "Retailer Sales",
+    "platforms": [
+      "physical"
+    ],
+    "pricing": "physical",
+    "description": "Gift card for the Newegg electronics store."
+  },
+  "newegg5800x3d": {
+    "category": "Hardware & Electronics",
+    "subcategory": "Accessories & Peripherals",
+    "platforms": [
+      "physical"
+    ],
+    "pricing": "physical",
+    "description": "PC combo with Ryzen 7 5800X3D, RAM, SSD, motherboard and cooler."
+  },
+  "neweggmbstarterkit": {
+    "category": "Hardware & Electronics",
+    "subcategory": "Accessories & Peripherals",
+    "platforms": [
+      "physical"
+    ],
+    "pricing": "physical",
+    "description": "Motherboard, CPU, memory and SSD starter kit bundle."
+  },
+  "nexapilot": {
+    "category": "Business & Finance",
+    "subcategory": "Accounting & Invoicing",
+    "platforms": [
+      "web"
+    ],
+    "pricing": "subscription",
+    "description": "Accounts receivable and payment reminders synced with Xero and QuickBooks."
+  },
+  "nicejob": {
+    "category": "Marketing & Sales",
+    "subcategory": "Ads, Leads & Outreach",
+    "platforms": [
+      "web"
+    ],
+    "pricing": "subscription",
+    "description": "Review collection and reputation marketing for small businesses."
+  },
+  "nikeblackfriday": {
+    "category": "Health & Lifestyle",
+    "subcategory": "Hobbies & Home",
+    "platforms": [
+      "physical"
+    ],
+    "pricing": "physical",
+    "description": "Athletic shoes and apparel."
+  },
+  "nikond780dslrcamera": {
+    "category": "Hardware & Electronics",
+    "subcategory": "Cameras & Drones",
+    "platforms": [
+      "physical"
+    ],
+    "pricing": "physical",
+    "description": "24.5MP full-frame DSLR camera with 4K video."
+  },
+  "nikonz30": {
+    "category": "Hardware & Electronics",
+    "subcategory": "Cameras & Drones",
+    "platforms": [
+      "physical"
+    ],
+    "pricing": "physical",
+    "description": "4K mirrorless camera for creators, with a wide-angle zoom lens."
+  },
+  "nikonz30mirrorlesscamerawithwideanglezoomlens": {
+    "category": "Hardware & Electronics",
+    "subcategory": "Cameras & Drones",
+    "platforms": [
+      "physical"
+    ],
+    "pricing": "physical",
+    "description": "Compact 4K mirrorless camera for creators with a wide-angle zoom lens."
+  },
+  "nikonz5fullframemirrorlesscamera": {
+    "category": "Hardware & Electronics",
+    "subcategory": "Cameras & Drones",
+    "platforms": [
+      "physical"
+    ],
+    "pricing": "physical",
+    "description": "24.3MP compact full-frame mirrorless camera."
+  },
+  "nikonz8": {
+    "category": "Hardware & Electronics",
+    "subcategory": "Cameras & Drones",
+    "platforms": [
+      "physical"
+    ],
+    "pricing": "physical",
+    "description": "45.7MP full-frame mirrorless camera for stills and video."
+  },
+  "nikonzfc": {
+    "category": "Hardware & Electronics",
+    "subcategory": "Cameras & Drones",
+    "platforms": [
+      "physical"
+    ],
+    "pricing": "physical",
+    "description": "Retro-styled 20.9MP mirrorless camera with 4K video."
+  },
+  "ninjablackfridaysale": {
+    "category": "Health & Lifestyle",
+    "subcategory": "Hobbies & Home",
+    "platforms": [
+      "physical"
+    ],
+    "pricing": "physical",
+    "description": "Air fryers, blenders, coffee makers and grills."
+  },
+  "ninjaslushi96ozfrozendrinkmaker": {
+    "category": "Health & Lifestyle",
+    "subcategory": "Hobbies & Home",
+    "platforms": [
+      "physical"
+    ],
+    "pricing": "physical",
+    "description": "Frozen drink and slushie maker."
+  },
+  "nintendoeshopsale": {
+    "category": "Gaming",
+    "subcategory": "Game Stores & Sales",
+    "platforms": [],
+    "pricing": "one-time",
+    "description": "Nintendo's digital store for Switch games."
+  },
+  "nintendoswitch2mariokartworldbundle12monthnintendoswitchonlineexpansionpack": {
+    "category": "Hardware & Electronics",
+    "subcategory": "Phones, Tablets & Computers",
+    "platforms": [
+      "physical"
+    ],
+    "pricing": "physical",
+    "description": "Nintendo Switch 2 console with Mario Kart World and a year of Switch Online."
+  },
+  "nintendoswitch2mariokartworldbundle": {
+    "category": "Hardware & Electronics",
+    "subcategory": "Phones, Tablets & Computers",
+    "platforms": [
+      "physical"
+    ],
+    "pricing": "physical",
+    "description": "Nintendo Switch 2 console bundled with Mario Kart World."
+  },
+  "nintendoswitchandswitch2digitalgames": {
+    "category": "Gaming",
+    "subcategory": "Games & Apps",
+    "platforms": [],
+    "pricing": "one-time",
+    "description": "Digital Nintendo Switch and Switch 2 games."
+  },
+  "nocala": {
+    "category": "Health & Lifestyle",
+    "subcategory": "Health & Mental Wellbeing",
+    "platforms": [
+      "ios"
+    ],
+    "pricing": "one-time",
+    "description": "Turns your wake-up time into a calm evening plan."
+  },
+  "noralia": {
+    "category": "Health & Lifestyle",
+    "subcategory": "Health & Mental Wellbeing",
+    "platforms": [
+      "ios",
+      "android"
+    ],
+    "pricing": "one-time",
+    "description": "Period and cycle tracker app."
+  },
+  "norwegiancruiselineblackfriday": {
+    "category": "Health & Lifestyle",
+    "subcategory": "Travel & Navigation",
+    "platforms": [
+      "web"
+    ],
+    "pricing": "one-time",
+    "description": "Cruise line with sailings to the Caribbean, Europe, Alaska and more."
+  },
+  "notmytempo": {
+    "category": "Photo, Video & Audio",
+    "subcategory": "Music & Audio Production",
+    "platforms": [
+      "ios"
+    ],
+    "pricing": "subscription",
+    "description": "Voice-controlled metronome for musicians."
+  },
+  "notchnookpro": {
+    "category": "Mac & Desktop Utilities",
+    "subcategory": "Menu Bar & Dock",
+    "platforms": [
+      "mac"
+    ],
+    "pricing": "one-time",
+    "description": "Turns the MacBook notch into a widget and file shelf."
+  },
+  "nothingheadphone": {
+    "category": "Hardware & Electronics",
+    "subcategory": "Audio",
+    "platforms": [
+      "physical"
+    ],
+    "pricing": "physical",
+    "description": "Over-ear noise-cancelling headphones from Nothing."
+  },
+  "nothingphone": {
+    "category": "Hardware & Electronics",
+    "subcategory": "Phones, Tablets & Computers",
+    "platforms": [
+      "physical"
+    ],
+    "pricing": "physical",
+    "description": "Android flagship smartphone from Nothing."
+  },
+  "nuntly": {
+    "category": "Developer Tools",
+    "subcategory": "Backend, APIs & Infra",
+    "platforms": [
+      "web"
+    ],
+    "pricing": "subscription",
+    "description": "Transactional email API for developers with EU hosting."
+  },
+  "nykaapinkfridaysale": {
+    "category": "Hardware & Electronics",
+    "subcategory": "Retailer Sales",
+    "platforms": [
+      "physical"
+    ],
+    "pricing": "physical",
+    "description": "Indian beauty and fashion retailer."
+  },
+  "offgridaipro": {
+    "category": "AI Tools",
+    "subcategory": "Chat & Assistants",
+    "platforms": [
+      "mac",
+      "windows",
+      "linux",
+      "ios",
+      "android"
+    ],
+    "pricing": "one-time",
+    "description": "Private on-device AI for meeting notes, dictation, writing and chat."
+  },
+  "oldnavyblackfriday": {
+    "category": "Health & Lifestyle",
+    "subcategory": "Hobbies & Home",
+    "platforms": [
+      "physical"
+    ],
+    "pricing": "physical",
+    "description": "Clothing brand for women, men and kids."
+  },
+  "olympiatoolsfoldablepushcartdolly600lb": {
+    "category": "Health & Lifestyle",
+    "subcategory": "Hobbies & Home",
+    "platforms": [
+      "physical"
+    ],
+    "pricing": "physical",
+    "description": "Foldable push cart dolly rated for 600 lb."
+  },
+  "onbuzz": {
+    "category": "AI Tools",
+    "subcategory": "Automation & Workflows",
+    "platforms": [
+      "web"
+    ],
+    "pricing": "subscription",
+    "description": "Team of AI agents with roles and tools that hand work to each other."
+  },
+  "onceuponyourmac12macappsbundle": {
+    "category": "Bundles & Deal Sites",
+    "subcategory": "Bundles",
+    "platforms": [
+      "mac"
+    ],
+    "pricing": "one-time",
+    "description": "Collection of 12 indie Mac apps for productivity and file management."
+  },
+  "one": {
+    "category": "Hosting & Cloud",
+    "subcategory": "Web & WordPress Hosting",
+    "platforms": [
+      "web"
+    ],
+    "pricing": "subscription",
+    "description": "NOT A DEAL: no specific offer. Web hosting, domains and email."
+  },
+  "onn43inch1080pfhdsmarttvpoweredbyvizio": {
+    "category": "Hardware & Electronics",
+    "subcategory": "Smart Home",
+    "platforms": [
+      "physical"
+    ],
+    "pricing": "physical",
+    "description": "43-inch 1080p smart TV powered by VIZIO."
+  },
+  "ooniblackfriday": {
+    "category": "Health & Lifestyle",
+    "subcategory": "Hobbies & Home",
+    "platforms": [
+      "physical"
+    ],
+    "pricing": "physical",
+    "description": "Pizza ovens and outdoor cooking gear."
+  },
+  "openllm": {
+    "category": "AI Tools",
+    "subcategory": "AI APIs & Credits",
+    "platforms": [
+      "mac",
+      "linux",
+      "web"
+    ],
+    "pricing": "subscription",
+    "description": "Connects AI subscriptions, local models and API keys for use in any app."
+  },
+  "opporeno165gsmartphone": {
+    "category": "Hardware & Electronics",
+    "subcategory": "Phones, Tablets & Computers",
+    "platforms": [
+      "physical"
+    ],
+    "pricing": "physical",
+    "description": "5G Android smartphone with a 120Hz AMOLED display."
+  },
+  "oraclip": {
+    "category": "Photo, Video & Audio",
+    "subcategory": "Screen Recording",
+    "platforms": [
+      "mac"
+    ],
+    "pricing": "subscription",
+    "description": "Screen capture and clip tool for creators."
+  },
+  "oralbioseries3limitedelectrictoothbrush": {
+    "category": "Health & Lifestyle",
+    "subcategory": "Health & Mental Wellbeing",
+    "platforms": [
+      "physical"
+    ],
+    "pricing": "physical",
+    "description": "Rechargeable electric toothbrush from Oral-B."
+  },
+  "orderofthesinkingstar": {
+    "category": "Gaming",
+    "subcategory": "Games & Apps",
+    "platforms": [
+      "windows"
+    ],
+    "pricing": "one-time",
+    "description": "Large puzzle adventure game."
+  },
+  "ospreydayliteexpandabletravelpack": {
+    "category": "Health & Lifestyle",
+    "subcategory": "Travel & Navigation",
+    "platforms": [
+      "physical"
+    ],
+    "pricing": "physical",
+    "description": "Expandable carry-on travel backpack with a laptop sleeve."
+  },
+  "osto": {
+    "category": "Security & Privacy",
+    "subcategory": "Antivirus & Security Suites",
+    "platforms": [
+      "web"
+    ],
+    "pricing": "subscription",
+    "description": "Cybersecurity and compliance platform for startups."
+  },
+  "ouiheberg": {
+    "category": "Hosting & Cloud",
+    "subcategory": "VPS & Cloud Servers",
+    "platforms": [
+      "web"
+    ],
+    "pricing": "subscription",
+    "description": "VPS hosting with Intel Xeon servers."
+  },
+  "ouraring5": {
+    "category": "Hardware & Electronics",
+    "subcategory": "Accessories & Peripherals",
+    "platforms": [
+      "physical"
+    ],
+    "pricing": "physical",
+    "description": "Smart ring that tracks sleep, activity and health."
+  },
+  "outboundhotelsblackfriday": {
+    "category": "Health & Lifestyle",
+    "subcategory": "Travel & Navigation",
+    "platforms": [
+      "web"
+    ],
+    "pricing": "one-time",
+    "description": "Hotels in outdoor and adventure destinations."
+  },
+  "outerwilds": {
+    "category": "Gaming",
+    "subcategory": "Games & Apps",
+    "platforms": [
+      "windows"
+    ],
+    "pricing": "one-time",
+    "description": "Space exploration mystery game built around a time loop."
+  },
+  "outriggercybersale": {
+    "category": "Health & Lifestyle",
+    "subcategory": "Travel & Navigation",
+    "platforms": [
+      "web"
+    ],
+    "pricing": "one-time",
+    "description": "Beach resorts in Hawaii, Fiji, the Maldives and more."
+  },
+  "packetra": {
+    "category": "Hosting & Cloud",
+    "subcategory": "VPS & Cloud Servers",
+    "platforms": [
+      "web"
+    ],
+    "pricing": "subscription",
+    "description": "KVM VPS hosting in Switzerland."
+  },
+  "pagecub": {
+    "category": "Health & Lifestyle",
+    "subcategory": "Family, Kids & Relationships",
+    "platforms": [
+      "web"
+    ],
+    "pricing": "one-time",
+    "description": "Personalized illustrated storybooks written around your child."
+  },
+  "pagethen": {
+    "category": "Developer Tools",
+    "subcategory": "Monitoring & Analytics",
+    "platforms": [
+      "web",
+      "browser-extension"
+    ],
+    "pricing": "one-time",
+    "description": "Captures web pages on a schedule and shows visual changes over time."
+  },
+  "painkiller": {
+    "category": "Gaming",
+    "subcategory": "Games & Apps",
+    "platforms": [
+      "windows"
+    ],
+    "pricing": "one-time",
+    "description": "First-person shooter game."
+  },
+  "paradisehosting": {
+    "category": "Hosting & Cloud",
+    "subcategory": "VPS & Cloud Servers",
+    "platforms": [
+      "web"
+    ],
+    "pricing": "subscription",
+    "description": "Dedicated servers in New York."
+  },
+  "partnerlens": {
+    "category": "Business & Finance",
+    "subcategory": "Startup & Indie Tools",
+    "platforms": [
+      "web"
+    ],
+    "pricing": "subscription",
+    "description": "Market intelligence for Shopify app developers: ranks, rivals and reviews."
+  },
+  "passmaker": {
+    "category": "Productivity",
+    "subcategory": "Documents & PDFs",
+    "platforms": [
+      "ios"
+    ],
+    "pricing": "one-time",
+    "description": "Creates Apple Wallet passes on iPhone and iPad."
+  },
+  "passwarekitultimate": {
+    "category": "Security & Privacy",
+    "subcategory": "Antivirus & Security Suites",
+    "platforms": [
+      "windows"
+    ],
+    "pricing": "one-time",
+    "description": "Password recovery and digital forensics toolkit."
+  },
+  "pastebox": {
+    "category": "Mac & Desktop Utilities",
+    "subcategory": "Clipboard, Launchers & Keyboard",
+    "platforms": [
+      "mac"
+    ],
+    "pricing": "one-time",
+    "description": "Searchable clipboard history and persistent scratchpad for Mac."
+  },
+  "paulmiharshblackfriday": {
+    "category": "Health & Lifestyle",
+    "subcategory": "Hobbies & Home",
+    "platforms": [
+      "physical"
+    ],
+    "pricing": "physical",
+    "description": "Indian designer wear including sarees and lehengas."
+  },
+  "peakdesign": {
+    "category": "Hardware & Electronics",
+    "subcategory": "Cameras & Drones",
+    "platforms": [
+      "physical"
+    ],
+    "pricing": "physical",
+    "description": "Camera straps, clips, travel tripods and bags."
+  },
+  "pentiment": {
+    "category": "Gaming",
+    "subcategory": "Games & Apps",
+    "platforms": [
+      "windows"
+    ],
+    "pricing": "one-time",
+    "description": "Narrative adventure game set in 16th-century Bavaria."
+  },
+  "phoaly": {
+    "category": "Photo, Video & Audio",
+    "subcategory": "Photo Editing",
+    "platforms": [
+      "mac"
+    ],
+    "pricing": "one-time",
+    "description": "Photo organizing and editing app."
+  },
+  "piccalilli": {
+    "category": "Learning",
+    "subcategory": "Programming & Tech",
+    "platforms": [
+      "web"
+    ],
+    "pricing": "one-time",
+    "description": "Front-end web development courses on CSS, JavaScript and accessibility."
+  },
+  "pika": {
+    "category": "AI Tools",
+    "subcategory": "Image & Video",
+    "platforms": [
+      "web"
+    ],
+    "pricing": "subscription",
+    "description": "AI video generation with a web app, API and MCP access."
+  },
+  "pimjoblackfridaydeals": {
+    "category": "Bundles & Deal Sites",
+    "subcategory": "Lifetime Deal Marketplaces",
+    "platforms": [
+      "web"
+    ],
+    "pricing": "one-time",
+    "description": "NOT A DEAL: list of other deals, no specific offer."
+  },
+  "pixeldojo": {
+    "category": "AI Tools",
+    "subcategory": "Image & Video",
+    "platforms": [
+      "web"
+    ],
+    "pricing": "subscription",
+    "description": "One subscription for top AI image and video models."
+  },
+  "playstationdualsenseedgewirelesscontroller": {
+    "category": "Hardware & Electronics",
+    "subcategory": "Accessories & Peripherals",
+    "platforms": [
+      "physical"
+    ],
+    "pricing": "physical",
+    "description": "Pro wireless controller for PlayStation 5."
+  },
+  "pnynvidiageforcertx5080octriplefan": {
+    "category": "Hardware & Electronics",
+    "subcategory": "Accessories & Peripherals",
+    "platforms": [
+      "physical"
+    ],
+    "pricing": "physical",
+    "description": "GeForce RTX 5080 16GB graphics card from PNY."
+  },
+  "pocox8ssmartphone5g": {
+    "category": "Hardware & Electronics",
+    "subcategory": "Phones, Tablets & Computers",
+    "platforms": [
+      "physical"
+    ],
+    "pricing": "physical",
+    "description": "5G Android smartphone with Snapdragon 7 Gen 4."
+  },
+  "pomelohost": {
+    "category": "Hosting & Cloud",
+    "subcategory": "VPS & Cloud Servers",
+    "platforms": [
+      "web"
+    ],
+    "pricing": "subscription",
+    "description": "VPS hosting with AMD EPYC servers in Florida."
+  },
+  "porkbun": {
+    "category": "Hosting & Cloud",
+    "subcategory": "Domains",
+    "platforms": [
+      "web"
+    ],
+    "pricing": "subscription",
+    "description": "Domain registrar with hosting and email."
+  },
+  "pound": {
+    "category": "Health & Lifestyle",
+    "subcategory": "Health & Mental Wellbeing",
+    "platforms": [
+      "ios"
+    ],
+    "pricing": "one-time",
+    "description": "iPhone app that helps you pace your drinking."
+  },
+  "powercoloramdradeonrx9060xtreaper16gb": {
+    "category": "Hardware & Electronics",
+    "subcategory": "Accessories & Peripherals",
+    "platforms": [
+      "physical"
+    ],
+    "pricing": "physical",
+    "description": "Radeon RX 9060 XT 16GB graphics card from PowerColor."
+  },
+  "productshotai": {
+    "category": "AI Tools",
+    "subcategory": "Image & Video",
+    "platforms": [
+      "web"
+    ],
+    "pricing": "subscription",
+    "description": "AI product photo generator for online stores."
+  },
+  "propixel": {
+    "category": "Photo, Video & Audio",
+    "subcategory": "Photo Editing",
+    "platforms": [
+      "mac"
+    ],
+    "pricing": "one-time",
+    "description": "Mac app that resizes, converts and optimizes images for the web."
+  },
+  "proweblook": {
+    "category": "Developer Tools",
+    "subcategory": "Backend, APIs & Infra",
+    "platforms": [
+      "web"
+    ],
+    "pricing": "credits",
+    "description": "APIs for phone, email and WhatsApp number validation and lookups."
+  },
+  "publicmobile": {
+    "category": "Hardware & Electronics",
+    "subcategory": "Phones, Tablets & Computers",
+    "platforms": [
+      "physical"
+    ],
+    "pricing": "subscription",
+    "description": "Canadian prepaid mobile carrier with 5G phone plans."
+  },
+  "pubtoo": {
+    "category": "Productivity",
+    "subcategory": "Documents & PDFs",
+    "platforms": [
+      "mac",
+      "windows"
+    ],
+    "pricing": "one-time",
+    "description": "Desktop tool for creating ebooks and publications."
+  },
+  "pulsar": {
+    "category": "Mac & Desktop Utilities",
+    "subcategory": "Files, Storage & System",
+    "platforms": [
+      "mac"
+    ],
+    "pricing": "one-time",
+    "description": "Logs performance spikes on your Mac and replays which processes caused them."
+  },
+  "pulsedmedia": {
+    "category": "Hosting & Cloud",
+    "subcategory": "Cloud Storage & Backup",
+    "platforms": [
+      "web"
+    ],
+    "pricing": "subscription",
+    "description": "Seedboxes and storage servers."
+  },
+  "pulselitecomplete": {
+    "category": "Design",
+    "subcategory": "Stock Photos, Video & Music",
+    "platforms": [
+      "web"
+    ],
+    "pricing": "one-time",
+    "description": "408 game UI sound effects in WAV and OGG with a Godot script."
+  },
+  "pumablackfriday": {
+    "category": "Health & Lifestyle",
+    "subcategory": "Hobbies & Home",
+    "platforms": [
+      "physical"
+    ],
+    "pricing": "physical",
+    "description": "Sports shoes, apparel and accessories."
+  },
+  "pumaindiablackfriday": {
+    "category": "Health & Lifestyle",
+    "subcategory": "Hobbies & Home",
+    "platforms": [
+      "physical"
+    ],
+    "pricing": "physical",
+    "description": "Sports shoes, apparel and accessories."
+  },
+  "purevoltage": {
+    "category": "Hosting & Cloud",
+    "subcategory": "VPS & Cloud Servers",
+    "platforms": [
+      "web"
+    ],
+    "pricing": "subscription",
+    "description": "VPS and dedicated server hosting."
+  },
+  "push": {
+    "category": "Developer Tools",
+    "subcategory": "Git, CI & DevOps",
+    "platforms": [
+      "mac"
+    ],
+    "pricing": "one-time",
+    "description": "Menu bar app that tracks unpushed commits across repos and worktrees."
+  },
+  "pythonmorsels": {
+    "category": "Learning",
+    "subcategory": "Programming & Tech",
+    "platforms": [
+      "web"
+    ],
+    "pricing": "one-time",
+    "description": "Weekly Python exercises and screencasts for developers past the basics."
+  },
+  "qidi": {
+    "category": "Hardware & Electronics",
+    "subcategory": "Accessories & Peripherals",
+    "platforms": [
+      "physical"
+    ],
+    "pricing": "physical",
+    "description": "3D printers, filament and accessories."
+  },
+  "quarkexpeditionsblackfriday": {
+    "category": "Health & Lifestyle",
+    "subcategory": "Travel & Navigation",
+    "platforms": [
+      "web"
+    ],
+    "pricing": "one-time",
+    "description": "Polar expedition cruises to the Arctic and Antarctica."
+  },
+  "quickscan": {
+    "category": "Productivity",
+    "subcategory": "Documents & PDFs",
+    "platforms": [
+      "ios"
+    ],
+    "pricing": "one-time",
+    "description": "Private document scanner with OCR and signatures for iPhone and iPad."
+  },
+  "quicktools": {
+    "category": "Design",
+    "subcategory": "Design & Prototyping Tools",
+    "platforms": [
+      "mac"
+    ],
+    "pricing": "one-time",
+    "description": "Set of design utilities from DesignTech."
+  },
+  "radar": {
+    "category": "Productivity",
+    "subcategory": "Tasks & Projects",
+    "platforms": [
+      "mac"
+    ],
+    "pricing": "one-time",
+    "description": "Productivity utility for Mac."
+  },
+  "rarebigdeal": {
+    "category": "Bundles & Deal Sites",
+    "subcategory": "Lifetime Deal Marketplaces",
+    "platforms": [
+      "web"
+    ],
+    "pricing": "one-time",
+    "description": "NOT A DEAL: list of other deals, no specific offer."
+  },
+  "ravnix": {
+    "category": "Hosting & Cloud",
+    "subcategory": "VPS & Cloud Servers",
+    "platforms": [
+      "web"
+    ],
+    "pricing": "subscription",
+    "description": "Budget VPS hosting in Georgia, US."
+  },
+  "rayneogtxrglasses": {
+    "category": "Hardware & Electronics",
+    "subcategory": "Accessories & Peripherals",
+    "platforms": [
+      "physical"
+    ],
+    "pricing": "physical",
+    "description": "XR display glasses for watching video on a virtual big screen."
+  },
+  "realmeindiablackfriday": {
+    "category": "Hardware & Electronics",
+    "subcategory": "Phones, Tablets & Computers",
+    "platforms": [
+      "physical"
+    ],
+    "pricing": "physical",
+    "description": "Smartphones and accessories from realme."
+  },
+  "recurrr": {
+    "category": "Productivity",
+    "subcategory": "Email & Communication",
+    "platforms": [
+      "web"
+    ],
+    "pricing": "subscription",
+    "description": "Sends recurring emails on a schedule from your Gmail or Outlook."
+  },
+  "reddeadredemption2": {
+    "category": "Gaming",
+    "subcategory": "Games & Apps",
+    "platforms": [
+      "windows"
+    ],
+    "pricing": "one-time",
+    "description": "Open-world western action-adventure game."
+  },
+  "redragonanimekeyboardandmousecombo": {
+    "category": "Hardware & Electronics",
+    "subcategory": "Accessories & Peripherals",
+    "platforms": [
+      "physical"
+    ],
+    "pricing": "physical",
+    "description": "Anime-themed keyboard and mouse combo."
+  },
+  "refbox": {
+    "category": "Mac & Desktop Utilities",
+    "subcategory": "Windows & Screens",
+    "platforms": [
+      "mac"
+    ],
+    "pricing": "one-time",
+    "description": "Mac app that keeps reference material floating above your work."
+  },
+  "refinar": {
+    "category": "AI Tools",
+    "subcategory": "Coding & Agents",
+    "platforms": [
+      "web"
+    ],
+    "pricing": "subscription",
+    "description": "Builds or changes web apps from plain-language descriptions."
+  },
+  "reperta": {
+    "category": "Gaming",
+    "subcategory": "Games & Apps",
+    "platforms": [
+      "windows"
+    ],
+    "pricing": "one-time",
+    "description": "Indie PC game on Steam."
+  },
+  "repsquad": {
+    "category": "Health & Lifestyle",
+    "subcategory": "Fitness & Workouts",
+    "platforms": [
+      "ios"
+    ],
+    "pricing": "one-time",
+    "description": "On-device AI rep counter with form feedback using the iPhone camera."
+  },
+  "rereminder": {
+    "category": "Productivity",
+    "subcategory": "Calendar & Time Tracking",
+    "platforms": [
+      "ios"
+    ],
+    "pricing": "subscription",
+    "description": "Presentation timer that warns you at set points before time runs out."
+  },
+  "retekesstourguidesystems": {
+    "category": "Hardware & Electronics",
+    "subcategory": "Audio",
+    "platforms": [
+      "physical"
+    ],
+    "pricing": "physical",
+    "description": "Wireless tour guide audio systems for groups."
+  },
+  "retekesswirelesspagersystems": {
+    "category": "Hardware & Electronics",
+    "subcategory": "Accessories & Peripherals",
+    "platforms": [
+      "physical"
+    ],
+    "pricing": "physical",
+    "description": "Wireless pager systems for restaurants and queues."
+  },
+  "revenuebear": {
+    "category": "Business & Finance",
+    "subcategory": "Startup & Indie Tools",
+    "platforms": [
+      "ios"
+    ],
+    "pricing": "one-time",
+    "description": "iPhone feed of App Store, Stripe, Paddle and other sales, with widgets."
+  },
+  "revopoint": {
+    "category": "Hardware & Electronics",
+    "subcategory": "Accessories & Peripherals",
+    "platforms": [
+      "physical"
+    ],
+    "pricing": "physical",
+    "description": "3D scanners for makers and professionals."
+  },
+  "rime": {
+    "category": "Productivity",
+    "subcategory": "Notes & Writing",
+    "platforms": [
+      "mac"
+    ],
+    "pricing": "one-time",
+    "description": "NOT A DEAL: free open-source app, no offer."
+  },
+  "ringalarm9piecesecuritykit": {
+    "category": "Hardware & Electronics",
+    "subcategory": "Smart Home",
+    "platforms": [
+      "physical"
+    ],
+    "pricing": "physical",
+    "description": "9-piece home security alarm kit from Ring."
+  },
+  "ringblackfridayoffers": {
+    "category": "Hardware & Electronics",
+    "subcategory": "Smart Home",
+    "platforms": [
+      "physical"
+    ],
+    "pricing": "physical",
+    "description": "Video doorbells and security cameras from Ring."
+  },
+  "ringconngen2smartring": {
+    "category": "Hardware & Electronics",
+    "subcategory": "Accessories & Peripherals",
+    "platforms": [
+      "physical"
+    ],
+    "pricing": "physical",
+    "description": "Smart ring for sleep and health tracking."
+  },
+  "ringke": {
+    "category": "Hardware & Electronics",
+    "subcategory": "Accessories & Peripherals",
+    "platforms": [
+      "physical"
+    ],
+    "pricing": "physical",
+    "description": "Phone cases and mobile accessories."
+  },
+  "risebymoxiworks": {
+    "category": "Marketing & Sales",
+    "subcategory": "CRM & Sales",
+    "platforms": [
+      "web"
+    ],
+    "pricing": "subscription",
+    "description": "CRM, email and listing presentations for real estate agents."
+  },
+  "ritmoworkouttimer": {
+    "category": "Health & Lifestyle",
+    "subcategory": "Fitness & Workouts",
+    "platforms": [
+      "ios"
+    ],
+    "pricing": "one-time",
+    "description": "Interval training timer with a big countdown and sound cues."
+  },
+  "roborockblackfriday": {
+    "category": "Hardware & Electronics",
+    "subcategory": "Smart Home",
+    "platforms": [
+      "physical"
+    ],
+    "pricing": "physical",
+    "description": "Robot vacuums and mops."
+  },
+  "roborockqrevo2prorobotvacuumandmop": {
+    "category": "Hardware & Electronics",
+    "subcategory": "Smart Home",
+    "platforms": [
+      "physical"
+    ],
+    "pricing": "physical",
+    "description": "Robot vacuum and mop with 20,000Pa suction and edge mopping."
+  },
+  "roborockqrevoedge2robotvacuumandmop": {
+    "category": "Hardware & Electronics",
+    "subcategory": "Smart Home",
+    "platforms": [
+      "physical"
+    ],
+    "pricing": "physical",
+    "description": "Low-profile robot vacuum and mop with anti-tangle brushes."
+  },
+  "roborockqrevoedge3prorobotvacuumandmop": {
+    "category": "Hardware & Electronics",
+    "subcategory": "Smart Home",
+    "platforms": [
+      "physical"
+    ],
+    "pricing": "physical",
+    "description": "Robot vacuum and mop with a self-cleaning dock."
+  },
+  "roborocksarosrobotvacuumcleanerwithmop": {
+    "category": "Hardware & Electronics",
+    "subcategory": "Smart Home",
+    "platforms": [
+      "physical"
+    ],
+    "pricing": "physical",
+    "description": "Robot vacuum cleaner with mop from Roborock."
+  },
+  "rosewillvmg1000w80goldatx30and31fullmodularpowersupply": {
+    "category": "Hardware & Electronics",
+    "subcategory": "Accessories & Peripherals",
+    "platforms": [
+      "physical"
+    ],
+    "pricing": "physical",
+    "description": "1000W 80 Plus Gold fully modular ATX power supply."
+  },
+  "rotara": {
+    "category": "Mac & Desktop Utilities",
+    "subcategory": "Windows & Screens",
+    "platforms": [
+      "mac"
+    ],
+    "pricing": "one-time",
+    "description": "Per-project workspaces for Mac, switched with a pie menu."
+  },
+  "routesketcher": {
+    "category": "Health & Lifestyle",
+    "subcategory": "Fitness & Workouts",
+    "platforms": [
+      "web"
+    ],
+    "pricing": "one-time",
+    "description": "Draws shape routes that snap to streets for running and cycling."
+  },
+  "royalcaribbeanblackfriday": {
+    "category": "Health & Lifestyle",
+    "subcategory": "Travel & Navigation",
+    "platforms": [
+      "web"
+    ],
+    "pricing": "one-time",
+    "description": "Cruise line with Caribbean and worldwide sailings."
+  },
+  "royalkludge": {
+    "category": "Hardware & Electronics",
+    "subcategory": "Accessories & Peripherals",
+    "platforms": [
+      "physical"
+    ],
+    "pricing": "physical",
+    "description": "Mechanical keyboards and gaming gear."
+  },
+  "runiccurseremasteredonsteam": {
+    "category": "Gaming",
+    "subcategory": "Games & Apps",
+    "platforms": [
+      "windows"
+    ],
+    "pricing": "one-time",
+    "description": "Remastered indie action game on Steam."
+  },
+  "ryobione18vcordlesshighpressuredigitalinflator": {
+    "category": "Health & Lifestyle",
+    "subcategory": "Hobbies & Home",
+    "platforms": [
+      "physical"
+    ],
+    "pricing": "physical",
+    "description": "Cordless 18V digital tire inflator from RYOBI."
+  },
+  "ryzen9600xbundlewith16gbddr5": {
+    "category": "Hardware & Electronics",
+    "subcategory": "Accessories & Peripherals",
+    "platforms": [
+      "physical"
+    ],
+    "pricing": "physical",
+    "description": "PC bundle with Ryzen 5 9600X, DDR5, motherboard and cooler."
+  },
+  "samal70l50360aioliquidcpucooler": {
+    "category": "Hardware & Electronics",
+    "subcategory": "Accessories & Peripherals",
+    "platforms": [
+      "physical"
+    ],
+    "pricing": "physical",
+    "description": "360mm AIO liquid CPU cooler."
+  },
+  "samsung32inchodysseyoledg7g73sh4k165hzgamingmonitor": {
+    "category": "Hardware & Electronics",
+    "subcategory": "Accessories & Peripherals",
+    "platforms": [
+      "physical"
+    ],
+    "pricing": "physical",
+    "description": "32-inch 4K 165Hz OLED gaming monitor from Samsung."
+  },
+  "samsung49inchodysseyoledg9gamingmonitor": {
+    "category": "Hardware & Electronics",
+    "subcategory": "Accessories & Peripherals",
+    "platforms": [
+      "physical"
+    ],
+    "pricing": "physical",
+    "description": "49-inch dual QHD curved OLED gaming monitor from Samsung."
+  },
+  "samsung65inchcrystaluhd4ksmarttv": {
+    "category": "Hardware & Electronics",
+    "subcategory": "Smart Home",
+    "platforms": [
+      "physical"
+    ],
+    "pricing": "physical",
+    "description": "65-inch Crystal UHD 4K smart TV from Samsung."
+  },
+  "samsung65inchu8000hcrystaluhd4ksmarttv": {
+    "category": "Hardware & Electronics",
+    "subcategory": "Smart Home",
+    "platforms": [
+      "physical"
+    ],
+    "pricing": "physical",
+    "description": "65-inch U8000H Crystal UHD 4K smart TV from Samsung."
+  },
+  "samsung77inchs90h4koledsmarttv": {
+    "category": "Hardware & Electronics",
+    "subcategory": "Smart Home",
+    "platforms": [
+      "physical"
+    ],
+    "pricing": "physical",
+    "description": "77-inch 4K OLED smart TV from Samsung."
+  },
+  "samsung9100pro2tbpcie50nvmessd": {
+    "category": "Hardware & Electronics",
+    "subcategory": "Accessories & Peripherals",
+    "platforms": [
+      "physical"
+    ],
+    "pricing": "physical",
+    "description": "2TB PCIe 5.0 NVMe SSD from Samsung."
+  },
+  "samsung9901tbinternalnvmessd": {
+    "category": "Hardware & Electronics",
+    "subcategory": "Accessories & Peripherals",
+    "platforms": [
+      "physical"
+    ],
+    "pricing": "physical",
+    "description": "1TB internal NVMe SSD from Samsung."
+  },
+  "samsung9901tbnvmessd": {
+    "category": "Hardware & Electronics",
+    "subcategory": "Accessories & Peripherals",
+    "platforms": [
+      "physical"
+    ],
+    "pricing": "physical",
+    "description": "1TB NVMe SSD with up to 7,150 MB/s reads."
+  },
+  "samsung990pro4tbssd": {
+    "category": "Hardware & Electronics",
+    "subcategory": "Accessories & Peripherals",
+    "platforms": [
+      "physical"
+    ],
+    "pricing": "physical",
+    "description": "4TB PCIe 4.0 NVMe SSD from Samsung."
+  },
+  "samsung990prowithheatsink2tbnvmessd": {
+    "category": "Hardware & Electronics",
+    "subcategory": "Accessories & Peripherals",
+    "platforms": [
+      "physical"
+    ],
+    "pricing": "physical",
+    "description": "2TB NVMe SSD with heatsink, PS5 compatible."
+  },
+  "samsunggalaxybook5pro360": {
+    "category": "Hardware & Electronics",
+    "subcategory": "Phones, Tablets & Computers",
+    "platforms": [
+      "physical"
+    ],
+    "pricing": "physical",
+    "description": "2-in-1 laptop with Intel Core Ultra 7 and an AMOLED touchscreen."
+  },
+  "samsunggalaxybook6": {
+    "category": "Hardware & Electronics",
+    "subcategory": "Phones, Tablets & Computers",
+    "platforms": [
+      "physical"
+    ],
+    "pricing": "physical",
+    "description": "Laptop with Intel Core Ultra 7 and 32GB RAM from Samsung."
+  },
+  "samsunggalaxybuds3proancwirelessearbuds": {
+    "category": "Hardware & Electronics",
+    "subcategory": "Audio",
+    "platforms": [
+      "physical"
+    ],
+    "pricing": "physical",
+    "description": "Noise-cancelling wireless earbuds from Samsung."
+  },
+  "samsunggalaxybuds4pro": {
+    "category": "Hardware & Electronics",
+    "subcategory": "Audio",
+    "platforms": [
+      "physical"
+    ],
+    "pricing": "physical",
+    "description": "Wireless noise-cancelling earbuds from Samsung."
+  },
+  "samsunggalaxytab11inch90hz": {
+    "category": "Hardware & Electronics",
+    "subcategory": "Phones, Tablets & Computers",
+    "platforms": [
+      "physical"
+    ],
+    "pricing": "physical",
+    "description": "11-inch 90Hz Android tablet from Samsung."
+  },
+  "samsunggalaxytabs11inch": {
+    "category": "Hardware & Electronics",
+    "subcategory": "Phones, Tablets & Computers",
+    "platforms": [
+      "physical"
+    ],
+    "pricing": "physical",
+    "description": "11-inch AMOLED Android tablet from Samsung."
+  },
+  "samsunggalaxytabs10fe128gbwifiandroidtablet": {
+    "category": "Hardware & Electronics",
+    "subcategory": "Phones, Tablets & Computers",
+    "platforms": [
+      "physical"
+    ],
+    "pricing": "physical",
+    "description": "Android tablet with S Pen and IP68 water resistance."
+  },
+  "samsunggalaxytabs10fe131inch128gbtablet": {
+    "category": "Hardware & Electronics",
+    "subcategory": "Phones, Tablets & Computers",
+    "platforms": [
+      "physical"
+    ],
+    "pricing": "physical",
+    "description": "13.1-inch Android tablet with S Pen and IP68 rating."
+  },
+  "samsunggalaxytabs12with200giftcard": {
+    "category": "Hardware & Electronics",
+    "subcategory": "Phones, Tablets & Computers",
+    "platforms": [
+      "physical"
+    ],
+    "pricing": "physical",
+    "description": "12.6-inch AMOLED Android tablet from Samsung."
+  },
+  "samsunggalaxytabs12with200giftcardandbookcover": {
+    "category": "Hardware & Electronics",
+    "subcategory": "Phones, Tablets & Computers",
+    "platforms": [
+      "physical"
+    ],
+    "pricing": "physical",
+    "description": "12.6-inch Android tablet bundled with a Book Cover."
+  },
+  "samsunggalaxywatch944mmlte": {
+    "category": "Hardware & Electronics",
+    "subcategory": "Accessories & Peripherals",
+    "platforms": [
+      "physical"
+    ],
+    "pricing": "physical",
+    "description": "44mm LTE smartwatch from Samsung."
+  },
+  "samsunggalaxyzfold8": {
+    "category": "Hardware & Electronics",
+    "subcategory": "Phones, Tablets & Computers",
+    "platforms": [
+      "physical"
+    ],
+    "pricing": "physical",
+    "description": "Foldable Android smartphone from Samsung."
+  }
+}

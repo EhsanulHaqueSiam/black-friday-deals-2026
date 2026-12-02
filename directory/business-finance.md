@@ -2,15 +2,14 @@
 
 [All categories](../README.md) · [Browse on the website](https://bf26-deals.pages.dev/c/business-finance/) · [Suggest a deal](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/new?template=deal.yml)
 
-**106 live deals**, 40 with promo codes. Biggest discounts first. Last built 2026-12-02.
+**100 live deals**, 38 with promo codes. Biggest discounts first. Last built 2026-12-02.
 
-- [Personal Finance & Investing](#personal-finance--investing) (22)
-- [Accounting & Invoicing](#accounting--invoicing) (8)
-- [Customer Support & Chat](#customer-support--chat) (21)
-- [Team & Operations](#team--operations) (18)
-- [Startup & Indie Tools](#startup--indie-tools) (8)
-- [Legal & Documents](#legal--documents) (9)
-- [More](#more) (20)
+- [Personal Finance & Investing](#personal-finance--investing) (25)
+- [Accounting & Invoicing](#accounting--invoicing) (11)
+- [Customer Support & Chat](#customer-support--chat) (22)
+- [Team & Operations](#team--operations) (21)
+- [Startup & Indie Tools](#startup--indie-tools) (10)
+- [Legal & Documents](#legal--documents) (11)
 
 ## Personal Finance & Investing
 
@@ -24,6 +23,7 @@
 | [AlgoLedger](https://www.algoledger.io/signup.html) | Trading journal and performance tracker. | Free month of Starter, 30% off Pro or 50% off Elite annual | `BFSTARTER2026` `BFPRO2026` `BFELITE2026` |  | [details](https://bf26-deals.pages.dev/deal/algoledger/) |
 | [Deepvue](https://deepvue.com/black-friday-2026/) | Stock screener, charting and trade journal for traders. | About 50% off, $990 → $490/yr |  | Dec 4 | [details](https://bf26-deals.pages.dev/deal/deepvue/) |
 | [FlowAlert](https://fzn.link/flowalert) | Options tape, sweeps and custom alerts. | 50% off for as long as you stay subscribed | `FZN200` |  | [details](https://bf26-deals.pages.dev/deal/flowalert/) |
+| [Goaley: Savings Goal Tracker](https://apps.apple.com/us/app/goaley-savings-goal-tracker/id6448198722) | Savings goal planner for iPhone and iPad. | 50% off Lifetime Pro: $59.99 $29.99 |  | Dec 6 | [details](https://bf26-deals.pages.dev/deal/goaley/) |
 | [JournalX](https://x.com/journalx_io) | Trading journal. | 50% off every plan, Pro yearly $14.50/mo |  | Dec 3 | [details](https://bf26-deals.pages.dev/deal/journalx/) |
 | [Life Math Money](https://blackfriday.lifemathmoney.com/) | Personal finance spreadsheets and courses. | 50% or more off all products |  |  | [details](https://bf26-deals.pages.dev/deal/lifemathmoney/) |
 | [Nimblewit](https://x.com/nimblewitapp) | Dividend income calendar and retirement income planner. | 50% off the Builder and Planner plans |  |  | [details](https://bf26-deals.pages.dev/deal/nimblewit/) |
@@ -34,7 +34,9 @@
 | [YNAB](https://www.ynab.com/) | Zero-based budgeting app for planning every dollar. | 50% off annual |  |  | [details](https://bf26-deals.pages.dev/deal/ynab/) |
 | [Cheddar Flow](https://cheddarflow.co/x) | Real-time options flow, dark pool and gamma exposure data. | 45% off all options flow plans |  |  | [details](https://bf26-deals.pages.dev/deal/cheddarflow/) |
 | [ProTrader Scans](https://x.com/ProTraderScans) | Stock scanner with charts and indicators. | 40% off annual Premium, A$759 → A$455.40 | `BF40X` |  | [details](https://bf26-deals.pages.dev/deal/protraderscans/) |
+| [Capitally](https://www.mycapitally.com/?ref=bf-trung&discount=BLACK26) | End-to-end encrypted portfolio tracker for DIY investors. | 30% OFF yearly and 5-year Navigator and Captain plans with code BLACK26: Navigator €150… | `BLACK26` | Dec 7 | [details](https://bf26-deals.pages.dev/deal/capitally/) |
 | [Mast](https://mastrules.com/en/founders?utm_source=github-mrs&utm_medium=launch&utm_campaign=bf2026) | Trading rule locks that delay loosening your daily loss limit by 24 hours. | 2 years of Core for $249 once (normally $478) |  | Dec 31 | [details](https://bf26-deals.pages.dev/deal/mast/) |
+| [Drops Bot](https://dropstab.com/products/drops-bot/subscription) | Telegram bot for crypto price, token unlock and wallet alerts. | 28% OFF yearly plans vs the regular yearly price (Advanced $289 → $209/year), applied… |  | Dec 3 | [details](https://bf26-deals.pages.dev/deal/dropsbot/) |
 | [MaxiFi](https://www.maxifi.com/pricing) | Financial and retirement planning software. | 20% off financial planning for new subscribers | `BFCM2026` | Dec 2 | [details](https://bf26-deals.pages.dev/deal/maxifi/) |
 | [SoFi Invest](https://www.sofi.com/) | Investing app for stocks, ETFs and other assets. | $50 cash back plus up to $1,000 in stock |  |  | [details](https://bf26-deals.pages.dev/deal/sofiinvest/) |
 | [Top Dividend ETFs PRO](https://x.com/TopDividendETFs) | Dividend ETF research data. | $97 → $67 for lifetime dividend ETF research |  |  | [details](https://bf26-deals.pages.dev/deal/topdividendetfspro/) |
@@ -45,12 +47,15 @@
 |---|---|---|---|---|---|
 | [Xero](https://www.xero.com/) | Cloud accounting and invoicing for small businesses. | 90% off for 4 months |  |  | [details](https://bf26-deals.pages.dev/deal/xero/) |
 | [FreshBooks](https://www.freshbooks.com/) | Accounting, invoicing and expense tracking for freelancers and small businesses. | 80% off for 4 months, Lite $4.60/mo |  | Dec 31 | [details](https://bf26-deals.pages.dev/deal/freshbooks/) |
+| [Client Tracker Spreadsheet](https://bigshadex.itch.io/client-tracker) | Spreadsheet to track freelance clients, projects and invoices. | 50% off: US$12.99 → $6.49, one-time purchase |  | Dec 13 | [details](https://bf26-deals.pages.dev/deal/clienttrackerspreadsheet/) |
 | [EasyPay Gibraltar](https://x.com/EasyPay_News) | Payroll and HR software for Gibraltar businesses. | 50% off new subscriptions and upgrades |  |  | [details](https://bf26-deals.pages.dev/deal/easypaygibraltar/) |
 | [Invoice Factory](https://apps.apple.com/us/app/id6744819252?utm_source=awesome-bf-2026&utm_medium=github&utm_campaign=bfcm2026) | Invoice maker and bookkeeping app for freelancers and small businesses. | 50% off first year of Premium, $179.99 → $89.99 |  | Dec 6 | [details](https://bf26-deals.pages.dev/deal/invoicefactory/) |
+| [NexaPilot](https://nexapilot.xyz/pricing?utm_source=github&utm_medium=referral&utm_campaign=awesome_bf_2026) | Accounts receivable and payment reminders synced with Xero and QuickBooks. | 40% OFF all monthly & yearly plans with code CYBER40 (Starter $19 $11.40/mo or $190… | `CYBER40` | Dec 7 | [details](https://bf26-deals.pages.dev/deal/nexapilot/) |
 | [Wave](https://waveapps.com/) | Invoicing, payments and accounting for small businesses. | Up to 25% off Wave Bookkeeping and up to $40 off coaching from Wave Advisors. |  |  | [details](https://bf26-deals.pages.dev/deal/wave/) |
 | [Receiptmakerly](https://receiptmakerly.com/cyber-monday-deal) | Online receipt generator with templates. | 20% off monthly and yearly plans, recurring | `RMCM20` | Dec 20 | [details](https://bf26-deals.pages.dev/deal/receiptmakerly/) |
 | [Dext](https://join.dext.com/coupon) | Extracts receipt and invoice data for bookkeeping. | 15% off for 12 months |  |  | [details](https://bf26-deals.pages.dev/deal/dext/) |
 | [BILL](https://referral.bill.com/promo) | Accounts payable, receivable and spend automation for businesses. | Automated financial operations and accounts payable. |  |  | [details](https://bf26-deals.pages.dev/deal/bill/) |
+| [Settle](https://apps.apple.com/us/app/settle-invoice-quote-maker/id6798133676) | Invoices, quotes and proposals for freelancers with signatures and payment tracking. | Settle Pro Lifetime, one-time $59.99 $29.99 |  | Dec 2 | [details](https://bf26-deals.pages.dev/deal/settle/) |
 
 ## Customer Support & Chat
 
@@ -63,6 +68,7 @@
 | [CloudTalk](https://www.cloudtalk.io/black-friday-deal/) | Cloud call center and business phone software. | 50% off your first month | `BLACKFRIDAYDEAL50` | Dec 20 | [details](https://bf26-deals.pages.dev/deal/cloudtalk/) |
 | [HelpCrunch](https://helpcrunch.com/) | Live chat, help desk and email for customer support. | 40% off annual plan or 25% off first payment | `BFCM2026` | Dec 2 | [details](https://bf26-deals.pages.dev/deal/helpcrunch/) |
 | [Knowlith](https://knowlith.com/) | Product support hub with knowledge base, AI widget and roadmap. | 40% off any plan, first year |  | Dec 31 | [details](https://bf26-deals.pages.dev/deal/knowlith/) |
+| [LiveAgent](https://www.liveagent.com/pricing/) | Help desk with live chat, email, phone and social inbox plus AI agents. | 40% OFF the first year of annual billing with code BLACKFRIDAY40Y (Team $29… | `BLACKFRIDAY40Y` `BLACKFRIDAY33M` | Dec 15 | [details](https://bf26-deals.pages.dev/deal/liveagent/) |
 | [Opskeet](https://opskeet.com) | Customer support suite with an AI agent, live chat, shared inbox, tickets and help center. | 40% off all plans | `BF26` | Dec 2 | [details](https://bf26-deals.pages.dev/deal/opskeet/) |
 | [Resolver Pro](https://x.com/resolverchatbot) | WordPress support chatbot plugin. | 33% off annual and lifetime licenses |  |  | [details](https://bf26-deals.pages.dev/deal/resolverpro/) |
 | [Ainisa](https://ainisa.com/pricing) | AI agent that answers customer chats on WhatsApp and Instagram. | 30% off the first month of AI customer chat | `BF30` |  | [details](https://bf26-deals.pages.dev/deal/ainisa/) |
@@ -92,7 +98,10 @@
 | [Kira-AI](https://getkira.com/black-friday?promo=BF-DIRECTORY&utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | AI recruiter that voice-interviews every applicant and reports quoted evidence. | 50% off for 12 months, from $149 → $74/mo | `BF-DIRECTORY` | Dec 2 | [details](https://bf26-deals.pages.dev/deal/kiraai/) |
 | [LiveWebinar](https://www.livewebinar.com/pricing) | Browser-based webinar and video meeting platform. | 50% off monthly plans, 30% off yearly | `BF2026M` `BF2026Y` |  | [details](https://bf26-deals.pages.dev/deal/livewebinar/) |
 | [Tenacity](https://app.gettenacity.com/create-account?promocode=GOODBYE) | All-in-one business platform for solo founders. | 50% off your first year | `GOODBYE` |  | [details](https://bf26-deals.pages.dev/deal/tenacity/) |
+| [Guidejar](https://www.guidejar.com?ref=tonybf) | Interactive how-to guides that an AI agent writes, translates and narrates. | 40% OFF on all plans with code BFCM26, Nov 24 - Dec 2, 2026 | `BFCM26` | Dec 2 | [details](https://bf26-deals.pages.dev/deal/guidejar/) |
+| [Heartbeat](https://www.heartbeat.chat/black-friday) | Online community platform with chat, events and courses. | 40% off |  | Dec 4 | [details](https://bf26-deals.pages.dev/deal/heartbeat/) |
 | [InterviewFlowAI](https://interviewflowai.com/black-friday?utm_source=trungdq88&utm_medium=deal_listing&utm_campaign=bfcm2026) | AI phone and video interviews that screen and rank job candidates. | 40% off first year of yearly, from $3,600 → $2,160 | `BFCM40` | Dec 4 | [details](https://bf26-deals.pages.dev/deal/interviewflowai/) |
+| [needlz](https://needlz.app/en/pricing) | Studio management iPhone app for independent tattoo artists. | 34% OFF Founder offer (€19/mo or €190/yr instead of €29/mo or €290/yr, locked while… |  | Dec 31 | [details](https://bf26-deals.pages.dev/deal/needlz/) |
 | [KeepActive](https://www.kickidler.com/) | Employee time tracking and monitoring software. | 30% off time tracking and monitoring | `BLACKFRIDAY2026` | Dec 2 | [details](https://bf26-deals.pages.dev/deal/keepactive/) |
 | [OneSuite](https://onesuite.io/) | Client portal and operations suite for agencies, with white-label options. | 30% off for 6 months |  | Dec 10 | [details](https://bf26-deals.pages.dev/deal/onesuite/) |
 | [Chekin](https://chekin.com) | Guest check-in, ID verification and digital keys for rentals and hotels. | Extra 25% off the first year for new customers |  | Dec 7 | [details](https://bf26-deals.pages.dev/deal/chekin/) |
@@ -105,6 +114,7 @@
 
 | Product | What it is | Offer | Code | Ends | |
 |---|---|---|---|---|---|
+| [PartnerLens](https://partnerlens.app/pricing?utm_source=tonybf&utm_medium=deal-list&utm_campaign=bf2026) | Market intelligence for Shopify app developers: ranks, rivals and reviews. | Up to 65% OFF the first year of annual plans, no code needed (applied automatically at… |  | Dec 2 | [details](https://bf26-deals.pages.dev/deal/partnerlens/) |
 | [Language Tools Directory](https://x.com/LanguageToolsD) | Directory of language learning apps. | 50% off listings, Plus $25 → $12.50 |  |  | [details](https://bf26-deals.pages.dev/deal/languagetoolsdirectory/) |
 | [LaunchAF](https://launchaf.com) | Product launch and directory platform. | Go live for $9.99, featured with review $19.99 |  |  | [details](https://bf26-deals.pages.dev/deal/launchaf/) |
 | [Starview](https://indiegoodies.com/starview) | Indie software sold through Indie Goodies with a lifetime license. | 50% off lifetime, now $44.50 | `INDIEGOODIESBF26` |  | [details](https://bf26-deals.pages.dev/deal/starview/) |
@@ -112,6 +122,7 @@
 | [Outmano](https://outmano.com/?utm_source=awesome-bfcm) | Tracks competitors' pricing, website, SEO and news and alerts you to changes. | 30% off monthly plans for 12 months | `BF2026` | Dec 2 | [details](https://bf26-deals.pages.dev/deal/outmano/) |
 | [Side Projects Making MRR](https://niftydigits.gumroad.com/l/side-projects/BF2026) | Notion database of profitable side projects shared on Hacker News. | 30% off lifetime access | `BF2026` | Dec 5 | [details](https://bf26-deals.pages.dev/deal/sideprojectsmakingmrr/) |
 | [Upwip](https://upwip.com/pricing?ref=Awesome-Black-Friday-Cyber-Monday) | Customer feedback, public roadmaps and changelogs for founders. | 30% off all plans, lifetime from $69.30 | `BF2026` | Dec 2 | [details](https://bf26-deals.pages.dev/deal/upwip/) |
+| [Revenue Bear](https://apps.apple.com/us/app/revenue-bear/id6788975042) | iPhone feed of App Store, Stripe, Paddle and other sales, with widgets. | Revenue Bear Pro, one-time $5.99 $2.99 |  | Dec 2 | [details](https://bf26-deals.pages.dev/deal/revenuebear/) |
 | [Uneed](https://www.uneed.best/lifetime?from=home_banner) | Launch platform where makers list products to reach early users. | Lifetime Pro $149 once |  | Dec 4 | [details](https://bf26-deals.pages.dev/deal/uneed/) |
 
 ## Legal & Documents
@@ -119,36 +130,13 @@
 | Product | What it is | Offer | Code | Ends | |
 |---|---|---|---|---|---|
 | [Inkfree](https://inkfree.app/signature-savings-sale/?utm_source=github&utm_medium=deals&utm_campaign=bf2026) | eSignature tool with signing order, templates, bulk send and approval workflows. | 70% off first year on annual plans |  | Dec 14 | [details](https://bf26-deals.pages.dev/deal/inkfree/) |
+| [Gixo Lex](https://gixo.ai/products/legal#plans) | AI drafting and review of legal documents with citations. | 64% OFF Lite, $14 → $5/month in the US after a 14-day no-card trial for eligible new users |  | Dec 14 | [details](https://bf26-deals.pages.dev/deal/gixolex/) |
 | [Autenti](https://autenti.com/pl/black-weeks) | Platform for signing documents electronically. | 50% off Pro plan, 1,068 → 534 PLN per user |  |  | [details](https://bf26-deals.pages.dev/deal/autenti/) |
 | [CookieYes](https://www.cookieyes.com/) | Cookie consent banner and compliance tool for GDPR and CCPA. | Up to 50% off first billing cycle, 55% for agencies |  |  | [details](https://bf26-deals.pages.dev/deal/cookieyes/) |
+| [fynk](https://fynk.com/en/black-week/) | AI contract management with templates, review, e-signatures and renewals. | 50% OFF any plan for the first 12 months with code BL4CKWEEK: Essential €19 → €9.50,… | `BL4CKWEEK` | Dec 4 | [details](https://bf26-deals.pages.dev/deal/fynk/) |
 | [Autenti eSign](https://autenti.com/pl/black-weeks-2026) | Electronic signature and document workflow platform. | 40% off first year for new customers |  |  | [details](https://bf26-deals.pages.dev/deal/autentiesign/) |
 | [Signaturely](https://signaturely.com/) | Online e-signature tool for sending and signing documents. | Up to 35% off Business |  |  | [details](https://bf26-deals.pages.dev/deal/signaturely/) |
 | [DocuSign](https://www.docusign.com/) | Electronic signature and agreement platform. | 20-30% off subscriptions |  |  | [details](https://bf26-deals.pages.dev/deal/docusign/) |
 | [SetLatch](https://setlatch.com/cyber-monday?utm_source=tonybf) | Handles GDPR and CCPA privacy requests across an agency's client sites. | 30% off first year, single site $290 → $203 | `CYBER-AGENCY` `CYBER-SITE` | Dec 4 | [details](https://bf26-deals.pages.dev/deal/setlatch/) |
 | [airSlate](https://partnerstack.signnow.com/coupons) | Document workflow and e-signature platform including SignNow. | Save $144 to $240 on yearly plans |  |  | [details](https://bf26-deals.pages.dev/deal/airslate/) |
 | [doPodpisu](https://dopodpisu.pl/kwalifikowany-podpis-jednorazowy/) | Qualified electronic signatures sold in signature packs. | 100 qualified e-signatures 260 → 100 PLN |  |  | [details](https://bf26-deals.pages.dev/deal/dopodpisu/) |
-
-## More
-
-| Product | What it is | Offer | Code | Ends | |
-|---|---|---|---|---|---|
-| [Two Minute Billing](https://twominutebilling.com/pricing?utm_source=awesome-bfcm&utm_medium=deal-list&utm_campaign=bf2026) |  | 60% OFF the first year of any yearly plan (compared with paying monthly), no code… |  | Dec 3 | [details](https://bf26-deals.pages.dev/deal/twominutebilling/) |
-| [Client Tracker Spreadsheet](https://bigshadex.itch.io/client-tracker) |  | 50% off: US$12.99 → $6.49, one-time purchase |  | Dec 13 | [details](https://bf26-deals.pages.dev/deal/clienttrackerspreadsheet/) |
-| [fynk](https://fynk.com/en/black-week/) |  | 50% OFF any plan for the first 12 months with code BL4CKWEEK: Essential €19 → €9.50,… | `BL4CKWEEK` | Dec 4 | [details](https://bf26-deals.pages.dev/deal/fynk/) |
-| [Goaley: Savings Goal Tracker](https://apps.apple.com/us/app/goaley-savings-goal-tracker/id6448198722) |  | 50% off Lifetime Pro: $59.99 $29.99 |  | Dec 6 | [details](https://bf26-deals.pages.dev/deal/goaley/) |
-| [NEEWER](https://neewer.com/) |  | 25% to 50% off sitewide. |  |  | [details](https://bf26-deals.pages.dev/deal/neewer/) |
-| [Gojiberry.ai](https://gojiberry.ai/?utm_source=github&utm_medium=trungdq88&utm_campaign=bf2026) |  | 40% OFF the first year no code needed |  | Dec 2 | [details](https://bf26-deals.pages.dev/deal/gojiberry/) |
-| [Guidejar](https://www.guidejar.com?ref=tonybf) |  | 40% OFF on all plans with code BFCM26, Nov 24 - Dec 2, 2026 | `BFCM26` | Dec 2 | [details](https://bf26-deals.pages.dev/deal/guidejar/) |
-| [LiveAgent](https://www.liveagent.com/pricing/) |  | 40% OFF the first year of annual billing with code BLACKFRIDAY40Y (Team $29… | `BLACKFRIDAY40Y` `BLACKFRIDAY33M` | Dec 15 | [details](https://bf26-deals.pages.dev/deal/liveagent/) |
-| [NexaPilot](https://nexapilot.xyz/pricing?utm_source=github&utm_medium=referral&utm_campaign=awesome_bf_2026) |  | 40% OFF all monthly & yearly plans with code CYBER40 (Starter $19 $11.40/mo or $190… | `CYBER40` | Dec 7 | [details](https://bf26-deals.pages.dev/deal/nexapilot/) |
-| [Peak Design](https://www.peakdesign.com/global/) |  | Up to 40% off everything (Ends Cyber Monday) |  |  | [details](https://bf26-deals.pages.dev/deal/peakdesign/) |
-| [RISE by MoxiWorks](https://get.moxiworks.com/black-friday-sale) |  | 35% off |  | Dec 4 | [details](https://bf26-deals.pages.dev/deal/risebymoxiworks/) |
-| [SecDim](https://secdim.com/pricing) |  | 35% OFF Professional ($239.88 → $155.92/yr) with code APPSECONABUDGET2026 | `APPSECONABUDGET2026` `APPSECTEAM2026` | Dec 5 | [details](https://bf26-deals.pages.dev/deal/secdim/) |
-| [Capitally](https://www.mycapitally.com/?ref=bf-trung&discount=BLACK26) |  | 30% OFF yearly and 5-year Navigator and Captain plans with code BLACK26: Navigator €150… | `BLACK26` | Dec 7 | [details](https://bf26-deals.pages.dev/deal/capitally/) |
-| [Drops Bot](https://dropstab.com/products/drops-bot/subscription) |  | 28% OFF yearly plans vs the regular yearly price (Advanced $289 → $209/year), applied… |  | Dec 3 | [details](https://bf26-deals.pages.dev/deal/dropsbot/) |
-| [amaran](https://amarancreators.com/collections/black-friday-sale) |  | 15% to 25% off listed lights. |  |  | [details](https://bf26-deals.pages.dev/deal/amaran/) |
-| [Aputure](https://aputure.com/en-US/collections/black-friday-sale) |  | Up to 20% off. |  |  | [details](https://bf26-deals.pages.dev/deal/aputure/) |
-| [JOBY](https://joby.com/pages/black-friday-sale) |  | 15% off sitewide. |  |  | [details](https://bf26-deals.pages.dev/deal/joby/) |
-| [Microsoft Windows 11 Home / Pro Lifetime License](https://www.stacksocial.com/sales/microsoft-windows-11-home-5) |  | $9.47 with code Get25 (lifetime license) | `Get25` |  | [details](https://bf26-deals.pages.dev/deal/microsoftwindows11homeprolifetimelicense/) |
-| [Revenue Bear](https://apps.apple.com/us/app/revenue-bear/id6788975042) |  | Revenue Bear Pro, one-time $5.99 $2.99 |  | Dec 2 | [details](https://bf26-deals.pages.dev/deal/revenuebear/) |
-| [Settle](https://apps.apple.com/us/app/settle-invoice-quote-maker/id6798133676) |  | Settle Pro Lifetime, one-time $59.99 $29.99 |  | Dec 2 | [details](https://bf26-deals.pages.dev/deal/settle/) |

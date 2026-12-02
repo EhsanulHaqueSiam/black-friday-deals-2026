@@ -2,30 +2,35 @@
 
 [All categories](../README.md) · [Browse on the website](https://bf26-deals.pages.dev/c/websites-e-commerce/) · [Suggest a deal](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/new?template=deal.yml)
 
-**141 live deals**, 36 with promo codes. Biggest discounts first. Last built 2026-12-02.
+**150 live deals**, 40 with promo codes. Biggest discounts first. Last built 2026-12-02.
 
-- [Website Builders & No-Code](#website-builders--no-code) (21)
-- [WordPress Themes & Plugins](#wordpress-themes--plugins) (89)
-- [Forms & Surveys](#forms--surveys) (11)
-- [E-commerce & Payments](#e-commerce--payments) (17)
-- [More](#more) (3)
+- [Website Builders & No-Code](#website-builders--no-code) (29)
+- [WordPress Themes & Plugins](#wordpress-themes--plugins) (91)
+- [Forms & Surveys](#forms--surveys) (12)
+- [E-commerce & Payments](#e-commerce--payments) (18)
 
 ## Website Builders & No-Code
 
 | Product | What it is | Offer | Code | Ends | |
 |---|---|---|---|---|---|
+| [Cloudways AI Website Builder](https://www.cloudways.com/en/ai-website-builder.php) | AI website builder bundled with Cloudways managed hosting. | 80% off the first 2 months on the AI Website Builder and Cloudways hosting: $1.60 per… | `BFCM802` | Dec 5 | [details](https://bf26-deals.pages.dev/deal/cloudwaysaiwebsitebuilder/) |
 | [Dorik](https://dorik.com/) | No-code website builder with AI site generation. | 60% off | `BLACKFRIDAY2026` | Dec 30 | [details](https://bf26-deals.pages.dev/deal/dorik/) |
+| [Format](https://www.format.com/pricing) | Portfolio website builder with client galleries and an online store. | 60% off the first year with code CYBER2026 (Ends Dec 2) | `CYBER2026` | Dec 2 | [details](https://bf26-deals.pages.dev/deal/format/) |
 | [Leadpages](https://try.leadpages.com/iycxgq5f3u37-pricing) | Landing page and lead capture builder. | Up to 60% off annual plans |  |  | [details](https://bf26-deals.pages.dev/deal/leadpages/) |
+| [Sitely](https://sitely.app/blog/black-friday-2026.html) | Mac app for building websites without code. | What you get: 60% off Sitely. |  |  | [details](https://bf26-deals.pages.dev/deal/sitely/) |
 | [Pixpa](https://www.pixpa.com/?via=blfpixpa55) | No-code website builder for creatives with portfolios, blogs, stores and client galleries. | 55% off annual plans | `BLFPIXPA55` | Dec 31 | [details](https://bf26-deals.pages.dev/deal/pixpa/) |
 | [Squarespace](https://www.squarespace.com/) | Website builder with hosting and online store features. | 55% off select annual plans |  |  | [details](https://bf26-deals.pages.dev/deal/squarespace/) |
 | [Clappia](https://www.clappia.com/black-friday-offer?utm_source=github-tonybf&utm_medium=deal-listing&utm_campaign=bf26) | No-code platform for building business apps for field work, attendance and inspections. | 50% off annual plans for new customers | `BLACKFRD` | Dec 31 | [details](https://bf26-deals.pages.dev/deal/clappia/) |
+| [Convika](https://convika.com/black-friday/?utm_source=tonybf&utm_campaign=bf2026) | Turns AI-generated HTML into shareable links that open on any phone. | 50% OFF the first year of Pro yearly, no code needed: $108 $54/year |  | Dec 31 | [details](https://bf26-deals.pages.dev/deal/convika/) |
 | [FluxBuilder](https://FluxBuilder.com/lifetime) | Drag and drop AI app builder for Flutter apps. | 50% off all products incl. lifetime |  |  | [details](https://bf26-deals.pages.dev/deal/fluxbuilder/) |
 | [JoomShaper](https://www.joomshaper.com/pricing) | SP Page Builder, EasyStore and templates for Joomla. | 50% off page builder, online store and template library |  |  | [details](https://bf26-deals.pages.dev/deal/joomshaper/) |
 | [Placester](https://buff.ly/tkhlhd8) | Real estate agent websites and marketing. | 50% off the first year of annual plans |  |  | [details](https://bf26-deals.pages.dev/deal/placester/) |
 | [Sitely 8](https://sitely.app) | Visual and AI website builder for Mac and iPad with MCP support. | 50% off one-time purchase, 30% off subscriptions |  | Dec 8 | [details](https://bf26-deals.pages.dev/deal/sitely8/) |
+| [Thunkable](https://thunkable.com/pricing) | No-code builder for iOS and Android apps. | 50% off Thunkable on monthly plans. |  |  | [details](https://bf26-deals.pages.dev/deal/thunkable/) |
 | [Webflow](https://webflow.com/) | Visual web design and development platform with hosting and CMS. | Up to 50% off annual |  |  | [details](https://bf26-deals.pages.dev/deal/webflow/) |
 | [Wix](https://www.wix.com/lp-en/website-builder) | Website builder with hosting and e-commerce. | Up to 50% off select Premium plans |  |  | [details](https://bf26-deals.pages.dev/deal/wix/) |
 | [ZipWP](https://zipwp.com/black-friday/) | AI WordPress site builder with hosting, domain and email. | Up to 47% off all plans, from $79 |  | Dec 7 | [details](https://bf26-deals.pages.dev/deal/zipwp/) |
+| [Milkshake](https://apps.apple.com/app/apple-store/id1452719910?pt=125624430&ct=awesome-bf-2026&mt=8) | Builds a website or link-in-bio page from your phone. | 40% OFF the first year of Pro and Pro Plus, November 27 to December 2, 2026 |  | Dec 2 | [details](https://bf26-deals.pages.dev/deal/milkshake/) |
 | [Systeme.io](https://blackfriday.systeme.io/) | All-in-one funnel builder, email marketing and course platform. | 40% off, Startup $170/yr |  |  | [details](https://bf26-deals.pages.dev/deal/systeme/) |
 | [WebSite X5](https://cybernaira.com/website-x5-black-friday-deal/) | Desktop website builder for Windows. | 40% off | `X5BF40` | Dec 4 | [details](https://bf26-deals.pages.dev/deal/websitex5/) |
 | [Page AI](https://pageai.pro) | AI website generator that designs pages and writes the code. | 37% off | `BF26` | Jan 1 | [details](https://bf26-deals.pages.dev/deal/pageai/) |
@@ -33,8 +38,10 @@
 | [Row.so](https://row.so/pricing?ref=Awesome-Black-Friday-Cyber-Monday) | AI builder that turns a prompt or Google Sheet into a monetizable directory website. | 30% off all plans, yearly from $288 → $201.60 | `BF2026` | Dec 2 | [details](https://bf26-deals.pages.dev/deal/row/) |
 | [UiChemy](https://uichemy.com/pricing/) | Turns Figma or AI briefs into editable Elementor and Gutenberg sites. | Up to 30% off Composer Lifetime plans |  |  | [details](https://bf26-deals.pages.dev/deal/uichemy/) |
 | [Weblium](https://weblium.com/) | No-code website builder. | 30% off annual plans, 15% off domains |  | Dec 2 | [details](https://bf26-deals.pages.dev/deal/weblium/) |
+| [GemPages](https://gempages.net/pages/bfcm-2026) | Drag-and-drop page builder for Shopify stores. | 20% off |  | Dec 31 | [details](https://bf26-deals.pages.dev/deal/gempages/) |
 | [Durable](https://durable.com/pricing) | AI website builder with CRM and booking tools for small businesses. | Save 15% with annual billing |  |  | [details](https://bf26-deals.pages.dev/deal/durable/) |
 | [ClickFunnels](https://www.clickfunnels.com/pricing?aff=plans) | Sales funnel and landing page builder. | Scale plan $99 for 3 months |  |  | [details](https://bf26-deals.pages.dev/deal/clickfunnels/) |
+| [TinyCommand](https://tinycommand.com/) | No-code builder for forms, workflows and internal tools. | Free extra time on TinyCommand. |  |  | [details](https://bf26-deals.pages.dev/deal/tinycommand/) |
 
 ## WordPress Themes & Plugins
 
@@ -83,6 +90,7 @@
 | [Rometheme Pro](https://rometheme.net/black-friday/) | Elementor templates and add-ons for WordPress. | Up to 50% off lifetime Elementor templates and add-ons |  |  | [details](https://bf26-deals.pages.dev/deal/romethemepro/) |
 | [Scrollsequence](https://beta.scrollsequence.com/black-friday-cyber-monday-deals) | Builds scroll-driven image sequence animations for websites. | 50% off all plans | `BFCM2026` | Dec 31 | [details](https://bf26-deals.pages.dev/deal/scrollsequence/) |
 | [ThemeHunk](https://themehunk.com/deals/) | WordPress themes and plugins. | Up to 50% off |  | Dec 5 | [details](https://bf26-deals.pages.dev/deal/themehunk/) |
+| [TNC FlipBook](https://tncflipbook.com/) | WordPress plugin that turns PDFs into page-flip books. | Up to 50% off every TNC FlipBook plan |  | Dec 5 | [details](https://bf26-deals.pages.dev/deal/tncflipbook/) |
 | [TranslateWP](https://translatewp.ai/black-friday/) | AI translation plugin for WordPress with unlimited sites and languages. | 50% off, kept on renewals |  | Dec 7 | [details](https://bf26-deals.pages.dev/deal/translatewp/) |
 | [Unlimited Elements](https://unlimited-elements.com/pricing/) | Widget and template add-on library for Elementor. | Up to 50% off, from $24.50/yr |  |  | [details](https://bf26-deals.pages.dev/deal/unlimitedelements/) |
 | [Web357](https://www.web357.com) | Joomla extensions and WordPress plugins. | 50% off all extensions, bundles and renewals | `blackfriday2k26` | Dec 5 | [details](https://bf26-deals.pages.dev/deal/web357/) |
@@ -112,6 +120,7 @@
 | [ConvertPro](https://convertpro.net/) | WordPress popup and opt-in form builder. | Up to 38% off |  |  | [details](https://bf26-deals.pages.dev/deal/convertpro/) |
 | [JWT Auth Pro](https://x.com/Tmeister) | JWT authentication for the WordPress REST API. | 35% off annual plans, 1 site $38.99 first year |  | Dec 2 | [details](https://bf26-deals.pages.dev/deal/jwtauthpro/) |
 | [MotoPress](https://motopress.com/) | WordPress booking plugins and themes. | 35% off WordPress booking plugins and themes | `BF26` |  | [details](https://bf26-deals.pages.dev/deal/motopress/) |
+| [LATW AI Translation Plugins](https://latw.ai/black-week/) | AI translation add-ons for WordPress plugins like WPML and Polylang. | 33% OFF your first year on all Pro plans with code BW33: Pro (1 site) $49 $32.83, Pro 2… | `BW33` | Dec 2 | [details](https://bf26-deals.pages.dev/deal/latwaitranslationplugins/) |
 | [FlyingPress](https://flyingpress.com/) | WordPress caching and speed optimization plugin. | 30% off all plans |  |  | [details](https://bf26-deals.pages.dev/deal/flyingpress/) |
 | [FooGallery](https://fooplugins.com/black-friday) | WordPress image gallery plugin. | 30% off | `FPBF30` | Dec 5 | [details](https://bf26-deals.pages.dev/deal/foogallery/) |
 | [Listora](https://listora.org/) | Monetizable business directory plugin for WordPress. | 30% off |  |  | [details](https://bf26-deals.pages.dev/deal/listora/) |
@@ -137,6 +146,7 @@
 | [WPForms](https://wpforms.com/) | Drag-and-drop form builder plugin for WordPress. | Up to 70% off all licenses |  | Dec 2 | [details](https://bf26-deals.pages.dev/deal/wpforms/) |
 | [Kali Forms](https://kaliforms.com/pricing/) | Drag-and-drop form builder plugin for WordPress. | 65% off yearly plans, 25% off lifetime | `BF26DSCLTD` | Dec 2 | [details](https://bf26-deals.pages.dev/deal/kaliforms/) |
 | [FormGent](https://formgent.com/pricing/) | WordPress form and survey builder. | Up to 55% off |  | Dec 5 | [details](https://bf26-deals.pages.dev/deal/formgent/) |
+| [CropGuide](https://cropguide.io) | Adds an image cropper to file upload fields before photos upload. | 50% OFF yearly plans with code BF26 | `BF26` |  | [details](https://bf26-deals.pages.dev/deal/cropguide/) |
 | [FormNX](https://formnx.com) | No-code form builder plugin for WordPress. | 50% off all plans | `BFCM26` |  | [details](https://bf26-deals.pages.dev/deal/formnx/) |
 | [Paperform](https://paperform.co/) | No-code builder for forms, surveys, quizzes and payment pages. | 50% off first 12 months of Pro and Business | `PFBF26` |  | [details](https://bf26-deals.pages.dev/deal/paperform/) |
 | [Fluent Forms Pro](https://fluentforms.com) | WordPress form builder plugin. | Up to 40% off |  |  | [details](https://bf26-deals.pages.dev/deal/fluentformspro/) |
@@ -152,6 +162,7 @@
 |---|---|---|---|---|---|
 | [Codexpert and EasyCommerce](https://codexpert.io/coupon/) | WordPress plugins including the EasyCommerce store builder. | Up to 70% off, EasyCommerce Pro from $59.70/yr | `BFCM26` |  | [details](https://bf26-deals.pages.dev/deal/codexpertandeasycommerce/) |
 | [ShapedRecover](https://shapedrecover.com/) | WooCommerce abandoned cart recovery plugin. | 60% off |  |  | [details](https://bf26-deals.pages.dev/deal/shapedrecover/) |
+| [Two Minute Billing](https://twominutebilling.com/pricing?utm_source=awesome-bfcm&utm_medium=deal-list&utm_campaign=bf2026) | Open-source subscription billing that runs on your own payment gateway. | 60% OFF the first year of any yearly plan (compared with paying monthly), no code… |  | Dec 3 | [details](https://bf26-deals.pages.dev/deal/twominutebilling/) |
 | [AdTribes](https://adtribes.io) | WooCommerce product feeds for Google Shopping, Meta and TikTok. | 50% off every plan |  |  | [details](https://bf26-deals.pages.dev/deal/adtribes/) |
 | [EchoRewards](https://echorewards.pro/pricing/) | Loyalty points and referral rewards for online stores. | Up to 50% off |  | Dec 8 | [details](https://bf26-deals.pages.dev/deal/echorewards/) |
 | [Magefan](https://magefan.com/) | Magento 2 extensions. | Up to 50% off extensions and renewals |  |  | [details](https://bf26-deals.pages.dev/deal/magefan/) |
@@ -167,11 +178,3 @@
 | [PointsCard](https://pointscard.app) | Digital loyalty cards, rewards and bookings for small businesses. | $6.99 → $4.99/mo starting price for loyalty card plans |  |  | [details](https://bf26-deals.pages.dev/deal/pointscard/) |
 | [Shopify](https://www.shopify.com/) | Platform for building and running an online store. | $1/month for first 3 months |  |  | [details](https://bf26-deals.pages.dev/deal/shopify/) |
 | [ThriveCart](https://thrivecart.com/) | Shopping cart and checkout pages for digital products. | Lifetime license $495 one-time plus bonuses |  | Dec 2 | [details](https://bf26-deals.pages.dev/deal/thrivecart/) |
-
-## More
-
-| Product | What it is | Offer | Code | Ends | |
-|---|---|---|---|---|---|
-| [Sitely](https://sitely.app/blog/black-friday-2026.html) |  | What you get: 60% off Sitely. |  |  | [details](https://bf26-deals.pages.dev/deal/sitely/) |
-| [Thunkable](https://thunkable.com/pricing) |  | 50% off Thunkable on monthly plans. |  |  | [details](https://bf26-deals.pages.dev/deal/thunkable/) |
-| [TinyCommand](https://tinycommand.com/) |  | Free extra time on TinyCommand. |  |  | [details](https://bf26-deals.pages.dev/deal/tinycommand/) |
