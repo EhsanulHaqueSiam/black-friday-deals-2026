@@ -2,16 +2,15 @@
 
 [All categories](../README.md) · [Browse on the website](https://bf26-deals.pages.dev/c/hosting-cloud/) · [Suggest a deal](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/new?template=deal.yml)
 
-**91 live deals**, 29 with promo codes. Biggest discounts first. Last built 2026-11-30.
+**65 live deals**, 18 with promo codes. Biggest discounts first. Last built 2026-12-02.
 
 - [Domains](#domains) (8)
-- [Web & WordPress Hosting](#web--wordpress-hosting) (40)
-- [PaaS & Serverless](#paas--serverless) (2)
-- [VPS & Cloud Servers](#vps--cloud-servers) (24)
-- [Databases](#databases) (1)
-- [Cloud Storage & Backup](#cloud-storage--backup) (7)
-- [Email Hosting](#email-hosting) (3)
-- [More](#more) (6)
+- [Web & WordPress Hosting](#web--wordpress-hosting) (29)
+- [PaaS & Serverless](#paas--serverless) (1)
+- [VPS & Cloud Servers](#vps--cloud-servers) (17)
+- [Cloud Storage & Backup](#cloud-storage--backup) (5)
+- [Email Hosting](#email-hosting) (1)
+- [More](#more) (4)
 
 ## Domains
 
@@ -47,24 +46,13 @@
 | [InMotion](https://www.inmotionhosting.com/) | Shared, WordPress and reseller web hosting. | Up to 75% off hosting, shared from $3.49/mo |  | Dec 16 | [details](https://bf26-deals.pages.dev/deal/inmotion/) |
 | [Interdata](https://interdata.vn/blackfriday/) | Vietnamese web hosting and VPS provider. | Up to 75% off hosting, 3 years plus 1 free |  |  | [details](https://bf26-deals.pages.dev/deal/interdata/) |
 | [UltaHost](https://partnerstack.ultahost.com/coupon) | Shared, VPS and dedicated hosting. | Up to 70% off hosting, price locked 3 years |  |  | [details](https://bf26-deals.pages.dev/deal/ultahost/) |
-| [Kinsta](https://kinsta.com/black-friday/) | Managed WordPress hosting on cloud infrastructure with Cloudflare security. | 3 months free on annual plans |  | Dec 1 | [details](https://bf26-deals.pages.dev/deal/kinsta/) |
 | [MonsterMegs](https://x.com/MonsterMegsHost) | Web hosting and domains. | Up to 50% off web hosting, 40% off semi-dedicated |  |  | [details](https://bf26-deals.pages.dev/deal/monstermegs/) |
 | [Plesk](https://try.plesk.com/coupon) | Web hosting control panel and server management. | 50% off licenses |  | Dec 7 | [details](https://bf26-deals.pages.dev/deal/plesk/) |
 | [SimpleSource Hosting](https://getsimple.net/news/hosting/black-friday-hosting-sale-2026/) | Web hosting with renewal prices shown up front. | 50% off the first year of new annual hosting with code BLACKFRIDAY2026 through Dec 6 | `BLACKFRIDAY2026` | Dec 6 | [details](https://bf26-deals.pages.dev/deal/simplesourcehosting/) |
-| [SiteEurope](https://x.com/SiteEurope) | Web hosting and website builder. | 50% off the first year of new hosting or builder | `BLACKFRIDAY50` | Nov 30 | [details](https://bf26-deals.pages.dev/deal/siteeurope/) |
-| [VernalWeb](https://www.vernalweb.com) | Web, BDIX and cloud hosting. | 50% off web, BDIX and cloud hosting | `BF50` | Nov 30 | [details](https://bf26-deals.pages.dev/deal/vernalweb/) |
-| [Wasmer Pro](https://wasmer.io/black-friday-2026) | Cloud hosting for sites, APIs and web apps with GitHub deploys and SSH. | 50% off for 12 months, $10 → $5/mo | `BLACKFRIDAY26` | Nov 30 | [details](https://bf26-deals.pages.dev/deal/wasmerpro/) |
 | [WHMCS Global Services](https://whmcsglobalservices.com) | WHMCS modules, themes and order forms for hosting companies. | 50% off all modules, themes and order forms |  |  | [details](https://bf26-deals.pages.dev/deal/whmcsglobalservices/) |
-| [Wordify](https://wordify.com/black-friday/?utm_source=github-trungdq88&utm_medium=deals-list&utm_campaign=black-friday-2026) | Managed WordPress hosting with SSH, Git, staging, backups and safe updates. | 50% off for 6 months, Starter $15 → $7.50/mo | `BF50` | Dec 1 | [details](https://bf26-deals.pages.dev/deal/wordify/) |
 | [HostWP.io](https://hostwp.io/pricing/) | Managed WordPress hosting. | 40% off | `BFCM40` | Dec 5 | [details](https://bf26-deals.pages.dev/deal/hostwp/) |
-| [Static.app](https://static.app/black-friday) | Static website hosting with an in-browser editor, custom domains and forms. | 35% off first payment, from $60 → $39/yr | `BLACKFRIDAY35` | Dec 1 | [details](https://bf26-deals.pages.dev/deal/static/) |
 | [WHMCS](https://www.whmcs.com) | Billing and automation platform for hosting businesses. | Up to 33% off MarketConnect, 30% off add-ons |  | Dec 10 | [details](https://bf26-deals.pages.dev/deal/whmcs/) |
-| [Static.run](https://static.run/pricing) | Static site hosting with analytics and one-click deploys. | 30% off all paid plans, kept on renewal | `BLFCM2026` | Dec 1 | [details](https://bf26-deals.pages.dev/deal/staticrun/) |
-| [Bluehost](https://www.bluehost.com/) | Shared and WordPress web hosting. | 15-25% off 12-month plans |  | Nov 30 | [details](https://bf26-deals.pages.dev/deal/bluehost/) |
 | [HostNet India](https://x.com/Im_hostnetindia) | VPS, dedicated and web hosting in India. | 25% off yearly VPS, dedicated and web hosting | `BLACKFRIDAY25` |  | [details](https://bf26-deals.pages.dev/deal/hostnetindia/) |
-| [WordPress.com](https://wordpress.com/black-friday-2026/) | Hosted WordPress sites with hosting and a domain in one plan. | Extra 25% off new annual and multi-year plans | `BFWPCOM2026` | Dec 1 | [details](https://bf26-deals.pages.dev/deal/wordpress/) |
-| [Litehost](https://x.com/LitehostNg) | Web hosting provider in Nigeria. | **Soon.** Up to 20% off the first year of hosting |  | Nov 30 | [details](https://bf26-deals.pages.dev/deal/litehost/) |
-| [Kayvrn](https://kayvrn.com/en/pricing) | Web hosting plans. | 10% off, including renewals | `KYJYKV10` | Nov 30 | [details](https://bf26-deals.pages.dev/deal/kayvrn/) |
 | [The Kinsmen](https://x.com/TheKinsmenNG) | Business email, hosting and VPS proxies in Nigeria. | 10% off email, hosting and VPS proxy | `BLKFRD26` |  | [details](https://bf26-deals.pages.dev/deal/thekinsmen/) |
 | [FlyWP](https://flywp.com/black-friday-deals/) | WordPress server management on DigitalOcean, Vultr and AWS. | Lifetime from $249 |  |  | [details](https://bf26-deals.pages.dev/deal/flywp/) |
 | [InstaWP](https://instawp.com/black-friday/) | WordPress site creation, staging and hosting platform. | 50% extra hosting credit, $150 for $99 | `BF99` `BF249` `BF499` `BF999` | Dec 4 | [details](https://bf26-deals.pages.dev/deal/instawp/) |
@@ -75,30 +63,22 @@
 
 | Product | What it is | Offer | Code | Ends | |
 |---|---|---|---|---|---|
-| [Kuberns](https://kuberns.com) | Deploy apps from a repo in minutes with managed cloud hosting. | 50% off all annual cloud hosting plans |  | Nov 30 | [details](https://bf26-deals.pages.dev/deal/kuberns/) |
 | [OEC.sh](https://oec.sh) | Managed Odoo hosting. | 2 years of managed Odoo hosting for the price of 1 |  | Dec 3 | [details](https://bf26-deals.pages.dev/deal/oecsh/) |
 
 ## VPS & Cloud Servers
 
 | Product | What it is | Offer | Code | Ends | |
 |---|---|---|---|---|---|
-| [ESN Hosting](https://panel.esnoffical.com/plans?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | Discord bot, Minecraft and game server hosting on a Pterodactyl panel. | 85% off first month, $4.49 → $0.67 |  | Dec 1 | [details](https://bf26-deals.pages.dev/deal/esnhosting/) |
-| [ScalaHosting](https://www.scalahosting.com/) | Managed cloud VPS and web hosting. | Up to 71% off |  | Dec 1 | [details](https://bf26-deals.pages.dev/deal/scalahosting/) |
-| [OVHcloud](https://www.ovhcloud.com/) | Cloud provider for VPS, dedicated servers and hosting. | Dedicated servers from $16.60/mo, up to 65% off |  | Dec 1 | [details](https://bf26-deals.pages.dev/deal/ovhcloud/) |
 | [Shockbyte](https://shockbyte.com) | Game server hosting for Minecraft, Rust and 80+ games. | Up to 60% off annual game servers, locked for life |  | Dec 7 | [details](https://bf26-deals.pages.dev/deal/shockbyte/) |
 | [VM6 Networks](https://www.vm6.co.uk/promotions) | UK VPS hosting. | 55% off yearly VPS, from £27/yr |  |  | [details](https://bf26-deals.pages.dev/deal/vm6networks/) |
 | [BreezeHost](https://x.com/breezehostIO) | VPS and bare metal server hosting. | VPS 20-50% off, Bare Metal 30% off month one |  |  | [details](https://bf26-deals.pages.dev/deal/breezehost/) |
 | [Fluxorus Networks](https://fluxorus.com) | Game servers, VPS and dedicated server hosting. | 50% off the first month of any hosting service |  |  | [details](https://bf26-deals.pages.dev/deal/fluxorusnetworks/) |
-| [Layerbase](https://layerbase.com/pricing) | Flat-priced serverless Postgres, MySQL, Redis and other databases. | 50% off first month, Solo $2.50 | `BFSOLO26` `BFPRO26` | Nov 30 | [details](https://bf26-deals.pages.dev/deal/layerbase/) |
 | [Syrup Hosting](https://x.com/SyrupHosting) | Game and VPS server hosting. | 50% off your first invoice on any new server | `BLACKFRIDAY` |  | [details](https://bf26-deals.pages.dev/deal/syruphosting/) |
-| [Godlike.host](https://godlike.host/) | VPS and game server hosting with DDoS protection. | 40% off |  | Nov 30 | [details](https://bf26-deals.pages.dev/deal/godlikehost/) |
 | [HostInc](https://www.hostinc.in) | Cloud, VPS, dedicated and GPU servers. | Up to 40% off cloud, VPS, dedicated and GPU servers |  |  | [details](https://bf26-deals.pages.dev/deal/hostinc/) |
 | [PawnHoster](https://www.pawnhoster.com/vps-hosting) | VPS hosting. | 30% off all VPS plans, yearly billing |  |  | [details](https://bf26-deals.pages.dev/deal/pawnhoster/) |
 | [PetroSky](https://x.com/PetroSky_Cloud) | VPS hosting. | 30% off VPS plans | `BLACKFRIDAY` |  | [details](https://bf26-deals.pages.dev/deal/petrosky/) |
 | [BlazeHosting](https://blazehosting.com.br/) | Brazilian hosting for Minecraft and other game servers. | 25% off recurring on all plans |  |  | [details](https://bf26-deals.pages.dev/deal/blazehosting/) |
-| [Contabo](https://contabo.com/) | Low-cost cloud VPS hosting in the EU, US and Asia. | 20% off Cloud VPS, 4 vCPU/8GB $5.28/mo |  | Nov 30 | [details](https://bf26-deals.pages.dev/deal/contabo/) |
 | [bodHOST](https://www.bodhost.com) | VPS and web hosting provider. | 15% off VPS hosting |  |  | [details](https://bf26-deals.pages.dev/deal/bodhost/) |
-| [PerLod](https://x.com/Perlod_official) | VPS and server hosting. | **Soon.** 10% off every server on every renewal |  | Dec 1 | [details](https://bf26-deals.pages.dev/deal/perlod/) |
 | [DediRock](https://dedirock.com/) | Budget VPS and storage servers billed yearly. | VPS from $9.88/yr |  |  | [details](https://bf26-deals.pages.dev/deal/dedirock/) |
 | [DigitalOcean](https://www.digitalocean.com/) | Cloud VPS, managed databases and app hosting. | $200 free credit for 60 days |  |  | [details](https://bf26-deals.pages.dev/deal/digitalocean/) |
 | [Linode (Akamai)](https://www.linode.com/) | Cloud VPS and compute from Akamai. | $100 free credit for 60 days |  |  | [details](https://bf26-deals.pages.dev/deal/linode/) |
@@ -107,20 +87,12 @@
 | [RackNerd](https://www.racknerd.com/) | Budget VPS hosting with locked renewal prices. | VPS from $10.18/year |  |  | [details](https://bf26-deals.pages.dev/deal/racknerd/) |
 | [Vultr](https://www.vultr.com/?ref=9934693-9J) | Cloud servers, GPUs and managed databases. | $300 credit for 30 days, new customers |  |  | [details](https://bf26-deals.pages.dev/deal/vultr/) |
 
-## Databases
-
-| Product | What it is | Offer | Code | Ends | |
-|---|---|---|---|---|---|
-| [Autobase](https://autobase.tech/black-friday) | Self-hosted PostgreSQL platform. | 50% off the first year of Standard | `FRIDAY2026` | Nov 30 | [details](https://bf26-deals.pages.dev/deal/autobase/) |
-
 ## Cloud Storage & Backup
 
 | Product | What it is | Offer | Code | Ends | |
 |---|---|---|---|---|---|
 | [Icedrive](https://icedrive.net/) | Encrypted cloud storage service. | 80% off first year of Pro, 1 TB $14.38 |  | Dec 5 | [details](https://bf26-deals.pages.dev/deal/icedrive/) |
-| [Koofr](https://koofr.eu/) | Privacy-focused EU cloud storage. | 55% off yearly plans, 250GB to 5TB |  | Nov 30 | [details](https://bf26-deals.pages.dev/deal/koofr/) |
 | [Infinite Uploads](https://infiniteuploads.com/wordpress-black-friday-deals/) | Cloud storage and CDN for WordPress media files. | 50% off first year of annual plans | `BFCM50OFF` `BFCM30OFF` | Dec 5 | [details](https://bf26-deals.pages.dev/deal/infiniteuploads/) |
-| [uncompressed.io](https://uncompressed.io/black-friday) | Film hosting, client review, delivery and sales for filmmakers without re-encoding. | 30% off yearly plans, every renewal |  | Nov 30 | [details](https://bf26-deals.pages.dev/deal/uncompressed/) |
 | [Notion Backups](https://notionbackups.com) | Automatic backup and restore for Notion workspaces, plus Sheets sync. | 26% off annual plans | `BLACKFRIDAY2026` | Dec 8 | [details](https://bf26-deals.pages.dev/deal/notionbackups/) |
 | [Hetzner Storage Box](https://www.hetzner.com/storage/storage-box/) | Online storage space for backups and files. | 5TB backup storage for €13.41/mo |  |  | [details](https://bf26-deals.pages.dev/deal/hetznerstoragebox/) |
 | [Sync.com](https://www.sync.com/pricing-individual/) | End-to-end encrypted cloud storage and file sharing. | Pay 1 year, get 2 more free | `BFCM2026` | Dec 5 | [details](https://bf26-deals.pages.dev/deal/sync/) |
@@ -129,8 +101,6 @@
 
 | Product | What it is | Offer | Code | Ends | |
 |---|---|---|---|---|---|
-| [Faivelo](https://faivelo.com/black-friday?utm_source=github&utm_medium=deal_listing&utm_campaign=tonybf) | Email hosting for your domain with unlimited mailboxes, aliases, webmail and calendar. | 80% off, $60 → $12/yr for new customers |  | Dec 1 | [details](https://bf26-deals.pages.dev/deal/faivelo/) |
-| [Mailflare](https://mailflare.co/macos#black-friday) | Self-hosted email, calendar and drive on Cloudflare or Docker, with a native Mac mail app. | 40% off, Pro $29 → $17.40 | `TONYBF2026` | Dec 1 | [details](https://bf26-deals.pages.dev/deal/mailflare/) |
 | [SimploMail](https://inbox.simplomail.com) | Business email on your own domain. | $9.99/yr ($0.83/mo) | `BlackFriday` |  | [details](https://bf26-deals.pages.dev/deal/simplomail/) |
 
 ## More
@@ -140,6 +110,4 @@
 | [BitHut](https://bithut.app/pricing) |  | 58% OFF Plus for 3 months, code SHASHANKT2-A8S89Y ($12 → $5/mo, new customers) (Nov 24… | `SHASHANKT2-A8S89Y` | Dec 7 | [details](https://bf26-deals.pages.dev/deal/bithut/) |
 | [VentraIP.com.au](https://ventraip.com.au/blog/black-friday-sale-2026/) |  | TLD: .com |  | Dec 3 | [details](https://bf26-deals.pages.dev/deal/ventraipcomau/) |
 | [Gname.com](https://www.gname.com/us/price/co.html) |  | TLD: .co |  | Dec 5 | [details](https://bf26-deals.pages.dev/deal/gname/) |
-| [Name.com](https://www.name.com/promo/cyber-monday) |  | TLD: .com |  | Nov 30 | [details](https://bf26-deals.pages.dev/deal/name/) |
-| [NameSilo.com](https://www.namesilo.com/sales/black-friday) |  | TLD: .biz |  | Nov 30 | [details](https://bf26-deals.pages.dev/deal/namesilo/) |
 | [Porkbun](https://porkbun.com/) |  | Black Friday Bun-anza: new .com registrations for $7 while supplies last, no per-person… |  |  | [details](https://bf26-deals.pages.dev/deal/porkbun/) |

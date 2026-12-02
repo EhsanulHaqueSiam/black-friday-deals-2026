@@ -2,45 +2,29 @@
 
 [All categories](../README.md) · [Browse on the website](https://bf26-deals.pages.dev/c/entertainment/) · [Suggest a deal](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/new?template=deal.yml)
 
-**65 live deals**, 16 with promo codes. Biggest discounts first. Last built 2026-11-30.
+**35 live deals**, 9 with promo codes. Biggest discounts first. Last built 2026-12-02.
 
-- [Streaming Video](#streaming-video) (31)
-- [Music](#music) (18)
-- [Audiobooks & Reading](#audiobooks--reading) (6)
-- [News & Magazines](#news--magazines) (10)
+- [Streaming Video](#streaming-video) (15)
+- [Music](#music) (7)
+- [Audiobooks & Reading](#audiobooks--reading) (4)
+- [News & Magazines](#news--magazines) (9)
 
 ## Streaming Video
 
 | Product | What it is | Offer | Code | Ends | |
 |---|---|---|---|---|---|
 | [Roku Channel Store](https://www.roku.com/blog/black-friday-2026) | Premium streaming subscriptions sold through Roku. | Up to 90% off 40+ streaming subscriptions, from $0.99/mo |  |  | [details](https://bf26-deals.pages.dev/deal/rokuchannelstore/) |
-| [Crunchyroll](https://www.crunchyroll.com/) | Anime streaming service. | Up to 60% off 6 months, Fan $3.99/mo |  | Nov 30 | [details](https://bf26-deals.pages.dev/deal/crunchyroll/) |
-| [DAZN](https://www.dazn.com/en-GB/welcome) | Sports streaming service known for boxing and combat sports. | 60% off the first UK Flex Pass month, £25.99 → £9.99 |  | Nov 30 | [details](https://bf26-deals.pages.dev/deal/dazn/) |
-| [Acorn TV](https://acorn.tv/) | Streaming service for British and international mysteries and dramas. | $2.49/mo for 2 months or 50% off annual via Prime Video |  | Nov 30 | [details](https://bf26-deals.pages.dev/deal/acorntv/) |
-| [HBO Max](https://www.hbomax.com/) | Streaming service for HBO and Warner Bros. shows and films. | 50% off for 12 months, from $5.49/mo |  | Nov 30 | [details](https://bf26-deals.pages.dev/deal/hbomax/) |
-| [TV Knight](https://x.com/timthing) | Smart TV remote app. | 50% off Epic first year or 25% off Lifetime |  | Dec 1 | [details](https://bf26-deals.pages.dev/deal/tvknight/) |
-| [TV Tracker: Next Up](https://apps.apple.com/app/apple-store/id6794473124?pt=129219093&ct=github_bf&mt=8) | iPhone TV show tracker with episode countdowns and reminders. | 50% off first year of Premium, $35.99 → $17.99 | `BLACKFRIDAY` | Dec 1 | [details](https://bf26-deals.pages.dev/deal/tvtracker/) |
 | [WP Films](https://wpfilm.com/shop/) | Independent documentary films store. | 50% off across the store |  |  | [details](https://bf26-deals.pages.dev/deal/wpfilms/) |
 | [Reelloft](https://reelloft.com) | Local video library that streams to your phone or casts to TVs. | 40% off lifetime license, $15 → $9 | `REELLOFTBF` | Dec 2 | [details](https://bf26-deals.pages.dev/deal/reelloft/) |
-| [Movie Tracker](https://movietrack.app) | App to track movies you watched and want to watch. | 30% off the lifetime movie tracking unlock |  | Nov 30 | [details](https://bf26-deals.pages.dev/deal/movietracker/) |
-| [Lumière - Media & Music Player](https://lumiere.artsvit.com/) | Plays your own movies, shows and music from media servers and network shares. | 20% off Plus lifetime, $59.99 → $47.99 | `ARTSVITBF20` | Dec 1 | [details](https://bf26-deals.pages.dev/deal/lumire/) |
-| [Bingers](https://x.com/bingersapp) | App to track TV shows and movies you binge. | Extra 15% off the first year of yearly plans |  | Nov 30 | [details](https://bf26-deals.pages.dev/deal/bingers/) |
-| [AMC+](https://www.amcplus.com/) | Streaming service for AMC originals like The Walking Dead universe. | $1.99/mo with ads for 2 months, annual $109.99 → $54.99 |  | Nov 30 | [details](https://bf26-deals.pages.dev/deal/amc/) |
 | [Apple TV+](https://tv.apple.com/) | Apple's streaming service for original shows and films. | $12.99 → $6.99/mo |  |  | [details](https://bf26-deals.pages.dev/deal/appletv/) |
 | [BBC Select](https://www.bbcselect.com/) | Streaming service for BBC documentaries on history, science and culture. | $0.99/mo for 2 months on Roku, $1.75/mo for 3 on Prime |  |  | [details](https://bf26-deals.pages.dev/deal/bbcselect/) |
 | [BlazeTV](https://www.blazetv.com) | Conservative news and entertainment streaming service. | $50 off a subscription |  |  | [details](https://bf26-deals.pages.dev/deal/blazetv/) |
-| [BritBox](https://www.britbox.com/) | Streaming service for British TV dramas, mysteries and comedies. | $2.75/mo for 2 months via Prime, annual plans from $79.99 |  | Nov 30 | [details](https://bf26-deals.pages.dev/deal/britbox/) |
 | [Curiosity Stream](https://curiositystream.com/) | Streaming service for science, nature and history documentaries. | $2.99/mo for 2 months via Roku |  |  | [details](https://bf26-deals.pages.dev/deal/curiositystream/) |
 | [Fox One](https://www.foxone.com/) | Fox streaming service with live sports, news and entertainment. | $19.99 → $4.99 for the first month via Roku |  |  | [details](https://bf26-deals.pages.dev/deal/foxone/) |
 | [Frndly TV](https://try.frndlytv.com/) | Low-cost live TV streaming with Hallmark, A&E, History and more. | $0.99/mo for 3 months or $99/yr for Premium via Roku |  |  | [details](https://bf26-deals.pages.dev/deal/frndlytv/) |
-| [Hallmark+](https://www.hallmarkplus.com/) | Streaming service for Hallmark holiday movies and series. | $2.25/mo for 3 months or $79.99 → $39.99/yr via Prime |  | Nov 30 | [details](https://bf26-deals.pages.dev/deal/hallmark/) |
 | [HIDIVE](https://www.hidive.com/) | Anime streaming service with simulcasts and dubs. | $0.99/mo for 2 months via Roku |  |  | [details](https://bf26-deals.pages.dev/deal/hidive/) |
-| [MGM+](https://www.mgmplus.com/) | Streaming service for MGM movies and original series. | $0.99/mo for 3 months on Roku or $30.99/yr via Prime |  | Nov 30 | [details](https://bf26-deals.pages.dev/deal/mgm/) |
 | [NFL Sunday Ticket](https://tv.youtube.com/learn/nflsundayticket/) | Out-of-market NFL Sunday games streamed on YouTube. | $150 → $48 for the rest of the football season |  |  | [details](https://bf26-deals.pages.dev/deal/nflsundayticket/) |
-| [Paramount+](https://www.paramountplus.com/) | Streaming service for CBS and Paramount shows, films and live sports. | Any monthly plan $2.99/mo for 2 months |  | Nov 30 | [details](https://bf26-deals.pages.dev/deal/paramount/) |
-| [Peacock](https://www.peacocktv.com/) | NBCUniversal streaming service. | Select plan $2.99/mo for 3 months |  | Nov 30 | [details](https://bf26-deals.pages.dev/deal/peacock/) |
 | [Plex](https://www.plex.tv) | Media server and streaming app. | Discount with code at checkout | `FANFRIDAY40` |  | [details](https://bf26-deals.pages.dev/deal/plex/) |
-| [Prime Video Channels](https://www.amazon.com/gp/video/storefront) | Add-on streaming subscriptions billed through Prime Video. | Black Friday add-on deals Nov 19 to 30, 2026: Apple TV $6.99/mo for 6 months, HBO Max… |  | Nov 30 | [details](https://bf26-deals.pages.dev/deal/primevideochannels/) |
 | [Shudder](https://www.shudder.com/) | Streaming service for horror, thriller and supernatural films. | $9.99 → $1.99/mo for 2 months via Roku |  |  | [details](https://bf26-deals.pages.dev/deal/shudder/) |
 | [Starz](https://www.starz.com/) | Streaming service for movies and original series. | 12 months $69.99 → $11.99 |  |  | [details](https://bf26-deals.pages.dev/deal/starz/) |
 | [Sundance Now](https://www.sundancenow.com/) | Streaming service for crime dramas, thrillers and indie series. | $0.99/mo for 2 months via Roku |  |  | [details](https://bf26-deals.pages.dev/deal/sundancenow/) |
@@ -49,21 +33,10 @@
 
 | Product | What it is | Offer | Code | Ends | |
 |---|---|---|---|---|---|
-| [Qobuz](https://www.qobuz.com/us-en/discover) | Hi-res music streaming and download store. | Up to 60% off US album downloads, up to 20% off gift cards | `HOLIDAY26` | Nov 30 | [details](https://bf26-deals.pages.dev/deal/qobuz/) |
 | [Booking-Agent.io](https://Booking-Agent.io) | Finds venues and talent buyers so musicians can book shows. | 50% off the first month | `BLACKFRIDAY50` |  | [details](https://bf26-deals.pages.dev/deal/bookingagent/) |
-| [Daily Playlists](https://x.com/Daily_Playlists) | Playlist pitching service for musicians. | 50% off both plans |  | Nov 30 | [details](https://bf26-deals.pages.dev/deal/dailyplaylists/) |
-| [Eter](https://eter.apparentsoft.com/?utm_source=github&utm_medium=referral&utm_campaign=black_friday_2026&utm_content=mrs_black_friday_deals) | Internet radio player for Apple platforms and Android with CarPlay support. | 50% off one-time purchase |  | Nov 30 | [details](https://bf26-deals.pages.dev/deal/eter/) |
-| [Notch Radio](https://x.com/unicrow) | Internet radio player that lives in the MacBook notch. | 50% off, $19.99 → $9.99 |  | Dec 1 | [details](https://bf26-deals.pages.dev/deal/notchradio/) |
-| [PermaMusic](https://permamusic.app/?ref=Awesome-Black-Friday-Cyber-Monday) | YouTube Music manager that recovers deleted song titles and finds duplicates. | 50% off first year, $24 → $12 |  | Dec 1 | [details](https://bf26-deals.pages.dev/deal/permamusic/) |
 | [PlaylistSupply](https://x.com/PlaylistSupply) | Finds Spotify playlists and curator contacts for your song. | 50% off your first month or year | `BLACKFRIDAY50` |  | [details](https://bf26-deals.pages.dev/deal/playlistsupply/) |
 | [RadioPromo.io](https://RadioPromo.io) | Finds radio stations playing music like yours to pitch. | 50% off your first month or year | `BLACKFRIDAY50` |  | [details](https://bf26-deals.pages.dev/deal/radiopromo/) |
-| [Soundiiz](https://soundiiz.com) | Transfers playlists between music streaming services. | 50% off monthly or annual Premium while subscribed | `BF2026` | Dec 1 | [details](https://bf26-deals.pages.dev/deal/soundiiz/) |
-| [MiniTune](https://minitune.app) | Menu bar music player for YouTube, Apple Music, Spotify, Subsonic and local files. | 37% off one-time, $7.99 → $4.99 | `MINITUNEBF26` | Nov 30 | [details](https://bf26-deals.pages.dev/deal/minitune/) |
-| [MusicPal](https://elevenapril.com/musicpal) | Offline MP3 and audio player for iPhone with background playback and themes. | 30% off lifetime, $29.99 → $20.99 | `BLACKFRIDAY` | Nov 30 | [details](https://bf26-deals.pages.dev/deal/musicpal/) |
 | [Thomas Lemmer vinyl and CDs](https://x.com/ThomasLemmer) | Ambient music on vinyl and CD. | 25% off, 30% off orders from 55 GBP | `EARLYBF` | Dec 4 | [details](https://bf26-deals.pages.dev/deal/thomaslemmervinylandcds/) |
-| [Toast Karaoke](https://toastkaraoke.app/?utm_source=awesome-bf&utm_medium=list&utm_campaign=bf2026) | Karaoke player for your own video files with vocal toggle, key change and a guest queue. | 30% off lifetime, 25% off first year |  | Nov 30 | [details](https://bf26-deals.pages.dev/deal/toastkaraoke/) |
-| [Fat Beats](https://FatBeats.com) | Hip-hop vinyl record store. | 20% off sitewide, free US shipping |  | Nov 30 | [details](https://bf26-deals.pages.dev/deal/fatbeats/) |
-| [Liqoria](https://www.liqoria.com) | Mac music player for Apple Music, Spotify and YouTube Music. | 15% off | `Y2NTAXNQ` | Nov 30 | [details](https://bf26-deals.pages.dev/deal/liqoria/) |
 | [Amazon Music Unlimited](https://www.amazon.com/music/unlimited) | Music streaming service from Amazon. | 3 months free for new subscribers |  | Jan 11 | [details](https://bf26-deals.pages.dev/deal/amazonmusicunlimited/) |
 | [Spotify Premium](https://www.spotify.com/us/premium/) | Music and podcast streaming with ad-free and offline listening. | 3 months of Premium free, then $12.99/mo |  | Dec 31 | [details](https://bf26-deals.pages.dev/deal/spotifypremium/) |
 | [Verci](https://www.verci.xyz/) | Shows word-by-word synced lyrics on the Mac lock screen or Windows desktop. | $12.99 → $9.99 |  |  | [details](https://bf26-deals.pages.dev/deal/verci/) |
@@ -75,9 +48,7 @@
 | [Blinkist](https://www.blinkist.com/) | Short text and audio summaries of nonfiction books. | 70% off first year of Pro |  |  | [details](https://bf26-deals.pages.dev/deal/blinkist/) |
 | [Ian Fleming eBooks](https://ianflemingshop.com) | Ian Fleming's James Bond books as ebooks and audiobooks. | 50% off ebooks and audiobooks for all 14 Bond books |  | Dec 6 | [details](https://bf26-deals.pages.dev/deal/ianflemingebooks/) |
 | [Storytel](https://www.storytel.com/) | Audiobook and ebook streaming subscription popular in Europe. | 50% off for 3 to 6 months, varies by country |  |  | [details](https://bf26-deals.pages.dev/deal/storytel/) |
-| [CocoReader](https://www.cocoreader.cc/black-friday) | Reads your own EPUB books aloud so you can listen to them like audiobooks. | 33% off first year of Pro, $29.99 → $19.99 |  | Dec 1 | [details](https://bf26-deals.pages.dev/deal/cocoreader/) |
 | [Audible](https://www.audible.com/) | Audiobook and podcast subscription service. | $0.99/mo for 3 months plus $20 credit |  | Dec 28 | [details](https://bf26-deals.pages.dev/deal/audible/) |
-| [Kindle+](https://www.amazon.com/kindle-dbs/hz/subscribe/ku) | Amazon ebook and audiobook reading subscription. | 3 months of Kindle+ free |  | Nov 30 | [details](https://bf26-deals.pages.dev/deal/kindle/) |
 
 ## News & Magazines
 
@@ -89,7 +60,6 @@
 | [After Dinner Conversation](https://x.com/AfterDinnerCon) | Philosophical short story magazine. | 40% off annual subscription, $29.97 |  |  | [details](https://bf26-deals.pages.dev/deal/afterdinnerconversation/) |
 | [Baseball America](https://www.baseballamerica.com) | Baseball prospect news and rankings. | 40% off the first year of annual digital plans |  |  | [details](https://bf26-deals.pages.dev/deal/baseballamerica/) |
 | [Inside Wolves](https://www.insidewolves.com/subscribe?coupon=1e060496) | Wolverhampton Wanderers news subscription. | 33% off annual, 12 months for the price of 8 | `1e060496` |  | [details](https://bf26-deals.pages.dev/deal/insidewolves/) |
-| [JBJS](https://x.com/jbjs) | Journal of Bone and Joint Surgery subscriptions and CME packages. | 30% off all products, including journals and CME |  | Dec 1 | [details](https://bf26-deals.pages.dev/deal/jbjs/) |
 | [The Daily Shot](https://thedailyshot.com/subscribe/) | Daily markets and economics chart newsletter. | 15% off the first year | `THANKS26` |  | [details](https://bf26-deals.pages.dev/deal/thedailyshot/) |
 | [Gator Country VIP](https://x.com/GatorCountry) | Florida Gators sports news membership. | $20 off annual VIP, first 100 buyers |  |  | [details](https://bf26-deals.pages.dev/deal/gatorcountryvip/) |
 | [The Southern Star](https://www.southernstar.ie/subscribe) | West Cork regional newspaper. | Annual subscription 60 EUR | `caMkNg8V` |  | [details](https://bf26-deals.pages.dev/deal/thesouthernstar/) |

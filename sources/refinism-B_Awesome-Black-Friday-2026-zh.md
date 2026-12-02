@@ -1,7 +1,7 @@
 > [!NOTE]
 > - 本清單為 [trungdq88/Awesome-Black-Friday-Cyber-Monday](https://github.com/trungdq88/Awesome-Black-Friday-Cyber-Monday) 的中文翻譯，僅供輔助閱讀。
 > - 翻譯由 Claude Sonnet 5.5（`claude-sonnet-5-5`）自動產生，建議搭配原版查看，如有歧異以原版為準。
-> - 中文版最後更新：2026-11-30 09:11（UTC+8）
+> - 中文版最後更新：2026-12-01 23:05（UTC+8）
 
 <!-- translation-body -->
 
@@ -190,6 +190,7 @@
 | 🛡️ | [AdverseMonitor](https://adversemonitor.com/black-friday?utm_source=github&utm_medium=referral&utm_campaign=bfcm2026&utm_content=trungdq88) | 當勒索軟體洩密網站或 Telegram 貼文點名您所監控的網域時，立即收到警示。MSSP 方案包含白標客戶報告。 | 新年繫訂閱用戶**首年 40–60% off**。Analyst：~~$390~~ **$234**。MSSP Pro（最多 50 位客戶）：~~$3,490~~ **$1,396**。續約時按標準年費計價。自動套用，至 2027 年 1 月 1 日 23:59 UTC。 |
 | 🔍 | [ProWebLook](https://proweblook.com/black-friday?utm_source=awesome-bfcm&utm_medium=deal-list&utm_campaign=bf2026) | 開發者驗證與情報 API 套件：WhatsApp 號碼檢查器、電話驗證器、電子郵件驗證器、來電顯示、62 個清單的 DNSBL 黑名單檢查器、10 毫秒以內的邊緣 IP 地理定位、社群爬蟲（Reddit/X/LinkedIn），以及遠端 MCP 伺服器（19 種工具）。一次性點數永不過期。 | 所有一次性點數包與訂閱方案使用折扣碼 **BFCM2026** 享 **30% OFF**（WhatsApp 500 ~~$9.99~~ **$6.99**，電子郵件 10K ~~$29~~ **$20.30**，電話 10K ~~$15~~ **$10.50**，無限邊緣 GeoIP ~~$4.99~~ **$3.49**/月）。11/29 – 12/16，2026 |
 | 🌐 | [Wasmer Pro](https://wasmer.io/black-friday-2026) | 適用於網站、API 與網頁應用程式的雲端主機服務，支援 GitHub 部署、自訂網域、SSH 與 SFTP。 | 使用折扣碼 **BLACKFRIDAY26** 享 **12 個月 50% OFF**：年繳第一年 ~~$100~~ **$50**，之後每年 $100；月繳 ~~$10~~ **$5**/月，持續 12 個月，之後每月 $10。僅限首次購買的客戶；僅適用於 Pro 基本訂閱，計量用量另計。請於 **2026 年 11/30 太平洋時間晚上 11:59** 前兌換。 |
+| 📊 | [DropsTab API](https://dropstab.com/products/commercial-api) | 加密貨幣市場資料 API，除價格外，還提供代幣解鎖、歸屬時程、募資輪次與投資人投資組合。 | 年繳方案比一般年繳價格享 **28% OFF**（Basic $192 → $137/年），結帳時自動套用。優惠至 2026/12/7 結束。 |
 
 
 ⬆️ | [回到頂端](#目錄)
@@ -827,6 +828,7 @@
 | 📑 | [StockPortfolio.pro](https://www.stockportfolio.pro/pricing?utm_source=github&utm_medium=referral&utm_campaign=awesome_bf_2026) | 涵蓋 5,500+ 檔美國股票以及 ETF 與共同基金的 SEC 申報文件研究：最長 19 年的申報財務資料、篩選器、附有來源引用的 AI 解答，以及適用於 Claude 和 ChatGPT 的唯讀連接器。 | 首次付款 **25% OFF**，無需折扣碼：月繳 ~~$79.99~~ **$59.99**（第一個月），年繳 ~~$649.99~~ **$487.49**（第一年）。續訂時恢復原價；首次付款可於 7 天內全額退款。**2026 年 11/23 – 11/30（美東時間晚上 11:59）** |
 | 🎲 | [Game of Options](https://gameofoptions.com/pricing?locale=en&utm_source=github&utm_medium=deals&utm_campaign=blackfriday_2711) | 邊玩邊學選擇權交易：簡短課程搭配損益圖表，每堂課有 6 個遊戲，還有附範例帳戶的練習模擬器（不使用真錢）以及 AI 導師，支援 7 種語言。第 1 課免費，無需註冊。 | Premium 年訂閱 **$49/年，原價 $99**，無需折扣碼，且只要持續訂閱，每年都維持 $49。**2026/11/27 – 11/30** |
 | 🔔 | [Drops Bot](https://dropstab.com/products/drops-bot/subscription) | 提供加密貨幣價格、代幣解鎖和錢包提醒的 Telegram 機器人，並具備 Polymarket 巨鯨追蹤和 Solana 交易功能。 | 年繳方案比一般年繳價格 **28% OFF**（Advanced $289 → $209/年），自動套用。12/3, 2026 結束。 |
+| 🧾 | [NexaPilot](https://nexapilot.xyz/pricing?utm_source=github&utm_medium=referral&utm_campaign=awesome_bf_2026) | 應收帳款與自動付款提醒 SaaS，支援 Xero 與 QuickBooks Online 應收帳款即時同步、AI 付款承諾追蹤、客戶付款入口網站，以及多管道跟進（Email、WhatsApp、SMS）。 | 所有月繳與年繳方案使用折扣碼 **CYBER40** 享 **40% OFF**（Starter ~~$19~~ **$11.40/mo** 或 ~~$190~~ **$114/yr**，Growth ~~$49~~ **$29.40/mo**，Business ~~$99~~ **$59.40/mo**）。14 天免費試用，無需信用卡。**11/29 – 12/7, 2026** |
 
 
 ⬆️ | [回到頂端](#目錄)
