@@ -10,9 +10,9 @@
 - [Editors & Terminals](#editors--terminals) (6)
 - [Mac Dev Utilities](#mac-dev-utilities) (11)
 - [Boilerplates & Starter Kits](#boilerplates--starter-kits) (8)
-- [Backend, APIs & Infra](#backend-apis--infra) (11)
+- [Backend, APIs & Infra](#backend-apis--infra) (12)
 - [Monitoring & Analytics](#monitoring--analytics) (9)
-- [More](#more) (16)
+- [More](#more) (15)
 
 ## Databases & API Clients
 
@@ -97,6 +97,7 @@
 | Product | What it is | Offer | Code | Ends | |
 |---|---|---|---|---|---|
 | [EnigmaIS](https://myownca.com/) | Self-hosted PKI and private certificate authority platform. | 80% off Starter Pack | `BLACK-FRIDAY-2026-STARTER-80` | Dec 2 | [details](https://bf26-deals.pages.dev/deal/enigmais/) |
+| [Bordfeed](https://bordfeed.com/black-friday?utm_source=bf26deals&utm_medium=github&utm_campaign=bfcm2026) | Job data API: 500,000+ live jobs from company hiring pages, via API, webhooks, email or MCP. | 50% off the first 3 months, Pro $79 → $39.50/mo | `BFCM50` | Dec 4 | [details](https://bf26-deals.pages.dev/deal/bordfeed/) |
 | [DocuGenerate](https://docugenerate.com/) | API that generates PDF and Word documents from templates. | 50% off all plans |  |  | [details](https://bf26-deals.pages.dev/deal/docugenerate/) |
 | [React PDF](https://react-pdf.org/) | React component library for generating PDF documents. | 50% off dev and org licenses | `BFCM2026` |  | [details](https://bf26-deals.pages.dev/deal/reactpdf/) |
 | [ZoomCharts JS](https://x.com/ZoomChartsJS) | Interactive JavaScript charting library. | 50% off your first billing period |  |  | [details](https://bf26-deals.pages.dev/deal/zoomchartsjs/) |
@@ -130,7 +131,6 @@
 | [ShipRust](https://shiprust.com/#pricing) |  | 70% off lifetime access: $299 once, regularly $999. |  | Dec 5 | [details](https://bf26-deals.pages.dev/deal/shiprust/) |
 | [Uptimecheck](https://uptimecheck.com/pricing/?utm_source=tonybf) |  | 70% OFF the first year on yearly plans, no code needed: Start €108 €29/yr, Professional… |  | Dec 4 | [details](https://bf26-deals.pages.dev/deal/uptimecheck/) |
 | [Apper - AI App & Website Builder](https://apper.io/black-friday) |  | 50% OFF Team and Company plans for one year, automatically applied, no code needed |  | Dec 31 | [details](https://bf26-deals.pages.dev/deal/apper/) |
-| [Bordfeed](https://bordfeed.com/black-friday?utm_source=bf26deals&utm_medium=github&utm_campaign=bfcm2026) | Job data API: 500,000+ live jobs from company hiring pages, via API, webhooks, email or MCP. | 50% off the first 3 months of Pro, Max or Ultra: Pro $79 to $39.50/mo, Max $299 to… | `BFCM50` | Dec 4 | [details](https://bf26-deals.pages.dev/deal/bordfeed/) |
 | [Highground Kit](https://colton312.itch.io/highground-kit) |  | 40% OFF ($49 → $29.40), no code needed |  | Dec 2 | [details](https://bf26-deals.pages.dev/deal/highgroundkit/) |
 | [JetBrains IDEs](https://blog.jetbrains.com/blog/2026/11/25/black-friday-2026/) |  | 40% OFF with code BF2026, Nov 25 – Dec 2, 2026 | `BF2026` | Dec 2 | [details](https://bf26-deals.pages.dev/deal/jetbrainsides/) |
 | [ShadcnDeck - Premium Landing Page Templates & Admin](https://www.shadcndeck.com/all-access-bundle) |  | Get 40% OFF sitewide | `BLACKFRIDAY40` | Dec 4 | [details](https://bf26-deals.pages.dev/deal/shadcndeck/) |

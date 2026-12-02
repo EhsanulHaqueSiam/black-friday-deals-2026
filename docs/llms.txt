@@ -1,6 +1,6 @@
 # BF26 deals: Black Friday & Cyber Monday 2026 deals directory
 
-> 1535 live Black Friday and Cyber Monday 2026 deals (547 with promo codes) on software, AI tools, VPNs, hosting, domains, courses, games and hardware. Merged from 28 community deal lists plus web, X and Reddit research, deduplicated, tagged and updated daily. Built 2026-12-02.
+> 1534 live Black Friday and Cyber Monday 2026 deals (546 with promo codes) on software, AI tools, VPNs, hosting, domains, courses, games and hardware. Merged from 28 community deal lists plus web, X and Reddit research, deduplicated, tagged and updated daily. Built 2026-12-02.
 
 Black Friday 2026 is Friday, November 27. Cyber Monday is Monday, November 30. Prices and codes come from vendors and deal lists; check at checkout.
 
@@ -22,11 +22,11 @@ Updated December 2, 2026. How deals are sourced, checked and ranked: https://bf2
 - [Design](https://bf26-deals.pages.dev/c/design/): Sip: 50% off (code BLACKFRIDAY26), ends Dec 2
 - [Photo, Video & Audio](https://bf26-deals.pages.dev/c/photo-video-audio/): ScreenSage Pro: Up to 53% off, lifetime $449 → $209.90 (code BFS2026L), ends Dec 15
 - [Productivity](https://bf26-deals.pages.dev/c/productivity/): Microsoft 365: 30% off the first year of Personal or Premium
-- [Mac & Desktop Utilities](https://bf26-deals.pages.dev/c/mac-desktop-utilities/): Wishbar: Up to 42% off, 1 Mac $29 → $19, ends Dec 7
+- [Mac & Desktop Utilities](https://bf26-deals.pages.dev/c/mac-desktop-utilities/): Wishbar: About 51% off, 1 Mac $39 → $19, ends Dec 7
 - [Security & Privacy](https://bf26-deals.pages.dev/c/security-privacy/): Proton VPN: 70% off VPN Plus 1-year, $2.99/mo
 - [Hosting & Cloud](https://bf26-deals.pages.dev/c/hosting-cloud/): Namecheap: .com $8.98, hosting from $1.31/mo (code THEGAMESTLD26), ends Dec 4
 - [Websites & E-commerce](https://bf26-deals.pages.dev/c/websites-e-commerce/): Clappia: 50% off annual plans for new customers (code BLACKFRD), ends Dec 31
-- [Marketing & Sales](https://bf26-deals.pages.dev/c/marketing-sales/): Notra: 25% off every paid plan for the first 6 months, monthly billing (Starter $100 to…, ends Dec 2
+- [Marketing & Sales](https://bf26-deals.pages.dev/c/marketing-sales/): Notra: 25% off paid plans for 6 months, Starter $100 → $75/mo, ends Dec 2
 - [Business & Finance](https://bf26-deals.pages.dev/c/business-finance/): Inkfree: 70% off first year on annual plans, ends Dec 14
 - [Learning](https://bf26-deals.pages.dev/c/learning/): Babbel: Up to 33% off lifetime, all languages
 - [Entertainment](https://bf26-deals.pages.dev/c/entertainment/): Plex: Discount with code at checkout (code FANFRIDAY40)

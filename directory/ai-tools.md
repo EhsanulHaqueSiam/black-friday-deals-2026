@@ -4,7 +4,7 @@
 
 **127 live deals**, 48 with promo codes. Biggest discounts first. Last built 2026-12-02.
 
-- [Chat & Assistants](#chat--assistants) (11)
+- [Chat & Assistants](#chat--assistants) (12)
 - [Writing & Content](#writing--content) (21)
 - [Image & Video](#image--video) (32)
 - [Voice & Audio](#voice--audio) (12)
@@ -12,7 +12,7 @@
 - [Automation & Workflows](#automation--workflows) (10)
 - [Research & Learning](#research--learning) (6)
 - [AI APIs & Credits](#ai-apis--credits) (2)
-- [More](#more) (23)
+- [More](#more) (22)
 
 ## Chat & Assistants
 
@@ -26,6 +26,7 @@
 | [TypingMind](https://www.typingmind.com/?utm_source=mrsbf) | Chat interface for ChatGPT, Gemini and other models using your own API keys. | 60% off lifetime Premium | `BLACKFRIDAY2026` | Dec 15 | [details](https://bf26-deals.pages.dev/deal/typingmind/) |
 | [AtAt](https://atatapp.com/black-friday?ref=bf-mrs) | Mac assistant that calls AI models from any text field with an @ shortcut. | 34% off first year, $59 → $39; lifetime $89 |  | Dec 15 | [details](https://bf26-deals.pages.dev/deal/atat/) |
 | [Enconvo](https://enconvo.com/?utm_source=github-trungdq88&utm_medium=deal-list&utm_campaign=black-friday-2026) | AI assistant and agent for Mac that automates tasks, dictates and searches documents. | 30% off lifetime licenses, $59 → $41.30 |  | Dec 7 | [details](https://bf26-deals.pages.dev/deal/enconvo/) |
+| [Whizi](https://whizi.io/pricing/?utm_source=bf26-deals&utm_medium=deal-list&utm_campaign=bf2026) | One subscription for ChatGPT, Claude, Gemini and other models, plus image, video and music. | 30% off the first year of any annual plan |  | Dec 24 | [details](https://bf26-deals.pages.dev/deal/whizi/) |
 | [Elephas](https://elephas.app/pricing?utm_source=awesomebf&utm_medium=deal-list&utm_campaign=bf-2026) | Private AI assistant that answers questions over your documents with file and page citations. | 25% off, Personal $19 → $14.25/mo | `BF_26VK7BI5PHA` | Dec 2 | [details](https://bf26-deals.pages.dev/deal/elephas/) |
 | [Carry](https://carry.md/#pricing) | Browser extension that saves ChatGPT, Claude and Gemini chats as Markdown files. | Lifetime license $79 → $59 | `BLACKFRIDAY20` |  | [details](https://bf26-deals.pages.dev/deal/carry/) |
 | [Outlier](https://outlier.host/) | Private local AI assistant for Apple silicon Macs. | One-time purchase $39 → $16.99 |  | Dec 2 | [details](https://bf26-deals.pages.dev/deal/outlier/) |
@@ -180,7 +181,6 @@
 | [LATW AI Translation Plugins](https://latw.ai/black-week/) |  | 33% OFF your first year on all Pro plans with code BW33: Pro (1 site) $49 $32.83, Pro 2… | `BW33` | Dec 2 | [details](https://bf26-deals.pages.dev/deal/latwaitranslationplugins/) |
 | [AxiomAI](https://axiom.stream/join?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) |  | 30% OFF |  | Dec 2 | [details](https://bf26-deals.pages.dev/deal/axiomai/) |
 | [VoxWrite](https://voxwrite.app/?utm_source=trungdq88-blackfriday#pricing) |  | 30% OFF Lifetime (own API keys) with code BF2026: €39.99 €27.99, one-time. 30% OFF the… | `BF2026` `BF2026SAAS` | Dec 31 | [details](https://bf26-deals.pages.dev/deal/voxwrite/) |
-| [Whizi](https://whizi.io/pricing/?utm_source=bf26-deals&utm_medium=deal-list&utm_campaign=bf2026) | One subscription for ChatGPT, Claude, Gemini and other AI models, plus image, video and music, on web, iPhone  | 30% off the first year of any annual plan, applied automatically at checkout |  | Dec 24 | [details](https://bf26-deals.pages.dev/deal/whizi/) |
 | [VoiceLeap](https://voiceleap.ai) |  | 25% OFF Standard annual ($29 $21.75/year) and Standard Lifetime ($49 $36.75 once) with… | `HOLIDAY_26` | Jan 3 | [details](https://bf26-deals.pages.dev/deal/voiceleap/) |
 | [LumozAI](https://lumozai.com/pricing) |  | Up to +40% bonus credits on top-ups (+15% on $10+, +25% on $25+, +35% on $50+, +40% on… |  | Dec 3 | [details](https://bf26-deals.pages.dev/deal/lumozai/) |
 | [Off Grid AI Pro](https://getoffgridai.co/pro/) |  | Lifetime license $119 $44.99 | `CHRISTMAS` | Jan 2 | [details](https://bf26-deals.pages.dev/deal/offgridaipro/) |

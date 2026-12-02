@@ -4,13 +4,13 @@
 
 **149 live deals**, 69 with promo codes. Biggest discounts first. Last built 2026-12-02.
 
-- [SEO](#seo) (40)
-- [Email Marketing & Newsletters](#email-marketing--newsletters) (14)
+- [SEO](#seo) (42)
+- [Email Marketing & Newsletters](#email-marketing--newsletters) (15)
 - [Social Media](#social-media) (23)
-- [Ads, Leads & Outreach](#ads-leads--outreach) (38)
+- [Ads, Leads & Outreach](#ads-leads--outreach) (39)
 - [CRM & Sales](#crm--sales) (8)
 - [Web Analytics](#web-analytics) (13)
-- [More](#more) (13)
+- [More](#more) (9)
 
 ## SEO
 
@@ -23,6 +23,7 @@
 | [Scalenut](https://www.scalenut.com/) | AI platform for researching and writing SEO content. | 65% off annual plans |  |  | [details](https://bf26-deals.pages.dev/deal/scalenut/) |
 | [AEO Audit Pro](https://x.com/aeoauditpro) | Audits how sites appear in AI answer engines. | 50% off any subscription, Academy free | `BFRIDAY50` |  | [details](https://bf26-deals.pages.dev/deal/aeoauditpro/) |
 | [BacklinkCRM](https://backlinkcrm.io/pricing/) | Tracks and manages backlinks and link-building outreach. | 50% off annual plans | `BFCM2026` | Dec 11 | [details](https://bf26-deals.pages.dev/deal/backlinkcrm/) |
+| [BacklinkGenie](https://backlinkgenie.com/black-friday/?utm_source=bf26-deals&utm_medium=deal&utm_campaign=bfcm2026) | AI link-building agent that finds posts, pitches editors and checks won links stay live. | 30% off monthly or 50% off yearly plans, for life | `BFCM30` `BFCM50` | Dec 31 | [details](https://bf26-deals.pages.dev/deal/backlinkgenie/) |
 | [BoringLaunch](https://www.boringlaunch.com/?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | Done-for-you submissions to 50 to 100+ startup directories for backlinks. | 50% off listings, Basic $299 → $149 | `BASIC50` | Dec 30 | [details](https://bf26-deals.pages.dev/deal/boringlaunch/) |
 | [CiteWing](https://citewing.com) | AI agent for backlink outreach and directory submissions. | 36% off Pro, 50% off directory submission |  | Dec 31 | [details](https://bf26-deals.pages.dev/deal/citewing/) |
 | [Keyword Hero](https://keyword-hero.com) | Recovers organic keyword data and AI visibility reports. | 50% off all keyword analytics plans | `BF2026` |  | [details](https://bf26-deals.pages.dev/deal/keywordhero/) |
@@ -39,6 +40,7 @@
 | [BuildingBacklinks.io](https://buildingbacklinks.io) | Link building service for improving search rankings. | 30% off all link building plans |  | Dec 31 | [details](https://bf26-deals.pages.dev/deal/buildingbacklinks/) |
 | [Promptwatch](https://promptwatch.com/black-friday) | Tracks brand visibility in AI search answers. | 30% off first annual plan, $1,140 → $798 |  |  | [details](https://bf26-deals.pages.dev/deal/promptwatch/) |
 | [AI Peekaboo](https://www.aipeekaboo.com/) | Tracks how often your brand shows up in AI search answers. | 25% off for 12 months | `BLACKFRIDAY` |  | [details](https://bf26-deals.pages.dev/deal/aipeekaboo/) |
+| [Notra](https://www.usenotra.com/pricing) | AI visibility tool: shows if ChatGPT, Claude, Gemini and Google AI recommend your brand. | 25% off paid plans for 6 months, Starter $100 → $75/mo |  | Dec 2 | [details](https://bf26-deals.pages.dev/deal/notra/) |
 | [Click Intelligence](https://x.com/Click_Intel) | SEO, link building and digital PR services. | 20% off sitewide, applied at checkout |  |  | [details](https://bf26-deals.pages.dev/deal/clickintelligence/) |
 | [Cornerlens](https://cornerlens.com/?utm_source=awesome-bfcm#price) | Grid-based Google Maps rank tracking for local SEO agencies. | 20% off first 3 months, e.g. $69 → $55.20/mo | `BF2026` | Dec 2 | [details](https://bf26-deals.pages.dev/deal/cornerlens/) |
 | [GrackerAI](https://gracker.ai/blog/black-friday-deals) | Tracks and improves how AI search engines cite B2B and security brands. | 20% off | `BF2026` | Dec 15 | [details](https://bf26-deals.pages.dev/deal/grackerai/) |
@@ -64,6 +66,7 @@
 | [MailBluster](https://mailbluster.com) | Email marketing that sends through your own Amazon SES account. | 90% off Pro and Executive, first year |  | Dec 10 | [details](https://bf26-deals.pages.dev/deal/mailbluster/) |
 | [Mailzzy](https://mailzzy.com/emails-savings-sale/?utm_source=github&utm_medium=deals&utm_campaign=bf2026) | Email marketing for small businesses with templates, AI drafts and automations. | 70% off the first year on annual plans |  | Dec 14 | [details](https://bf26-deals.pages.dev/deal/mailzzy/) |
 | [Maillayer](https://maillayer.com) | Self-hosted email marketing app that sends through SES, SendGrid or Mailgun. | 60% off lifetime, $149 → $59.60 |  |  | [details](https://bf26-deals.pages.dev/deal/maillayer/) |
+| [MailSketch](https://mailsketch.com/?utm_source=bf26_deals&utm_medium=directory&utm_campaign=bf2026) | Email builder with 1,200+ templates, pre-send checks and export to any email platform. | 60% off the first year of yearly plans, $144 → $57.60 | `BLACKFRIDAY60` | Dec 6 | [details](https://bf26-deals.pages.dev/deal/mailsketch/) |
 | [JitSuites](https://jitsuites.com/pricing/?utm_source=deallist&utm_medium=listing&utm_campaign=awesome-bfcm) | Marketing suite with funnels, email and SMS campaigns, social posting and AI video. | 50% off monthly plans for 12 months | `BLACKFRIDAY50` | Dec 2 | [details](https://bf26-deals.pages.dev/deal/jitsuites/) |
 | [Moosend](https://moosend.com/) | Email marketing and automation platform. | 50% off the Pro plan | `BFCM50` |  | [details](https://bf26-deals.pages.dev/deal/moosend/) |
 | [Warmy](https://www.warmy.io) | Email warm-up and deliverability testing. | 50% off annual plans |  | Dec 4 | [details](https://bf26-deals.pages.dev/deal/warmy/) |
@@ -122,6 +125,7 @@
 | [Manychat](https://manychat.com/) | Automated chat marketing for Instagram, WhatsApp, Messenger and SMS. | 50% off first 2 months of Pro |  |  | [details](https://bf26-deals.pages.dev/deal/manychat/) |
 | [Scrap.io](https://scrap.io/pricing) | Extracts Google Maps businesses with emails, phones and social profiles. | 50% off annual plans, Basic $708 → $354/yr |  |  | [details](https://bf26-deals.pages.dev/deal/scrap/) |
 | [Snov.io](https://snov.io/) | Sales outreach suite with email finder, verification and cold email campaigns. | 50% off annual Sales Suite plans | `BLACKFRIDAY` | Dec 4 | [details](https://bf26-deals.pages.dev/deal/snov/) |
+| [Startup Buffer](https://startupbuffer.com/promote) | Startup directory with 33,000+ listings and paid homepage features. | 50% off homepage features, 2 weeks $49 → $24.50 |  | Dec 4 | [details](https://bf26-deals.pages.dev/deal/startupbuffer/) |
 | [Tulvo](https://tulvo.io/black-friday) | Marketing and lead generation software. | 50% off all plans | `TULVOBF50` | Dec 5 | [details](https://bf26-deals.pages.dev/deal/tulvo/) |
 | [TrulyInbox](https://www.trulyinbox.com/?utm_source=tonybf) | Email warmup and deliverability tool for cold outreach. | Up to 45% off yearly, Growth $99 → $60/mo | `BFCM45` | Dec 4 | [details](https://bf26-deals.pages.dev/deal/trulyinbox/) |
 | [Emelia](https://emelia.io/blackfriday?utm_source=awesome-bfcm) | B2B prospecting with cold email, LinkedIn campaigns and contact finding. | 30% to 40% off annual plans, from €370 → €259 |  |  | [details](https://bf26-deals.pages.dev/deal/emelia/) |
@@ -183,15 +187,11 @@
 | Product | What it is | Offer | Code | Ends | |
 |---|---|---|---|---|---|
 | [PartnerLens](https://partnerlens.app/pricing?utm_source=tonybf&utm_medium=deal-list&utm_campaign=bf2026) |  | Up to 65% OFF the first year of annual plans, no code needed (applied automatically at… |  | Dec 2 | [details](https://bf26-deals.pages.dev/deal/partnerlens/) |
-| [MailSketch](https://mailsketch.com/?utm_source=bf26_deals&utm_medium=directory&utm_campaign=bf2026) | Email builder with 1,200+ templates, 60+ pre-send checks and export to any email platform. | 60% off the first year of any yearly plan with code BLACKFRIDAY60 (Solo $144 → $57.60,… | `BLACKFRIDAY60` | Dec 6 | [details](https://bf26-deals.pages.dev/deal/mailsketch/) |
 | [Expandi](https://expandi.io/bfcm-promo/?utm_source=github-trungdq88&utm_medium=referral&utm_campaign=bfcm-2026) |  | Up to 58% OFF for the first 12 months, no code needed (applied at checkout) |  | Dec 4 | [details](https://bf26-deals.pages.dev/deal/expandi/) |
-| [BacklinkGenie](https://backlinkgenie.com/black-friday/?utm_source=bf26-deals&utm_medium=deal&utm_campaign=bfcm2026) | AI link-building agent: finds posts where your product belongs, pitches each editor from a managed mailbox, fo | 30% off monthly plans or 50% off yearly plans, on every billing cycle for as long as… | `BFCM30` `BFCM50` `applied` `automatically` | Dec 31 | [details](https://bf26-deals.pages.dev/deal/backlinkgenie/) |
 | [LucideSEO](https://www.lucideseo.com/?utm_source=tonydinh&utm_medium=directory&utm_campaign=black-friday-2026&ref=tonydinh) |  | 50% OFF on Growth and Scale plans for first month | `FRIDAY50` | Dec 6 | [details](https://bf26-deals.pages.dev/deal/lucideseo/) |
-| [Startup Buffer](https://startupbuffer.com/promote) | Startup directory with 33,000+ listings; homepage features put your product in front of people browsing new st | 50% off homepage features, applied automatically, no code needed: 2 weeks $49 → $24.50,… |  | Dec 4 | [details](https://bf26-deals.pages.dev/deal/startupbuffer/) |
 | [VisibilityKit](https://visibilitykit.app/pricing?utm_source=tonydinh&utm_medium=directory&utm_campaign=bf2026) |  | Up to 50% OFF, applied automatically at checkout | `BLACKFRIDAY2026` `VKBF30` | Dec 2 | [details](https://bf26-deals.pages.dev/deal/visibilitykit/) |
 | [BuzzBuff](https://buzzbuff.com/pricing?utm_source=awesome-bfcm&utm_medium=deal-list&utm_campaign=bf2026) |  | 40% OFF your first payment with code CYBER40 (Pro yearly $95 → $57, Max yearly $287 →… | `CYBER40` | Dec 2 | [details](https://bf26-deals.pages.dev/deal/buzzbuff/) |
 | [innernote](https://www.innernote.space) |  | 40% off the annual plan 👀 with code BLACKFRIDAY40 | `BLACKFRIDAY40` | Dec 4 | [details](https://bf26-deals.pages.dev/deal/innernote/) |
-| [Notra](https://www.usenotra.com/pricing) | AI visibility tool: shows if ChatGPT, Claude, Gemini and Google AI recommend your brand. | 25% off every paid plan for the first 6 months, monthly billing (Starter $100 to… |  | Dec 2 | [details](https://bf26-deals.pages.dev/deal/notra/) |
 | [Social0](https://social0.app/pricing?utm_source=awesome-bfcm&utm_medium=deal-list&utm_campaign=bf2026) |  | 20% OFF for as long as you stay subscribed with code BLACKFRIDAY: Creator (15 accounts)… | `BLACKFRIDAY` | Dec 7 | [details](https://bf26-deals.pages.dev/deal/social0/) |
 | [uql](https://getuql.com/black-friday?utm_source=black-friday-deals) |  | 20% off the first year of any yearly plan | `BF2026` | Dec 6 | [details](https://bf26-deals.pages.dev/deal/uql/) |
 | [Drip Send](https://apps.apple.com/us/app/drip-send-email-outreach/id6761376058) |  | Mac app $34.99 $16.99 |  | Dec 2 | [details](https://bf26-deals.pages.dev/deal/dripsend/) |

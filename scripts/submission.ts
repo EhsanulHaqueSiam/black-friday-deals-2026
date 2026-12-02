@@ -27,7 +27,7 @@ const get = (prefix: string) => Object.entries(f).find(([k]) => k.startsWith(pre
 const name = get("product name").replace(/[\r\n]+/g, " ").slice(0, 80);
 const url = get("offer or product url").trim();
 const deal = get("the offer").replace(/\s+/g, " ").slice(0, 600);
-const codes = get("promo code").split(/[\s,]+/).map((c) => c.trim()).filter((c) => /^[A-Za-z0-9][A-Za-z0-9_-]{2,29}$/.test(c)).slice(0, 8);
+const codes = get("promo code").split(/[\s,]+/).map((c) => c.trim()).filter((c) => /^[A-Za-z0-9][A-Za-z0-9_-]{2,29}$/.test(c) && /[A-Z0-9]/.test(c)).slice(0, 8);
 const ends = get("ends").trim();
 const category = get("category").trim();
 const description = get("one line about").replace(/\s+/g, " ").slice(0, 110);

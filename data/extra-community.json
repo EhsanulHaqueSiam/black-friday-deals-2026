@@ -182,15 +182,19 @@
     "deal": "30% off monthly plans or 50% off yearly plans, on every billing cycle for as long as you stay subscribed. Applied automatically at checkout. Starter: $99 to $69.30/mo, or $990 to $495/yr (USD). Growth and Agency get the same discounts. Anyone can claim it. Nov 24 to Dec 31, 2026 (Pacific).",
     "codes": [
       "BFCM30",
-      "BFCM50",
-      "applied",
-      "automatically"
+      "BFCM50"
     ],
     "ends": "2026-12-31",
-    "description": "AI link-building agent: finds posts where your product belongs, pitches each editor from a managed mailbox, fo",
+    "description": "AI link-building agent that finds posts, pitches editors and checks won links stay live.",
     "vendor": true,
     "source": "https://backlinkgenie.com/black-friday/",
-    "issue": "https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/4"
+    "issue": "https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/4",
+    "subcategory": "SEO",
+    "platforms": [
+      "web"
+    ],
+    "pricing": "subscription",
+    "headline": "30% off monthly or 50% off yearly plans, for life"
   },
   {
     "name": "Wishbar",
@@ -199,10 +203,16 @@
     "deal": "Half price, pay once (correction: the regular Solo price is $39, not $29). Solo (1 Mac) $39 to $19, Personal (2 Macs) $49 to $24, Family (5 Macs) $69 to $34. About 51% off. 7-day free trial. Until Dec 7, 2026.",
     "codes": [],
     "ends": "2026-12-07",
-    "description": "Type what you want in plain English and your own AI builds it as a live widget in your Mac's menu bar.",
+    "description": "Mac menu bar app that builds live widgets from plain English requests.",
     "vendor": true,
     "source": "https://wishbar.app/black-friday",
-    "issue": "https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/6"
+    "issue": "https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/6",
+    "subcategory": "Menu Bar & Dock",
+    "platforms": [
+      "mac"
+    ],
+    "pricing": "one-time",
+    "headline": "About 51% off, 1 Mac $39 → $19"
   },
   {
     "name": "Whizi",
@@ -211,10 +221,18 @@
     "deal": "30% off the first year of any annual plan, applied automatically at checkout. Starter $131.99 to $92.39, Pro $239.99 to $167.99, Powerhouse $419.99 to $293.99 for the first year (US prices; local currency elsewhere). New annual subscriptions; renews at the regular price. Ends Dec 24, 2026, 11:59 pm PT.",
     "codes": [],
     "ends": "2026-12-24",
-    "description": "One subscription for ChatGPT, Claude, Gemini and other AI models, plus image, video and music, on web, iPhone ",
+    "description": "One subscription for ChatGPT, Claude, Gemini and other models, plus image, video and music.",
     "vendor": true,
     "source": "https://whizi.io/pricing/ (Annual tab shows the Black Friday banner and first-year prices)",
-    "issue": "https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/7"
+    "issue": "https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/7",
+    "subcategory": "Chat & Assistants",
+    "platforms": [
+      "web",
+      "ios",
+      "android"
+    ],
+    "pricing": "subscription",
+    "headline": "30% off the first year of any annual plan"
   },
   {
     "name": "GridPin",
@@ -279,10 +297,16 @@
       "BLACKFRIDAY60"
     ],
     "ends": "2026-12-06",
-    "description": "Email builder with 1,200+ templates, 60+ pre-send checks and export to any email platform.",
+    "description": "Email builder with 1,200+ templates, pre-send checks and export to any email platform.",
     "vendor": true,
     "source": "https://mailsketch.com/pricing (the banner on every public page also states it)",
-    "issue": "https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/17"
+    "issue": "https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/17",
+    "subcategory": "Email Marketing & Newsletters",
+    "platforms": [
+      "web"
+    ],
+    "pricing": "subscription",
+    "headline": "60% off the first year of yearly plans, $144 → $57.60"
   },
   {
     "name": "Startup Buffer",
@@ -291,10 +315,16 @@
     "deal": "50% off homepage features, applied automatically, no code needed: 2 weeks $49 → $24.50, 3 months $299 → $149.50. Open to everyone, Nov 26 – Dec 4, 2026.",
     "codes": [],
     "ends": "2026-12-04",
-    "description": "Startup directory with 33,000+ listings; homepage features put your product in front of people browsing new st",
+    "description": "Startup directory with 33,000+ listings and paid homepage features.",
     "vendor": true,
     "source": "https://startupbuffer.com/promote",
-    "issue": "https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/18"
+    "issue": "https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/18",
+    "subcategory": "Ads, Leads & Outreach",
+    "platforms": [
+      "web"
+    ],
+    "pricing": "one-time",
+    "headline": "50% off homepage features, 2 weeks $49 → $24.50"
   },
   {
     "name": "Sky OS AI",
@@ -353,7 +383,13 @@
     "description": "AI visibility tool: shows if ChatGPT, Claude, Gemini and Google AI recommend your brand.",
     "vendor": true,
     "source": "https://www.usenotra.com/pricing",
-    "issue": "https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/25"
+    "issue": "https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/25",
+    "subcategory": "SEO",
+    "platforms": [
+      "web"
+    ],
+    "pricing": "subscription",
+    "headline": "25% off paid plans for 6 months, Starter $100 → $75/mo"
   },
   {
     "name": "Aloud",
@@ -381,7 +417,13 @@
     "description": "Job data API: 500,000+ live jobs from company hiring pages, via API, webhooks, email or MCP.",
     "vendor": true,
     "source": "https://bordfeed.com/black-friday",
-    "issue": "https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/28"
+    "issue": "https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/28",
+    "subcategory": "Backend, APIs & Infra",
+    "platforms": [
+      "web"
+    ],
+    "pricing": "subscription",
+    "headline": "50% off the first 3 months, Pro $79 → $39.50/mo"
   },
   {
     "name": "Exhibit",
@@ -419,9 +461,15 @@
       "BFCM2026"
     ],
     "ends": "2026-12-04",
-    "description": "Online store for realistic adult dolls and AI robot dolls (18+ only), worldwide free shipping.",
+    "description": "Online store for realistic adult dolls and AI robot dolls, worldwide free shipping.",
     "source": "https://sexndolls.com/",
-    "issue": "https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/33"
+    "issue": "https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/33",
+    "subcategory": "Adult Toys & Wellness",
+    "platforms": [
+      "physical"
+    ],
+    "pricing": "physical",
+    "headline": "10% off the whole store"
   },
   {
     "name": "12happy",

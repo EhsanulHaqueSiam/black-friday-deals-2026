@@ -2,7 +2,7 @@
 
 [All categories](../README.md) · [Browse on the website](https://bf26-deals.pages.dev/c/productivity/) · [Suggest a deal](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/new?template=deal.yml)
 
-**134 live deals**, 48 with promo codes. Biggest discounts first. Last built 2026-12-02.
+**133 live deals**, 47 with promo codes. Biggest discounts first. Last built 2026-12-02.
 
 - [Notes & Writing](#notes--writing) (17)
 - [Tasks & Projects](#tasks--projects) (10)
@@ -11,7 +11,7 @@
 - [Reading & Knowledge](#reading--knowledge) (9)
 - [Email & Communication](#email--communication) (9)
 - [Documents & PDFs](#documents--pdfs) (9)
-- [More](#more) (64)
+- [More](#more) (63)
 
 ## Notes & Writing
 
@@ -174,7 +174,6 @@
 | [GlidePrompt](https://apps.microsoft.com/detail/9P5QVX0SN0CL?cid=awesomebf) |  | 20% OFF one-time purchase on the Microsoft Store: $9.99 $7.99, no code needed |  | Dec 2 | [details](https://bf26-deals.pages.dev/deal/glideprompt/) |
 | [HackCloth](https://www.hackcloth.com/) |  | Free shipping + Buy 2 get 20% off storewide |  | Dec 31 | [details](https://bf26-deals.pages.dev/deal/hackcloth/) |
 | [Top Developer Academy](https://topdeveloperacademy.com/certified-professional-for-software-architecture-foundational-level-training-cpsa-f?fpr=javarevisited) |  | Top Developer Academy (iSAQB® CPSA-F) |  |  | [details](https://bf26-deals.pages.dev/deal/topdeveloperacademy/) |
-| [Sex 'n Dolls](https://sexndolls.com/) | Online store for realistic adult dolls and AI robot dolls (18+ only), worldwide free shipping. | 10% off the whole store (realistic adult dolls and AI robot dolls | `BFCM2026` | Dec 4 | [details](https://bf26-deals.pages.dev/deal/sexndolls/) |
 | [Cadence](https://apps.apple.com/us/app/cadence-weekly-planner/id6788758180) |  | Mac $19.99 $9.99, iPhone and iPad $9.99 $4.99 |  | Dec 2 | [details](https://bf26-deals.pages.dev/deal/cadence/) |
 | [Chestly](https://www.chestly.app/) |  | Lifetime Plus US$4.99 (usually $59.99) with BLACKFRIDAY2026 | `BLACKFRIDAY2026` | Dec 5 | [details](https://bf26-deals.pages.dev/deal/chestly/) |
 | [Coffee](https://coffeetext.app/#pricing) |  | Launch price $24.50 | `14-day` | Dec 8 | [details](https://bf26-deals.pages.dev/deal/coffee/) |

@@ -394,7 +394,8 @@ const deals: Deal[] = merged.map((r) => {
   return {
     ...r,
     id,
-    category: ok ? (t.category as Category) : guessCategory(r.path),
+    // extras pass their category as path, so a submission without a subcategory keeps it
+    category: ok ? (t.category as Category) : isCategory(r.path) ? r.path : guessCategory(r.path),
     subcategory: ok ? t.subcategory : undefined,
     platforms: (t?.platforms ?? []).filter((p): p is Platform => (PLATFORMS as readonly string[]).includes(p)),
     pricing: PRICING.find((p) => p === t?.pricing),

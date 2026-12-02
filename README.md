@@ -25,16 +25,16 @@ Black Friday is **Nov 27, 2026**, Cyber Monday is **Nov 30, 2026**. Last built *
 
 | Category | Deals | Subcategories |
 |---|---|---|
-| [AI Tools](directory/ai-tools.md) | 127 | Chat & Assistants 11, Writing & Content 21, Image & Video 32, Voice & Audio 12, Coding & Agents 10, Automation & Workflows 10, Research & Learning 6, AI APIs & Credits 2, More 23 |
-| [Developer Tools](directory/developer-tools.md) | 84 | Databases & API Clients 6, Git, CI & DevOps 4, Testing & Debugging 13, Editors & Terminals 6, Mac Dev Utilities 11, Boilerplates & Starter Kits 8, Backend, APIs & Infra 11, Monitoring & Analytics 9, More 16 |
+| [AI Tools](directory/ai-tools.md) | 127 | Chat & Assistants 12, Writing & Content 21, Image & Video 32, Voice & Audio 12, Coding & Agents 10, Automation & Workflows 10, Research & Learning 6, AI APIs & Credits 2, More 22 |
+| [Developer Tools](directory/developer-tools.md) | 84 | Databases & API Clients 6, Git, CI & DevOps 4, Testing & Debugging 13, Editors & Terminals 6, Mac Dev Utilities 11, Boilerplates & Starter Kits 8, Backend, APIs & Infra 12, Monitoring & Analytics 9, More 15 |
 | [Design](directory/design.md) | 70 | UI Kits & Templates 16, Icons, Fonts & Illustrations 4, Design & Prototyping Tools 25, Mockups & Screenshots 1, Stock Photos, Video & Music 20, More 4 |
 | [Photo, Video & Audio](directory/photo-video-audio.md) | 133 | Video Editing 19, Screen Recording 14, Photo Editing 20, Music & Audio Production 56, Podcasts & Transcription 15, More 9 |
-| [Productivity](directory/productivity.md) | 134 | Notes & Writing 17, Tasks & Projects 10, Calendar & Time Tracking 11, Focus & Habits 5, Reading & Knowledge 9, Email & Communication 9, Documents & PDFs 9, More 64 |
+| [Productivity](directory/productivity.md) | 133 | Notes & Writing 17, Tasks & Projects 10, Calendar & Time Tracking 11, Focus & Habits 5, Reading & Knowledge 9, Email & Communication 9, Documents & PDFs 9, More 63 |
 | [Mac & Desktop Utilities](directory/mac-desktop-utilities.md) | 111 | Menu Bar & Dock 15, Windows & Screens 13, Clipboard, Launchers & Keyboard 19, Files, Storage & System 33, Browser Extensions 7, More 24 |
 | [Security & Privacy](directory/security-privacy.md) | 63 | VPN 15, Password Managers 5, Antivirus & Security Suites 19, Privacy & Data Removal 10, Secure Email & Storage 8, More 6 |
 | [Hosting & Cloud](directory/hosting-cloud.md) | 65 | Domains 8, Web & WordPress Hosting 29, PaaS & Serverless 1, VPS & Cloud Servers 17, Cloud Storage & Backup 5, Email Hosting 1, More 4 |
 | [Websites & E-commerce](directory/websites-e-commerce.md) | 131 | Website Builders & No-Code 20, WordPress Themes & Plugins 82, Forms & Surveys 11, E-commerce & Payments 18 |
-| [Marketing & Sales](directory/marketing-sales.md) | 149 | SEO 40, Email Marketing & Newsletters 14, Social Media 23, Ads, Leads & Outreach 38, CRM & Sales 8, Web Analytics 13, More 13 |
+| [Marketing & Sales](directory/marketing-sales.md) | 149 | SEO 42, Email Marketing & Newsletters 15, Social Media 23, Ads, Leads & Outreach 39, CRM & Sales 8, Web Analytics 13, More 9 |
 | [Business & Finance](directory/business-finance.md) | 97 | Personal Finance & Investing 20, Accounting & Invoicing 7, Customer Support & Chat 21, Team & Operations 19, Startup & Indie Tools 8, Legal & Documents 9, More 13 |
 | [Learning](directory/learning.md) | 159 | Online Course Platforms 31, Programming & Tech 29, Cybersecurity Certs & Training 45, Cloud & DevOps Certs 7, Languages 10, Books & Ebooks 18, Communities & Newsletters 7, More 12 |
 | [Entertainment](directory/entertainment.md) | 35 | Streaming Video 15, Music 7, Audiobooks & Reading 4, News & Magazines 9 |
@@ -42,7 +42,7 @@ Black Friday is **Nov 27, 2026**, Cyber Monday is **Nov 30, 2026**. Last built *
 | [Hardware & Electronics](directory/hardware-electronics.md) | 49 | Phones, Tablets & Computers 4, Audio 6, Smart Home 3, Accessories & Peripherals 22, Cameras & Drones 5, Retailer Sales 7, More 2 |
 | [Health & Lifestyle](directory/health-lifestyle.md) | 86 | Fitness & Workouts 16, Health & Mental Wellbeing 14, Food & Nutrition 7, Travel & Navigation 6, Family, Kids & Relationships 7, Hobbies & Home 13, Weather & Misc 4, More 19 |
 | [Bundles & Deal Sites](directory/bundles-deal-sites.md) | 3 | Bundles 2, More 1 |
-| [Adult (18+)](directory/adult-18.md) | 24 | Adult Sites & Subscriptions 9, Adult Games 1, Adult Toys & Wellness 14 |
+| [Adult (18+)](directory/adult-18.md) | 25 | Adult Sites & Subscriptions 9, Adult Games 1, Adult Toys & Wellness 15 |
 
 ## Editors' picks
 
@@ -159,7 +159,7 @@ Black Friday is **Nov 27, 2026**, Cyber Monday is **Nov 30, 2026**. Last built *
 | [Nintendo eShop](https://www.nintendo.com/us/store/showroom/black-friday-cyber-monday/) | Nintendo's digital store for Switch games. | Select games discounted, console bundle $50 off |  | Dec 2 | [details](https://bf26-deals.pages.dev/deal/nintendoeshop/) |
 | [Notchet](https://aqibjaved.dev/apps/notchet/?ref=bf-gh-trungdq88) | Clipboard manager that lives in the MacBook notch. | 50% off lifetime, $9.99 → $4.99 | `NOTCHET50` | Dec 2 | [details](https://bf26-deals.pages.dev/deal/notchet/) |
 | [NotebookLM Tools](https://www.nlmtools.com/pricing?utm_source=awesome-black-friday&utm_medium=referral&utm_campaign=black-friday-2026) | Chrome and Firefox extension adding bulk import, folders and export to NotebookLM. | 30% off Pro, 1 year $29 → $20.30 | `BLACKFRIDAY2026` | Dec 2 | [details](https://bf26-deals.pages.dev/deal/notebooklmtools/) |
-| [Notra](https://www.usenotra.com/pricing) | AI visibility tool: shows if ChatGPT, Claude, Gemini and Google AI recommend your brand. | 25% off every paid plan for the first 6 months, monthly billing (Starter $100 to… |  | Dec 2 | [details](https://bf26-deals.pages.dev/deal/notra/) |
+| [Notra](https://www.usenotra.com/pricing) | AI visibility tool: shows if ChatGPT, Claude, Gemini and Google AI recommend your brand. | 25% off paid plans for 6 months, Starter $100 → $75/mo |  | Dec 2 | [details](https://bf26-deals.pages.dev/deal/notra/) |
 | [Novashare](https://novashare.io/) | Lightweight social sharing plugin for WordPress. | 30% off | `BLACKFRIDAY` | Dec 2 | [details](https://bf26-deals.pages.dev/deal/novashare/) |
 | [Oasis: Sleep & Nature Sounds](https://apps.apple.com/app/apple-store/id6759493932?pt=124024007&ct=bf_lists&mt=8) | Nature sound mixer for sleep and focus with field recordings and binaural beats. | Lifetime unlock free, normally $24.99 |  | Dec 2 | [details](https://bf26-deals.pages.dev/deal/oasis/) |
 | [OffSeq Breach](https://breach.offseq.com/#pricing) | Monitors leaked datasets, forums and Telegram for exposed credentials on your domains. | 50% off first month, from €24 → €12 | `BLACK` | Dec 2 | [details](https://bf26-deals.pages.dev/deal/offseqbreach/) |
@@ -319,7 +319,7 @@ Black Friday is **Nov 27, 2026**, Cyber Monday is **Nov 30, 2026**. Last built *
 | [Beagle Security](https://beaglesecurity.com/black-friday-sale) |  | 35% off annual or 20% off monthly plans | `BFCMM26` | Dec 4 | [details](https://bf26-deals.pages.dev/deal/beaglesecurity/) |
 | [Beamfar](https://appsumo.com/pl/gIBdNAh2EM/) |  | 10% OFF Black Friday Lifetime Deal ($62.10 once, normally $69 / $216 retail) |  | Dec 4 | [details](https://bf26-deals.pages.dev/deal/beamfar/) |
 | [BlooTrue](https://saasoffers.tech/offers/blootrue) | Marketing SaaS with a monthly Starter plan. | First month of Starter free ($9/mo) |  | Dec 4 | [details](https://bf26-deals.pages.dev/deal/blootrue/) |
-| [Bordfeed](https://bordfeed.com/black-friday?utm_source=bf26deals&utm_medium=github&utm_campaign=bfcm2026) | Job data API: 500,000+ live jobs from company hiring pages, via API, webhooks, email or MCP. | 50% off the first 3 months of Pro, Max or Ultra: Pro $79 to $39.50/mo, Max $299 to… | `BFCM50` | Dec 4 | [details](https://bf26-deals.pages.dev/deal/bordfeed/) |
+| [Bordfeed](https://bordfeed.com/black-friday?utm_source=bf26deals&utm_medium=github&utm_campaign=bfcm2026) | Job data API: 500,000+ live jobs from company hiring pages, via API, webhooks, email or MCP. | 50% off the first 3 months, Pro $79 → $39.50/mo | `BFCM50` | Dec 4 | [details](https://bf26-deals.pages.dev/deal/bordfeed/) |
 | [Boris FX](https://borisfx.com/) | VFX plugins like Sapphire, Continuum, Mocha Pro and Silhouette. | 25% off selected VFX, tracking and audio tools |  | Dec 4 | [details](https://bf26-deals.pages.dev/deal/borisfx/) |
 | [Build Your Own Coding Agent ebook](https://leanpub.com/build-your-own-coding-agent/c/BFCM2026) |  | US$15.99 for the ebook | `BFCM2026` | Dec 4 | [details](https://bf26-deals.pages.dev/deal/buildyourowncodingagentebook/) |
 | [Build Your Own Coding Agent written course](https://leanpub.com/c/leanpub/build-your-own-coding-agent/c/BFCM2026) |  | US$79 for the written course | `BFCM2026` | Dec 4 | [details](https://bf26-deals.pages.dev/deal/buildyourowncodingagentwrittencourse/) |
@@ -378,7 +378,6 @@ Black Friday is **Nov 27, 2026**, Cyber Monday is **Nov 30, 2026**. Last built *
 | [SE Ranking](https://seranking.com/) | SEO platform for rank tracking, keyword research, site audits and backlinks. | Extra 20% off annual plans and add-ons |  | Dec 4 | [details](https://bf26-deals.pages.dev/deal/seranking/) |
 | [Sekki: Photo Food Diary](https://apps.apple.com/us/app/sekki-photo-food-diary/id6755164924) |  | 75–80% off the first subscription period |  | Dec 4 | [details](https://bf26-deals.pages.dev/deal/sekki/) |
 | [SetLatch](https://setlatch.com/cyber-monday?utm_source=tonybf) | Handles GDPR and CCPA privacy requests across an agency's client sites. | 30% off first year, single site $290 → $203 | `CYBER-AGENCY` `CYBER-SITE` | Dec 4 | [details](https://bf26-deals.pages.dev/deal/setlatch/) |
-| [Sex 'n Dolls](https://sexndolls.com/) | Online store for realistic adult dolls and AI robot dolls (18+ only), worldwide free shipping. | 10% off the whole store (realistic adult dolls and AI robot dolls | `BFCM2026` | Dec 4 | [details](https://bf26-deals.pages.dev/deal/sexndolls/) |
 | [ShadcnDeck - Premium Landing Page Templates & Admin](https://www.shadcndeck.com/all-access-bundle) |  | Get 40% OFF sitewide | `BLACKFRIDAY40` | Dec 4 | [details](https://bf26-deals.pages.dev/deal/shadcndeck/) |
 | [ShakeFit](https://shakefit.app/download) |  | Lifetime unlock $59.99 → $29.99 |  | Dec 4 | [details](https://bf26-deals.pages.dev/deal/shakefit/) |
 | [Sidekick](https://heysidekick.app/black-friday/?utm_source=awesome-bfcm&utm_medium=directory&utm_campaign=black-friday-2026) |  | 33% OFF Premium, paid once: $9 $6 with code BLACKFRIDAY | `BLACKFRIDAY` | Dec 4 | [details](https://bf26-deals.pages.dev/deal/sidekick/) |
@@ -388,7 +387,7 @@ Black Friday is **Nov 27, 2026**, Cyber Monday is **Nov 30, 2026**. Last built *
 | [Speedify](https://speedify.com/store/) |  | EXTRA 40% OFF 1-year and 3-year Individual and Family plans, no code needed (applied at… |  | Dec 4 | [details](https://bf26-deals.pages.dev/deal/speedify/) |
 | [Spitfire Audio](https://www.spitfireaudio.com/en-us/collections/black-friday) | Orchestral and cinematic sample libraries for composers. | Up to 75% off sample libraries, featured bundle $99 |  | Dec 4 | [details](https://bf26-deals.pages.dev/deal/spitfireaudio/) |
 | [StaffSinger: Sight-Reading](https://apps.apple.com/us/app/staffsinger-sight-reading/id6779262832) |  | 75–80% off the first subscription period |  | Dec 4 | [details](https://bf26-deals.pages.dev/deal/staffsinger/) |
-| [Startup Buffer](https://startupbuffer.com/promote) | Startup directory with 33,000+ listings; homepage features put your product in front of people browsing new st | 50% off homepage features, applied automatically, no code needed: 2 weeks $49 → $24.50,… |  | Dec 4 | [details](https://bf26-deals.pages.dev/deal/startupbuffer/) |
+| [Startup Buffer](https://startupbuffer.com/promote) | Startup directory with 33,000+ listings and paid homepage features. | 50% off homepage features, 2 weeks $49 → $24.50 |  | Dec 4 | [details](https://bf26-deals.pages.dev/deal/startupbuffer/) |
 | [Store Pickup Alert](https://storepickupalert.com/) | Phone alerts when sold-out iPhones, consoles or GPUs appear for store pickup. | 20% off your first month | `BLACKFRIDAY20` | Dec 4 | [details](https://bf26-deals.pages.dev/deal/storepickupalert/) |
 | [SyncSignature](https://syncsignature.com/?utm_source=trungdq88&utm_medium=bf-listicle&utm_campaign=bfcm26) | Manages email signatures and banner campaigns for Google Workspace and Microsoft 365. | 2 years of Teams for the price of 1, $360 → $180 |  | Dec 4 | [details](https://bf26-deals.pages.dev/deal/syncsignature/) |
 | [TabTab](https://tabtabapp.net/pricing/?utm_source=mariuslandwehr&utm_medium=referral&utm_campaign=bf2026) |  | 30% off: lifetime $62.99 (normally $89.99), annual $24.49 for the first year, monthly… | `BF30` | Dec 4 | [details](https://bf26-deals.pages.dev/deal/tabtab/) |
