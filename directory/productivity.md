@@ -2,7 +2,7 @@
 
 [All categories](../README.md) · [Browse on the website](https://bf26-deals.pages.dev/c/productivity/) · [Suggest a deal](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/new?template=deal.yml)
 
-**135 live deals**, 48 with promo codes. Biggest discounts first. Last built 2026-12-02.
+**134 live deals**, 48 with promo codes. Biggest discounts first. Last built 2026-12-02.
 
 - [Notes & Writing](#notes--writing) (17)
 - [Tasks & Projects](#tasks--projects) (10)
@@ -11,7 +11,7 @@
 - [Reading & Knowledge](#reading--knowledge) (9)
 - [Email & Communication](#email--communication) (9)
 - [Documents & PDFs](#documents--pdfs) (9)
-- [More](#more) (65)
+- [More](#more) (64)
 
 ## Notes & Writing
 
@@ -122,7 +122,6 @@
 
 | Product | What it is | Offer | Code | Ends | |
 |---|---|---|---|---|---|
-| [ShiftApp](https://shiftapp.com/black-friday) |  | 88% OFF the first 8 months on new Essential monthly orders | `BLACKFRIDAY2026` | Dec 12 | [details](https://bf26-deals.pages.dev/deal/shiftapp/) |
 | [Clip Keyboard: Paste Snippets](https://apps.apple.com/us/app/clip-keyboard-paste-snippets/id1543660502) |  | 75–80% off the first subscription period |  | Dec 4 | [details](https://bf26-deals.pages.dev/deal/clipkeyboard/) |
 | [Cloudways AI Website Builder](https://www.cloudways.com/en/ai-website-builder.php) |  | 80% off the first 2 months on the AI Website Builder and Cloudways hosting: $1.60 per… | `BFCM802` | Dec 5 | [details](https://bf26-deals.pages.dev/deal/cloudwaysaiwebsitebuilder/) |
 | [Goldweek - PTO and Vacation](https://apps.apple.com/us/app/goldweek-pto-and-vacation/id6755983135) |  | 75–80% off the first subscription period |  | Dec 4 | [details](https://bf26-deals.pages.dev/deal/goldweek/) |
@@ -174,8 +173,8 @@
 | [Sudos](https://sudos.com/pricing) |  | 25% off all subscription payments (no code) |  | Dec 31 | [details](https://bf26-deals.pages.dev/deal/sudos/) |
 | [GlidePrompt](https://apps.microsoft.com/detail/9P5QVX0SN0CL?cid=awesomebf) |  | 20% OFF one-time purchase on the Microsoft Store: $9.99 $7.99, no code needed |  | Dec 2 | [details](https://bf26-deals.pages.dev/deal/glideprompt/) |
 | [HackCloth](https://www.hackcloth.com/) |  | Free shipping + Buy 2 get 20% off storewide |  | Dec 31 | [details](https://bf26-deals.pages.dev/deal/hackcloth/) |
-| [Pake](https://pake.run/?utm_source=bf-mrs&utm_campaign=bf2026) |  | 20% off, $19 $15.20 one-time |  | Dec 15 | [details](https://bf26-deals.pages.dev/deal/pake/) |
 | [Top Developer Academy](https://topdeveloperacademy.com/certified-professional-for-software-architecture-foundational-level-training-cpsa-f?fpr=javarevisited) |  | Top Developer Academy (iSAQB® CPSA-F) |  |  | [details](https://bf26-deals.pages.dev/deal/topdeveloperacademy/) |
+| [Sex 'n Dolls](https://sexndolls.com/) | Online store for realistic adult dolls and AI robot dolls (18+ only), worldwide free shipping. | 10% off the whole store (realistic adult dolls and AI robot dolls | `BFCM2026` | Dec 4 | [details](https://bf26-deals.pages.dev/deal/sexndolls/) |
 | [Cadence](https://apps.apple.com/us/app/cadence-weekly-planner/id6788758180) |  | Mac $19.99 $9.99, iPhone and iPad $9.99 $4.99 |  | Dec 2 | [details](https://bf26-deals.pages.dev/deal/cadence/) |
 | [Chestly](https://www.chestly.app/) |  | Lifetime Plus US$4.99 (usually $59.99) with BLACKFRIDAY2026 | `BLACKFRIDAY2026` | Dec 5 | [details](https://bf26-deals.pages.dev/deal/chestly/) |
 | [Coffee](https://coffeetext.app/#pricing) |  | Launch price $24.50 | `14-day` | Dec 8 | [details](https://bf26-deals.pages.dev/deal/coffee/) |

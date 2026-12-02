@@ -160,5 +160,281 @@
       "PROTECT-YOUR-AGENT"
     ],
     "source": "https://hol.org/guard"
+  },
+  {
+    "name": "shepetal",
+    "url": "https://shepetal.app/blog/black-friday-dictation-note-taking-deals?ref=bf26-deals",
+    "category": "Productivity",
+    "deal": "80% off the lifetime license: €24 once to €4.80 once with code BLACKFRIDAY. Anyone can use it, 30 days free trial stays. Until Monday, 30 November 2026.",
+    "codes": [
+      "BLACKFRIDAY"
+    ],
+    "ends": "2026-11-30",
+    "description": "Dictation and meeting notes for the Mac that run on your Mac, also offline.",
+    "vendor": true,
+    "source": "https://shepetal.app/blog/black-friday-dictation-note-taking-deals",
+    "issue": "https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/3"
+  },
+  {
+    "name": "BacklinkGenie",
+    "url": "https://backlinkgenie.com/black-friday/?utm_source=bf26-deals&utm_medium=deal&utm_campaign=bfcm2026",
+    "category": "Marketing & Sales",
+    "deal": "30% off monthly plans or 50% off yearly plans, on every billing cycle for as long as you stay subscribed. Applied automatically at checkout. Starter: $99 to $69.30/mo, or $990 to $495/yr (USD). Growth and Agency get the same discounts. Anyone can claim it. Nov 24 to Dec 31, 2026 (Pacific).",
+    "codes": [
+      "BFCM30",
+      "BFCM50",
+      "applied",
+      "automatically"
+    ],
+    "ends": "2026-12-31",
+    "description": "AI link-building agent: finds posts where your product belongs, pitches each editor from a managed mailbox, fo",
+    "vendor": true,
+    "source": "https://backlinkgenie.com/black-friday/",
+    "issue": "https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/4"
+  },
+  {
+    "name": "Wishbar",
+    "url": "https://wishbar.app/black-friday",
+    "category": "Mac & Desktop Utilities",
+    "deal": "Half price, pay once (correction: the regular Solo price is $39, not $29). Solo (1 Mac) $39 to $19, Personal (2 Macs) $49 to $24, Family (5 Macs) $69 to $34. About 51% off. 7-day free trial. Until Dec 7, 2026.",
+    "codes": [],
+    "ends": "2026-12-07",
+    "description": "Type what you want in plain English and your own AI builds it as a live widget in your Mac's menu bar.",
+    "vendor": true,
+    "source": "https://wishbar.app/black-friday",
+    "issue": "https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/6"
+  },
+  {
+    "name": "Whizi",
+    "url": "https://whizi.io/pricing/?utm_source=bf26-deals&utm_medium=deal-list&utm_campaign=bf2026",
+    "category": "AI Tools",
+    "deal": "30% off the first year of any annual plan, applied automatically at checkout. Starter $131.99 to $92.39, Pro $239.99 to $167.99, Powerhouse $419.99 to $293.99 for the first year (US prices; local currency elsewhere). New annual subscriptions; renews at the regular price. Ends Dec 24, 2026, 11:59 pm PT.",
+    "codes": [],
+    "ends": "2026-12-24",
+    "description": "One subscription for ChatGPT, Claude, Gemini and other AI models, plus image, video and music, on web, iPhone ",
+    "vendor": true,
+    "source": "https://whizi.io/pricing/ (Annual tab shows the Black Friday banner and first-year prices)",
+    "issue": "https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/7"
+  },
+  {
+    "name": "GridPin",
+    "url": "https://gridpin.dev/buy#snapshot",
+    "category": "Developer Tools",
+    "deal": "40% off the one-time Snapshot, $199 to $119, paid in USDC, applied automatically, until Dec 1, 2026.",
+    "codes": [],
+    "ends": "2026-12-01",
+    "description": "Offline geocoder for 13 countries: one file per country, no API key.",
+    "vendor": true,
+    "source": "https://gridpin.dev/buy",
+    "issue": "https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/9"
+  },
+  {
+    "name": "Autentique",
+    "url": "https://www.autentique.com.br/en",
+    "category": "Business & Finance",
+    "deal": "30% off the annual Professional plan ($179 to $119/year), applied automatically, no code needed. Code BFF61H8 adds an extra 20% off and stacks with the annual discount. Until Nov 30, 2026.",
+    "codes": [
+      "BFF61H8"
+    ],
+    "ends": "2026-11-30",
+    "description": "E-signature platform with unlimited documents, users and signers, plus an API.",
+    "vendor": true,
+    "source": "https://www.autentique.com.br/en (pricing section, Annual tab; the price block is rendered client-side, so it is not in the raw HTML)",
+    "issue": "https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/10"
+  },
+  {
+    "name": "Rebit Pro",
+    "url": "https://rebit.cc/",
+    "category": "Gaming",
+    "deal": "40% off the first year of Pro on the web: $8.99 instead of $14.99. Annual plan only; regular pricing after year one.",
+    "codes": [
+      "BLACKFRIDAY40"
+    ],
+    "ends": "2026-12-01",
+    "description": "Play your own retro games in a browser or on your phone, with cloud saves and multiplayer.",
+    "vendor": true,
+    "source": "https://rebit.cc/",
+    "issue": "https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/12"
+  },
+  {
+    "name": "PasteNotch",
+    "url": "https://pastenotch.com/black-friday",
+    "category": "Mac & Desktop Utilities",
+    "deal": "50% off PasteNotch for Mac, a one-time purchase ($4.99 → $2.49), not a subscription. New purchases only; codes can't be combined. November 23 – December 1, 2026 (Central European Time).",
+    "codes": [
+      "BLACKFRIDAY50"
+    ],
+    "ends": "2026-12-01",
+    "description": "The clipboard manager in your Mac notch: every clip searchable, one shortcut away.",
+    "vendor": true,
+    "source": "https://pastenotch.com/black-friday",
+    "issue": "https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/14"
+  },
+  {
+    "name": "MailSketch",
+    "url": "https://mailsketch.com/?utm_source=bf26_deals&utm_medium=directory&utm_campaign=bf2026",
+    "category": "Marketing & Sales",
+    "deal": "60% off the first year of any yearly plan with code BLACKFRIDAY60 (Solo $144 → $57.60, Team $336 → $134.40, Business $720 → $288), then the regular yearly price; until Dec 6, 2026. Also lifetime plans from $99, paid once, no code.",
+    "codes": [
+      "BLACKFRIDAY60"
+    ],
+    "ends": "2026-12-06",
+    "description": "Email builder with 1,200+ templates, 60+ pre-send checks and export to any email platform.",
+    "vendor": true,
+    "source": "https://mailsketch.com/pricing (the banner on every public page also states it)",
+    "issue": "https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/17"
+  },
+  {
+    "name": "Startup Buffer",
+    "url": "https://startupbuffer.com/promote",
+    "category": "Marketing & Sales",
+    "deal": "50% off homepage features, applied automatically, no code needed: 2 weeks $49 → $24.50, 3 months $299 → $149.50. Open to everyone, Nov 26 – Dec 4, 2026.",
+    "codes": [],
+    "ends": "2026-12-04",
+    "description": "Startup directory with 33,000+ listings; homepage features put your product in front of people browsing new st",
+    "vendor": true,
+    "source": "https://startupbuffer.com/promote",
+    "issue": "https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/18"
+  },
+  {
+    "name": "Sky OS AI",
+    "url": "https://skyrunapp.com/pricing?src=bf-bf26",
+    "category": "AI Tools",
+    "deal": "30% off the first month of a monthly Pro, Max or Ultra plan, for new subscriptions: Pro $14 the first month (then $20/mo), Max $70 (then $100/mo), Ultra $140 (then $200/mo). Applied automatically at checkout. Until Nov 30, 2026, 11:59 pm ET.",
+    "codes": [],
+    "ends": "2026-11-30",
+    "description": "AI that does the work on your own Mac: ask from your phone or the web, and it uses your apps, files and browse",
+    "source": "https://skyrunapp.com/pricing (the Black Friday card and countdown at the top of the page)",
+    "issue": "https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/19"
+  },
+  {
+    "name": "Mole",
+    "url": "https://mole.fit/",
+    "category": "Mac & Desktop Utilities",
+    "deal": "20% off the one-time license: $15.20 instead of $19, applied automatically at checkout, no code. Pay once, free updates. Mac, with a separate Windows version. Ends Nov 30, 2026.",
+    "codes": [],
+    "ends": "2026-11-30",
+    "description": "Native Mac app to clean caches, uninstall and update apps, and analyze disk space.",
+    "vendor": true,
+    "source": "https://mole.fit/",
+    "issue": "https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/21"
+  },
+  {
+    "name": "Yado",
+    "url": "https://yado.house/",
+    "category": "Mac & Desktop Utilities",
+    "deal": "20% off the one-time license: $15.20 instead of $19, applied automatically at checkout, no code. Pay once, Mac app. Ends Nov 30, 2026.",
+    "codes": [],
+    "ends": "2026-11-30",
+    "description": "Manage and clean up your iPhone from your Mac: photos, duplicates, apps and backups.",
+    "vendor": true,
+    "source": "https://yado.house/",
+    "issue": "https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/22"
+  },
+  {
+    "name": "Pake",
+    "url": "https://pake.run/",
+    "category": "Developer Tools",
+    "deal": "20% off the one-time license: $15.20 instead of $19, applied automatically at checkout, no code. Pay once, Mac, Windows and Linux. Ends Nov 30, 2026.",
+    "codes": [],
+    "ends": "2026-11-30",
+    "description": "Desktop app that turns any website into a lightweight Mac, Windows or Linux app.",
+    "vendor": true,
+    "source": "https://pake.run/",
+    "issue": "https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/23"
+  },
+  {
+    "name": "Notra",
+    "url": "https://www.usenotra.com/pricing",
+    "category": "Marketing & Sales",
+    "deal": "25% off every paid plan for the first 6 months, monthly billing (Starter $100 to $75/mo, Growth $250 to $187.50/mo, Scale $550 to $412.50/mo), new customers only, applied automatically at checkout, no code. Ends Dec 2, 2026, 23:59 GMT.",
+    "codes": [],
+    "ends": "2026-12-02",
+    "description": "AI visibility tool: shows if ChatGPT, Claude, Gemini and Google AI recommend your brand.",
+    "vendor": true,
+    "source": "https://www.usenotra.com/pricing",
+    "issue": "https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/25"
+  },
+  {
+    "name": "Aloud",
+    "url": "https://aloudapp.app/black-friday/",
+    "category": "Mac & Desktop Utilities",
+    "deal": "30% off the one-time license with code BF30 ($19 → $13.30), no subscription. Valid 27 November through 1 December 2026 (US Eastern), including Cyber Monday. The buy buttons on the deal page apply the code automatically; otherwise enter BF30 at checkout.",
+    "codes": [
+      "BF30"
+    ],
+    "ends": "2026-12-01",
+    "description": "Native macOS app that reads selected text, PDFs, screenshots and web articles out loud, with on-device voices.",
+    "vendor": true,
+    "source": "https://aloudapp.app/black-friday/",
+    "issue": "https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/26"
+  },
+  {
+    "name": "Bordfeed",
+    "url": "https://bordfeed.com/black-friday?utm_source=bf26deals&utm_medium=github&utm_campaign=bfcm2026",
+    "category": "Developer Tools",
+    "deal": "50% off the first 3 months of Pro, Max or Ultra: Pro $79 to $39.50/mo, Max $299 to $149.50/mo, Ultra $999 to $499.50/mo. Yearly plans: 50% off the first year. New subscriptions only, then the regular price. Until Dec 4, 2026, 23:59 CET. New accounts get $20 free credit, no card. This updates the existing listing (https://bf26-deals.pages.dev/deal/bordfeed/), which has an empty description.",
+    "codes": [
+      "BFCM50"
+    ],
+    "ends": "2026-12-04",
+    "description": "Job data API: 500,000+ live jobs from company hiring pages, via API, webhooks, email or MCP.",
+    "vendor": true,
+    "source": "https://bordfeed.com/black-friday",
+    "issue": "https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/28"
+  },
+  {
+    "name": "Exhibit",
+    "url": "https://chatexhibit.me",
+    "category": "Mac & Desktop Utilities",
+    "deal": "30% off the one-time licenses with code EXHIBITBF30 (Personal $19.99 → $13.99, Firm $59 → $41.30), no subscription. Valid through 1 December 2026, 11:59 p.m. US Eastern, including Cyber Monday. Enter EXHIBITBF30 at checkout.",
+    "codes": [
+      "EXHIBITBF30"
+    ],
+    "ends": "2026-12-01",
+    "description": "Native macOS app that exports iMessage, WhatsApp, Signal and more to one court-ready PDF.",
+    "vendor": true,
+    "source": "https://chatexhibit.me",
+    "issue": "https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/30"
+  },
+  {
+    "name": "Staxa",
+    "url": "https://staxa.dev",
+    "category": "Hosting & Cloud",
+    "deal": "50% off the first 3 months of Starter ($49 -> $24.50/mo) or Growth ($199 -> $99.50/mo). Monthly billing, new subscriptions only, first 100 customers, regular price from month 4. Ends Monday Nov 30, 2026, 11:59 PM ET.",
+    "codes": [
+      "STAXABF50"
+    ],
+    "ends": "2026-11-30",
+    "description": "Hosting platform that gives each of your customers their own isolated app, database, subdomain and SSL.",
+    "source": "https://staxa.dev/#pricing",
+    "issue": "https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/31"
+  },
+  {
+    "name": "Sex 'n Dolls",
+    "url": "https://sexndolls.com/",
+    "category": "Adult (18+)",
+    "deal": "10% off the whole store (realistic adult dolls and AI robot dolls; 18+ only) with code BFCM2026, from Nov 28 until Dec 4, 2026. Worldwide free shipping, discreet packaging.",
+    "codes": [
+      "BFCM2026"
+    ],
+    "ends": "2026-12-04",
+    "description": "Online store for realistic adult dolls and AI robot dolls (18+ only), worldwide free shipping.",
+    "source": "https://sexndolls.com/",
+    "issue": "https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/33"
+  },
+  {
+    "name": "12happy",
+    "url": "https://www.12hpy.com/pricing?utm_source=bf26deals&utm_medium=deal-list&utm_campaign=black-friday-2026&utm_content=bf40#bf40",
+    "category": "Developer Tools",
+    "deal": "40% off the first year of Pro (yearly), $144 → $86.40, new yearly Pro subscriptions, until Dec 1, 2026 23:59 UTC. Free plan: 50 monitors, checks every 5 minutes.",
+    "codes": [
+      "BF40"
+    ],
+    "ends": "2026-12-01",
+    "description": "Uptime monitoring and status pages for websites, APIs and cron jobs.",
+    "vendor": true,
+    "source": "https://www.12hpy.com/pricing#bf40",
+    "issue": "https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/34"
   }
 ]

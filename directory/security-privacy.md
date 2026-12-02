@@ -2,14 +2,14 @@
 
 [All categories](../README.md) · [Browse on the website](https://bf26-deals.pages.dev/c/security-privacy/) · [Suggest a deal](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/new?template=deal.yml)
 
-**64 live deals**, 19 with promo codes. Biggest discounts first. Last built 2026-12-02.
+**63 live deals**, 18 with promo codes. Biggest discounts first. Last built 2026-12-02.
 
 - [VPN](#vpn) (15)
 - [Password Managers](#password-managers) (5)
 - [Antivirus & Security Suites](#antivirus--security-suites) (19)
 - [Privacy & Data Removal](#privacy--data-removal) (10)
 - [Secure Email & Storage](#secure-email--storage) (8)
-- [More](#more) (7)
+- [More](#more) (6)
 
 ## VPN
 
@@ -99,7 +99,6 @@
 |---|---|---|---|---|---|
 | [Scarlet Shark](https://scarletshark.com/promo/cybermonday2026.html?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) |  | 100% OFF the Basic plan for 5 months | `cybermonday2026` | Jan 30 | [details](https://bf26-deals.pages.dev/deal/scarletshark/) |
 | [ShieldFive](https://shieldfive.com/pricing?utm_source=github&utm_medium=listing&utm_campaign=mrs-bf-2026) |  | Up to 50% off the first year of annual plans |  | Dec 7 | [details](https://bf26-deals.pages.dev/deal/shieldfive/) |
-| [HOL Guard](https://hol.org/guard) |  | 30% off with code PROTECT-YOUR-AGENT | `PROTECT-YOUR-AGENT` |  | [details](https://bf26-deals.pages.dev/deal/holguard/) |
 | [Browserling](https://www.browserling.com/web-testing/pricing) |  | przeglądarka w chmurze - 50% taniej |  |  | [details](https://bf26-deals.pages.dev/deal/browserling/) |
 | [Mastering Binary Files](https://hackarcana.com/workshop-session/2026-mbf/join) |  | kurs o analizie plików binarnych - z kodem MBF-BLACK-FRIDAY 15% taniej | `MBF-BLACK-FRIDAY` |  | [details](https://bf26-deals.pages.dev/deal/masteringbinaryfiles/) |
 | [Things](https://culturedcode.com/things/sale/) |  | aplikacja todo na urządzenia Apple - 30% taniej |  |  | [details](https://bf26-deals.pages.dev/deal/things/) |

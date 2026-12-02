@@ -2,7 +2,7 @@
 
 [All categories](../README.md) · [Browse on the website](https://bf26-deals.pages.dev/c/developer-tools/) · [Suggest a deal](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/new?template=deal.yml)
 
-**85 live deals**, 51 with promo codes. Biggest discounts first. Last built 2026-12-02.
+**84 live deals**, 50 with promo codes. Biggest discounts first. Last built 2026-12-02.
 
 - [Databases & API Clients](#databases--api-clients) (6)
 - [Git, CI & DevOps](#git-ci--devops) (4)
@@ -10,7 +10,7 @@
 - [Editors & Terminals](#editors--terminals) (6)
 - [Mac Dev Utilities](#mac-dev-utilities) (11)
 - [Boilerplates & Starter Kits](#boilerplates--starter-kits) (8)
-- [Backend, APIs & Infra](#backend-apis--infra) (12)
+- [Backend, APIs & Infra](#backend-apis--infra) (11)
 - [Monitoring & Analytics](#monitoring--analytics) (9)
 - [More](#more) (16)
 
@@ -38,7 +38,7 @@
 
 | Product | What it is | Offer | Code | Ends | |
 |---|---|---|---|---|---|
-| [VibeShield](https://vibe-checker.appwrite.network/?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | Pre-launch security scanner for leaked secrets and headers in Next.js and Supabase apps. | 78% off Fix Pass, $9 → $2 |  | Dec 2 | [details](https://bf26-deals.pages.dev/deal/vibeshield/) |
+| [VibeShield](https://shipbastion.com/) | Pre-launch security scanner for leaked secrets and headers in Next.js and Supabase apps. | 78% off Lifetime Pro ($9 → $2) & 83% off Suite ($29 → $5) |  | Dec 2 | [details](https://bf26-deals.pages.dev/deal/vibeshield/) |
 | [SuperDev Pro](https://superdevpro.com) | Browser extension with 50+ web developer tools for CSS, fonts, colors and images. | 60% off lifetime, $79 → $31.60 |  |  | [details](https://bf26-deals.pages.dev/deal/superdevpro/) |
 | [PortDroid](https://portdroid.net/black-friday-2026) | Android network toolkit: port scanner, ping, traceroute, DNS, WHOIS and LAN discovery. | 50% off Pro lifetime, $9.49 → $4.69 | `CYBER_2026` | Dec 4 | [details](https://bf26-deals.pages.dev/deal/portdroid/) |
 | [SaaSecure](https://saasecure.dev/#black-friday) | Offline scanner that finds security vulnerabilities in source code. | 50% off lifetime license | `QO388JR0COPL` | Dec 17 | [details](https://bf26-deals.pages.dev/deal/saasecure/) |
@@ -102,7 +102,6 @@
 | [ZoomCharts JS](https://x.com/ZoomChartsJS) | Interactive JavaScript charting library. | 50% off your first billing period |  |  | [details](https://bf26-deals.pages.dev/deal/zoomchartsjs/) |
 | [Storewire](https://plugins.hackerman.ge?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | Laravel package that lets an online store answer shoppers inside AI assistants. | 40% off, single store $149 → $89 |  | Dec 2 | [details](https://bf26-deals.pages.dev/deal/storewire/) |
 | [GetYouTubeTranscript](https://getyoutubetranscript.com/pricing?utm_source=tonybf) | API, MCP server and Chrome extension for YouTube transcripts and channel data. | Lifetime $149, or 30% off first year ($54 → $37.80) | `BF26GYT` | Dec 10 | [details](https://bf26-deals.pages.dev/deal/getyoutubetranscript/) |
-| [Context.dev](https://partners.dub.co/context-dev) | Web search and crawling APIs for AI applications. | 25% off for 6 months | `BERGSIDE25OFF` |  | [details](https://bf26-deals.pages.dev/deal/context/) |
 | [Abstract API](https://www.abstractapi.com/) | Developer APIs for IP geolocation, email validation, VAT lookup and more. | 20% off any plan | `BLACK20` | Dec 10 | [details](https://bf26-deals.pages.dev/deal/abstractapi/) |
 | [GetMCP](https://getmcp.com/black-friday-2026/) | WordPress plugin that connects a site to AI agents through MCP. | Lifetime license from $79, plus 20% off | `BFCM26LIFETIME` |  | [details](https://bf26-deals.pages.dev/deal/getmcp/) |
 | [MojoAuth](https://mojoauth.com/blog/black-friday-deals) | Passwordless login API with passkeys, magic links, OTP and social login. | 20% off paid plans | `BF2026` | Dec 15 | [details](https://bf26-deals.pages.dev/deal/mojoauth/) |
@@ -131,7 +130,7 @@
 | [ShipRust](https://shiprust.com/#pricing) |  | 70% off lifetime access: $299 once, regularly $999. |  | Dec 5 | [details](https://bf26-deals.pages.dev/deal/shiprust/) |
 | [Uptimecheck](https://uptimecheck.com/pricing/?utm_source=tonybf) |  | 70% OFF the first year on yearly plans, no code needed: Start €108 €29/yr, Professional… |  | Dec 4 | [details](https://bf26-deals.pages.dev/deal/uptimecheck/) |
 | [Apper - AI App & Website Builder](https://apper.io/black-friday) |  | 50% OFF Team and Company plans for one year, automatically applied, no code needed |  | Dec 31 | [details](https://bf26-deals.pages.dev/deal/apper/) |
-| [Bordfeed](https://bordfeed.com/black-friday?utm_source=tonybf) |  | 50% OFF your first 3 months on any plan with code BFCM50 | `BFCM50` | Dec 4 | [details](https://bf26-deals.pages.dev/deal/bordfeed/) |
+| [Bordfeed](https://bordfeed.com/black-friday?utm_source=bf26deals&utm_medium=github&utm_campaign=bfcm2026) | Job data API: 500,000+ live jobs from company hiring pages, via API, webhooks, email or MCP. | 50% off the first 3 months of Pro, Max or Ultra: Pro $79 to $39.50/mo, Max $299 to… | `BFCM50` | Dec 4 | [details](https://bf26-deals.pages.dev/deal/bordfeed/) |
 | [Highground Kit](https://colton312.itch.io/highground-kit) |  | 40% OFF ($49 → $29.40), no code needed |  | Dec 2 | [details](https://bf26-deals.pages.dev/deal/highgroundkit/) |
 | [JetBrains IDEs](https://blog.jetbrains.com/blog/2026/11/25/black-friday-2026/) |  | 40% OFF with code BF2026, Nov 25 – Dec 2, 2026 | `BF2026` | Dec 2 | [details](https://bf26-deals.pages.dev/deal/jetbrainsides/) |
 | [ShadcnDeck - Premium Landing Page Templates & Admin](https://www.shadcndeck.com/all-access-bundle) |  | Get 40% OFF sitewide | `BLACKFRIDAY40` | Dec 4 | [details](https://bf26-deals.pages.dev/deal/shadcndeck/) |

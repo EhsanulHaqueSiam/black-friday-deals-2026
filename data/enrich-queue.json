@@ -122,10 +122,10 @@
  {
   "id": "backlinkgenie",
   "name": "BacklinkGenie",
-  "url": "https://backlinkgenie.com/pricing/?utm_source=tonybf&utm_medium=deal&utm_campaign=bfcm2026",
-  "section": "🔍 SEO Tools > ",
+  "url": "https://backlinkgenie.com/black-friday/?utm_source=bf26-deals&utm_medium=deal&utm_campaign=bfcm2026",
+  "section": "Marketing & Sales",
   "about": "AI outreach agent for link building: finds posts where your product fits, pitches the editors from a managed mailbox, follows up, and re-checks that won links stay live. Also runs from Claude, ChatGPT or Cursor through its MCP server.",
-  "deal": "30% OFF monthly or 50% OFF yearly, kept for as long as you stay subscribed, applied automatically at checkout (codes BFCM30 / BFCM50): Starter $99 $69.30/mo or $990 $495/yr, Growth $249 $174.30/mo or $2,490 $1,245/yr, Agency $499 $349.30/mo"
+  "deal": "30% off monthly plans or 50% off yearly plans, on every billing cycle for as long as you stay subscribed. Applied automatically at checkout. Starter: $99 to $69.30/mo, or $990 to $495/yr (USD). Growth and Agency get the same discounts. Anyo"
  },
  {
   "id": "batchset",
@@ -202,10 +202,10 @@
  {
   "id": "bordfeed",
   "name": "Bordfeed",
-  "url": "https://bordfeed.com/black-friday?utm_source=tonybf",
-  "section": "👨‍💻 Developer Tools > 💻 Tools & Services",
+  "url": "https://bordfeed.com/black-friday?utm_source=bf26deals&utm_medium=github&utm_campaign=bfcm2026",
+  "section": "Developer Tools",
   "about": "Job data API for agents and builders: 500k+ live jobs from company hiring pages, refreshed nightly. Get them by REST API, webhooks, email digest or MCP for ChatGPT and Claude.",
-  "deal": "50% OFF your first 3 months on any plan with code BFCM50. Pro $79 $39.50/mo, Max $299 $149.50/mo. New subscriptions, until Dec 4, 2026"
+  "deal": "50% off the first 3 months of Pro, Max or Ultra: Pro $79 to $39.50/mo, Max $299 to $149.50/mo, Ultra $999 to $499.50/mo. Yearly plans: 50% off the first year. New subscriptions only, then the regular price. Until Dec 4, 2026, 23:59 CET. New"
  },
  {
   "id": "briefpic",
@@ -767,14 +767,6 @@
   "deal": "40% OFF ($49 → $29.40), no code needed · 2026-12-02"
  },
  {
-  "id": "holguard",
-  "name": "HOL Guard",
-  "url": "https://hol.org/guard",
-  "section": "🎩 Security Software > ",
-  "about": "HOL Guard stops risky AI agent actions before they run, like deleting a production database, installing a malicious package, or uploading private keys and cloud credentials. Free to start.",
-  "deal": "30% off with code PROTECT-YOUR-AGENT · PROTECT-YOUR-AGENT"
- },
- {
   "id": "homeckforhomekit",
   "name": "Homeck for HomeKit",
   "url": "https://homeck.app/black-friday",
@@ -969,10 +961,10 @@
  {
   "id": "mailsketch",
   "name": "MailSketch",
-  "url": "https://mailsketch.com/pricing?utm_source=trungdq88&utm_medium=deal-list&utm_campaign=bf2026",
-  "section": "🌈 Marketing Tools > ",
+  "url": "https://mailsketch.com/?utm_source=bf26_deals&utm_medium=directory&utm_campaign=bf2026",
+  "section": "Marketing & Sales",
   "about": "Email builder: start from 1,200+ templates, edit with drag and drop, run 60+ checks before you send, and export to any email platform. Free plan, no card.",
-  "deal": "60% OFF the first year of any yearly plan with code BLACKFRIDAY60: Solo $144 $57.60/yr, Team $336 $134.40/yr, Business $720 $288/yr, then the regular yearly price. Or lifetime plans from $99, paid once, no code. Until Dec 6, 2026"
+  "deal": "60% off the first year of any yearly plan with code BLACKFRIDAY60 (Solo $144 → $57.60, Team $336 → $134.40, Business $720 → $288), then the regular yearly price; until Dec 6, 2026. Also lifetime plans from $99, paid once, no code."
  },
  {
   "id": "masteringbinaryfiles",
@@ -1064,10 +1056,10 @@
  {
   "id": "notra",
   "name": "Notra",
-  "url": "https://www.usenotra.com/pricing?utm_source=tonybf",
-  "section": "🔍 SEO Tools > ",
+  "url": "https://www.usenotra.com/pricing",
+  "section": "Marketing & Sales",
   "about": "AI visibility (GEO) for brands, marketing teams and agencies. Asks ChatGPT, Claude, Gemini, Copilot and Google AI the questions your buyers ask, shows whether you're recommended and who's named instead, tracks AI crawler and AI referral traffic, and writes the content that helps you get cited. Free plan available.",
-  "deal": "25% OFF every paid plan for the first 6 months, monthly billing, applied automatically at checkout, no code needed. New customers only. Starter $100 $75/mo, Growth $250 $187.50/mo, Scale $550 $412.50/mo. Until Dec 2, 2026 (23:59 GMT)"
+  "deal": "25% off every paid plan for the first 6 months, monthly billing (Starter $100 to $75/mo, Growth $250 to $187.50/mo, Scale $550 to $412.50/mo), new customers only, applied automatically at checkout, no code. Ends Dec 2, 2026, 23:59 GMT."
  },
  {
   "id": "offgridaipro",
@@ -1116,14 +1108,6 @@
   "section": "Deals > ",
   "about": "Visual changelog for the web: capture any page or element on a schedule, keep every version and drag between two captures to see what changed (web, Chrome extension)",
   "deal": "$79 lifetime deal, one-time payment with 5GB cloud storage, no code needed"
- },
- {
-  "id": "pake",
-  "name": "Pake",
-  "url": "https://pake.run/?utm_source=bf-mrs&utm_campaign=bf2026",
-  "section": "📌 Productivity Software > ",
-  "about": "Desktop app for Mac, Windows and Linux that turns any website into a lightweight app with its own icon and window. From the maker of the open-source Pake CLI.",
-  "deal": "20% off, $19 $15.20 one-time · Applied automatically at checkout, no code. Make 2 apps free first; one license covers up to 3 computers. · Nov 25 – Dec 15"
  },
  {
   "id": "partnerlens",
@@ -1310,6 +1294,13 @@
   "deal": "Settle Pro Lifetime, one-time $59.99 $29.99 · Automatically applied: the sale price is set on the App Store, no code. US price; other countries see the local equivalent. All nine Yuzool deals: yuzool.com/apps/black-friday.html · Nov 25 – De"
  },
  {
+  "id": "sexndolls",
+  "name": "Sex 'n Dolls",
+  "url": "https://sexndolls.com/",
+  "section": "Adult (18+)",
+  "deal": "10% off the whole store (realistic adult dolls and AI robot dolls; 18+ only) with code BFCM2026, from Nov 28 until Dec 4, 2026. Worldwide free shipping, discreet packaging."
+ },
+ {
   "id": "shadcndeck",
   "name": "ShadcnDeck - Premium Landing Page Templates & Admin",
   "url": "https://www.shadcndeck.com/all-access-bundle",
@@ -1340,14 +1331,6 @@
   "section": "🎩 Security Software > ",
   "about": "Encrypted cloud storage: every file and filename is encrypted on your device before upload, so the server only stores ciphertext. Web, Android, Windows and Mac.",
   "deal": "Up to 50% off the first year of annual plans · New customers, applied automatically: 1 TB €30, 2 TB €48, 5 TB €115 for the first year, then the normal yearly price. Or 5 TB Lifetime €249 one-time until Nov 30. 30-day full refund. · until De"
- },
- {
-  "id": "shiftapp",
-  "name": "ShiftApp",
-  "url": "https://shiftapp.com/black-friday",
-  "section": "Productivity > 🛠 Productivity Tools & Services",
-  "about": "Employee scheduling on web, iOS and Android. Plan shifts, manage time off and share updates with staff.",
-  "deal": "88% OFF the first 8 months on new Essential monthly orders. Essential E10: $24 $2.88 USD/month for 8 months, then $24/month before tax. Code BLACKFRIDAY2026 auto-applied. Nov 23 – Dec 12, 2026."
  },
  {
   "id": "shiprust",
@@ -1448,10 +1431,10 @@
  {
   "id": "startupbuffer",
   "name": "Startup Buffer",
-  "url": "https://startupbuffer.com/promote?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026",
-  "section": "📣 Marketing, Email & Lead Gen > ",
+  "url": "https://startupbuffer.com/promote",
+  "section": "Marketing & Sales",
   "about": "Startup directory with 33,000+ listings, offering homepage features, newsletter and social placements for your product",
-  "deal": "50% OFF homepage features (2 weeks $49 → $24.50, 3 months $299 → $149.50) · auto-applied · 🟢 Nov 26, 2026 - Dec 4, 2026"
+  "deal": "50% off homepage features, applied automatically, no code needed: 2 weeks $49 → $24.50, 3 months $299 → $149.50. Open to everyone, Nov 26 – Dec 4, 2026."
  },
  {
   "id": "storeshotpreflight",
@@ -1678,18 +1661,10 @@
  {
   "id": "whizi",
   "name": "Whizi",
-  "url": "https://whizi.io/pricing/?utm_source=mrs-bf-deals&utm_medium=deal-list&utm_campaign=bf2026",
-  "section": "🤖 AI Tools > ",
+  "url": "https://whizi.io/pricing/?utm_source=bf26-deals&utm_medium=deal-list&utm_campaign=bf2026",
+  "section": "AI Tools",
   "about": "One subscription for Claude, ChatGPT, Gemini and other AI models, with image, video and music in the same chat. Web, iPhone and Android, no API keys.",
-  "deal": "30% off the first year of any annual plan · Automatically applied at checkout on annual plans: Starter $131.99 $92.39, Pro $239.99 $167.99, Powerhouse $419.99 $293.99; renews at the regular price; until Dec 24, 11:59 pm PT · Nov 24 – Dec 24"
- },
- {
-  "id": "yado",
-  "name": "Yado",
-  "url": "https://yado.house/?utm_source=bf-mrs&utm_campaign=bf2026",
-  "section": "🎛 Utility Software > ",
-  "about": "Native Mac app that cleans up and manages an iPhone from the Mac: duplicate photos, large videos and unused apps, photo export, file transfer and backups on your own Mac.",
-  "deal": "20% off, $19 $15.20 one-time · Applied automatically at checkout, no code. Pay once, free updates, one license for two Macs. macOS 14 or later. · Nov 25 – Dec 30"
+  "deal": "30% off the first year of any annual plan, applied automatically at checkout. Starter $131.99 to $92.39, Pro $239.99 to $167.99, Powerhouse $419.99 to $293.99 for the first year (US prices; local currency elsewhere). New annual subscription"
  },
  {
   "id": "zenjournal",

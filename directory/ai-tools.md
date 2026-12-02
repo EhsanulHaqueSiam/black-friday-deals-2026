@@ -2,13 +2,13 @@
 
 [All categories](../README.md) · [Browse on the website](https://bf26-deals.pages.dev/c/ai-tools/) · [Suggest a deal](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/new?template=deal.yml)
 
-**126 live deals**, 47 with promo codes. Biggest discounts first. Last built 2026-12-02.
+**127 live deals**, 48 with promo codes. Biggest discounts first. Last built 2026-12-02.
 
 - [Chat & Assistants](#chat--assistants) (11)
 - [Writing & Content](#writing--content) (21)
 - [Image & Video](#image--video) (32)
 - [Voice & Audio](#voice--audio) (12)
-- [Coding & Agents](#coding--agents) (9)
+- [Coding & Agents](#coding--agents) (10)
 - [Automation & Workflows](#automation--workflows) (10)
 - [Research & Learning](#research--learning) (6)
 - [AI APIs & Credits](#ai-apis--credits) (2)
@@ -118,6 +118,7 @@
 | [HackUtilities](https://hackutilities.com) | Desktop workspace for AI coding agents, dev servers and offline dev tools. | 35% off lifetime licenses | `BFCM2026` | Dec 12 | [details](https://bf26-deals.pages.dev/deal/hackutilities/) |
 | [Bitrig](https://bitrig.com/pricing) | Build iPhone apps by chatting with AI, right on your phone. | 33% off the monthly rate with a $120 first year |  |  | [details](https://bf26-deals.pages.dev/deal/bitrig/) |
 | [Enter](https://x.com/EnterProAI) | AI app and website builder. | 30% off plus up to 18,000 bonus credits |  |  | [details](https://bf26-deals.pages.dev/deal/enter/) |
+| [HOL Guard](https://hol.org/guard) | A firewall for any AI agent. It checks agent tool calls before they run. | 30% off the firewall for AI agents | `PROTECT-YOUR-AGENT` |  | [details](https://bf26-deals.pages.dev/deal/holguard/) |
 | [POSH](https://poshtui.com/black-friday?utm_source=tonybf&utm_campaign=bf2026) | Version-matched Ruby and Rails docs for coding agents via CLI and MCP. | 30% off while subscribed, €5 → €3.50/mo | `BLACKFRIDAY2026` | Dec 2 | [details](https://bf26-deals.pages.dev/deal/posh/) |
 | [SessionWatcher](https://www.sessionwatcher.com/pricing?ref=p-bf-mrs) | Shows live usage, costs and rate limits for Claude, Codex, Copilot, Cursor and Gemini. | 25% off, Pro lifetime $79 → $59 |  | Dec 6 | [details](https://bf26-deals.pages.dev/deal/sessionwatcher/) |
 | [Layerwise](https://layerwise.app/pricing) | Builds full-stack apps with database, auth, email and storage using your AI plan. | 20% off for 12 months, Pro $15 → $12/mo | `BLACKFRIDAY2026` | Dec 2 | [details](https://bf26-deals.pages.dev/deal/layerwise/) |
@@ -179,7 +180,7 @@
 | [LATW AI Translation Plugins](https://latw.ai/black-week/) |  | 33% OFF your first year on all Pro plans with code BW33: Pro (1 site) $49 $32.83, Pro 2… | `BW33` | Dec 2 | [details](https://bf26-deals.pages.dev/deal/latwaitranslationplugins/) |
 | [AxiomAI](https://axiom.stream/join?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) |  | 30% OFF |  | Dec 2 | [details](https://bf26-deals.pages.dev/deal/axiomai/) |
 | [VoxWrite](https://voxwrite.app/?utm_source=trungdq88-blackfriday#pricing) |  | 30% OFF Lifetime (own API keys) with code BF2026: €39.99 €27.99, one-time. 30% OFF the… | `BF2026` `BF2026SAAS` | Dec 31 | [details](https://bf26-deals.pages.dev/deal/voxwrite/) |
-| [Whizi](https://whizi.io/pricing/?utm_source=mrs-bf-deals&utm_medium=deal-list&utm_campaign=bf2026) |  | 30% off the first year of any annual plan |  | Dec 24 | [details](https://bf26-deals.pages.dev/deal/whizi/) |
+| [Whizi](https://whizi.io/pricing/?utm_source=bf26-deals&utm_medium=deal-list&utm_campaign=bf2026) | One subscription for ChatGPT, Claude, Gemini and other AI models, plus image, video and music, on web, iPhone  | 30% off the first year of any annual plan, applied automatically at checkout |  | Dec 24 | [details](https://bf26-deals.pages.dev/deal/whizi/) |
 | [VoiceLeap](https://voiceleap.ai) |  | 25% OFF Standard annual ($29 $21.75/year) and Standard Lifetime ($49 $36.75 once) with… | `HOLIDAY_26` | Jan 3 | [details](https://bf26-deals.pages.dev/deal/voiceleap/) |
 | [LumozAI](https://lumozai.com/pricing) |  | Up to +40% bonus credits on top-ups (+15% on $10+, +25% on $25+, +35% on $50+, +40% on… |  | Dec 3 | [details](https://bf26-deals.pages.dev/deal/lumozai/) |
 | [Off Grid AI Pro](https://getoffgridai.co/pro/) |  | Lifetime license $119 $44.99 | `CHRISTMAS` | Jan 2 | [details](https://bf26-deals.pages.dev/deal/offgridaipro/) |

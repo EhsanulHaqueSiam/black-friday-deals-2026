@@ -2,12 +2,12 @@
 
 [All categories](../README.md) · [Browse on the website](https://bf26-deals.pages.dev/c/business-finance/) · [Suggest a deal](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/new?template=deal.yml)
 
-**96 live deals**, 37 with promo codes. Biggest discounts first. Last built 2026-12-02.
+**97 live deals**, 38 with promo codes. Biggest discounts first. Last built 2026-12-02.
 
 - [Personal Finance & Investing](#personal-finance--investing) (20)
 - [Accounting & Invoicing](#accounting--invoicing) (7)
 - [Customer Support & Chat](#customer-support--chat) (21)
-- [Team & Operations](#team--operations) (18)
+- [Team & Operations](#team--operations) (19)
 - [Startup & Indie Tools](#startup--indie-tools) (8)
 - [Legal & Documents](#legal--documents) (9)
 - [More](#more) (13)
@@ -79,6 +79,7 @@
 
 | Product | What it is | Offer | Code | Ends | |
 |---|---|---|---|---|---|
+| [ShiftApp](https://shiftapp.com/black-friday) | Employee scheduling and shift management for teams on web, iOS and Android. | 88% off the first 8 months of Essential monthly | `BLACKFRIDAY2026` | Dec 12 | [details](https://bf26-deals.pages.dev/deal/shiftapp/) |
 | [Belvak](https://belvak.com/pricing) | All-in-one app for service companies: projects, clients, time, invoices and payroll. | 80% off first payment, $15 → $3 first month | `WEL202680` | Jan 31 | [details](https://bf26-deals.pages.dev/deal/belvak/) |
 | [iGMS](https://www.igms.com) | Vacation rental management software for hosts. | 80% off the first 3 months plus free setup |  | Dec 2 | [details](https://bf26-deals.pages.dev/deal/igms/) |
 | [Olqan](https://olqan.com/november-offer/) | Business management software for small teams. | Up to 74% off 12-month plans, 5 users $720 → $249 |  |  | [details](https://bf26-deals.pages.dev/deal/olqan/) |

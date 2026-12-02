@@ -2,14 +2,14 @@
 
 [All categories](../README.md) · [Browse on the website](https://bf26-deals.pages.dev/c/mac-desktop-utilities/) · [Suggest a deal](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/new?template=deal.yml)
 
-**112 live deals**, 58 with promo codes. Biggest discounts first. Last built 2026-12-02.
+**111 live deals**, 58 with promo codes. Biggest discounts first. Last built 2026-12-02.
 
 - [Menu Bar & Dock](#menu-bar--dock) (15)
 - [Windows & Screens](#windows--screens) (13)
 - [Clipboard, Launchers & Keyboard](#clipboard-launchers--keyboard) (19)
 - [Files, Storage & System](#files-storage--system) (33)
 - [Browser Extensions](#browser-extensions) (7)
-- [More](#more) (25)
+- [More](#more) (24)
 
 ## Menu Bar & Dock
 
@@ -23,7 +23,7 @@
 | [MicroNotch](http://micronotch.app) | Mac notch utility with themes and an app launcher. | 50% off, 7.50 GBP | `BF50` | Dec 7 | [details](https://bf26-deals.pages.dev/deal/micronotch/) |
 | [SaveMode](https://indiegoodies.com/savemode) | Blocks selected Mac apps from using data when connected to a mobile hotspot. | 50% off the Mac utility for limiting hotspot data use | `INDIEGOODIESBF26` |  | [details](https://bf26-deals.pages.dev/deal/savemode/) |
 | [MenuDart](https://studiojin.dev/menudart/) | Keyboard-first menu bar companion with app menu search and a launcher. | About 43% off, now $4 | `PROMOBF2026` | Dec 2 | [details](https://bf26-deals.pages.dev/deal/menudart/) |
-| [Wishbar](https://wishbar.app/black-friday?ref=Awesome-Black-Friday-Cyber-Monday) | Mac menu bar app that builds live widgets from plain English requests. | Up to 42% off, 1 Mac $29 → $19 |  | Dec 7 | [details](https://bf26-deals.pages.dev/deal/wishbar/) |
+| [Wishbar](https://wishbar.app/black-friday) | Mac menu bar app that builds live widgets from plain English requests. | Up to 42% off, 1 Mac $29 → $19 |  | Dec 7 | [details](https://bf26-deals.pages.dev/deal/wishbar/) |
 | [Paperlight](https://getpaperlight.com/?via=bf-tony) | Keeps recent screenshots on a strip under the Mac menu bar to search and drag out. | 33% off, $14.99 → $9.99 |  | Dec 3 | [details](https://bf26-deals.pages.dev/deal/paperlight/) |
 | [DockX](https://dockx.app/) | Displays live information in the macOS Dock and menu bar. | 25% off the Mac Dock and menu bar app |  |  | [details](https://bf26-deals.pages.dev/deal/dockx/) |
 | [LidAwake Pro](https://erstgebaut.de/lidawake/?utm_source=awesomebf) | Keeps a Mac running with the lid closed, with heat and battery safeguards. | 20% off, €9.99 → €7.99 one-time | `AWESOMEBF20` | Dec 3 | [details](https://bf26-deals.pages.dev/deal/lidawakepro/) |
@@ -146,7 +146,6 @@
 | [Heretic Lazy Shot](https://giglabo.com/heretic/applications/heretic-lazy-shot?utm_source=mrs-black-friday-deals#pricing) |  | 30% off every lifetime license: 1 device €14.99 → €10.49, 3 devices €29.99 → €20.99 | `BF2026` | Dec 31 | [details](https://bf26-deals.pages.dev/deal/hereticlazyshot/) |
 | [KopiaLens](https://kopialens.com/pricing?utm_source=trungdq88&utm_campaign=bf2026) |  | 30% OFF Pro with code BLACKFRIDAY2026 (the Buy buttons fill it in): Lifetime $50 $35… | `BLACKFRIDAY2026` | Jan 1 | [details](https://bf26-deals.pages.dev/deal/kopialens/) |
 | [TabTab](https://tabtabapp.net/pricing/?utm_source=mariuslandwehr&utm_medium=referral&utm_campaign=bf2026) |  | 30% off: lifetime $62.99 (normally $89.99), annual $24.49 for the first year, monthly… | `BF30` | Dec 4 | [details](https://bf26-deals.pages.dev/deal/tabtab/) |
-| [Yado](https://yado.house/?utm_source=bf-mrs&utm_campaign=bf2026) |  | 20% off, $19 $15.20 one-time |  | Dec 30 | [details](https://bf26-deals.pages.dev/deal/yado/) |
 | [Cameleon Skins For Safari](https://caddora.ie/go/gh-1128-bf-mrs/cameleon/) |  | Free on the Mac App Store (regular price $2.99) |  | Dec 6 | [details](https://bf26-deals.pages.dev/deal/cameleonskinsforsafari/) |
 | [Clearpane](https://getclearpane.app/?utm_source=mrs-bf&utm_campaign=bf2026#pricing) |  | One-time license $19 → $9, no code needed |  | Dec 2 | [details](https://bf26-deals.pages.dev/deal/clearpane/) |
 | [Igidu Pro](https://igidu.app/?utm_source=mariusblackfriday&utm_medium=directory&utm_campaign=bf2026) |  | $9.99 instead of $14.99 USD, one-time Mac 1.x license |  | Dec 2 | [details](https://bf26-deals.pages.dev/deal/igidupro/) |
