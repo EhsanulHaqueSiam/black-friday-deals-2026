@@ -513,8 +513,15 @@ const pageCount = renderSite(live.map(publish), stats.builtAt, v, SOURCES.length
 const cell = (s: string) => s.replace(/\|/g, "\\|").replace(/\n/g, " ");
 const shortDate = (d?: string) => (d ? new Date(d).toLocaleDateString("en-US", { month: "short", day: "numeric", timeZone: "UTC" }) : "");
 const page = (d: Deal) => `${SITE}deal/${d.id}/`;
+const favicon = (u: string) => {
+  try {
+    return `<img src="https://www.google.com/s2/favicons?domain=${new URL(u).hostname}&sz=32" width="16" height="16" alt=""> `;
+  } catch {
+    return "";
+  }
+};
 const row = (d: Deal) =>
-  `| [${cell(d.name)}](${d.url}) | ${cell(d.description ?? "")} | ${d.upcoming ? "**Soon.** " : ""}${cell(d.headline)} | ${d.codes.map((c) => `\`${c}\``).join(" ")} | ${shortDate(d.ends)} | [details](${d.category === ADULT ? d.url : page(d)}) |`;
+  `| ${d.category === ADULT ? "" : favicon(d.url)}[${cell(d.name)}](${d.url}) | ${cell(d.description ?? "")} | ${d.upcoming ? "**Soon.** " : ""}${cell(d.headline)} | ${d.codes.map((c) => `\`${c}\``).join(" ")} | ${shortDate(d.ends)} | [details](${d.category === ADULT ? d.url : page(d)}) |`;
 const HEAD = "| Product | What it is | Offer | Code | Ends | |\n|---|---|---|---|---|---|";
 const byDiscount = (a: Deal, b: Deal) => (b.discount ?? -1) - (a.discount ?? -1) || a.name.localeCompare(b.name);
 
@@ -542,9 +549,50 @@ const soon = new Date(+TODAY + 3 * 864e5);
 const endingSoon = live.filter((d) => d.ends && new Date(d.ends) <= soon && d.category !== ADULT).sort((a, b) => a.ends!.localeCompare(b.ends!));
 const pickRows = picks.map((p) => live.find((d) => d.id === p.id)!).filter(Boolean);
 
-const readme = `# Black Friday & Cyber Monday 2026 Deals Directory
+// README banner, redrawn every build so its numbers stay current. SVG so the build needs no image deps;
+// GitHub renders it without web fonts, hence the system font stack.
+const fmt = (n: number) => n.toLocaleString("en-US");
+const SANS = "-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif";
+mkdirSync("assets", { recursive: true });
+writeFileSync(
+  "assets/banner.svg",
+  `<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400">
+<rect width="1200" height="400" fill="#000"/><rect width="1200" height="6" fill="#ff6a2b"/>
+<text x="64" y="86" font-family="${SANS}" font-size="30" font-weight="700" fill="#fff">BF<tspan fill="#ff6a2b">26</tspan> deals</text>
+<text x="64" y="186" font-family="${SANS}" font-size="60" font-weight="800" fill="#fff">Black Friday &amp; Cyber Monday 2026</text>
+<text x="64" y="256" font-family="${SANS}" font-size="60" font-weight="800" fill="#fff">deals, all in one place</text>
+<text x="64" y="330" font-family="${SANS}" font-size="28" fill="#9a9a9a"><tspan fill="#ff6a2b" font-weight="700">${fmt(stats.live)}</tspan> live deals  ·  <tspan fill="#fff" font-weight="700">${fmt(stats.withCodes)}</tspan> promo codes  ·  <tspan fill="#fff" font-weight="700">${SOURCES.length}</tspan> GitHub lists merged</text>
+</svg>
+`,
+);
+const badge = (label: string, value: string | number, color = "ff6a2b") =>
+  `<img alt="${label}: ${value}" src="https://img.shields.io/badge/${encodeURIComponent(label.replace(/-/g, "--"))}-${encodeURIComponent(String(value).replace(/-/g, "--"))}-${color}?style=flat-square&labelColor=111">`;
+const ICON: Record<Category, string> = {
+  "AI Tools": "🤖", "Developer Tools": "🛠️", "Design": "🎨", "Photo, Video & Audio": "🎬", "Productivity": "✅",
+  "Mac & Desktop Utilities": "💻", "Security & Privacy": "🔒", "Hosting & Cloud": "☁️", "Websites & E-commerce": "🛒",
+  "Marketing & Sales": "📈", "Business & Finance": "💼", "Learning": "🎓", "Entertainment": "🍿", "Gaming": "🎮",
+  "Hardware & Electronics": "🔌", "Health & Lifestyle": "🌿", "Bundles & Deal Sites": "📦", "Adult (18+)": "🔞",
+};
+
+const readme = `<p align="center"><a href="${SITE}"><img src="assets/banner.svg" alt="BF26 deals: ${fmt(stats.live)} live Black Friday and Cyber Monday 2026 deals" width="100%"></a></p>
+
+<p align="center">
+${badge("live deals", fmt(stats.live))}
+${badge("promo codes", fmt(stats.withCodes), "fff")}
+${badge("lists merged", SOURCES.length, "fff")}
+${badge("updated", stats.builtAt, "fff")}
+</p>
+
+<h3 align="center"><a href="${SITE}">Open the website</a> · <a href="#browse-by-category">Browse by category</a> · <a href="${SITE}submit/">List your deal</a> · <a href="${SITE}data.json">JSON data</a></h3>
+
+# Black Friday & Cyber Monday 2026 Deals Directory
 
 **${stats.live} live deals**, **${stats.withCodes} with promo codes**, from ${SOURCES.length} community deal lists on GitHub plus web, X and Reddit research. Duplicates, expired offers and "coming soon" placeholders are removed, and every deal is tagged by category, platform and pricing.
+
+<table><tr>
+<td width="68%"><a href="${SITE}"><img src="assets/site-desktop.png" alt="The BF26 deals website on desktop"></a></td>
+<td width="32%"><a href="${SITE}"><img src="assets/site-mobile.png" alt="The BF26 deals website on a phone"></a></td>
+</tr></table>
 
 ## 👉 [Open the website: ${SITE.replace("https://", "").replace(/\/$/, "")}](${SITE})
 
@@ -569,7 +617,7 @@ Black Friday is **Nov 27, 2026**, Cyber Monday is **Nov 30, 2026**. Last built *
 
 | Category | Deals | Subcategories |
 |---|---|---|
-${cats.map(({ c, ds, subs, file }) => `| [${c}](${file}) | ${ds.length} | ${subs.map(([s, x]) => `${s} ${x.length}`).join(", ")} |`).join("\n")}
+${cats.map(({ c, ds, subs, file }) => `| ${ICON[c]} [${c}](${file}) | ${ds.length} | ${subs.map(([s, x]) => `${s} ${x.length}`).join(", ")} |`).join("\n")}
 
 ## Editors' picks
 
@@ -578,8 +626,10 @@ ${pickRows.map(row).join("\n")}
 
 ## Ending in the next 3 days
 
+${endingSoon.length} deals end by ${shortDate(soon.toISOString())}. The ${Math.min(40, endingSoon.length)} biggest discounts are below; [see all of them on the website](${SITE}).
+
 ${HEAD}
-${endingSoon.map(row).join("\n")}
+${[...endingSoon].sort(byDiscount).slice(0, 40).sort((a, b) => a.ends!.localeCompare(b.ends!) || byDiscount(a, b)).map(row).join("\n")}
 
 ## Sources
 
