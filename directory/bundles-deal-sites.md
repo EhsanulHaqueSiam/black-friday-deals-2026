@@ -12,7 +12,7 @@
 | Product | What it is | Offer | Code | Ends | |
 |---|---|---|---|---|---|
 | [5DayDeal](https://discounts.5daydeal.com/) | Creative software and training deals for photographers. | Up to 95% off software, presets, training and gear |  | Dec 2 | [details](https://bf26-deals.pages.dev/deal/5daydeal/) |
-| [Humble Bundle](https://www.humblebundle.com/) | Bundles and store for games, ebooks and software. | Up to 90% off PC games, FF7 Rebirth $7.50 |  |  | [details](https://bf26-deals.pages.dev/deal/humblebundle/) |
+| [BundleHunt Black Friday Bundle 2026](https://bundlehunt.com) | Bundle of 44 Mac apps sold together. | 44 Mac apps for $216.79, was $2,358 |  |  | [details](https://bf26-deals.pages.dev/deal/bundlehuntblackfridaybundle2026/) |
 
 ## More
 

@@ -2,14 +2,14 @@
 
 [All categories](../README.md) · [Browse on the website](https://bf26-deals.pages.dev/c/photo-video-audio/) · [Suggest a deal](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/new?template=deal.yml)
 
-**133 live deals**, 42 with promo codes. Biggest discounts first. Last built 2026-12-02.
+**140 live deals**, 44 with promo codes. Biggest discounts first. Last built 2026-12-02.
 
 - [Video Editing](#video-editing) (19)
-- [Screen Recording](#screen-recording) (14)
+- [Screen Recording](#screen-recording) (13)
 - [Photo Editing](#photo-editing) (20)
 - [Music & Audio Production](#music--audio-production) (56)
 - [Podcasts & Transcription](#podcasts--transcription) (15)
-- [More](#more) (9)
+- [More](#more) (17)
 
 ## Video Editing
 
@@ -24,7 +24,7 @@
 | [OneStream Live](https://onestream.live/black-friday/) | Live streaming to multiple social platforms at once. | 50% off first month on Standard and Professional | `BFCM50` | Dec 5 | [details](https://bf26-deals.pages.dev/deal/onestreamlive/) |
 | [Yaptake](https://yaptake.com/#pricing) | Mac video editor where deleting transcript words cuts the video. | 50% off first year, yearly $79 → $39.50 | `YAPTAKEBF26` | Dec 2 | [details](https://bf26-deals.pages.dev/deal/yaptake/) |
 | [Cutfac](https://cutfac.com) | Mac app for making and refining short videos with Claude Code or Codex. | 40% off one-time licenses, from $49 → $29.40 | `BF2026` | Dec 31 | [details](https://bf26-deals.pages.dev/deal/cutfac/) |
-| [MatchCut FCP](https://matchcutfcp.aquaflamingolabs.com/?utm_source=github&utm_campaign=blackfriday26) | Transcribes audio to SRT and aligns media to caption timestamps in Final Cut Pro. | 40% off lifetime license | `BLACKFRIDAY26` |  | [details](https://bf26-deals.pages.dev/deal/matchcutfcp/) |
+| [MatchCut FCP](https://matchcutfcp.aquaflamingolabs.com?utm_source=github&utm_campaign=blackfriday26) | Transcribes audio to SRT and aligns media to caption timestamps in Final Cut Pro. | 40% off lifetime license | `BLACKFRIDAY26` | Dec 2 | [details](https://bf26-deals.pages.dev/deal/matchcutfcp/) |
 | [AI Roto](https://fayazmodz.gumroad.com/l/ai-roto) | Offline automatic rotoscoping add-on for Blender. | 30% off |  |  | [details](https://bf26-deals.pages.dev/deal/airoto/) |
 | [AVE AI Video Editor](https://www.aivideoeditor.app/pro/?utm_source=mac-ios-black-friday&utm_medium=referral&utm_campaign=ave_eoy_2026) | Mac video editor for screen demos with transcript-based editing and an AI assistant. | 30% off Pro lifetime, $99 → $69.30 |  | Dec 24 | [details](https://bf26-deals.pages.dev/deal/aveaivideoeditor/) |
 | [CutBay](https://www.cutbay.ai/) | AI video editor for cutting and repurposing video clips. | 30% off all plans | `CUTBAY30` | Dec 31 | [details](https://bf26-deals.pages.dev/deal/cutbay/) |
@@ -50,7 +50,6 @@
 | [Prequel](https://prequel.sh) | Cinematic Mac screen recorder with auto zoom, camera frame and 4K export. | 30% off lifetime, now $27.30 | `PREQUEL30` | Dec 31 | [details](https://bf26-deals.pages.dev/deal/prequel/) |
 | [Rapidemo](https://getrapidemo.com/pricing?utm_source=tonybf) | Windows screen recorder with auto zoom, smooth cursor and voice enhancement. | 30% off first year, $108 → $75.60 | `BLACKFRIDAY26` | Dec 2 | [details](https://bf26-deals.pages.dev/deal/rapidemo/) |
 | [Sightline](https://sightlinemac.com/black-friday/) | Mac screenshot and screen recorder with an editor, design diff and MCP server. | Lifetime $29.99 → $22.99, or 3 months of Pro free | `SIGHTLINELIFEDISCOUNT26` | Dec 31 | [details](https://bf26-deals.pages.dev/deal/sightline/) |
-| [Cap](https://partners.dub.co/cap) | Open-source screen recorder with editing and shareable links. | 20% off for 12 months for new users |  |  | [details](https://bf26-deals.pages.dev/deal/cap/) |
 | [Oil Studio](https://studio.oiloil.org/en/) | Mac screen recorder and transcript-based editor with auto zoom and captions. | 20% off, $39 → $31.20 for 2 Macs | `BFCM2026` | Dec 2 | [details](https://bf26-deals.pages.dev/deal/oilstudio/) |
 | [Smooth Recorder](https://www.smoothrecorder.com/) | Mac screen recorder with smooth cursor motion. | Lifetime $19 one-time |  |  | [details](https://bf26-deals.pages.dev/deal/smoothrecorder/) |
 
@@ -88,6 +87,7 @@
 | [HoRNet Plugins](https://www.hornetplugins.com) | Audio effect and mixing plugins. | 91% off most audio plugins |  | Dec 4 | [details](https://bf26-deals.pages.dev/deal/hornetplugins/) |
 | [EVA Instruments](https://evainstruments.com/product/) | Mixing plugins and Kontakt libraries. | Plugins from $9, libraries up to 90% off |  |  | [details](https://bf26-deals.pages.dev/deal/evainstruments/) |
 | [Resonance Sound](https://www.resonance-sound.com/black-friday-cyber-monday-sale/) | Synth presets, samples and instruments. | Up to 90% off |  | Dec 6 | [details](https://bf26-deals.pages.dev/deal/resonancesound/) |
+| [Acustica Audio](https://www.acustica-audio.com/pages/acustica-black-friday-2026) | Analog-emulation audio plugins and synths for DAWs. | Up to 85% off audio plugins and synths |  | Dec 10 | [details](https://bf26-deals.pages.dev/deal/acusticaaudio/) |
 | [IK Multimedia](https://www.ikmultimedia.com/) | Guitar amp and instrument software like AmpliTube and MODO Bass. | $199.99 → $29.99 for amp modeling, bass plugin $29.99 |  |  | [details](https://bf26-deals.pages.dev/deal/ikmultimedia/) |
 | [MeldaProduction MTurboReverb](https://www.meldaproduction.com/MTurboReverb) | Reverb plugin with 100 reverb types in one. | 85% off the reverb plugin |  |  | [details](https://bf26-deals.pages.dev/deal/meldaproductionmturboreverb/) |
 | [Muletone Audio](https://www.muletoneaudio.com/) | Sampled instrument libraries. | Up to 80% off libraries |  | Dec 7 | [details](https://bf26-deals.pages.dev/deal/muletoneaudio/) |
@@ -114,7 +114,6 @@
 | [Neural DSP](https://neuraldsp.com/) | Guitar amp and effects plugins. | 50% off all plugins |  | Dec 2 | [details](https://bf26-deals.pages.dev/deal/neuraldsp/) |
 | [OddGrooves](https://oddgrooves.com/deals/) | MIDI drum groove packs. | Over 50% off MIDI packs |  | Dec 4 | [details](https://bf26-deals.pages.dev/deal/oddgrooves/) |
 | [Pssst Instruments](https://pssst-instruments.com/) | Experimental sampled instruments and plugins. | Up to 50% off everything |  |  | [details](https://bf26-deals.pages.dev/deal/pssstinstruments/) |
-| [Reason Studios](https://www.reasonstudios.com/) | Reason music production software and rack plugin. | Up to 50% off |  |  | [details](https://bf26-deals.pages.dev/deal/reasonstudios/) |
 | [Splice](https://splice.com/) | Royalty-free sample library and tools for music producers. | First year of Creator annual for $120 (50% off) |  |  | [details](https://bf26-deals.pages.dev/deal/splice/) |
 | [The Drum Broker](https://hiphopdrumsamples.com/) | Hip-hop drum kits, breaks and sample packs. | 50% off drums, then 40% off | `BF26` `CM26` | Dec 4 | [details](https://bf26-deals.pages.dev/deal/thedrumbroker/) |
 | [Vochlea](https://vochlea.com/products) | Maker of Dubler voice-to-MIDI software and mic. | Up to 50% off bundles |  |  | [details](https://bf26-deals.pages.dev/deal/vochlea/) |
@@ -169,7 +168,15 @@
 | [ETK Image Compressor Pro](https://shakster24.gumroad.com/l/fcnkut?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) |  | 66% OFF lifetime licence ($30 → $10.20) | `ETKBF66` | Dec 2 | [details](https://bf26-deals.pages.dev/deal/etkimagecompressorpro/) |
 | [PulseLite Complete: 408 Game UI Sounds](https://bigshadex.itch.io/pulselite-complete) |  | 60% off: US$13.99 → $5.60, one-time purchase |  | Dec 13 | [details](https://bf26-deals.pages.dev/deal/pulselitecomplete/) |
 | [InTime](https://apps.apple.com/app/id6836084908) |  | 50% off All Eras Lifetime Unlock ($7.99 → $3.99 one-time purchase) | `BF50` | Dec 3 | [details](https://bf26-deals.pages.dev/deal/intime/) |
+| [Native Instruments](https://www.native-instruments.com/en/specials/) |  | 50% off best sellers and bundles (Ends Dec 31) |  | Dec 31 | [details](https://bf26-deals.pages.dev/deal/nativeinstruments/) |
 | [ClipCreator.ai](https://clipcreator.ai/black-friday?utm_source=mrsbf&utm_campaign=bf2026) |  | 40% off your first month | `BF2026` | Dec 2 | [details](https://bf26-deals.pages.dev/deal/clipcreator/) |
+| [VectorStyler](https://www.vectorstyler.com/?utm_source=gostudio-curated-deals&utm_medium=github&utm_campaign=bfcm2026) |  | 40% off |  |  | [details](https://bf26-deals.pages.dev/deal/vectorstyler/) |
+| [Filmora](https://filmora.wondershare.com/sales-promotion.html) |  | Up to 30% off (Ends Dec 8) |  | Dec 8 | [details](https://bf26-deals.pages.dev/deal/filmora/) |
+| [iZotope](https://www.izotope.com/en/shop/deals.html) |  | 25% off flagship products, other deals from $29 (Ends Dec 7) |  | Dec 7 | [details](https://bf26-deals.pages.dev/deal/izotope/) |
+| [Special Album](https://specialalbum.com/?utm_source=gostudio-curated-deals&utm_medium=github&utm_campaign=bfcm2026) |  | 25% off all plans | `BLACKFRIDAY25` |  | [details](https://bf26-deals.pages.dev/deal/specialalbum/) |
+| [FineVoice AI](https://apps.apple.com/app/id6832481120?utm_source=gostudio-curated-deals&utm_medium=github&utm_campaign=bfcm2026) |  | 15% off | `GOSTUDIO15` |  | [details](https://bf26-deals.pages.dev/deal/finevoiceai/) |
 | [Align](https://alignbynetlco.com/) |  | 10% OFF Align Pro, one payment, no subscription: US$199 US$179, no code needed |  | Dec 6 | [details](https://bf26-deals.pages.dev/deal/align/) |
 | [BlendCue](https://blendcue.com/?ref=bf-mrs) |  | Founding price: Solo $49 $29, Pro (2 computers) $79 $49, one-time purchase | `FOUNDINGSOLO` `FOUNDINGPRO` | Dec 31 | [details](https://bf26-deals.pages.dev/deal/blendcue/) |
+| [Captivate](https://www.captivate.fm/podcast-industry-news/black-friday-podcast-deals) |  | 15 months for the price of 12 on annual plans (Ends Dec 11) |  | Dec 11 | [details](https://bf26-deals.pages.dev/deal/captivate/) |
 | [Doc2Video](https://doc2vid.com/?utm_source=mrsbf#pricing) |  | Lifetime license with unlimited updates for $119.97 a seat, paid once (a normal license… |  | Dec 6 | [details](https://bf26-deals.pages.dev/deal/doc2video/) |
+| [Waves](https://www.waves.com/specials) |  | 3 plugins for $49.99. |  |  | [details](https://bf26-deals.pages.dev/deal/waves/) |

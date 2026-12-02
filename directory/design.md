@@ -2,14 +2,14 @@
 
 [All categories](../README.md) · [Browse on the website](https://bf26-deals.pages.dev/c/design/) · [Suggest a deal](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/new?template=deal.yml)
 
-**70 live deals**, 25 with promo codes. Biggest discounts first. Last built 2026-12-02.
+**83 live deals**, 26 with promo codes. Biggest discounts first. Last built 2026-12-02.
 
-- [UI Kits & Templates](#ui-kits--templates) (16)
+- [UI Kits & Templates](#ui-kits--templates) (15)
 - [Icons, Fonts & Illustrations](#icons-fonts--illustrations) (4)
 - [Design & Prototyping Tools](#design--prototyping-tools) (25)
 - [Mockups & Screenshots](#mockups--screenshots) (1)
-- [Stock Photos, Video & Music](#stock-photos-video--music) (20)
-- [More](#more) (4)
+- [Stock Photos, Video & Music](#stock-photos-video--music) (19)
+- [More](#more) (19)
 
 ## UI Kits & Templates
 
@@ -18,7 +18,6 @@
 | [WrapPixel](https://www.wrappixel.com) | Admin dashboard templates and UI kits for developers. | 95% off All Access, 50% off admin templates | `BFCM` |  | [details](https://bf26-deals.pages.dev/deal/wrappixel/) |
 | [Artevo Studio](https://x.com/ArtevoStudio) | Framer templates, components and plugins. | 50% off Framer templates, components and plugins | `BLCKFRDY50` |  | [details](https://bf26-deals.pages.dev/deal/artevostudio/) |
 | [Ralcon Studio](https://x.com/RalconStudio) | Website sections and templates for building sites with AI. | 50% off everything |  |  | [details](https://bf26-deals.pages.dev/deal/ralconstudio/) |
-| [TailGrids](https://pimjo.com/black-friday-cyber-monday-deal) | 600+ Tailwind CSS components, blocks and templates for HTML, React, Vue and Figma. | 50% off All Access plans |  |  | [details](https://bf26-deals.pages.dev/deal/tailgrids/) |
 | [TemplateMonster](http://www.templatemonster.com/sale/) | Marketplace for website templates, themes and design assets. | Up to 50% off |  | Dec 5 | [details](https://bf26-deals.pages.dev/deal/templatemonster/) |
 | [Intent UI Design](https://design.intentui.com/pricing) | UI kit with 17 templates, 610 blocks and 101 components. | 40% off, single payment | `UI2026` |  | [details](https://bf26-deals.pages.dev/deal/intentuidesign/) |
 | [ShadcnSpace](https://shadcnspace.com) | shadcn/ui components, blocks, templates and Figma kits for React and Next.js. | 40% off |  | Dec 3 | [details](https://bf26-deals.pages.dev/deal/shadcnspace/) |
@@ -85,7 +84,6 @@
 | [FalconKipper asset packs](https://itch.io/s/222266/creator-day-black-friday-2026) | Isometric pixel art asset packs and Aseprite add-ons. | 90% off all asset packs, most under $2 |  | Dec 2 | [details](https://bf26-deals.pages.dev/deal/falconkipperassetpacks/) |
 | [GameArt2D](https://www.gameart2d.com) | 2D game sprites, tilesets, backgrounds and UI kits. | 90% off individual assets, 50% off bundles |  | Dec 5 | [details](https://bf26-deals.pages.dev/deal/gameart2d/) |
 | [Mirabilis 2D assets](https://itch.io/s/222657/black-friday-exclusive-70-deal-) | 2D game art assets. | 70% off all items on itch.io |  |  | [details](https://bf26-deals.pages.dev/deal/mirabilis2dassets/) |
-| [Envato Elements](https://elements.envato.com/) | Unlimited downloads of stock assets, templates, fonts and music. | Up to 50% off annual plans |  |  | [details](https://bf26-deals.pages.dev/deal/envatoelements/) |
 | [Human Mega Animations Pack](https://assetstore.unity.com/packages/3d/animations/mega-animations-pack-162341) | Unity humanoid animation pack. | 50% off on the Unity Asset Store |  |  | [details](https://bf26-deals.pages.dev/deal/humanmegaanimationspack/) |
 | [NatureManufacture assets](https://assetstore.unity.com/publishers/6887) | Unity nature environments and assets. | 50% off top assets on the Unity Asset Store |  |  | [details](https://bf26-deals.pages.dev/deal/naturemanufactureassets/) |
 | [PrimalVFX](https://www.primalvfx.com) | VFX assets and tools for CG artists. | 50% off all VFX assets and tools | `BF2026` |  | [details](https://bf26-deals.pages.dev/deal/primalvfx/) |
@@ -106,7 +104,22 @@
 
 | Product | What it is | Offer | Code | Ends | |
 |---|---|---|---|---|---|
+| [SnapSana Blood Pressure Log](https://snapsana.com/lifetime.html) |  | 100% off Pro Lifetime |  | Dec 31 | [details](https://bf26-deals.pages.dev/deal/snapsanabloodpressurelog/) |
 | [ProPixel](https://propixel.app) |  | About 70% OFF one-time purchase (€19.99 → €5.95), automatically applied, no code | `2026-12-04` | Dec 4 | [details](https://bf26-deals.pages.dev/deal/propixel/) |
+| [MacDraft Pro](https://www.microspot.com/) |  | What you get: 55% off MacDraft Pro. |  |  | [details](https://bf26-deals.pages.dev/deal/macdraftpro/) |
+| [Cruip](https://cruip.com/unlimited-access/?utm_source=dev.express&utm_medium=github&utm_campaign=black-friday-2026) |  | 50% off |  |  | [details](https://bf26-deals.pages.dev/deal/cruip/) |
+| [ProductShot AI](https://productshotai.app/) |  | Up to 50% off ProductShot AI plans for Black Friday. |  |  | [details](https://bf26-deals.pages.dev/deal/productshotai/) |
+| [QuickTools](https://designtech.so/) |  | What you get: 50% off QuickTools. |  |  | [details](https://bf26-deals.pages.dev/deal/quicktools/) |
+| [TNC FlipBook](https://tncflipbook.com/) |  | Up to 50% off every TNC FlipBook plan |  | Dec 5 | [details](https://bf26-deals.pages.dev/deal/tncflipbook/) |
+| [VideoUpscaler](https://videoupscaler.co/) |  | Year one at 50% off, applied automatically at checkout. |  |  | [details](https://bf26-deals.pages.dev/deal/videoupscaler/) |
+| [Envato](https://www.envato.com/) |  | What you get: Up to 40% off Envato. |  |  | [details](https://bf26-deals.pages.dev/deal/envato/) |
 | [Jiggicons](https://jiggicons.com/?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026#pricing) |  | Up to 40% OFF lifetime licences (Personal $79 → $49, Team $199 → $129, Business $499 →… |  | Dec 7 | [details](https://bf26-deals.pages.dev/deal/jiggicons/) |
+| [Squash 3](https://realmacsoftware.com/store) |  | What you get: 40% off Squash 3. |  |  | [details](https://bf26-deals.pages.dev/deal/squash3/) |
+| [StepGrab](https://stepgrab.net/black-friday/?utm_source=dev.express&utm_medium=github&utm_campaign=black-friday-2026) |  | Up to 40% off |  |  | [details](https://bf26-deals.pages.dev/deal/stepgrab/) |
+| [Stoic Player](https://www.stoicplayer.com/blog/mac-app-black-friday-deals-2026) |  | What you get: 40% off Stoic Player. |  |  | [details](https://bf26-deals.pages.dev/deal/stoicplayer/) |
+| [Creative Market](https://creativemarket.com/finds/black-friday-cyber-monday-sale) |  | Cyber Sale: 10%, 20% and 30% off participating fonts, graphics and templates, up to 30%… |  | Dec 4 | [details](https://bf26-deals.pages.dev/deal/creativemarket/) |
+| [Downie 4](https://software.charliemonroe.net/blackfriday) |  | What you get: 30% off Downie 4. |  |  | [details](https://bf26-deals.pages.dev/deal/downie4/) |
 | [Krevaya](https://krevaya.com/black-friday/) |  | Lifetime deal for the first 100 buyers, one payment: Essentials $199 (regular… |  | Dec 4 | [details](https://bf26-deals.pages.dev/deal/krevaya/) |
+| [Oraclip](https://oraclip.com/) |  | 30% off Oraclip for the first year, until Dec 6. |  | Dec 6 | [details](https://bf26-deals.pages.dev/deal/oraclip/) |
+| [Phoaly](https://phoaly.com/) |  | 30% off Phoaly lifetime license with code BF2026, until Dec 6. | `BF2026` | Dec 6 | [details](https://bf26-deals.pages.dev/deal/phoaly/) |
 | [ThreeDee](https://www.threedee.design/?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) |  | 30% OFF single 3D models, packs, both lifetime libraries and Nova credits | `BLACK30` | Dec 2 | [details](https://bf26-deals.pages.dev/deal/threedee/) |

@@ -2,30 +2,30 @@
 
 [All categories](../README.md) · [Browse on the website](https://bf26-deals.pages.dev/c/ai-tools/) · [Suggest a deal](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/new?template=deal.yml)
 
-**127 live deals**, 48 with promo codes. Biggest discounts first. Last built 2026-12-02.
+**148 live deals**, 56 with promo codes. Biggest discounts first. Last built 2026-12-02.
 
 - [Chat & Assistants](#chat--assistants) (12)
-- [Writing & Content](#writing--content) (21)
+- [Writing & Content](#writing--content) (24)
 - [Image & Video](#image--video) (32)
 - [Voice & Audio](#voice--audio) (12)
 - [Coding & Agents](#coding--agents) (10)
 - [Automation & Workflows](#automation--workflows) (10)
-- [Research & Learning](#research--learning) (6)
+- [Research & Learning](#research--learning) (5)
 - [AI APIs & Credits](#ai-apis--credits) (2)
-- [More](#more) (22)
+- [More](#more) (41)
 
 ## Chat & Assistants
 
 | Product | What it is | Offer | Code | Ends | |
 |---|---|---|---|---|---|
-| [ChatPlayground AI](https://www.stacksocial.com/sales/chatplayground-ai-unlimited-plan-lifetime-subscriptions) | Chat with several AI models like GPT, Claude and Gemini in one workspace. | Lifetime $619 → $63, about 90% off |  |  | [details](https://bf26-deals.pages.dev/deal/chatplaygroundai/) |
+| [ChatPlayground AI](https://www.stacksocial.com/sales/chatplayground-ai-unlimited-plan-lifetime-subscriptions?aid=a-jlklv1a4) | Chat with several AI models like GPT, Claude and Gemini in one workspace. | Lifetime $619 → $63, about 90% off | `DEAL20` |  | [details](https://bf26-deals.pages.dev/deal/chatplaygroundai/) |
 | [1minAI](https://1min.ai/) | Web platform with GPT, Gemini and other leading AI models in one place. | 86% off Advanced Business lifetime |  |  | [details](https://bf26-deals.pages.dev/deal/1minai/) |
 | [nexos.ai](https://nexos.ai/) | Business AI workspace with access to many models under team controls. | 75% off annual plan |  |  | [details](https://bf26-deals.pages.dev/deal/nexos/) |
 | [Sintra AI](https://sintra.ai/) | AI assistants for small business tasks like marketing and support. | 70% off 12-month plan |  |  | [details](https://bf26-deals.pages.dev/deal/sintraai/) |
 | [Radiantly](https://radiantly.space/pricing) | Turns an expert's knowledge into a branded AI agent for clients. | 60% off first year, Pro $228 → $91.20 | `BF60` | Dec 15 | [details](https://bf26-deals.pages.dev/deal/radiantly/) |
 | [TypingMind](https://www.typingmind.com/?utm_source=mrsbf) | Chat interface for ChatGPT, Gemini and other models using your own API keys. | 60% off lifetime Premium | `BLACKFRIDAY2026` | Dec 15 | [details](https://bf26-deals.pages.dev/deal/typingmind/) |
 | [AtAt](https://atatapp.com/black-friday?ref=bf-mrs) | Mac assistant that calls AI models from any text field with an @ shortcut. | 34% off first year, $59 → $39; lifetime $89 |  | Dec 15 | [details](https://bf26-deals.pages.dev/deal/atat/) |
-| [Enconvo](https://enconvo.com/?utm_source=github-trungdq88&utm_medium=deal-list&utm_campaign=black-friday-2026) | AI assistant and agent for Mac that automates tasks, dictates and searches documents. | 30% off lifetime licenses, $59 → $41.30 |  | Dec 7 | [details](https://bf26-deals.pages.dev/deal/enconvo/) |
+| [Enconvo](https://enconvo.com/pricing) | AI assistant and agent for Mac that automates tasks, dictates and searches documents. | 30% off lifetime licenses, $59 → $41.30 | `BLACKFRIDAY2026` | Dec 7 | [details](https://bf26-deals.pages.dev/deal/enconvo/) |
 | [Whizi](https://whizi.io/pricing/?utm_source=bf26-deals&utm_medium=deal-list&utm_campaign=bf2026) | One subscription for ChatGPT, Claude, Gemini and other models, plus image, video and music. | 30% off the first year of any annual plan |  | Dec 24 | [details](https://bf26-deals.pages.dev/deal/whizi/) |
 | [Elephas](https://elephas.app/pricing?utm_source=awesomebf&utm_medium=deal-list&utm_campaign=bf-2026) | Private AI assistant that answers questions over your documents with file and page citations. | 25% off, Personal $19 → $14.25/mo | `BF_26VK7BI5PHA` | Dec 2 | [details](https://bf26-deals.pages.dev/deal/elephas/) |
 | [Carry](https://carry.md/#pricing) | Browser extension that saves ChatGPT, Claude and Gemini chats as Markdown files. | Lifetime license $79 → $59 | `BLACKFRIDAY20` |  | [details](https://bf26-deals.pages.dev/deal/carry/) |
@@ -38,6 +38,7 @@
 | [Affpilot](https://app.affpilot.com/pricing?coupon_key=BFCM80) | AI tool that writes and publishes SEO blog and affiliate posts. | 80% off |  | Dec 5 | [details](https://bf26-deals.pages.dev/deal/affpilot/) |
 | [Wordform AI](https://wordform.ai/special/bfcm/) | AI blog post writer for SEO. | **Soon.** 80% off |  | Dec 6 | [details](https://bf26-deals.pages.dev/deal/wordformai/) |
 | [Rezi](https://www.rezi.ai/pricing?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | AI resume builder that tailors ATS-friendly resumes and cover letters. | 70% off Pro for 3 months, $29 → $8.70/mo | `Blackfriday2026` | Dec 11 | [details](https://bf26-deals.pages.dev/deal/rezi/) |
+| [Decktopus](https://www.decktopus.com/) | Turns prompts into slide decks and helps format presentations. | 66% off annual AI slide maker, $10 → $3.40/mo |  | Dec 11 | [details](https://bf26-deals.pages.dev/deal/decktopus/) |
 | [FreshJobs](https://freshjobs.tech/#black-friday) | Job listings aggregator with ATS score checks and resume generation. | 60% off for 2 months | `MS86L5ZK5VSU` | Dec 17 | [details](https://bf26-deals.pages.dev/deal/freshjobs/) |
 | [Cooked](https://www.cookeddev.lol/pricing) | Tailors your CV and cover letter to a job posting, with ATS scoring. | 51% off lifetime Pro, $59 once |  | Dec 2 | [details](https://bf26-deals.pages.dev/deal/cooked/) |
 | [DuoTyping](https://duotyping.com/pricing?utm_source=tonybf) | Checks grammar, spelling and tone as you type in any app and suggests the next words. | 50% off first Pro payment, yearly $89.90 → $44.95 | `BFCM2026` | Dec 13 | [details](https://bf26-deals.pages.dev/deal/duotyping/) |
@@ -46,13 +47,15 @@
 | [ProWritingAid](https://prowritingaid.com/) | Grammar checker and style editor for writers, with AI story tools. | 50% off Premium yearly and lifetime plans |  |  | [details](https://bf26-deals.pages.dev/deal/prowritingaid/) |
 | [RewriteBar](https://rewritebar.com?ref=trungdq88) | AI grammar, tone, translation and rewrite actions in any Mac app. | 50% off lifetime license, $29 → $14.50 | `BF2026` | Dec 3 | [details](https://bf26-deals.pages.dev/deal/rewritebar/) |
 | [Wordfully](https://www.wordfully.ai/c/BLACKFRIDAY2026) | AI grammar checker with rephrasing, tone changes, translation and definitions. | 50% off first Pro payment, $108 → $54/yr | `BLACKFRIDAY2026` | Dec 4 | [details](https://bf26-deals.pages.dev/deal/wordfully/) |
+| [Koala AI](https://koala.sh/) | AI writer for SEO articles, with Search Console and Analytics data. | 40% off annual plans |  | Dec 2 | [details](https://bf26-deals.pages.dev/deal/koalaai/) |
 | [QuillBot](https://www.quillbot.com/premium) | AI paraphrasing, grammar checking and summarizing tool. | 40% off Premium |  | Dec 6 | [details](https://bf26-deals.pages.dev/deal/quillbot/) |
 | [SEO Writing](https://seowriting.ai?fp_ref=javin38) | AI writer for SEO articles. | 25% off yearly plus an extra 40% off | `BLACKFRIDAY40` |  | [details](https://bf26-deals.pages.dev/deal/seowriting/) |
 | [ContentForce](https://contentforce.ai/pricing/) | AI tool that writes and refreshes SEO articles for WordPress. | **Soon.** 30% off your first month on all plans | `BLACKFRIDAYAI` | Dec 6 | [details](https://bf26-deals.pages.dev/deal/contentforce/) |
 | [Unstale](https://x.com/unstaleai) | AI tool that refreshes and rewrites stale content. | 30% off every Pro plan on every renewal |  | Dec 2 | [details](https://bf26-deals.pages.dev/deal/unstale/) |
 | [Clico](https://partners.dub.co/clico) | AI tool for writing, research, images and video. | 20% off your first purchase | `BERGSIDE20OFF` |  | [details](https://bf26-deals.pages.dev/deal/clico/) |
-| [GetGenie AI](https://getgenie.ai/deals/?ref=aitoolsfyi) | WordPress AI writing assistant for SEO content. | 20% off annual packages |  |  | [details](https://bf26-deals.pages.dev/deal/getgenieai/) |
+| [GetGenie AI](https://getgenie.ai/deals/) | WordPress AI writing assistant for SEO content. | 20% off annual packages |  |  | [details](https://bf26-deals.pages.dev/deal/getgenieai/) |
 | [Rankflo AI](https://rankflo.ai/pricing) | AI SEO content writer. | 20% off all plans, from $31.20/mo |  | Dec 10 | [details](https://bf26-deals.pages.dev/deal/rankfloai/) |
+| [Depost AI](https://depost.ai/blog/depost-ai-black-friday) | AI tool that writes and schedules social media posts. | Lifetime for $399 |  |  | [details](https://bf26-deals.pages.dev/deal/depostai/) |
 | [Jasper](https://www.jasper.ai/) | AI copywriting and marketing content platform. | Up to $1,000 off annual plans |  |  | [details](https://bf26-deals.pages.dev/deal/jasper/) |
 | [Orwellix](https://orwellix.com/lifetime-deal?utm_source=awesome-bfcm&utm_medium=deal-directory&utm_campaign=lifetime-deal-2026) | Browser AI writing editor where an agent edits your document and you review each change. | Lifetime plan $249 one-time (vs $468/yr) |  | Dec 31 | [details](https://bf26-deals.pages.dev/deal/orwellix/) |
 | [Subscribr](https://subscribr.ai/pricing) | Researches and writes YouTube video scripts with AI. | Two months free with annual billing |  |  | [details](https://bf26-deals.pages.dev/deal/subscribr/) |
@@ -66,6 +69,8 @@
 | [Pixara](https://www.pixara.ai/) | Multi-model AI workspace for images, video and voiceovers. | 70% off Pro and Ultimate annual |  |  | [details](https://bf26-deals.pages.dev/deal/pixara/) |
 | [Seedeo](https://seedeo.ai/black-friday) | Generates video, images, music and voice across many AI models on one balance. | 64% off Pro annual, 62% off credits | `bf26_pack99` |  | [details](https://bf26-deals.pages.dev/deal/seedeo/) |
 | [ClipTalk](https://www.cliptalk.pro) | Generates short-form AI videos for TikTok, Reels and Shorts from a prompt. | 61% off Pro for life, $99 → $39/mo |  | Dec 2 | [details](https://bf26-deals.pages.dev/deal/cliptalk/) |
+| [Adobe Firefly](https://www.adobe.com/products/firefly.html) | Adobe's generative AI for images, video and design assets. | 60% off, $49.99 → $19.99/mo for 6 months |  | Dec 6 | [details](https://bf26-deals.pages.dev/deal/adobefirefly/) |
+| [HitPaw](https://www.hitpaw.com/) | Uses AI to enhance photo and video quality. | 60% off AI video and photo tools |  | Dec 7 | [details](https://bf26-deals.pages.dev/deal/hitpaw/) |
 | [ReelFlow](https://x.com/Reelflow_AI) | AI video studio with 26 video models. | Up to 55% off, plans from $11.70/mo |  |  | [details](https://bf26-deals.pages.dev/deal/reelflow/) |
 | [Synthesia](https://www.synthesia.io/pricing) | AI avatar video maker for training, sales and explainer videos. | Pro from $19 first month, up to 51% off yearly |  | Dec 7 | [details](https://bf26-deals.pages.dev/deal/synthesia/) |
 | [Tagshop.ai](https://tagshop.ai/) | Generates UGC-style video ads from a product URL with AI. | Up to 51% off yearly plans |  |  | [details](https://bf26-deals.pages.dev/deal/tagshop/) |
@@ -74,11 +79,9 @@
 | [ClipUGC](https://clipugc.com/black-friday?utm_source=awesome-bfcm) | Generates UGC-style vertical promo videos for apps with AI influencers and captions. | 50% off first 2 months, Professional $7.50/mo | `BLACKFRIDAY` | Dec 6 | [details](https://bf26-deals.pages.dev/deal/clipugc/) |
 | [Cuddler](https://x.com/CuddlerAI) | AI video studio with 25+ video models. | 50% off the first payment on any plan |  |  | [details](https://bf26-deals.pages.dev/deal/cuddler/) |
 | [Fliki](https://fliki.ai/) | AI text-to-video tool with voiceovers. | 50% off annual plans | `FLIKIBLACKFRIDAY50` | Dec 2 | [details](https://bf26-deals.pages.dev/deal/fliki/) |
-| [InVideo](https://invideo.io/) | AI video creation platform. | 50% off |  |  | [details](https://bf26-deals.pages.dev/deal/invideo/) |
 | [Kling AI](https://kling.ai/app/membership/membership-plan) | AI video and image generator for text-to-video and image-to-video clips. | 50% off the first year of annual plans |  |  | [details](https://bf26-deals.pages.dev/deal/klingai/) |
 | [Luma Dream Machine](https://lumalabs.ai/pricing) | AI video and image generator for cinematic clips from text or images. | 50% off one month of Plus | `CHROMA-LUMA` | Jan 7 | [details](https://bf26-deals.pages.dev/deal/lumadreammachine/) |
 | [Nano Banana](https://nanobanana.org/black-friday) | Browser-based AI image generation and editing. | 50% off first month or first year |  |  | [details](https://bf26-deals.pages.dev/deal/nanobanana/) |
-| [Pictory](https://pictory.ai/) | AI tool that turns scripts and articles into videos. | 50% off Professional annual, $59 → $29.50/mo | `BLACKFRIDAY2026` |  | [details](https://bf26-deals.pages.dev/deal/pictory/) |
 | [Renoise AI](https://x.com/renoiseai) | AI video generator with unlimited video models. | 50% off |  |  | [details](https://bf26-deals.pages.dev/deal/renoiseai/) |
 | [Yovid](https://yovid.ai/pricing) | AI video and image generator with Seedance, Kling, Veo, Hailuo and Wan models. | Up to 50% off yearly plans |  | Dec 4 | [details](https://bf26-deals.pages.dev/deal/yovid/) |
 | [OpenArt AI](https://openartai.pxf.io/c/6191520/3106413/38572?utm_source=impact&utm_medium=affiliate&utm_content=link) | AI image and video generation with many models. | Up to 40% off first year on annual plans |  |  | [details](https://bf26-deals.pages.dev/deal/openartai/) |
@@ -86,8 +89,8 @@
 | [Shorvo](https://shorvostudio.com/pricing/?utm_source=awesome-bfcm) | Windows app that turns a script or topic into a YouTube Short with an AI voice. | 40% off Pro lifetime, $129 → $77.40 | `BF40` | Dec 10 | [details](https://bf26-deals.pages.dev/deal/shorvo/) |
 | [Trupeer AI](https://www.trupeer.ai/) | Turns screen recordings into polished product videos and guides with AI. | 40% off all annual plans | `BFCM40` | Dec 5 | [details](https://bf26-deals.pages.dev/deal/trupeerai/) |
 | [AI4MEME](https://ai4meme.com/black-friday?utm_source=mrsbf) | Turns one to three photos into meme and group dance videos with synced sound. | Up to 27% off annual, up to 33% bonus credits |  | Dec 2 | [details](https://bf26-deals.pages.dev/deal/ai4meme/) |
+| [NanoPocket](https://nanopocket.ai/black-friday) | Desktop apps for AI face swap in photos and video. | Up to 30% off, $69.90 → $49.90 |  | Dec 24 | [details](https://bf26-deals.pages.dev/deal/nanopocket/) |
 | [SUAPP AI](http://suapp.ai) | AI that turns CAD drawings and sketches into 3D renders. | 30% off annual Pro and Max, buy 2 get 1 free |  |  | [details](https://bf26-deals.pages.dev/deal/suappai/) |
-| [Runway](https://runway.com/pricing) | AI video generation and editing. | 25% off |  | Dec 2 | [details](https://bf26-deals.pages.dev/deal/runway/) |
 | [Shhots AI](https://x.com/shhotsAI) | AI UGC and cinematic ad generator. | 20% off | `BF20` |  | [details](https://bf26-deals.pages.dev/deal/shhotsai/) |
 | [SnapDub](https://snapdub.ai/) | Turns long videos into captioned vertical clips for TikTok, Reels and Shorts. | 20% off your first month | `BLACKFRIDAY20` | Dec 4 | [details](https://bf26-deals.pages.dev/deal/snapdub/) |
 | [AIReel](https://x.com/AIReelofficial) | AI video creation tool. | 15% off for new users plus bonus credits | `NPYLVECB` | Dec 3 | [details](https://bf26-deals.pages.dev/deal/aireel/) |
@@ -133,19 +136,18 @@
 | [MindPal](https://mindpal.io/pricing?utm_source=github-trungdq88&utm_campaign=bf2026) | Build AI agents and multi-agent workflows grounded in your own knowledge. | 60% off first year, Pro $39 → $16/mo | `BLACKFRIDAY2026` | Dec 11 | [details](https://bf26-deals.pages.dev/deal/mindpal/) |
 | [OttoKit](https://ottokit.com/) | No-code automation connecting 1,200+ apps, including WordPress. | 57% off lifetime |  |  | [details](https://bf26-deals.pages.dev/deal/ottokit/) |
 | [Wovo](https://wovo.one/?ref=mrs2026#pricing) | MCP server that lets an AI agent act across all your computers. | 50% off yearly, Pro $144 → $72/yr |  | Dec 15 | [details](https://bf26-deals.pages.dev/deal/wovo/) |
-| [Pabbly Plus](https://www.pabbly.com/) | Bundle of workflow automation, billing, email marketing and form tools. | 42% off Plus yearly, $1,428 → $828 | `BFCM26` |  | [details](https://bf26-deals.pages.dev/deal/pabblyplus/) |
 | [Manus](https://manus.im) | General AI agent for research, websites and decks. | 33% off Max |  |  | [details](https://bf26-deals.pages.dev/deal/manus/) |
 | [Orchard](https://orchard.5km.tech/black-friday?utm_source=gh-trungdq88&utm_medium=github&utm_campaign=bf2026) | MCP server giving AI assistants 52 local tools across Mail, Calendar and other Apple apps. | 33% off, lifetime $39.99 → $26.79 | `BF2026` | Dec 6 | [details](https://bf26-deals.pages.dev/deal/orchard/) |
 | [n8n](https://n8n.io/pricing/) | Workflow automation connecting apps and AI agents. | 17% off with annual billing |  |  | [details](https://bf26-deals.pages.dev/deal/n8n/) |
 | [Botsify](https://botsify.com/) | No-code builder for AI chat agents on websites and messaging apps. | Lifetime plans from $399 |  | Dec 5 | [details](https://bf26-deals.pages.dev/deal/botsify/) |
 | [Robofy](https://www.robofy.ai/black-friday) | White-label platform to build and resell branded AI agents. | $200 off annual plans, from $120/year |  | Dec 6 | [details](https://bf26-deals.pages.dev/deal/robofy/) |
 | [Runable](https://runable.com/pricing) | AI agent that builds websites and content and handles everyday tasks. | Up to $300 in ad credits |  |  | [details](https://bf26-deals.pages.dev/deal/runable/) |
+| [Sbl.so](https://appsumo.com/products/sbl/) | AI sales automation for LinkedIn and WhatsApp that books calls. | Lifetime deal $1,188 → $89 once |  |  | [details](https://bf26-deals.pages.dev/deal/sbl/) |
 
 ## Research & Learning
 
 | Product | What it is | Offer | Code | Ends | |
 |---|---|---|---|---|---|
-| [Blip AI Pro](https://www.blipai.app/) | AI assistant for reading and researching articles and documents. | 50% off first year of Pro for new customers |  |  | [details](https://bf26-deals.pages.dev/deal/blipaipro/) |
 | [NotebookLM Tools](https://www.nlmtools.com/pricing?utm_source=awesome-black-friday&utm_medium=referral&utm_campaign=black-friday-2026) | Chrome and Firefox extension adding bulk import, folders and export to NotebookLM. | 30% off Pro, 1 year $29 → $20.30 | `BLACKFRIDAY2026` | Dec 2 | [details](https://bf26-deals.pages.dev/deal/notebooklmtools/) |
 | [Outdoo AI](https://www.outdoo.ai/) | AI roleplay and coaching for sales teams. | 20% off annual plans |  | Jan 1 | [details](https://bf26-deals.pages.dev/deal/outdooai/) |
 | [Plagiarism checker (plagiarismisbad)](https://x.com/plagiarismisbad) | Plagiarism and originality checker for teachers. | 15% off your first 3 months |  |  | [details](https://bf26-deals.pages.dev/deal/plagiarismchecker/) |
@@ -165,23 +167,42 @@
 |---|---|---|---|---|---|
 | [FlowDraw](https://flowdraw.com/black-friday) |  | Up to 80% OFF lifetime plans, no code needed |  | Dec 8 | [details](https://bf26-deals.pages.dev/deal/flowdraw/) |
 | [SupaCV](https://supacv.com/pricing?interval=month&utm_source=github_bf_list&utm_medium=referral&utm_campaign=bf2026) |  | 80% OFF your first payment on every plan, applied at checkout (no code needed): Pro… |  | Dec 31 | [details](https://bf26-deals.pages.dev/deal/supacv/) |
+| [Frontkit](https://thefrontkit.com/templates?utm_source=dev.express&utm_medium=github&utm_campaign=black-friday-2026) |  | Up to 70% off kits |  |  | [details](https://bf26-deals.pages.dev/deal/frontkit/) |
 | [Gixo Lex](https://gixo.ai/products/legal#plans) |  | 64% OFF Lite, $14 → $5/month in the US after a 14-day no-card trial for eligible new users |  | Dec 14 | [details](https://bf26-deals.pages.dev/deal/gixolex/) |
 | [Gixo Lumen](https://gixo.ai/products/presentations#plans) |  | 60% OFF Lite, $5 → $2/month in the US after a 14-day no-card trial for eligible new users |  | Dec 14 | [details](https://bf26-deals.pages.dev/deal/gixolumen/) |
 | [Gixo Quill](https://gixo.ai/products/content#plans) |  | 60% OFF Lite, $5 → $2/month in the US after a 14-day no-card trial for eligible new users |  | Dec 14 | [details](https://bf26-deals.pages.dev/deal/gixoquill/) |
 | [Image3D](https://image3d.io/christmas-deal/) |  | 60% OFF, $79 one-time (reg. $199) for 8,000 permanent non-expiring credits + Ultra… |  | Dec 27 | [details](https://bf26-deals.pages.dev/deal/image3d/) |
 | [Molyin](https://molyin.com/black-friday?utm_source=github_bfcm) |  | Extra 20% off annual plans (up to 60% off monthly) & never-expire credit packs |  | Dec 8 | [details](https://bf26-deals.pages.dev/deal/molyin/) |
+| [Pika](https://pika.art/pricing?utm_source=dev.express&utm_medium=github&utm_campaign=black-friday-2026) |  | 60% off |  |  | [details](https://bf26-deals.pages.dev/deal/pika/) |
 | [Meetily](https://meetily.ai/pricing) |  | 55% OFF Annual Pro with code BLACKFRIDAY55, applied automatically at checkout: $120… | `BLACKFRIDAY55` | Dec 2 | [details](https://bf26-deals.pages.dev/deal/meetily/) |
+| [AIForest](https://aiforest.app/) |  | 50% off |  |  | [details](https://bf26-deals.pages.dev/deal/aiforest/) |
 | [Blip AI](https://www.blipai.app/black-friday?utm_source=awesome-bfcm&utm_medium=deal-list&utm_campaign=bf2026) |  | Flat 50% OFF all plans, on every bill (not just the first), with code BLACKFRIDAY2026:… | `BLACKFRIDAY2026` | Dec 2 | [details](https://bf26-deals.pages.dev/deal/blipai/) |
 | [Convika](https://convika.com/black-friday/?utm_source=tonybf&utm_campaign=bf2026) |  | 50% OFF the first year of Pro yearly, no code needed: $108 $54/year |  | Dec 31 | [details](https://bf26-deals.pages.dev/deal/convika/) |
+| [DeployHQ](https://www.deployhq.com/pricing) |  | 50% off first 3 monthly payments |  | Dec 6 | [details](https://bf26-deals.pages.dev/deal/deployhq/) |
 | [Elaichi](https://elaichi.ai/pricing/?utm_source=awesome-bfcm&utm_medium=deal-list&utm_campaign=bf2026) |  | 50% OFF the first year of any yearly plan with code BLACKFRIDAY: Gold $120 $60/user/yr,… | `BLACKFRIDAY` | Dec 7 | [details](https://bf26-deals.pages.dev/deal/elaichi/) |
 | [memecub](https://memecub.com/pricing?utm_source=mrs-bf&utm_campaign=bf2026) |  | 50% off your first payment on any plan: Hobby $3 $1.50 first month, Pro yearly $90 $45… |  | Dec 2 | [details](https://bf26-deals.pages.dev/deal/memecub/) |
 | [OpenLLM](https://openllm.sh/pricing) |  | 50% OFF the first 2 months of OpenLLM Pro, no code needed: $30 $15/mo |  | Dec 4 | [details](https://bf26-deals.pages.dev/deal/openllm/) |
 | [Refinar](https://refinar.ai/en/pricing?utm_source=awesome-bfcm&utm_campaign=bf2026) |  | 50% OFF for 12 months on monthly plans, no code needed (applied at checkout): $25… |  | Dec 2 | [details](https://bf26-deals.pages.dev/deal/refinar/) |
 | [TIMEACTOR](https://checkout.time.actor/pricing?lang=en) |  | 50% OFF all membership plans (Monthly $6.99 → $3.50, Yearly $59.99 → $30.00) and credit… | `BLACKFRIDAY26` | Dec 2 | [details](https://bf26-deals.pages.dev/deal/timeactor/) |
+| [getimg.ai](https://getimg.ai/pricing?utm_source=dev.express&utm_medium=github&utm_campaign=black-friday-2026) |  | 40% off your first payment |  |  | [details](https://bf26-deals.pages.dev/deal/getimg/) |
+| [Beagle Security](https://beaglesecurity.com/black-friday-sale) |  | 35% off annual or 20% off monthly, code BFCMM26 | `BFCMM26` | Dec 4 | [details](https://bf26-deals.pages.dev/deal/beaglesecurity/) |
+| [Heights Platform](https://www.heightsplatform.com/?utm_source=gostudio-curated-deals&utm_medium=github&utm_campaign=bfcm2026) |  | 35% off for 2 years |  | Dec 3 | [details](https://bf26-deals.pages.dev/deal/heightsplatform/) |
+| [MakerKit](https://makerkit.dev/pricing) |  | 35% off Supabase, Drizzle and Prisma kits | `BLACKFRIDAY2026` |  | [details](https://bf26-deals.pages.dev/deal/makerkit/) |
 | [LATW AI Translation Plugins](https://latw.ai/black-week/) |  | 33% OFF your first year on all Pro plans with code BW33: Pro (1 site) $49 $32.83, Pro 2… | `BW33` | Dec 2 | [details](https://bf26-deals.pages.dev/deal/latwaitranslationplugins/) |
 | [AxiomAI](https://axiom.stream/join?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) |  | 30% OFF |  | Dec 2 | [details](https://bf26-deals.pages.dev/deal/axiomai/) |
+| [Base44](https://base44.com/pricing?utm_source=dev.express&utm_medium=github&utm_campaign=black-friday-2026) |  | 30% off with code BASE30 | `BASE30` |  | [details](https://bf26-deals.pages.dev/deal/base44/) |
+| [MDB Bootstrap Pro/Bundle](https://mdbootstrap.com/) |  | 30% off other offers, code BF2026 | `BF2026` |  | [details](https://bf26-deals.pages.dev/deal/mdbbootstrapprobundle/) |
+| [TestDino](https://testdino.com/pricing) |  | 30% off first year of annual Pro and Team plans | `DINOFRIDAY30` | Dec 3 | [details](https://bf26-deals.pages.dev/deal/testdino/) |
 | [VoxWrite](https://voxwrite.app/?utm_source=trungdq88-blackfriday#pricing) |  | 30% OFF Lifetime (own API keys) with code BF2026: €39.99 €27.99, one-time. 30% OFF the… | `BF2026` `BF2026SAAS` | Dec 31 | [details](https://bf26-deals.pages.dev/deal/voxwrite/) |
+| [CometAPI](https://www.cometapi.com/campaigns/black-friday?utm_source=dev.express&utm_medium=github&utm_campaign=black-friday-2026) |  | Up to 28% below official API prices on selected models |  | Dec 3 | [details](https://bf26-deals.pages.dev/deal/cometapi/) |
+| [UnlimitedAI](https://unlimitedai.tools/) |  | 25% off UnlimitedAI on annual plans with code BLACKFRIDAY26. | `BLACKFRIDAY26` |  | [details](https://bf26-deals.pages.dev/deal/unlimitedai/) |
 | [VoiceLeap](https://voiceleap.ai) |  | 25% OFF Standard annual ($29 $21.75/year) and Standard Lifetime ($49 $36.75 once) with… | `HOLIDAY_26` | Jan 3 | [details](https://bf26-deals.pages.dev/deal/voiceleap/) |
+| [Atlas Cloud](https://www.atlascloud.ai/?utm_source=dev.express&utm_medium=github&utm_campaign=black-friday-2026) |  | Up to 20% extra credits when you top up |  |  | [details](https://bf26-deals.pages.dev/deal/atlascloud/) |
+| [Passware Kit Ultimate](https://www.passware.com/) |  | 20% off | `BFCM2026` | Dec 7 | [details](https://bf26-deals.pages.dev/deal/passwarekitultimate/) |
+| [PixelDojo](https://pixeldojo.ai?utm_source=gostudio-curated-deals&utm_medium=github&utm_campaign=bfcm2026) |  | 10% off first month | `DOJO10` |  | [details](https://bf26-deals.pages.dev/deal/pixeldojo/) |
+| [BoxCompute](https://boxcompute.ai/?utm_source=dev.express&utm_medium=github&utm_campaign=black-friday-2026) |  | Price: $16.99 (was $15.99) |  |  | [details](https://bf26-deals.pages.dev/deal/boxcompute/) |
+| [Grunz Box](https://grunzau.com) |  | Price: $1,499 |  |  | [details](https://bf26-deals.pages.dev/deal/grunzbox/) |
 | [LumozAI](https://lumozai.com/pricing) |  | Up to +40% bonus credits on top-ups (+15% on $10+, +25% on $25+, +35% on $50+, +40% on… |  | Dec 3 | [details](https://bf26-deals.pages.dev/deal/lumozai/) |
 | [Off Grid AI Pro](https://getoffgridai.co/pro/) |  | Lifetime license $119 $44.99 | `CHRISTMAS` | Jan 2 | [details](https://bf26-deals.pages.dev/deal/offgridaipro/) |
 | [OnBuzz](https://onbuzz.loxia.ai/surprise/lULhJM9vUvF0MY9vIEcNAWj-?utm_source=mrsbf&utm_campaign=bf2026) |  | Black Friday gift box: every signed-in account opens one free surprise gift (800 in… |  | Dec 4 | [details](https://bf26-deals.pages.dev/deal/onbuzz/) |
+| [Suparagent](https://suparagent.ai/lifetime/?utm_source=gostudio-curated-deals&utm_medium=github&utm_campaign=bfcm2026) |  | Lifetime access from $69 |  |  | [details](https://bf26-deals.pages.dev/deal/suparagent/) |

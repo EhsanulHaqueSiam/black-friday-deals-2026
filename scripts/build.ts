@@ -70,6 +70,14 @@ const SOURCES = [
   ["fansize/awesome-black-friday", "table"],
   ["kacperszurek/blackfriday", "list"],
   ["refinism-B/Awesome-Black-Friday-2026-zh", "table"],
+  ["greatfrontend/black-friday-cyber-monday-deals", "table"],
+  ["s1ntoneli/Awesome-Black-Friday-Cyber-Monday-for-Mac-Apps", "table"],
+  ["Dutchosintguy/osint-black-friday-2026", "table"],
+  ["meSingh/awesome-black-friday-dev-deals", "table"],
+  ["nick-choudhary/dealsdrop", "table"],
+  ["gostudio-ai/curated-black-friday-cyber-monday-deals", "list"],
+  ["hehachris/awesome-black-friday-for-vibe-coders", "list"],
+  ["OnikurYH/awesome-black-friday-for-creators", "list"],
 ] as const;
 
 const SKIP_SECTION = /sponsor|featured|table of contents|previous|earlier|archive|watchlist|ending next|other places|how to|add your|submit|submission|about|why|license|legend|what'?s new|no bf deal|free stuff|categories|tips|disclaimer|credits|contribut|special request|affiliate|\b2025\b/i;
@@ -143,7 +151,7 @@ const extractDiscount = (text: string) => {
 const finish = (name: string, url: string, path: string, rawDeal: string, source: string, about?: string, upcoming?: boolean): Raw | undefined => {
   const deal = clean(rawDeal.replace(/[⏳❌ℹ️✅]/gu, ""));
   if (!name || !deal || deal.length < 3 || !/^https?:\/\//.test(url)) return; // the site puts url in href
-  if (/^https?:\/\/(www\.)?(example|product)\.(com|org)\b/i.test(url)) return; // template rows in the source lists
+  if (/^https?:\/\/(www\.)?(example|product)\.(com|org)\b|\/id0{6,}\b/i.test(url)) return; // template rows in the source lists
   if (/\b2025\b/.test(rawDeal) && !/\b2026\b/.test(rawDeal)) return; // leftover from last year
   // Watchlist rows that only say a sale hasn't started ("no BF", "NO PROMO YET", "Not announced").
   if (/^(not announced|no offer|tbd|tba|n\/a|none)\b|not (announced|live) yet|no offer confirmed|\bno (bf|black friday)\b|no promo yet|\bno sale\b|\[?2026 tba\]?|\bdeal tba\b|no promo (?!code)|no 2026 (promo|deal|sale)/i.test(deal)) return;
@@ -226,11 +234,29 @@ function tableRow(cells: string[], header: string[], path: string, source: strin
   return d;
 }
 
+// <table> blocks -> pipe tables, so parseTable reads HTML tables too. Anchors become [text](href);
+// an image-only anchor keeps its alt text (some lists put the promo code in a badge's alt).
+const htmlTables = (md: string) =>
+  md.replace(/<table[\s\S]*?<\/table>/gi, (table) =>
+    [...table.matchAll(/<tr[\s\S]*?<\/tr>/gi)].map(([tr]) => {
+      const cells = [...tr.matchAll(/<t([hd])\b[^>]*>([\s\S]*?)<\/t[hd]>/gi)];
+      const row = "| " + cells.map(([, , c]) => c
+        .replace(/<a\s[^>]*href="([^"]+)"[^>]*>([\s\S]*?)<\/a>/gi, (_, href: string, inner: string) =>
+          `[${inner.replace(/<img[^>]*alt="([^"]*)"[^>]*>/gi, "$1").replace(/<(?!br)[^>]+>/gi, "").trim()}](${href})`)
+        .replace(/<code>([^<]*)<\/code>/gi, "`$1`")
+        .replace(/<img[^>]*>/gi, "")
+        .replace(/^(\s*<br\s*\/?>)+/i, "")
+        .replace(/\s+/g, " ")
+        .replace(/\|/g, "/")
+        .trim()).join(" | ") + " |";
+      return cells[0]?.[1] === "h" ? `${row}\n|${" --- |".repeat(cells.length)}` : row;
+    }).join("\n"));
+
 function parseTable(md: string, source: string): Raw[] {
   const out: Raw[] = [];
   let prev: string[] = [];
   let header: string[] = [];
-  for (const { line, path } of sections(md)) {
+  for (const { line, path } of sections(htmlTables(md))) {
     const t = line.trim();
     if (!t.startsWith("|")) {
       if (t) [prev, header] = [[], []]; // a table ended
@@ -266,14 +292,28 @@ function parseTable(md: string, source: string): Raw[] {
   return out;
 }
 
-// "- [Name](url) - description - offer" bullet lists.
+// Bullet lists, "- [Name](url) - text" or "- **[Name](url)**: text". The offer is the text itself,
+// the text before a <br> (description after it), or indented lines under the item (description on the item line).
 function parseList(md: string, source: string): Raw[] {
   const out: Raw[] = [];
-  for (const { line, path } of sections(md)) {
-    const m = line.match(/^\s*[-*] .*?\[([^\]]+)\]\((https?:\/\/[^)\s]+)\)\s*[-–:]\s*(.*)/);
-    const d = m && finish(clean(m[1]), m[2], path, m[3], source);
+  let cur: { name: string; url: string; text: string; path: string; body: string[] } | undefined;
+  const flush = () => {
+    if (!cur) return;
+    const [head, ...tail] = cur.text.split(/<br\s*\/?>/i);
+    const below = [...tail, ...cur.body].join(" · ");
+    const d = cur.body.length ? finish(cur.name, cur.url, cur.path, below, source, head) : finish(cur.name, cur.url, cur.path, head, source, tail.join(" "));
     if (d) out.push(d);
+    cur = undefined;
+  };
+  for (const { line, path } of sections(md)) {
+    const m = line.match(/^\s*[-*] .*?\[([^\]]+)\]\((https?:\/\/[^)\s]+)\)\**\s*[-–:]\s*(.*)/);
+    if (m) {
+      flush();
+      cur = { name: clean(m[1]), url: m[2], text: m[3], path, body: [] };
+    } else if (cur && path === cur.path && /^\s+\S/.test(line)) cur.body.push(line.trim().replace(/^>\s*/, ""));
+    else if (line.trim()) flush();
   }
+  flush();
   return out;
 }
 
@@ -303,10 +343,15 @@ function parseBergside(md: string, source: string): Raw[] {
 // --- load -------------------------------------------------------------------
 const fileFor = (repo: string) => `sources/${repo.replace("/", "_")}.md`;
 // --fetch refreshes sources/ with each list's current README (needs the gh CLI, logged in).
+// Lists whose README is only an index: the deals are in the .md pages it links, fetched and appended.
+const PAGED = new Set<string>(["thuongtin/awesome-bfcm-2026"]);
 if (process.argv.includes("--fetch"))
   for (const [repo] of SOURCES) {
-    const b64 = execFileSync("gh", ["api", `repos/${repo}/readme`, "--jq", ".content"], { encoding: "utf8" });
-    writeFileSync(fileFor(repo), Buffer.from(b64, "base64").toString("utf8"));
+    const get = (path: string) =>
+      Buffer.from(execFileSync("gh", ["api", `repos/${repo}/${path}`, "--jq", ".content"], { encoding: "utf8" }), "base64").toString("utf8");
+    const readme = get("readme");
+    const pages = PAGED.has(repo) ? [...new Set([...readme.matchAll(/\]\(\.?\/?([\w-]+\.md)\)/g)].map((m) => m[1]))] : [];
+    writeFileSync(fileFor(repo), [readme, ...pages.map((p) => get(`contents/${p}`))].join("\n\n"));
   }
 const raws: Raw[] = [];
 const perSource: Record<string, number> = {};
