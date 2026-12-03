@@ -1,8 +1,8 @@
-<p align="center"><a href="https://bf26-deals.pages.dev/"><img src="assets/banner.svg" alt="BF26 deals: 2,196 live Black Friday and Cyber Monday 2026 deals" width="100%"></a></p>
+<p align="center"><a href="https://bf26-deals.pages.dev/"><img src="assets/banner.svg" alt="BF26 deals: 2,197 live Black Friday and Cyber Monday 2026 deals" width="100%"></a></p>
 
 <p align="center">
-<img alt="live deals: 2,196" src="https://img.shields.io/badge/live%20deals-2%2C196-ff6a2b?style=flat-square&labelColor=111">
-<img alt="promo codes: 593" src="https://img.shields.io/badge/promo%20codes-593-fff?style=flat-square&labelColor=111">
+<img alt="live deals: 2,197" src="https://img.shields.io/badge/live%20deals-2%2C197-ff6a2b?style=flat-square&labelColor=111">
+<img alt="promo codes: 594" src="https://img.shields.io/badge/promo%20codes-594-fff?style=flat-square&labelColor=111">
 <img alt="lists merged: 36" src="https://img.shields.io/badge/lists%20merged-36-fff?style=flat-square&labelColor=111">
 <img alt="updated: 2026-12-03" src="https://img.shields.io/badge/updated-2026--12--03-fff?style=flat-square&labelColor=111">
 </p>
@@ -11,7 +11,7 @@
 
 # Black Friday & Cyber Monday 2026 Deals Directory
 
-**2196 live deals**, **593 with promo codes**, from 36 community deal lists on GitHub plus web, X and Reddit research. Duplicates, expired offers and "coming soon" placeholders are removed, and every deal is tagged by category, platform and pricing.
+**2197 live deals**, **594 with promo codes**, from 36 community deal lists on GitHub plus web, X and Reddit research. Duplicates, expired offers and "coming soon" placeholders are removed, and every deal is tagged by category, platform and pricing.
 
 <table><tr>
 <td width="68%"><a href="https://bf26-deals.pages.dev/"><img src="assets/site-desktop.png" alt="The BF26 deals website on desktop"></a></td>
@@ -45,7 +45,7 @@ Black Friday is **Nov 27, 2026**, Cyber Monday is **Nov 30, 2026**. Last built *
 | 🛠️ [Developer Tools](directory/developer-tools.md) | 80 | Databases & API Clients 5, Git, CI & DevOps 7, Testing & Debugging 15, Editors & Terminals 6, Mac Dev Utilities 10, Boilerplates & Starter Kits 10, Backend, APIs & Infra 17, Monitoring & Analytics 10 |
 | 🎨 [Design](directory/design.md) | 77 | UI Kits & Templates 19, Icons, Fonts & Illustrations 8, Design & Prototyping Tools 30, Mockups & Screenshots 1, Stock Photos, Video & Music 18, More 1 |
 | 🎬 [Photo, Video & Audio](directory/photo-video-audio.md) | 134 | Video Editing 18, Screen Recording 12, Photo Editing 26, Music & Audio Production 60, Podcasts & Transcription 18 |
-| ✅ [Productivity](directory/productivity.md) | 93 | Notes & Writing 20, Tasks & Projects 16, Calendar & Time Tracking 12, Focus & Habits 4, Reading & Knowledge 7, Email & Communication 14, Documents & PDFs 16, More 4 |
+| ✅ [Productivity](directory/productivity.md) | 94 | Notes & Writing 20, Tasks & Projects 17, Calendar & Time Tracking 12, Focus & Habits 4, Reading & Knowledge 7, Email & Communication 14, Documents & PDFs 16, More 4 |
 | 💻 [Mac & Desktop Utilities](directory/mac-desktop-utilities.md) | 110 | Menu Bar & Dock 26, Windows & Screens 10, Clipboard, Launchers & Keyboard 20, Files, Storage & System 48, Browser Extensions 5, More 1 |
 | 🔒 [Security & Privacy](directory/security-privacy.md) | 70 | VPN 20, Password Managers 6, Antivirus & Security Suites 24, Privacy & Data Removal 10, Secure Email & Storage 10 |
 | ☁️ [Hosting & Cloud](directory/hosting-cloud.md) | 132 | Domains 16, Web & WordPress Hosting 37, PaaS & Serverless 3, VPS & Cloud Servers 63, Databases 1, Cloud Storage & Backup 10, Email Hosting 2 |
@@ -160,7 +160,7 @@ Merged from these lists. Thank you to their maintainers and contributors.
 - [OnikurYH/awesome-black-friday-for-creators](https://github.com/OnikurYH/awesome-black-friday-for-creators)
 - Web, X and Reddit research: vendor pages, dated 2026 roundups and posts by the vendors themselves, linked on each deal's page.
 
-15619 rows parsed, 4514 unique deals after merging, 2258 expired and 54 unconfirmed listings removed. Descriptions and headlines are written for this list.
+15620 rows parsed, 4515 unique deals after merging, 2258 expired and 54 unconfirmed listings removed. Descriptions and headlines are written for this list.
 
 ## Rebuild
 

@@ -1,4 +1,4 @@
-# BF26 deals: every live Black Friday 2026 deal (2176), built 2026-12-03
+# BF26 deals: every live Black Friday 2026 deal (2177), built 2026-12-03
 # Format: Name | Category > Subcategory | Offer | Codes | Ends | Deal page | Vendor URL
 TypingMind | AI Tools > Chat & Assistants | 60% off lifetime Premium | BLACKFRIDAY2026 | 2026-12-15 | https://bf26-deals.pages.dev/deal/typingmind/ | https://www.typingmind.com/?utm_source=mrsbf
 Wishbar | Mac & Desktop Utilities > Menu Bar & Dock | About 51% off, 1 Mac $39 → $19 | - | 2026-12-07 | https://bf26-deals.pages.dev/deal/wishbar/ | https://wishbar.app/black-friday
@@ -2010,6 +2010,7 @@ StreamGames | Gaming > Games & Apps | 30% off interactive game shows for livestr
 SUAPP AI | AI Tools > Image & Video | 30% off annual Pro and Max, buy 2 get 1 free | - | - | https://bf26-deals.pages.dev/deal/suappai/ | http://suapp.ai
 SwiftPieces Pro | Developer Tools > Boilerplates & Starter Kits | 30% off everything | - | - | https://bf26-deals.pages.dev/deal/swiftpiecespro/ | https://pro.swiftpieces.com
 Taplio | Marketing & Sales > Social Media | 30% off all plans | BF30 | - | https://bf26-deals.pages.dev/deal/taplio/ | https://taplio.com
+Taskade | Productivity > Tasks & Projects | 30% off first invoice on yearly plans | CYBER | 2026-12-31 | https://bf26-deals.pages.dev/deal/taskade/ | https://www.taskade.com/pricing
 That Shakespeare Life | Learning > Communities & Newsletters | 30% off an annual membership | - | - | https://bf26-deals.pages.dev/deal/thatshakespearelife/ | https://x.com/ThatShakespeare
 The Pixel Lab | Design > Stock Photos, Video & Music | 30% off all VFX assets and materials | FALL30 | - | https://bf26-deals.pages.dev/deal/thepixellab/ | https://www.thepixellab.net/
 The Pose Archives | Design > Stock Photos, Video & Music | 30% off on Gumroad and Ko-fi | - | - | https://bf26-deals.pages.dev/deal/theposearchives/ | https://x.com/theposearchives
