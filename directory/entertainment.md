@@ -2,9 +2,9 @@
 
 [All categories](../README.md) · [Browse on the website](https://bf26-deals.pages.dev/c/entertainment/) · [Suggest a deal](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/new?template=deal.yml)
 
-**51 live deals**, 12 with promo codes. Biggest discounts first. Last built 2026-12-02.
+**48 live deals**, 11 with promo codes. Biggest discounts first. Last built 2026-12-03.
 
-- [Streaming Video](#streaming-video) (21)
+- [Streaming Video](#streaming-video) (18)
 - [Music](#music) (10)
 - [Audiobooks & Reading](#audiobooks--reading) (6)
 - [News & Magazines](#news--magazines) (14)
@@ -15,11 +15,8 @@
 |---|---|---|---|---|---|
 | <img src="https://www.google.com/s2/favicons?domain=www.promies.net&sz=32" width="16" height="16" alt=""> [Vanto Pro Lifetime](https://www.promies.net/promotion/47351b92-7a8b-4f4f-a6b3-975f60fd668e) | Media player for watching your own video library on Apple TV. | 100% off Lifetime |  |  | [details](https://bf26-deals.pages.dev/deal/vantoprolifetime/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.roku.com&sz=32" width="16" height="16" alt=""> [Roku Black Friday subscription deals](https://www.roku.com/blog/black-friday-2026) | Premium streaming subscriptions sold through Roku. | Up to 90% off 40+ subscriptions: MGM+ $0.99/mo for 3 months, HBO Max $5.49/mo for 12… |  |  | [details](https://bf26-deals.pages.dev/deal/rokublackfridaysubscriptiondeals/) |
-| <img src="https://www.google.com/s2/favicons?domain=www.britbox.com&sz=32" width="16" height="16" alt=""> [BritBox 1-Year Standard Streaming Subscription](https://www.britbox.com/us/) | Streaming service for British TV shows. | 50% off |  | Dec 2 | [details](https://bf26-deals.pages.dev/deal/britbox1yearstandardstreamingsubscription/) |
 | <img src="https://www.google.com/s2/favicons?domain=wpfilm.com&sz=32" width="16" height="16" alt=""> [WP Films](https://wpfilm.com/shop/) | Independent documentary films store. | 50% off across the store |  |  | [details](https://bf26-deals.pages.dev/deal/wpfilms/) |
-| <img src="https://www.google.com/s2/favicons?domain=reelloft.com&sz=32" width="16" height="16" alt=""> [Reelloft](https://reelloft.com) | Local video library that streams to your phone or casts to TVs. | 40% off lifetime license, $15 → $9 | `REELLOFTBF` | Dec 2 | [details](https://bf26-deals.pages.dev/deal/reelloft/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.stoicplayer.com&sz=32" width="16" height="16" alt=""> [Stoic Player](https://www.stoicplayer.com/blog/mac-app-black-friday-deals-2026) | Media player app for Mac. | What you get: 40% off Stoic Player. |  |  | [details](https://bf26-deals.pages.dev/deal/stoicplayer/) |
-| <img src="https://www.google.com/s2/favicons?domain=apps.apple.com&sz=32" width="16" height="16" alt=""> [Scaena: TV & Movie Tracker](https://apps.apple.com/us/app/scaena-tv-movie-tracker/id6787125515) | TV show, movie and anime tracker for iPhone and iPad with Simkl sync. | One-Time Purchase: $34.99 → $24.99 (29% off) |  | Dec 2 | [details](https://bf26-deals.pages.dev/deal/scaena/) |
 | <img src="https://www.google.com/s2/favicons?domain=artsvit.com&sz=32" width="16" height="16" alt=""> [Lumière - Media & Music Player](https://artsvit.com/black-friday/) | Plays your own movies, shows and music from media servers and network shares. | 20% off Plus lifetime, $59.99 → $47.99 |  |  | [details](https://bf26-deals.pages.dev/deal/lumire/) |
 | <img src="https://www.google.com/s2/favicons?domain=tv.apple.com&sz=32" width="16" height="16" alt=""> [Apple TV+](https://tv.apple.com/) | Apple's streaming service for original shows and films. | $12.99 → $6.99/mo |  |  | [details](https://bf26-deals.pages.dev/deal/appletv/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.bbcselect.com&sz=32" width="16" height="16" alt=""> [BBC Select](https://www.bbcselect.com/) | Streaming service for BBC documentaries on history, science and culture. | $0.99/mo for 2 months on Roku, $1.75/mo for 3 on Prime |  |  | [details](https://bf26-deals.pages.dev/deal/bbcselect/) |

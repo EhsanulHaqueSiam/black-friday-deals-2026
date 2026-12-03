@@ -2,12 +2,12 @@
 
 [All categories](../README.md) · [Browse on the website](https://bf26-deals.pages.dev/c/hosting-cloud/) · [Suggest a deal](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/new?template=deal.yml)
 
-**134 live deals**, 54 with promo codes. Biggest discounts first. Last built 2026-12-02.
+**132 live deals**, 53 with promo codes. Biggest discounts first. Last built 2026-12-03.
 
-- [Domains](#domains) (17)
+- [Domains](#domains) (16)
 - [Web & WordPress Hosting](#web--wordpress-hosting) (37)
 - [PaaS & Serverless](#paas--serverless) (3)
-- [VPS & Cloud Servers](#vps--cloud-servers) (64)
+- [VPS & Cloud Servers](#vps--cloud-servers) (63)
 - [Databases](#databases) (1)
 - [Cloud Storage & Backup](#cloud-storage--backup) (10)
 - [Email Hosting](#email-hosting) (2)
@@ -20,7 +20,6 @@
 | <img src="https://www.google.com/s2/favicons?domain=shortdot.bond&sz=32" width="16" height="16" alt=""> [ShortDot Domains](https://shortdot.bond/black-friday) | Domain registry for .icu, .bond, .sbs, .cfd and other extensions. | 75% off premium domains |  | Dec 4 | [details](https://bf26-deals.pages.dev/deal/shortdotdomains/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.spaceship.com&sz=32" width="16" height="16" alt=""> [Spaceship](https://www.spaceship.com/) | Domain registrar with low-cost .com registration. | 67% off .com | `COM67` | Dec 4 | [details](https://bf26-deals.pages.dev/deal/spaceship/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.dynadot.com&sz=32" width="16" height="16" alt=""> [Dynadot](https://www.dynadot.com/black-friday-sale) | Domain registrar for registering, transferring and renewing domains. | .com $8.99 first year, TLDs from under €1 | `899COM` `BFCOM26` | Dec 6 | [details](https://bf26-deals.pages.dev/deal/dynadot/) |
-| <img src="https://www.google.com/s2/favicons?domain=renewroster.com&sz=32" width="16" height="16" alt=""> [RenewRoster](https://renewroster.com/pricing?utm_source=tonybf) | Tracks domain and SSL expiry for agency clients, with team alerts before renewal. | 50% off annual plans, from $150 → $75/yr |  | Dec 2 | [details](https://bf26-deals.pages.dev/deal/renewroster/) |
 | <img src="https://www.google.com/s2/favicons?domain=ventraip.com.au&sz=32" width="16" height="16" alt=""> [VentraIP](https://ventraip.com.au/blog/black-friday-sale-2026/) | Australian domain registrar and web host. | 30% off new .com registrations |  | Dec 3 | [details](https://bf26-deals.pages.dev/deal/ventraip/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.atom.com&sz=32" width="16" height="16" alt=""> [Atom](https://www.atom.com/black-friday-sale) | Domain marketplace and registrar for premium and standard names. | .com $16.20 → $5, 25% off premium domains | `BFCOM` | Dec 7 | [details](https://bf26-deals.pages.dev/deal/atom/) |
 | <img src="https://www.google.com/s2/favicons?domain=creatednames.com&sz=32" width="16" height="16" alt=""> [CreatedNames](https://CreatedNames.com) | Marketplace of premium brandable domain names. | 25% off premium domains |  |  | [details](https://bf26-deals.pages.dev/deal/creatednames/) |
@@ -103,7 +102,6 @@
 | <img src="https://www.google.com/s2/favicons?domain=www.hostinc.in&sz=32" width="16" height="16" alt=""> [HostInc](https://www.hostinc.in) | Cloud, VPS, dedicated and GPU servers. | Up to 40% off cloud, VPS, dedicated and GPU servers |  |  | [details](https://bf26-deals.pages.dev/deal/hostinc/) |
 | <img src="https://www.google.com/s2/favicons?domain=lowendtalk.com&sz=32" width="16" height="16" alt=""> [ServerAstra](https://lowendtalk.com/discussion/comment/4980298/#Comment_4980298) | VPS and dedicated server hosting in Europe. | 40% off first year |  |  | [details](https://bf26-deals.pages.dev/deal/serverastra/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.surfercloud.com&sz=32" width="16" height="16" alt=""> [SurferCloud](https://www.surfercloud.com/promos/blackfriday) | Cloud servers and VPS. | Up to 40% off cloud servers |  |  | [details](https://bf26-deals.pages.dev/deal/surfercloud/) |
-| <img src="https://www.google.com/s2/favicons?domain=lowendtalk.com&sz=32" width="16" height="16" alt=""> [MivoCloud](https://lowendtalk.com/discussion/comment/4977076/#Comment_4977076) | VPS hosting provider with servers in Europe. | 30% off | `LETFRIDAY30` | Dec 2 | [details](https://bf26-deals.pages.dev/deal/mivocloud/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.pawnhoster.com&sz=32" width="16" height="16" alt=""> [PawnHoster](https://www.pawnhoster.com/vps-hosting) | VPS hosting. | 30% off all VPS plans, yearly billing | `BLACKFRIDAY30` |  | [details](https://bf26-deals.pages.dev/deal/pawnhoster/) |
 | <img src="https://www.google.com/s2/favicons?domain=x.com&sz=32" width="16" height="16" alt=""> [PetroSky](https://x.com/PetroSky_Cloud) | VPS hosting. | 30% off VPS plans | `BLACKFRIDAY` |  | [details](https://bf26-deals.pages.dev/deal/petrosky/) |
 | <img src="https://www.google.com/s2/favicons?domain=tlfhost.com&sz=32" width="16" height="16" alt=""> [TLFHost](https://tlfhost.com/black-friday-server-deals-2026/) | NVMe servers with DDoS protection. | 30% off annual pricing, recurring |  |  | [details](https://bf26-deals.pages.dev/deal/tlfhost/) |

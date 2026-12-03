@@ -1,32 +1,32 @@
 # BF26 deals: Black Friday & Cyber Monday 2026 deals directory
 
-> 2385 live Black Friday and Cyber Monday 2026 deals (692 with promo codes) on software, AI tools, VPNs, hosting, domains, courses, games and hardware. Merged from 28 community deal lists plus web, X and Reddit research, deduplicated, tagged and updated daily. Built 2026-12-02.
+> 2176 live Black Friday and Cyber Monday 2026 deals (592 with promo codes) on software, AI tools, VPNs, hosting, domains, courses, games and hardware. Merged from 28 community deal lists plus web, X and Reddit research, deduplicated, tagged and updated daily. Built 2026-12-03.
 
 Black Friday 2026 is Friday, November 27. Cyber Monday is Monday, November 30. Prices and codes come from vendors and deal lists; check at checkout.
 
-Updated December 2, 2026. How deals are sourced, checked and ranked: https://bf26-deals.pages.dev/about/
+Updated December 3, 2026. How deals are sourced, checked and ranked: https://bf26-deals.pages.dev/about/
 
 ## Best deal by type (guides with comparison tables)
 - [Best VPN Black Friday Deals 2026](https://bf26-deals.pages.dev/best/vpn/): Proton VPN: 70% off VPN Plus 1-year, $2.99/mo; 20 deals
 - [Best Web Hosting Black Friday Deals 2026](https://bf26-deals.pages.dev/best/web-hosting/): Cloudways: 80% off for 2 months, plus free migrations (code BFCM802), ends Dec 5; 37 deals
-- [Best AI Tools Black Friday Deals 2026](https://bf26-deals.pages.dev/best/ai-tools/): TypingMind: 60% off lifetime Premium (code BLACKFRIDAY2026), ends Dec 15; 141 deals
-- [Best Mac Apps Black Friday Deals 2026](https://bf26-deals.pages.dev/best/mac-apps/): ScreenSage Pro: Up to 53% off, lifetime $449 → $209.90 (code BFS2026L), ends Dec 15; 238 deals
-- [Best Online Courses Black Friday Deals 2026](https://bf26-deals.pages.dev/best/online-courses/): Babbel: Up to 33% off lifetime, all languages; 188 deals
+- [Best AI Tools Black Friday Deals 2026](https://bf26-deals.pages.dev/best/ai-tools/): TypingMind: 60% off lifetime Premium (code BLACKFRIDAY2026), ends Dec 15; 121 deals
+- [Best Mac Apps Black Friday Deals 2026](https://bf26-deals.pages.dev/best/mac-apps/): Wishbar: About 51% off, 1 Mac $39 → $19, ends Dec 7; 192 deals
+- [Best Online Courses Black Friday Deals 2026](https://bf26-deals.pages.dev/best/online-courses/): Babbel: Up to 33% off lifetime, all languages; 172 deals
 - [Best Password Managers Black Friday Deals 2026](https://bf26-deals.pages.dev/best/password-managers/): NordPass: Up to 50% off plus 3 extra months (code BF20OFF), ends Dec 9; 6 deals
-- [Best Developer Tools Black Friday Deals 2026](https://bf26-deals.pages.dev/best/developer-tools/): Tower: 50% off new licenses (code BF2026); 96 deals
-- [Best Domains Black Friday Deals 2026](https://bf26-deals.pages.dev/best/domains/): Namecheap: .com $8.98, hosting from $1.31/mo (code THEGAMESTLD26), ends Dec 4; 17 deals
+- [Best Developer Tools Black Friday Deals 2026](https://bf26-deals.pages.dev/best/developer-tools/): Tower: 50% off new licenses (code BF2026); 80 deals
+- [Best Domains Black Friday Deals 2026](https://bf26-deals.pages.dev/best/domains/): Namecheap: .com $8.98, hosting from $1.31/mo (code THEGAMESTLD26), ends Dec 4; 16 deals
 
 ## Best deal per category
 - [AI Tools](https://bf26-deals.pages.dev/c/ai-tools/): TypingMind: 60% off lifetime Premium (code BLACKFRIDAY2026), ends Dec 15
 - [Developer Tools](https://bf26-deals.pages.dev/c/developer-tools/): Tower: 50% off new licenses (code BF2026)
-- [Design](https://bf26-deals.pages.dev/c/design/): Sip: 50% off (code BLACKFRIDAY26), ends Dec 2
+- [Design](https://bf26-deals.pages.dev/c/design/): LottieGo: 50% off Pro lifetime, $4.99 → $2.49, ends Dec 6
 - [Photo, Video & Audio](https://bf26-deals.pages.dev/c/photo-video-audio/): ScreenSage Pro: Up to 53% off, lifetime $449 → $209.90 (code BFS2026L), ends Dec 15
 - [Productivity](https://bf26-deals.pages.dev/c/productivity/): Microsoft 365: 30% off the first year of Personal or Premium
 - [Mac & Desktop Utilities](https://bf26-deals.pages.dev/c/mac-desktop-utilities/): Wishbar: About 51% off, 1 Mac $39 → $19, ends Dec 7
 - [Security & Privacy](https://bf26-deals.pages.dev/c/security-privacy/): Proton VPN: 70% off VPN Plus 1-year, $2.99/mo
 - [Hosting & Cloud](https://bf26-deals.pages.dev/c/hosting-cloud/): Namecheap: .com $8.98, hosting from $1.31/mo (code THEGAMESTLD26), ends Dec 4
 - [Websites & E-commerce](https://bf26-deals.pages.dev/c/websites-e-commerce/): Clappia: 50% off annual plans for new customers (code BLACKFRD), ends Dec 31
-- [Marketing & Sales](https://bf26-deals.pages.dev/c/marketing-sales/): Notra: 25% off paid plans for 6 months, Starter $100 → $75/mo, ends Dec 2
+- [Marketing & Sales](https://bf26-deals.pages.dev/c/marketing-sales/): BacklinkGenie: 30% off monthly or 50% off yearly plans, for life (code BFCM30), ends Dec 31
 - [Business & Finance](https://bf26-deals.pages.dev/c/business-finance/): Inkfree: 70% off first year on annual plans, ends Dec 14
 - [Learning](https://bf26-deals.pages.dev/c/learning/): Babbel: Up to 33% off lifetime, all languages
 - [Entertainment](https://bf26-deals.pages.dev/c/entertainment/): Lumière - Media & Music Player: 20% off Plus lifetime, $59.99 → $47.99

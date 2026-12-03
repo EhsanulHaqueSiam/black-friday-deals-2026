@@ -2,11 +2,11 @@
 
 [All categories](../README.md) · [Browse on the website](https://bf26-deals.pages.dev/c/adult-18/) · [Suggest a deal](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/new?template=deal.yml)
 
-**25 live deals**, 1 with promo codes. Biggest discounts first. Last built 2026-12-02.
+**20 live deals**, 1 with promo codes. Biggest discounts first. Last built 2026-12-03.
 
-- [Adult Sites & Subscriptions](#adult-sites--subscriptions) (9)
+- [Adult Sites & Subscriptions](#adult-sites--subscriptions) (7)
 - [Adult Games](#adult-games) (1)
-- [Adult Toys & Wellness](#adult-toys--wellness) (15)
+- [Adult Toys & Wellness](#adult-toys--wellness) (12)
 
 <details><summary>18+ only. Click to show.</summary>
 
@@ -17,12 +17,10 @@
 | [Adult Prime](https://adultprime.com/) | Adult video subscription bundling over 150 studio sites. | 75% off annual at $4.99/mo, lifetime $499.99 → $299 |  |  | [details](https://adultprime.com/) |
 | [BadoinkVR](https://badoinkvr.com/) | Adult VR video studio subscription. | Up to 75% off memberships, annual $7.50/mo |  |  | [details](https://badoinkvr.com/) |
 | [Dorcel Club](https://www.dorcelclub.com/en/) | French adult film studio streaming subscription. | $179 → $53 for 1 year, $999 → $299 for lifetime |  |  | [details](https://www.dorcelclub.com/en/) |
-| [Bellesa Plus](https://www.bellesaplus.co/) | Women-focused premium adult video subscription. | 50% off annual memberships for new members |  | Dec 2 | [details](https://www.bellesaplus.co/) |
 | [Brazzers](https://www.brazzers.com/) | Large adult video network subscription. | Plans from $7.49/mo or $1 for 7 days |  |  | [details](https://www.brazzers.com/) |
 | [Digital Playground](https://www.digitalplayground.com/) | Adult film studio subscription. | $149.99 once for 10 years with downloads, or $14.99/mo |  |  | [details](https://www.digitalplayground.com/) |
 | [Reality Kings](https://www.realitykings.com/) | Adult video network subscription. | $14.99 for month one or $149.99 once for 10 years |  |  | [details](https://www.realitykings.com/) |
 | [TeamSkeet](https://www.teamskeet.com/) | Adult video network with dozens of sites under one membership. | $149 → $69 for a year or $9.95 for a month |  |  | [details](https://www.teamskeet.com/) |
-| [WetVR](https://wetvr.com/black-friday) | Adult VR video subscription in 4K. | $29.95 → $9.95/mo, locked in while subscribed |  | Dec 2 | [details](https://wetvr.com/black-friday) |
 
 ## Adult Games
 
@@ -34,11 +32,8 @@
 
 | Product | What it is | Offer | Code | Ends | |
 |---|---|---|---|---|---|
-| [b-Vibe](https://www.bvibe.com/) | Intimate wellness brand focused on body-safe silicone products. | 40% off sitewide, with a second round up to 80% off |  | Dec 2 | [details](https://www.bvibe.com/) |
 | [Bellesa Boutique](https://www.bellesa.co/) | Women-focused intimate wellness store from Bellesa. | Up to 80% off sitewide with two free gifts |  |  | [details](https://www.bellesa.co/) |
-| [Le Wand](https://www.lewandmassager.com/) | Premium rechargeable wand massagers. | Up to 50% off wands, with a second round up to 80% off |  | Dec 2 | [details](https://www.lewandmassager.com/) |
 | [PinkCherry](https://www.pinkcherry.com/) | Online retailer of intimate wellness products. | Up to 80% off select vibrators |  |  | [details](https://www.pinkcherry.com/) |
-| [Je Joue](https://www.jejoue.com/) | UK designer of premium intimate wellness devices. | Up to 70% off in daily offers |  | Dec 2 | [details](https://www.jejoue.com/) |
 | [Kiiroo](https://www.kiiroo.com/) | Interactive intimate devices that sync with apps and content. | Up to 70% off selected devices and bundles |  |  | [details](https://www.kiiroo.com/) |
 | [Lovehoney](https://www.lovehoney.com/black-friday/) | Large online retailer of intimate products, lingerie and wellness gear. | Up to 70% off toys and lingerie, extra 20% with signup |  |  | [details](https://www.lovehoney.com/black-friday/) |
 | [Lovense](https://www.lovense.com/) | App-controlled intimate wellness devices for solo and long-distance use. | Up to 70% off select toys and 55% off bundles |  | Dec 7 | [details](https://www.lovense.com/) |

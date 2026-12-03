@@ -2,13 +2,14 @@
 
 [All categories](../README.md) · [Browse on the website](https://bf26-deals.pages.dev/c/design/) · [Suggest a deal](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/new?template=deal.yml)
 
-**83 live deals**, 29 with promo codes. Biggest discounts first. Last built 2026-12-02.
+**77 live deals**, 27 with promo codes. Biggest discounts first. Last built 2026-12-03.
 
 - [UI Kits & Templates](#ui-kits--templates) (19)
-- [Icons, Fonts & Illustrations](#icons-fonts--illustrations) (9)
-- [Design & Prototyping Tools](#design--prototyping-tools) (31)
-- [Mockups & Screenshots](#mockups--screenshots) (3)
-- [Stock Photos, Video & Music](#stock-photos-video--music) (21)
+- [Icons, Fonts & Illustrations](#icons-fonts--illustrations) (8)
+- [Design & Prototyping Tools](#design--prototyping-tools) (30)
+- [Mockups & Screenshots](#mockups--screenshots) (1)
+- [Stock Photos, Video & Music](#stock-photos-video--music) (18)
+- [More](#more) (1)
 
 ## UI Kits & Templates
 
@@ -18,6 +19,7 @@
 | <img src="https://www.google.com/s2/favicons?domain=x.com&sz=32" width="16" height="16" alt=""> [Artevo Studio](https://x.com/ArtevoStudio) | Framer templates, components and plugins. | 50% off Framer templates, components and plugins | `BLCKFRDY50` |  | [details](https://bf26-deals.pages.dev/deal/artevostudio/) |
 | <img src="https://www.google.com/s2/favicons?domain=cruip.com&sz=32" width="16" height="16" alt=""> [Cruip](https://cruip.com/unlimited-access/?utm_source=dev.express&utm_medium=github&utm_campaign=black-friday-2026) | Tailwind CSS templates for websites, landing pages and dashboards. | 50% off |  |  | [details](https://bf26-deals.pages.dev/deal/cruip/) |
 | <img src="https://www.google.com/s2/favicons?domain=x.com&sz=32" width="16" height="16" alt=""> [Ralcon Studio](https://x.com/RalconStudio) | Website sections and templates for building sites with AI. | 50% off everything |  |  | [details](https://bf26-deals.pages.dev/deal/ralconstudio/) |
+| <img src="https://www.google.com/s2/favicons?domain=pimjo.com&sz=32" width="16" height="16" alt=""> [TailGrids](https://pimjo.com/black-friday-cyber-monday-deal) | 600+ Tailwind CSS components, blocks and templates for HTML, React, Vue and Figma. | 50% off All Access plans |  |  | [details](https://bf26-deals.pages.dev/deal/tailgrids/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.templatemonster.com&sz=32" width="16" height="16" alt=""> [TemplateMonster](http://www.templatemonster.com/sale/) | Marketplace for website templates, themes and design assets. | Up to 50% off |  | Dec 5 | [details](https://bf26-deals.pages.dev/deal/templatemonster/) |
 | <img src="https://www.google.com/s2/favicons?domain=design.intentui.com&sz=32" width="16" height="16" alt=""> [Intent UI Design](https://design.intentui.com/pricing) | UI kit with 17 templates, 610 blocks and 101 components. | 40% off, single payment | `UI2026` |  | [details](https://bf26-deals.pages.dev/deal/intentuidesign/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.shadcndeck.com&sz=32" width="16" height="16" alt=""> [ShadcnDeck - Premium Landing Page Templates & Admin](https://www.shadcndeck.com/all-access-bundle) | shadcn/ui landing page templates and admin dashboards for React and Tailwind. | Get 40% OFF sitewide | `BLACKFRIDAY40` | Dec 4 | [details](https://bf26-deals.pages.dev/deal/shadcndeck/) |
@@ -32,7 +34,6 @@
 | <img src="https://www.google.com/s2/favicons?domain=motion.dev&sz=32" width="16" height="16" alt=""> [Motion+](https://motion.dev) | Premium animation examples and tools for the Motion library. | 20% off |  |  | [details](https://bf26-deals.pages.dev/deal/motion/) |
 | <img src="https://www.google.com/s2/favicons?domain=carrdtemplates.com&sz=32" width="16" height="16" alt=""> [Carrd Templates (carrdtemplates.com)](https://carrdtemplates.com) | Ready-made Carrd website templates for small businesses. | $25 → $19 for barbershop, $39 → $29 for beauty salon |  |  | [details](https://bf26-deals.pages.dev/deal/carrdtemplates/) |
 | <img src="https://www.google.com/s2/favicons?domain=flowbite.com&sz=32" width="16" height="16" alt=""> [Flowbite Pro](https://flowbite.com/black-friday/) | Tailwind CSS component library with a Figma design system and templates. | Buy Flowbite Pro Individual and get 1 year of TypeUI Creative free, claimed through… |  | Dec 3 | [details](https://bf26-deals.pages.dev/deal/flowbitepro/) |
-| <img src="https://www.google.com/s2/favicons?domain=tailthemes.com&sz=32" width="16" height="16" alt=""> [TailThemes](https://tailthemes.com/?utm_source=mrs-black-friday-deals&utm_medium=listing&utm_campaign=black-friday-2026#all-access) | 26 Tailwind CSS site themes for Next.js and HTML with light and dark modes. | All-access license $129 → $79 |  | Dec 2 | [details](https://bf26-deals.pages.dev/deal/tailthemes/) |
 
 ## Icons, Fonts & Illustrations
 
@@ -45,7 +46,6 @@
 | <img src="https://www.google.com/s2/favicons?domain=creativemarket.com&sz=32" width="16" height="16" alt=""> [Creative Market](https://creativemarket.com/finds/black-friday-cyber-monday-sale) | Marketplace for fonts, graphics, templates and illustrations. | Cyber Sale: 10%, 20% and 30% off participating fonts, graphics and templates, up to 30%… |  | Dec 4 | [details](https://bf26-deals.pages.dev/deal/creativemarket/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.mingcute.com&sz=32" width="16" height="16" alt=""> [MingCute](https://www.mingcute.com/?utm_source=dev.express&utm_medium=github&utm_campaign=black-friday-2026) | Open source icon library with a Pro set and a Figma UI kit. | 30% off | `BF2026` |  | [details](https://bf26-deals.pages.dev/deal/mingcute/) |
 | <img src="https://www.google.com/s2/favicons?domain=mgc.mingcute.com&sz=32" width="16" height="16" alt=""> [MingCute ICONS](https://mgc.mingcute.com/?utm_source=mrsbf) | Pack of 27,000+ vector icons. | 30% off, $59 → $41 | `BF2026` | Dec 5 | [details](https://bf26-deals.pages.dev/deal/mingcuteicons/) |
-| <img src="https://www.google.com/s2/favicons?domain=www.threedee.design&sz=32" width="16" height="16" alt=""> [ThreeDee](https://www.threedee.design/?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | Stylized rigged 3D characters, models and modular packs. | 30% OFF single 3D models, packs, both lifetime libraries and Nova credits | `BLACK30` | Dec 2 | [details](https://bf26-deals.pages.dev/deal/threedee/) |
 | <img src="https://www.google.com/s2/favicons?domain=mgcweather.framer.website&sz=32" width="16" height="16" alt=""> [Weather Icons](https://mgcweather.framer.website/?utm_source=mrsbf) | Set of 120 weather icons. | 30% off, $25 → $17.50 | `BF2026` | Dec 5 | [details](https://bf26-deals.pages.dev/deal/weathericons/) |
 
 ## Design & Prototyping Tools
@@ -64,7 +64,6 @@
 | <img src="https://www.google.com/s2/favicons?domain=lottiego.com&sz=32" width="16" height="16" alt=""> [LottieGo](https://lottiego.com/black-friday?utm_source=gh-mrs&utm_medium=github&utm_campaign=bf2026) | Mac app that shrinks Lottie files and exports them as MP4, MOV or GIF. | 50% off Pro lifetime, $4.99 → $2.49 |  | Dec 6 | [details](https://bf26-deals.pages.dev/deal/lottiego/) |
 | <img src="https://www.google.com/s2/favicons?domain=nextlimit.com&sz=32" width="16" height="16" alt=""> [Next Limit Maxwell](https://nextlimit.com/) | Maxwell renderer and RealFlow fluid simulation software. | 50% off all editions of rendering and simulation tools |  | Dec 3 | [details](https://bf26-deals.pages.dev/deal/nextlimitmaxwell/) |
 | <img src="https://www.google.com/s2/favicons?domain=designtech.so&sz=32" width="16" height="16" alt=""> [QuickTools](https://designtech.so/) | Set of design utilities from DesignTech. | What you get: 50% off QuickTools. |  |  | [details](https://bf26-deals.pages.dev/deal/quicktools/) |
-| <img src="https://www.google.com/s2/favicons?domain=sipapp.io&sz=32" width="16" height="16" alt=""> [Sip](https://sipapp.io/blackfriday/) | Native macOS color picker for collecting, organizing and sharing colors and palettes. | 50% off | `BLACKFRIDAY26` `CYBERMONDAY26` | Dec 2 | [details](https://bf26-deals.pages.dev/deal/sip/) |
 | <img src="https://www.google.com/s2/favicons?domain=cascadeur.com&sz=32" width="16" height="16" alt=""> [Cascadeur](https://cascadeur.com/) | Physics-assisted 3D character animation software. | **Soon.** 40% off the first year of Indie, Pro or Teams |  | Dec 7 | [details](https://bf26-deals.pages.dev/deal/cascadeur/) |
 | <img src="https://www.google.com/s2/favicons?domain=crafttor.com&sz=32" width="16" height="16" alt=""> [Crafttor](https://crafttor.com/pricing) | Figma plugins for motion, image and PSD import, and audio. | Up to 40% off design plugins and motion tools | `BLACKFRIDAY25` `BLACKFRIDAY30` `BLACKFRIDAY40` |  | [details](https://bf26-deals.pages.dev/deal/crafttor/) |
 | <img src="https://www.google.com/s2/favicons?domain=moho.lostmarble.com&sz=32" width="16" height="16" alt=""> [Moho](https://moho.lostmarble.com/) | 2D animation software with bone rigging, Debut and Pro editions. | **Soon.** 40% off Debut and Pro 2D animation software | `BLACKFRIDAY` |  | [details](https://bf26-deals.pages.dev/deal/moho/) |
@@ -88,8 +87,6 @@
 
 | Product | What it is | Offer | Code | Ends | |
 |---|---|---|---|---|---|
-| <img src="https://www.google.com/s2/favicons?domain=itch.io&sz=32" width="16" height="16" alt=""> [Store Shot Preflight](https://itch.io/s/227947/store-shot-preflight-black-friday-offer?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | Offline checker for App Store screenshot sizes, transparency and missing locales. | 75% OFF one-time ($19 → $4.75) |  | Dec 2 | [details](https://bf26-deals.pages.dev/deal/storeshotpreflight/) |
-| <img src="https://www.google.com/s2/favicons?domain=textmock.com&sz=32" width="16" height="16" alt=""> [Textmock](https://textmock.com/pricing) | Creates iMessage-style chat mockups and exports them as images or videos. | 50% off Pro for 12 months, $5 → $2.50/mo | `TEXTMOCKBF26` | Dec 2 | [details](https://bf26-deals.pages.dev/deal/textmock/) |
 | <img src="https://www.google.com/s2/favicons?domain=giglabo.com&sz=32" width="16" height="16" alt=""> [Heretic Lazy Shot](https://giglabo.com/heretic/applications/heretic-lazy-shot?utm_source=mrs-black-friday-deals#pricing) | Screenshot tool with annotation, beautifying and an MCP server for AI agents. | 30% off every lifetime license: 1 device €14.99 → €10.49, 3 devices €29.99 → €20.99 | `BF2026` | Dec 31 | [details](https://bf26-deals.pages.dev/deal/hereticlazyshot/) |
 
 ## Stock Photos, Video & Music
@@ -97,7 +94,6 @@
 | Product | What it is | Offer | Code | Ends | |
 |---|---|---|---|---|---|
 | <img src="https://www.google.com/s2/favicons?domain=assetstore.unity.com&sz=32" width="16" height="16" alt=""> [Unity Asset Store](https://assetstore.unity.com) | Real-time volumetric fog for Unity URP. | 50% off select game assets, flash offers up to 95% off |  | Dec 9 | [details](https://bf26-deals.pages.dev/deal/unityassetstore/) |
-| <img src="https://www.google.com/s2/favicons?domain=itch.io&sz=32" width="16" height="16" alt=""> [FalconKipper asset packs](https://itch.io/s/222266/creator-day-black-friday-2026) | Isometric pixel art asset packs and Aseprite add-ons. | 90% off all asset packs, most under $2 |  | Dec 2 | [details](https://bf26-deals.pages.dev/deal/falconkipperassetpacks/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.gameart2d.com&sz=32" width="16" height="16" alt=""> [GameArt2D](https://www.gameart2d.com) | 2D game sprites, tilesets, backgrounds and UI kits. | 90% off individual assets, 50% off bundles |  | Dec 5 | [details](https://bf26-deals.pages.dev/deal/gameart2d/) |
 | <img src="https://www.google.com/s2/favicons?domain=itch.io&sz=32" width="16" height="16" alt=""> [Mirabilis 2D assets](https://itch.io/s/222657/black-friday-exclusive-70-deal-) | 2D game art assets. | 70% off all items on itch.io |  |  | [details](https://bf26-deals.pages.dev/deal/mirabilis2dassets/) |
 | <img src="https://www.google.com/s2/favicons?domain=bigshadex.itch.io&sz=32" width="16" height="16" alt=""> [PulseLite Complete: 408 Game UI Sounds](https://bigshadex.itch.io/pulselite-complete) | 408 game UI sound effects in WAV and OGG with a Godot script. | 60% off: US$13.99 → $5.60, one-time purchase |  | Dec 13 | [details](https://bf26-deals.pages.dev/deal/pulselitecomplete/) |
@@ -109,11 +105,15 @@
 | <img src="https://www.google.com/s2/favicons?domain=artlist.io&sz=32" width="16" height="16" alt=""> [Artlist](https://artlist.io/pricing) | Royalty-free music, sound effects, stock footage and creative assets. | 40% off yearly plans plus 2x credits first month |  |  | [details](https://bf26-deals.pages.dev/deal/artlist/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.envato.com&sz=32" width="16" height="16" alt=""> [Envato](https://www.envato.com/) | Subscription library of templates, stock media, fonts and graphics. | What you get: Up to 40% off Envato. |  |  | [details](https://bf26-deals.pages.dev/deal/envato/) |
 | <img src="https://www.google.com/s2/favicons?domain=greyscalegorilla.com&sz=32" width="16" height="16" alt=""> [Greyscalegorilla](https://greyscalegorilla.com/) | Materials, HDRIs and Cinema 4D plugins for 3D artists. | 40% off annual 3D asset subscriptions |  |  | [details](https://bf26-deals.pages.dev/deal/greyscalegorilla/) |
-| <img src="https://www.google.com/s2/favicons?domain=itch.io&sz=32" width="16" height="16" alt=""> [Integer Overflow 3D packs](https://itch.io/s/216757/black-friday-sale) | 3D asset packs for indie game developers. | **Soon.** 40% off eight paid 3D packs |  | Dec 2 | [details](https://bf26-deals.pages.dev/deal/integeroverflow3dpacks/) |
 | <img src="https://www.google.com/s2/favicons?domain=kitbash3d.com&sz=32" width="16" height="16" alt=""> [Kitbash3D](https://kitbash3d.com/) | Kitbashing 3D asset library for environments and concept art. | 40% off annual 3D asset subscriptions |  |  | [details](https://bf26-deals.pages.dev/deal/kitbash3d/) |
-| <img src="https://www.google.com/s2/favicons?domain=www.blenderkit.com&sz=32" width="16" height="16" alt=""> [BlenderKit](https://www.blenderkit.com/) | Asset library of models, materials and HDRIs inside Blender. | 33% off 3D asset subscriptions |  | Dec 2 | [details](https://bf26-deals.pages.dev/deal/blenderkit/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.printables.com&sz=32" width="16" height="16" alt=""> [Printables](https://www.printables.com) | 3D printing model marketplace. | 30% off creators' store models |  |  | [details](https://bf26-deals.pages.dev/deal/printables/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.thepixellab.net&sz=32" width="16" height="16" alt=""> [The Pixel Lab](https://www.thepixellab.net/) | VFX assets and materials for Octane, Redshift and Unreal Engine. | **Soon.** 30% off all VFX assets and materials | `FALL30` |  | [details](https://bf26-deals.pages.dev/deal/thepixellab/) |
 | <img src="https://www.google.com/s2/favicons?domain=x.com&sz=32" width="16" height="16" alt=""> [The Pose Archives](https://x.com/theposearchives) | Pose reference packs for artists. | 30% off on Gumroad and Ko-fi |  |  | [details](https://bf26-deals.pages.dev/deal/theposearchives/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.123rf.com&sz=32" width="16" height="16" alt=""> [123RF](https://www.123rf.com) | Stock photos, vectors, video and audio. | 20% off all plans |  |  | [details](https://bf26-deals.pages.dev/deal/123rf/) |
 | <img src="https://www.google.com/s2/favicons?domain=flippednormals.com&sz=32" width="16" height="16" alt=""> [FlippedNormals](https://flippednormals.com/) | Marketplace for 3D assets, Blender add-ons and art tutorials. | Discounted Blender add-ons and bundles rotate every 48h |  | Dec 6 | [details](https://bf26-deals.pages.dev/deal/flippednormals/) |
+
+## More
+
+| Product | What it is | Offer | Code | Ends | |
+|---|---|---|---|---|---|
+| <img src="https://www.google.com/s2/favicons?domain=video2docs.com&sz=32" width="16" height="16" alt=""> [video2docs](https://video2docs.com/?utm_source=dev.express&utm_medium=github&utm_campaign=black-friday-2026) |  | 30% off | `BLACKFRIDAY30` |  | [details](https://bf26-deals.pages.dev/deal/video2docs/) |

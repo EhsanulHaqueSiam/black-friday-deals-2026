@@ -1,7 +1,7 @@
 > [!NOTE]
 > - 本清單為 [trungdq88/Awesome-Black-Friday-Cyber-Monday](https://github.com/trungdq88/Awesome-Black-Friday-Cyber-Monday) 的中文翻譯，僅供輔助閱讀。
 > - 翻譯由 Claude Sonnet 5.5（`claude-sonnet-5-5`）自動產生，建議搭配原版查看，如有歧異以原版為準。
-> - 中文版最後更新：2026-12-01 23:05（UTC+8）
+> - 中文版最後更新：2026-12-02 21:13（UTC+8）
 
 <!-- translation-body -->
 
@@ -433,7 +433,7 @@
 | 📜 | [Wispim: Voice Teleprompter](https://wispim.com/black-friday) | 適用於 iPhone、iPad 和 Mac 的提詞機，會跟隨你的聲音：你說話時稿件自動捲動，你思考時則會等待。可以浮動顯示在相機應用程式上方。 | **50% OFF Lifetime Pro**（一次性購買）：~~$199.99~~ **$99.99**，無需折扣碼。**11/27–30, 2026**。12/1 恢復為 $199.99。 |
 | 📍 | [Placify](https://apps.apple.com/us/app/placify-map-trip-planner/id6739698007) | iPhone 和 iPad 的個人地圖與旅程規劃工具：從任何連結儲存地點，用你的方式加上標籤，並將它們變成逐日行程。 | **40% OFF Pro Lifetime**（一次性購買），**至 2026 年 12 月 1 日**。美國定價：**$49.99 → $29.99 USD**；各地區價格不同。無需折扣碼。 |
 | 🎞️ | [Becoming](https://becoming.pics/#plus) | 進度照片縮時應用程式：它會對齊相隔數天拍攝的照片（臉部、健身、植物、房間），讓縮時影片保持穩定。支援 Android，所有資料都留在手機上，無需帳號。 | **40% OFF Plus Forever**（一次性購買）：~~$39.99~~ **$23.99**，使用折扣碼 **BF2026**，透過 becoming.pics 上的 Get Plus 按鈕套用。**2026 年 11 月 27 日至 12 月 1 日** |
-| 🃏 | [JustFlip](https://just-flip.app/#black-friday) | 適用於 iPhone、iPad、Mac 和 Apple Watch 的間隔重複學習字卡。可匯入 Anki 牌組，透過 iCloud 同步且無需帳號，支援離線使用，無廣告。 | **所有 Pro 方案約 50% OFF**，**自 2026 年 11/20 起**。美國定價：終身方案（一次性購買）~~$24.99~~ **$12.99**；年繳方案首年 ~~$19.99~~ **$9.99**；月繳方案前 3 個月 ~~$3.99~~ **$1.99**/月（新訂閱者）。各地區價格不同。於應用程式內自動套用，無需折扣碼。 |
+| 🃏 | [JustFlip](https://just-flip.app/) | 適用於 iPhone、iPad、Mac 和 Apple Watch 的間隔重複記憶卡應用程式。可匯入 Anki 牌組，透過 iCloud 同步且無需帳號，支援離線使用，無廣告。 | **優惠已結束。** 黑色星期五特賣活動於 2026 年 11/20 – 11/30 舉行。 |
 | 🕰️ | [terce: The Focus Clock](https://apps.apple.com/app/id6812355608) | 放在筆電旁的 iPhone 全螢幕專注時鐘：八種精心設計的錶面可設定工作與休息時段，並記錄每日與每月的時數。 | 使用折扣碼 **TERCEBF26** 享**首年 50% OFF**（[兌換](https://apps.apple.com/redeem?ctx=offercodes&id=6812355608&code=TERCEBF26)）：年訂閱 $19.99 → $9.99，之後每年 $19.99。適用新訂閱者與回流訂閱者。至 12/1, 2026 止。 |
 | 📸 | [BatchMark](https://batchmark.dispatchcat.com/holiday-sale/) | BatchMark 能將照片組變成完整的故事：最多可批次為 100 張照片加浮水印，並提供藝術相框、Color Walk 卡片和 Photo Stories，全程在裝置端處理。 | 終身方案（一次性購買）**50% OFF**，**11/15 – 12/25, 2026**。美國定價：**$79.99 → $39.99 USD**；各地區價格不同。無需折扣碼，於應用程式內自動套用。年訂閱首年 **$19.99**（之後每年 $39.99），11/20, 2026 – 1/1, 2027。 |
 | 🧳 | [Fardel](https://fardelapp.com/?ref=Awesome-Black-Friday-Cyber-Monday) | 在 iPhone 上提供打包清單、逐日行程規劃、分攤費用，以及 70 多個國家的離線指南。免費方案，無需帳號，無廣告。 | **Black Friday：Pro 終身版（美國）50% OFF** — 一次性購買，2026 年 11 月 27 日 – 2027 年 1 月 1 日。**$79.99 → $39.99 USD**。各地區價格不同。折扣會在應用程式內自動套用；無需折扣碼。 |
