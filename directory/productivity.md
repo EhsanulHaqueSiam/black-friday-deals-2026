@@ -2,10 +2,10 @@
 
 [All categories](../README.md) · [Browse on the website](https://bf26-deals.pages.dev/c/productivity/) · [Suggest a deal](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/new?template=deal.yml)
 
-**93 live deals**, 30 with promo codes. Biggest discounts first. Last built 2026-12-03.
+**94 live deals**, 31 with promo codes. Biggest discounts first. Last built 2026-12-03.
 
 - [Notes & Writing](#notes--writing) (20)
-- [Tasks & Projects](#tasks--projects) (16)
+- [Tasks & Projects](#tasks--projects) (17)
 - [Calendar & Time Tracking](#calendar--time-tracking) (12)
 - [Focus & Habits](#focus--habits) (4)
 - [Reading & Knowledge](#reading--knowledge) (7)
@@ -50,6 +50,7 @@
 | <img src="https://www.google.com/s2/favicons?domain=heysidekick.app&sz=32" width="16" height="16" alt=""> [Sidekick](https://heysidekick.app/black-friday/?utm_source=awesome-bfcm&utm_medium=directory&utm_campaign=black-friday-2026) | Google Tasks inside AI chat apps and as a floating list on the Mac desktop. | 33% OFF Premium, paid once: $9 $6 with code BLACKFRIDAY | `BLACKFRIDAY` | Dec 4 | [details](https://bf26-deals.pages.dev/deal/sidekick/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.onethreadapp.com&sz=32" width="16" height="16" alt=""> [Onethread](https://www.onethreadapp.com/pricing/) | Project management for teams. | 30% off annual plans |  | Dec 31 | [details](https://bf26-deals.pages.dev/deal/onethread/) |
 | <img src="https://www.google.com/s2/favicons?domain=getradar.co&sz=32" width="16" height="16" alt=""> [Radar](https://getradar.co/) | Productivity utility for Mac. | 30% off Radar with code BF26, until Dec 15. | `BF26` | Dec 15 | [details](https://bf26-deals.pages.dev/deal/radar/) |
+| <img src="https://www.google.com/s2/favicons?domain=www.taskade.com&sz=32" width="16" height="16" alt=""> [Taskade](https://www.taskade.com/pricing) | One-prompt app builder with hosted apps, tasks, Taskade EVE agents, and automations. | 30% off first invoice on yearly plans | `CYBER` | Dec 31 | [details](https://bf26-deals.pages.dev/deal/taskade/) |
 | <img src="https://www.google.com/s2/favicons?domain=getmilestones.app&sz=32" width="16" height="16" alt=""> [Milestones - Project Management](https://getmilestones.app/) | Project management app built around timelines and milestones. | 25% off Milestones - Project Management lifetime license, until Dec 5. |  | Dec 5 | [details](https://bf26-deals.pages.dev/deal/milestones/) |
 | <img src="https://www.google.com/s2/favicons?domain=hustla.app&sz=32" width="16" height="16" alt=""> [Hustla](https://hustla.app/black-friday) | Productivity app for iPhone, iPad and Mac. | Pro Lifetime $39.99 → $19.99 |  | Dec 3 | [details](https://bf26-deals.pages.dev/deal/hustla/) |
 | <img src="https://www.google.com/s2/favicons?domain=getkanko.com&sz=32" width="16" height="16" alt=""> [Kanko](https://getkanko.com/?utm_source=boltai&utm_medium=directory&utm_campaign=kanko-cyber-monday) | Mac app for project and task management. | $5 one-time (was $12) |  | Dec 4 | [details](https://bf26-deals.pages.dev/deal/kanko/) |
