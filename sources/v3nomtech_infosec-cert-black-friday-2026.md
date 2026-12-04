@@ -20,7 +20,7 @@
 > Prices, codes and dates change without notice. **Always confirm on the vendor's checkout page before you pay.** Spot something wrong or a new deal? [Open an issue](../../issues/new/choose) or send a PR.
 
 <!-- DEALS:START -->
-**22 live** · **0 upcoming** · **14 not announced yet** · 15 expired — _statuses auto-refreshed Dec 02, 2026_
+**22 live** · **0 upcoming** · **14 not announced yet** · 15 expired — _statuses auto-refreshed Dec 04, 2026_
 
 ## ⭐ Featured deals
 
@@ -58,12 +58,12 @@
 | Status | Vendor | Offer | Discount | Code | Ends | Verified |
 |---|---|---|---|---|---|---|
 | 🔥 Ending soon | **[8kSec Academy](https://academy.8ksec.io/)** | On-demand mobile and AI security training (five certification tracks) with hands-on labs<br><sub>CAISR, CMSE, OMSE, CISR, CASR</sub> | 15% off all on-demand courses | `BLACKFRIDAY15` | Dec 04, 2026 | ✔️ vendor |
+| 🔥 Ending soon | **[pwn.guide](https://pwn.guide/pricing)** | Every plan incl. Lifetime — discount stays on renewals<br><sub>ℹ️ Card checkout only.</sub> | 20% off forever | `BLKFRI20` | Dec 05, 2026 | ✔️ vendor |
 | ✅ Live | **[AppSec.training](https://appsec.training)** | Application security, DevSecOps and secure SDLC training | 50% off | `blackfriday` | Dec 31, 2026 | ✔️ vendor |
 | ✅ Live | **[Blu Raven Academy](https://academy.bluraven.io/black-friday-2026)** | KQL, threat hunting & detection engineering courses<br><sub>ℹ️ Vendor shows a countdown but no end date (community lists say Nov 30).</sub> | Up to 40% off (most courses 40%, Advanced Threat Hunting 25%) | `BFCM25` | — | ✔️ vendor |
 | ✅ Live | **[Hexordia](https://learn.hexordia.com/s/store)** | Hexordia classes (on-demand and virtual live) and class vouchers<br><sub>HMFA, HDSC, HEWT, HIOT</sub><br><sub>ℹ️ Ends 11:59 PM ET on Dec 7.</sub> | 35% off | `26BF35` | Dec 07, 2026 | ✔️ vendor |
 | ✅ Live | **[Invictus Incident Response](https://www.invictus-ir.com/academy/plans)** | Invictus Academy cloud incident response training, Standard (labs) and Advanced (labs plus a course) plans<br><sub>ℹ️ First invoice only: first month on monthly plans, first year on yearly plans. Standard and Advanced plans only, Enterprise excluded. Ends 11:59 PM ET on Dec 7.</sub> | 20% off your first invoice | `BLACKFRIDAY26` | Dec 07, 2026 | ✔️ vendor |
 | ✅ Live | **[Practical Networking](https://classes.pracnet.net/courses/practical-tls)** | Practical TLS course<br><sub>ℹ️ Not mentioned on the vendor site; course page and checkout show $297 before a code is applied. Unconfirmed — check at checkout (community lists say ends Dec 6).</sub> | 83% off — $297 → $50 | `BF2026TLS` | — | ⚠️ unconfirmed |
-| ✅ Live | **[pwn.guide](https://pwn.guide/pricing)** | Every plan incl. Lifetime — discount stays on renewals<br><sub>ℹ️ Card checkout only.</sub> | 20% off forever | `BLKFRI20` | Dec 05, 2026 | ✔️ vendor |
 | ✅ Live | **[Red Team LLC (redteam.vip)](https://redteam.vip/courses/)** | Early-access pricing on 10 full-spectrum red team courses (physical entry, RFID & access control, social engineering, recon, reporting)<br><sub>ℹ️ Standing early-access price, not a Black Friday sale. Early buyers get every future video for their courses at no extra cost. Legal, Ethical & Regulatory Foundations goes from $99 to $199 on Dec 1; other courses move to full price as their videos are finished. Submitted by the course author.</sub> | $99 per course (full price $199–$399) · all 10 courses $799 | _auto_ | — | ✔️ vendor |
 
 ## 🧪 Labs & Platforms

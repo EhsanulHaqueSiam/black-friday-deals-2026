@@ -2,14 +2,14 @@
 
 [All categories](../README.md) · [Browse on the website](https://bf26-deals.pages.dev/c/hardware-electronics/) · [Suggest a deal](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/new?template=deal.yml)
 
-**491 live deals**, 39 with promo codes. Biggest discounts first. Last built 2026-12-03.
+**489 live deals**, 39 with promo codes. Biggest discounts first. Last built 2026-12-04.
 
 - [Phones, Tablets & Computers](#phones-tablets--computers) (93)
-- [Audio](#audio) (44)
+- [Audio](#audio) (43)
 - [Smart Home](#smart-home) (63)
 - [Accessories & Peripherals](#accessories--peripherals) (215)
 - [Cameras & Drones](#cameras--drones) (22)
-- [Retailer Sales](#retailer-sales) (54)
+- [Retailer Sales](#retailer-sales) (53)
 
 ## Phones, Tablets & Computers
 
@@ -132,7 +132,6 @@
 | <img src="https://www.google.com/s2/favicons?domain=www.amazon.com&sz=32" width="16" height="16" alt=""> [Sonos Beam Gen 2 Black Soundbar with Dolby Atmos](https://www.amazon.com/dp/B09GPYL7BJ) | Compact smart soundbar with Dolby Atmos. | 32% off |  |  | [details](https://bf26-deals.pages.dev/deal/sonosbeamgen2blacksoundbarwithdolbyatmos/) |
 | <img src="https://www.google.com/s2/favicons?domain=x.com&sz=32" width="16" height="16" alt=""> [strandberg guitars](https://x.com/strandbergGuit) | Ergonomic headless guitars. | Up to 30% off select models |  |  | [details](https://bf26-deals.pages.dev/deal/strandbergguitars/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.thonk.co.uk&sz=32" width="16" height="16" alt=""> [Thonk](https://www.thonk.co.uk/) | DIY synth kits and Eurorack parts. | Up to 30% off synth kits |  |  | [details](https://bf26-deals.pages.dev/deal/thonk/) |
-| <img src="https://www.google.com/s2/favicons?domain=www.walrusaudio.com&sz=32" width="16" height="16" alt=""> [Walrus Audio](https://www.walrusaudio.com/) | Guitar effects pedals. | 20% to 30% off pedals |  | Dec 3 | [details](https://bf26-deals.pages.dev/deal/walrusaudio/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.amazon.co.uk&sz=32" width="16" height="16" alt=""> [Samsung Galaxy Buds4 Pro](https://www.amazon.co.uk/dp/B0G58RTG6H) | Wireless noise-cancelling earbuds from Samsung. | 29% off |  |  | [details](https://bf26-deals.pages.dev/deal/samsunggalaxybuds4pro/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.amazon.com&sz=32" width="16" height="16" alt=""> [Beats Powerbeats Pro 2 Earbuds with HR Monitor](https://www.amazon.com/Beats-Powerbeats-Wireless-Bluetooth-Earbuds/dp/B0DT2344N3) | Wireless workout earbuds with heart rate tracking. | 28% off, $250 → $180 |  |  | [details](https://bf26-deals.pages.dev/deal/beatspowerbeatspro2earbudswithhrmonitor/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.amazon.com&sz=32" width="16" height="16" alt=""> [Soundcore Liberty 5 Pro by Anker ANC Wireless Earbuds](https://www.amazon.com/Soundcore-Liberty-Cancelling-Wireless-Earbuds/dp/B0GWLN8QT6) | Noise cancelling wireless earbuds from Anker Soundcore. | 24% off |  |  | [details](https://bf26-deals.pages.dev/deal/soundcoreliberty5probyankerancwirelessearbuds/) |
@@ -477,7 +476,6 @@
 
 | Product | What it is | Offer | Code | Ends | |
 |---|---|---|---|---|---|
-| <img src="https://www.google.com/s2/favicons?domain=www.aliexpress.com&sz=32" width="16" height="16" alt=""> [AliExpress](https://www.aliexpress.com/) | Online marketplace selling tech, home goods and fashion from China. | Up to 90% off tech, home and fashion |  | Dec 3 | [details](https://bf26-deals.pages.dev/deal/aliexpress/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.azafashions.com&sz=32" width="16" height="16" alt=""> [Aza Fashions Black Friday](https://www.azafashions.com/) | Online store for Indian designer clothing. | Up to 70% off select Indian designer wear. |  |  | [details](https://bf26-deals.pages.dev/deal/azafashionsblackfriday/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.macys.com&sz=32" width="16" height="16" alt=""> [Macy's Black Friday](https://www.macys.com/) | Department store selling apparel, jewelry, footwear and home goods. | Up to 70% off apparel, jewelry, footwear and home. |  |  | [details](https://bf26-deals.pages.dev/deal/macysblackfriday/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.adidas.com&sz=32" width="16" height="16" alt=""> [adidas Black Friday Sale: Up to 60% Off Shoes and Clothing](https://www.adidas.com/us/black_friday) | Sportswear brand selling shoes, clothing and accessories. | Up to 60% off, extra 15% off with code DM15 | `DM15` |  | [details](https://bf26-deals.pages.dev/deal/adidasblackfridaysale/) |

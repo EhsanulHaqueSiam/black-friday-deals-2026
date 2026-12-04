@@ -2,17 +2,16 @@
 
 [All categories](../README.md) · [Browse on the website](https://bf26-deals.pages.dev/c/gaming/) · [Suggest a deal](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/new?template=deal.yml)
 
-**123 live deals**, 14 with promo codes. Biggest discounts first. Last built 2026-12-03.
+**121 live deals**, 14 with promo codes. Biggest discounts first. Last built 2026-12-04.
 
-- [Game Stores & Sales](#game-stores--sales) (19)
+- [Game Stores & Sales](#game-stores--sales) (18)
 - [Game Subscriptions](#game-subscriptions) (2)
-- [Games & Apps](#games--apps) (102)
+- [Games & Apps](#games--apps) (101)
 
 ## Game Stores & Sales
 
 | Product | What it is | Offer | Code | Ends | |
 |---|---|---|---|---|---|
-| <img src="https://www.google.com/s2/favicons?domain=www.humblebundle.com&sz=32" width="16" height="16" alt=""> [Humble Store](https://www.humblebundle.com/store) | Digital store for PC games and DLC. | Up to 97% off nearly 3,000 games |  | Dec 3 | [details](https://bf26-deals.pages.dev/deal/humblestore/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.ea.com&sz=32" width="16" height="16" alt=""> [EA app](https://www.ea.com/sales/black-friday-sale-2026) | EA's PC store and launcher for Battlefield, The Sims, Mass Effect and more. | Up to 95% off PC games, $1 for the first subscription month |  |  | [details](https://bf26-deals.pages.dev/deal/eaapp/) |
 | <img src="https://www.google.com/s2/favicons?domain=us.gamesplanet.com&sz=32" width="16" height="16" alt=""> [Gamesplanet](https://us.gamesplanet.com/games/offers/blackfriday) | Official digital retailer of PC game keys since 2005. | Up to 95% off PC games, with new offers weekly |  |  | [details](https://bf26-deals.pages.dev/deal/gamesplanet/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.indiegala.com&sz=32" width="16" height="16" alt=""> [2K Flash Sale at IndieGala](https://www.indiegala.com/store/publisher-sale/2k) | Publisher sale on 2K PC games including Borderlands and Homeworld. | Up to 90% off |  |  | [details](https://bf26-deals.pages.dev/deal/2kflashsaleatindiegala/) |
@@ -119,7 +118,6 @@
 | <img src="https://www.google.com/s2/favicons?domain=x.com&sz=32" width="16" height="16" alt=""> [StreamGames](https://x.com/StreamGamesTV) | Interactive game shows for Twitch streams. | 30% off interactive game shows for livestreams |  |  | [details](https://bf26-deals.pages.dev/deal/streamgames/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.bestbuy.com&sz=32" width="16" height="16" alt=""> [Elden Ring: Tarnished Edition (Switch 2)](https://www.bestbuy.com/product/elden-ring-tarnished-edition-nintendo-switch-2/JXWPJ4489V) | Open-world action RPG for Nintendo Switch 2. | 25% off, lowest price ever |  |  | [details](https://bf26-deals.pages.dev/deal/eldenring/) |
 | <img src="https://www.google.com/s2/favicons?domain=gopaddock.gg&sz=32" width="16" height="16" alt=""> [GO (gopaddock.gg)](https://gopaddock.gg/pricing) | Sim racing setups and coaching platform. | 25% off the annual sim racing plan | `BF26` | Dec 6 | [details](https://bf26-deals.pages.dev/deal/go/) |
-| <img src="https://www.google.com/s2/favicons?domain=store.steampowered.com&sz=32" width="16" height="16" alt=""> [Hungry Horrors](https://store.steampowered.com/search/?term=Hungry%20Horrors) | Indie pixel art roguelike about monsters and British food. | 25% off the game on Steam |  | Dec 3 | [details](https://bf26-deals.pages.dev/deal/hungryhorrors/) |
 | <img src="https://www.google.com/s2/favicons?domain=x.com&sz=32" width="16" height="16" alt=""> [R-Type Tactics I and II Cosmos](https://x.com/rtypetactics) | Fleet strategy game. | 25% off on Steam |  |  | [details](https://bf26-deals.pages.dev/deal/rtypetacticsiandiicosmos/) |
 | <img src="https://www.google.com/s2/favicons?domain=x.com&sz=32" width="16" height="16" alt=""> [TJStats](https://x.com/TJStats) | Baseball stats and fantasy tools. | 25% off a new subscription | `TJBLACKFRIDAY` |  | [details](https://bf26-deals.pages.dev/deal/tjstats/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.eneba.com&sz=32" width="16" height="16" alt=""> [Grand Theft Auto VI (Xbox Series Digital Code)](https://www.eneba.com/us/xbox-grand-theft-auto-vi-xbox-series-x-s-xbox-live-key-united-states/gedonix?af_id=consoledeals5&currency=USD) | Open-world crime game for Xbox Series X\|S, sold as a digital code. | 23% off | `CD13` |  | [details](https://bf26-deals.pages.dev/deal/grandtheftautovi/) |

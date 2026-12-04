@@ -2,11 +2,11 @@
 
 [All categories](../README.md) · [Browse on the website](https://bf26-deals.pages.dev/c/hosting-cloud/) · [Suggest a deal](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/new?template=deal.yml)
 
-**132 live deals**, 53 with promo codes. Biggest discounts first. Last built 2026-12-03.
+**130 live deals**, 53 with promo codes. Biggest discounts first. Last built 2026-12-04.
 
-- [Domains](#domains) (16)
+- [Domains](#domains) (15)
 - [Web & WordPress Hosting](#web--wordpress-hosting) (37)
-- [PaaS & Serverless](#paas--serverless) (3)
+- [PaaS & Serverless](#paas--serverless) (2)
 - [VPS & Cloud Servers](#vps--cloud-servers) (63)
 - [Databases](#databases) (1)
 - [Cloud Storage & Backup](#cloud-storage--backup) (10)
@@ -20,7 +20,6 @@
 | <img src="https://www.google.com/s2/favicons?domain=shortdot.bond&sz=32" width="16" height="16" alt=""> [ShortDot Domains](https://shortdot.bond/black-friday) | Domain registry for .icu, .bond, .sbs, .cfd and other extensions. | 75% off premium domains |  | Dec 4 | [details](https://bf26-deals.pages.dev/deal/shortdotdomains/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.spaceship.com&sz=32" width="16" height="16" alt=""> [Spaceship](https://www.spaceship.com/) | Domain registrar with low-cost .com registration. | 67% off .com | `COM67` | Dec 4 | [details](https://bf26-deals.pages.dev/deal/spaceship/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.dynadot.com&sz=32" width="16" height="16" alt=""> [Dynadot](https://www.dynadot.com/black-friday-sale) | Domain registrar for registering, transferring and renewing domains. | .com $8.99 first year, TLDs from under €1 | `899COM` `BFCOM26` | Dec 6 | [details](https://bf26-deals.pages.dev/deal/dynadot/) |
-| <img src="https://www.google.com/s2/favicons?domain=ventraip.com.au&sz=32" width="16" height="16" alt=""> [VentraIP](https://ventraip.com.au/blog/black-friday-sale-2026/) | Australian domain registrar and web host. | 30% off new .com registrations |  | Dec 3 | [details](https://bf26-deals.pages.dev/deal/ventraip/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.atom.com&sz=32" width="16" height="16" alt=""> [Atom](https://www.atom.com/black-friday-sale) | Domain marketplace and registrar for premium and standard names. | .com $16.20 → $5, 25% off premium domains | `BFCOM` | Dec 7 | [details](https://bf26-deals.pages.dev/deal/atom/) |
 | <img src="https://www.google.com/s2/favicons?domain=creatednames.com&sz=32" width="16" height="16" alt=""> [CreatedNames](https://CreatedNames.com) | Marketplace of premium brandable domain names. | 25% off premium domains |  |  | [details](https://bf26-deals.pages.dev/deal/creatednames/) |
 | <img src="https://www.google.com/s2/favicons?domain=sudos.com&sz=32" width="16" height="16" alt=""> [Sudos](https://sudos.com/pricing) | Domain portfolio management tool. | 25% off |  | Dec 31 | [details](https://bf26-deals.pages.dev/deal/sudos/) |
@@ -81,7 +80,6 @@
 |---|---|---|---|---|---|
 | <img src="https://www.google.com/s2/favicons?domain=bithut.app&sz=32" width="16" height="16" alt=""> [BitHut](https://bithut.app/pricing) | Hosting for apps, bots and sites that AI coding tools deploy. | 58% OFF Plus for 3 months, code SHASHANKT2-A8S89Y ($12 → $5/mo, new customers) (Nov 24… | `SHASHANKT2-A8S89Y` | Dec 7 | [details](https://bf26-deals.pages.dev/deal/bithut/) |
 | <img src="https://www.google.com/s2/favicons?domain=dochost.io&sz=32" width="16" height="16" alt=""> [dochost](https://dochost.io/) | Hosting service for documentation sites. | 30% off the first year of Pro or Max yearly with code BLACKFRIDAY30. | `BLACKFRIDAY30` | Dec 6 | [details](https://bf26-deals.pages.dev/deal/dochost/) |
-| <img src="https://www.google.com/s2/favicons?domain=oec.sh&sz=32" width="16" height="16" alt=""> [OEC.sh](https://oec.sh) | Managed Odoo hosting. | 2 years of managed Odoo hosting for the price of 1 |  | Dec 3 | [details](https://bf26-deals.pages.dev/deal/oecsh/) |
 
 ## VPS & Cloud Servers
 

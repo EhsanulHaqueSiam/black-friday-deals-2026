@@ -2,14 +2,15 @@
 
 [All categories](../README.md) · [Browse on the website](https://bf26-deals.pages.dev/c/marketing-sales/) · [Suggest a deal](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/new?template=deal.yml)
 
-**151 live deals**, 60 with promo codes. Biggest discounts first. Last built 2026-12-03.
+**146 live deals**, 57 with promo codes. Biggest discounts first. Last built 2026-12-04.
 
-- [SEO](#seo) (42)
-- [Email Marketing & Newsletters](#email-marketing--newsletters) (17)
-- [Social Media](#social-media) (30)
+- [SEO](#seo) (40)
+- [Email Marketing & Newsletters](#email-marketing--newsletters) (14)
+- [Social Media](#social-media) (29)
 - [Ads, Leads & Outreach](#ads-leads--outreach) (41)
 - [CRM & Sales](#crm--sales) (11)
 - [Web Analytics](#web-analytics) (10)
+- [More](#more) (1)
 
 ## SEO
 
@@ -31,8 +32,6 @@
 | <img src="https://www.google.com/s2/favicons?domain=rankmath.com&sz=32" width="16" height="16" alt=""> [Rank Math](https://rankmath.com/) | SEO plugin for WordPress. | Up to 50% off PRO licenses |  |  | [details](https://bf26-deals.pages.dev/deal/rankmath/) |
 | <img src="https://www.google.com/s2/favicons?domain=seoant.com&sz=32" width="16" height="16" alt=""> [SEOAnt](https://seoant.com/) | SEO optimization app for online stores. | 50% off all plans |  |  | [details](https://bf26-deals.pages.dev/deal/seoant/) |
 | <img src="https://www.google.com/s2/favicons?domain=thinkrank.ai&sz=32" width="16" height="16" alt=""> [ThinkRank](https://thinkrank.ai/pricing/) | WordPress plugin to track and optimize AI search traffic. | 50% off every PRO plan |  |  | [details](https://bf26-deals.pages.dev/deal/thinkrank/) |
-| <img src="https://www.google.com/s2/favicons?domain=trueranker.com&sz=32" width="16" height="16" alt=""> [TrueRanker](https://trueranker.com/black-friday/) | Keyword rank tracker. | 50% off annual plans first year, 25% off monthly |  | Dec 3 | [details](https://bf26-deals.pages.dev/deal/trueranker/) |
-| <img src="https://www.google.com/s2/favicons?domain=lowfruits.io&sz=32" width="16" height="16" alt=""> [LowFruits](https://lowfruits.io) | Keyword research tool for low-competition keywords. | 40% off, Standard $149.40/yr |  | Dec 3 | [details](https://bf26-deals.pages.dev/deal/lowfruits/) |
 | <img src="https://www.google.com/s2/favicons?domain=outlierkit.com&sz=32" width="16" height="16" alt=""> [OutlierKit](https://outlierkit.com/resources/black-friday/) | YouTube research tool for outlier videos, keywords and competitor channels. | 40% off any plan, including lifetime | `BFCM40` | Dec 5 | [details](https://bf26-deals.pages.dev/deal/outlierkit/) |
 | <img src="https://www.google.com/s2/favicons?domain=outpublished.com&sz=32" width="16" height="16" alt=""> [Outpublished](https://outpublished.com/black-friday?utm_source=tonybf) | Finds competitor pages you lack, alerts on new ones and writes a brief for each gap. | 40% off every plan, Starter $39 → $23/mo |  | Dec 4 | [details](https://bf26-deals.pages.dev/deal/outpublished/) |
 | <img src="https://www.google.com/s2/favicons?domain=sitebulb.com&sz=32" width="16" height="16" alt=""> [Sitebulb](https://sitebulb.com/) | Website crawler for technical SEO audits. | 40% off annual Pro Desktop and Cloud plans. |  |  | [details](https://bf26-deals.pages.dev/deal/sitebulb/) |
@@ -69,9 +68,6 @@
 | <img src="https://www.google.com/s2/favicons?domain=moosend.com&sz=32" width="16" height="16" alt=""> [Moosend](https://moosend.com/) | Email marketing and automation platform. | 50% off the Pro plan | `BFCM50` |  | [details](https://bf26-deals.pages.dev/deal/moosend/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.warmy.io&sz=32" width="16" height="16" alt=""> [Warmy](https://www.warmy.io) | Email warm-up and deliverability testing. | 50% off annual plans |  | Dec 4 | [details](https://bf26-deals.pages.dev/deal/warmy/) |
 | <img src="https://www.google.com/s2/favicons?domain=try.activecampaign.com&sz=32" width="16" height="16" alt=""> [ActiveCampaign](https://try.activecampaign.com/prices) | Email marketing automation with a built-in CRM. | 40% off for new subscribers |  |  | [details](https://bf26-deals.pages.dev/deal/activecampaign/) |
-| <img src="https://www.google.com/s2/favicons?domain=swifterm.com&sz=32" width="16" height="16" alt=""> [SwiftERM](https://swifterm.com/black-friday/?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | Ecommerce email that picks each customer's likely next purchase and sends it. | 40% off first 12 monthly payments | `BLACKFRIDAY26` | Dec 3 | [details](https://bf26-deals.pages.dev/deal/swifterm/) |
-| <img src="https://www.google.com/s2/favicons?domain=waitlyze.com&sz=32" width="16" height="16" alt=""> [Waitlyze](https://waitlyze.com/pricing) | Branded waitlist pages with referrals, launch emails and signup analytics. | 40% off first year of Pro, $119 → $71.40 | `BFCM2026` | Dec 3 | [details](https://bf26-deals.pages.dev/deal/waitlyze/) |
-| <img src="https://www.google.com/s2/favicons?domain=try.getresponsetoday.com&sz=32" width="16" height="16" alt=""> [GetResponse](https://try.getresponsetoday.com/coupon) | Email marketing, automation and landing pages. | 30% off yearly plans, 15% off monthly |  | Dec 3 | [details](https://bf26-deals.pages.dev/deal/getresponse/) |
 | <img src="https://www.google.com/s2/favicons?domain=sequenzy.com&sz=32" width="16" height="16" alt=""> [Sequenzy](https://sequenzy.com/black-friday?utm_source=awesome-bfcm) | Email marketing for SaaS and stores: newsletters, sequences and transactional email. | 30% off annual plans | `BLACKFRIDAY` |  | [details](https://bf26-deals.pages.dev/deal/sequenzy/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.mailerlite.com&sz=32" width="16" height="16" alt=""> [MailerLite](https://www.mailerlite.com/pricing) | Email marketing with newsletters, automations and landing pages. | 26% off annual plans, from $144 → $107/yr | `LITEFRIDAY26` | Dec 18 | [details](https://bf26-deals.pages.dev/deal/mailerlite/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.beehiiv.com&sz=32" width="16" height="16" alt=""> [Beehiiv](https://www.beehiiv.com/) | Platform to write, grow and monetize email newsletters. | 20% off annual plans | `BFCM2026` |  | [details](https://bf26-deals.pages.dev/deal/beehiiv/) |
@@ -90,7 +86,6 @@
 | <img src="https://www.google.com/s2/favicons?domain=circleboom.com&sz=32" width="16" height="16" alt=""> [Circleboom](https://circleboom.com) | X and social media management tools. | 50% off |  |  | [details](https://bf26-deals.pages.dev/deal/circleboom/) |
 | <img src="https://www.google.com/s2/favicons?domain=highadvocacy.com&sz=32" width="16" height="16" alt=""> [HighAdvocacy](https://highadvocacy.com/pricing/) | Employee advocacy platform for sharing company content on social media. | Up to 50% off yearly plans |  | Dec 4 | [details](https://bf26-deals.pages.dev/deal/highadvocacy/) |
 | <img src="https://www.google.com/s2/favicons?domain=owlkonnect.com&sz=32" width="16" height="16" alt=""> [OwlKonnect](http://owlkonnect.com) | Social media planner and scheduler for up to 10 accounts. | 50% off year one of any annual plan, from $3.75/mo |  |  | [details](https://bf26-deals.pages.dev/deal/owlkonnect/) |
-| <img src="https://www.google.com/s2/favicons?domain=www.posteady.com&sz=32" width="16" height="16" alt=""> [Posteady](https://www.posteady.com/black-friday?promo=BF26&utm_source=awesome-bfcm&utm_medium=referral&utm_campaign=bf2026) | AI workspace that turns links or ideas into Instagram and LinkedIn carousels. | 50% off annual plans, Creator $14.50/mo | `BF26` | Dec 3 | [details](https://bf26-deals.pages.dev/deal/posteady/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.socialchamp.com&sz=32" width="16" height="16" alt=""> [Social Champ](https://www.socialchamp.com/offers/) | Social media scheduling and analytics. | 50% off yearly or 40% off first 3 months | `BFCM26` | Dec 31 | [details](https://bf26-deals.pages.dev/deal/socialchamp/) |
 | <img src="https://www.google.com/s2/favicons?domain=x.com&sz=32" width="16" height="16" alt=""> [SuprPost](https://x.com/aniketmohite_14) | Social media scheduler for Instagram, LinkedIn, X, YouTube and more. | 50% off your first 12 months |  |  | [details](https://bf26-deals.pages.dev/deal/suprpost/) |
 | <img src="https://www.google.com/s2/favicons?domain=tlinky.com&sz=32" width="16" height="16" alt=""> [TLinky](https://tlinky.com/pricing/) | URL shortener, QR codes and link-in-bio pages. | 50% off | `BF50` | Dec 10 | [details](https://bf26-deals.pages.dev/deal/tlinky/) |
@@ -191,3 +186,9 @@
 | <img src="https://www.google.com/s2/favicons?domain=usefathom.com&sz=32" width="16" height="16" alt=""> [Fathom Analytics](https://usefathom.com/docs/account/discount-code) | Privacy-focused, cookieless website analytics. | $10 credit on your first bill |  |  | [details](https://bf26-deals.pages.dev/deal/fathomanalytics/) |
 | <img src="https://www.google.com/s2/favicons?domain=powers4ga.com&sz=32" width="16" height="16" alt=""> [Powers4GA](https://powers4ga.com/?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026#pricing) | Google Analytics 4 dashboard showing which traffic sources bring in revenue. | Lifetime $39 for the first 4, then $49 |  | Dec 31 | [details](https://bf26-deals.pages.dev/deal/powers4ga/) |
 | <img src="https://www.google.com/s2/favicons?domain=taglinc.com&sz=32" width="16" height="16" alt=""> [TagLinc](https://taglinc.com/black-friday) | Server-side tracking and GTM hosting. | Pro Yearly $150 → $30, 100 spots | `BF80` |  | [details](https://bf26-deals.pages.dev/deal/taglinc/) |
+
+## More
+
+| Product | What it is | Offer | Code | Ends | |
+|---|---|---|---|---|---|
+| <img src="https://www.google.com/s2/favicons?domain=agentceres.com&sz=32" width="16" height="16" alt=""> [AgentCeres](https://agentceres.com/pricing) |  | Up to 60% OFF the first 3 months, no code needed: Basic $15 $9/mo, Pro $39 $19.50/mo,… |  | Dec 5 | [details](https://bf26-deals.pages.dev/deal/agentceres/) |

@@ -2,13 +2,13 @@
 
 [All categories](../README.md) · [Browse on the website](https://bf26-deals.pages.dev/c/security-privacy/) · [Suggest a deal](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/new?template=deal.yml)
 
-**70 live deals**, 18 with promo codes. Biggest discounts first. Last built 2026-12-03.
+**64 live deals**, 15 with promo codes. Biggest discounts first. Last built 2026-12-04.
 
-- [VPN](#vpn) (20)
+- [VPN](#vpn) (19)
 - [Password Managers](#password-managers) (6)
-- [Antivirus & Security Suites](#antivirus--security-suites) (24)
+- [Antivirus & Security Suites](#antivirus--security-suites) (20)
 - [Privacy & Data Removal](#privacy--data-removal) (10)
-- [Secure Email & Storage](#secure-email--storage) (10)
+- [Secure Email & Storage](#secure-email--storage) (9)
 
 ## VPN
 
@@ -24,7 +24,6 @@
 | <img src="https://www.google.com/s2/favicons?domain=www.cyberghostvpn.com&sz=32" width="16" height="16" alt=""> [CyberGhost](https://www.cyberghostvpn.com/) | VPN with over 11,000 servers in 100 countries. | 83% off 28-month plan, $2.19/mo |  |  | [details](https://bf26-deals.pages.dev/deal/cyberghost/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.cyberghostvpn.com&sz=32" width="16" height="16" alt=""> [CyberGhost VPN](https://www.cyberghostvpn.com/en_US/pricing) | VPN service for computers, phones and browsers. | 83% off |  |  | [details](https://bf26-deals.pages.dev/deal/cyberghostvpn/) |
 | <img src="https://www.google.com/s2/favicons?domain=nordvpn.com&sz=32" width="16" height="16" alt=""> [NordVPN](https://nordvpn.com/black-friday/) | VPN service for private browsing across devices. | Up to 78% off 2-year plans plus 3 extra months |  | Dec 9 | [details](https://bf26-deals.pages.dev/deal/nordvpn/) |
-| <img src="https://www.google.com/s2/favicons?domain=airvpn.org&sz=32" width="16" height="16" alt=""> [AirVPN](https://airvpn.org/) | VPN service built on OpenVPN and WireGuard with no-log policy. | Up to 74% off vs the monthly plan |  | Dec 3 | [details](https://bf26-deals.pages.dev/deal/airvpn/) |
 | <img src="https://www.google.com/s2/favicons?domain=us.norton.com&sz=32" width="16" height="16" alt=""> [Norton VPN](https://us.norton.com/products/norton-vpn) | VPN service from Norton for private browsing, including on public Wi-Fi. | Up to 72% off plus 3 months free, from $2.59/mo |  |  | [details](https://bf26-deals.pages.dev/deal/nortonvpn/) |
 | <img src="https://www.google.com/s2/favicons?domain=protonvpn.com&sz=32" width="16" height="16" alt=""> [Proton VPN](https://protonvpn.com/black-friday) | Open-source Swiss VPN service. | 70% off VPN Plus 1-year, $2.99/mo |  |  | [details](https://bf26-deals.pages.dev/deal/protonvpn/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.tunnelbear.com&sz=32" width="16" height="16" alt=""> [TunnelBear](https://www.tunnelbear.com/) | Simple VPN service for desktop, mobile and browsers. | 70% off all plans |  |  | [details](https://bf26-deals.pages.dev/deal/tunnelbear/) |
@@ -59,17 +58,13 @@
 | <img src="https://www.google.com/s2/favicons?domain=www.avast.com&sz=32" width="16" height="16" alt=""> [Avast](https://www.avast.com/) | Antivirus and security suite for computers and phones. | 60% off first year, from $31.20 |  |  | [details](https://bf26-deals.pages.dev/deal/avast/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.avg.com&sz=32" width="16" height="16" alt=""> [AVG](https://www.avg.com/) | Antivirus and internet security software. | 60% off Internet Security and Ultimate, from $31.20/yr |  |  | [details](https://bf26-deals.pages.dev/deal/avg/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.eset.com&sz=32" width="16" height="16" alt=""> [ESET](https://www.eset.com/us/home/) | Antivirus and internet security for home devices. | 50% off home security plans |  |  | [details](https://bf26-deals.pages.dev/deal/eset/) |
-| <img src="https://www.google.com/s2/favicons?domain=www.eset.com&sz=32" width="16" height="16" alt=""> [ESET HOME Security](https://www.eset.com/us/home/protection-plans/) | Antivirus and security suite for home devices. | Up to 50% off plans |  | Dec 3 | [details](https://bf26-deals.pages.dev/deal/esethomesecurity/) |
 | <img src="https://www.google.com/s2/favicons?domain=exposuredrift.com&sz=32" width="16" height="16" alt=""> [ExposureDrift](https://exposuredrift.com?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | Attack surface monitoring with JS secret scanning and external API inventory. | 50% off the first year for early users |  | Dec 14 | [details](https://bf26-deals.pages.dev/deal/exposuredrift/) |
 | <img src="https://www.google.com/s2/favicons?domain=offer.intego.com&sz=32" width="16" height="16" alt=""> [Intego ONE Mac security suite](https://offer.intego.com/MacGMPBBF_g2biyw6xv) | Mac antivirus, firewall and privacy suite. | About 50% off, €66 for 2 years |  |  | [details](https://bf26-deals.pages.dev/deal/integoonemacsecuritysuite/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.malwarebytes.com&sz=32" width="16" height="16" alt=""> [Malwarebytes](https://www.malwarebytes.com/) | Anti-malware and device protection. | Up to 50% off Premium and Ultimate plans |  |  | [details](https://bf26-deals.pages.dev/deal/malwarebytes/) |
 | <img src="https://www.google.com/s2/favicons?domain=scanify.to&sz=32" width="16" height="16" alt=""> [Scanify](https://scanify.to/pricing?ref=Awesome-Black-Friday-Cyber-Monday) | Scores links, files, QR codes and IPs using 95+ antivirus engines and a sandbox. | 50% off lifetime Pro, $29 → $14.50 | `BLACKFRIDAY` `BFPRO` | Dec 9 | [details](https://bf26-deals.pages.dev/deal/scanify/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.vulnsy.com&sz=32" width="16" height="16" alt=""> [Vulnsy](https://www.vulnsy.com/) | Vulnerability scanning and security testing platform. | 50% off Pro for 6 months | `BLACKFRIDAY` | Dec 31 | [details](https://bf26-deals.pages.dev/deal/vulnsy/) |
-| <img src="https://www.google.com/s2/favicons?domain=bountysecurity.ai&sz=32" width="16" height="16" alt=""> [Burp Bounty Pro](https://bountysecurity.ai/products/burp-bounty) | Burp Suite extension that automates vulnerability scanning. | 40% off first year of yearly plan | `BLACKFRIDAY26` | Dec 3 | [details](https://bf26-deals.pages.dev/deal/burpbountypro/) |
-| <img src="https://www.google.com/s2/favicons?domain=bountysecurity.ai&sz=32" width="16" height="16" alt=""> [Burp Bounty Server](https://bountysecurity.ai/pages/burp-bounty-server) | Standalone vulnerability scanner with a REST API and MCP integration. | 40% off first year | `BLACKFRIDAY26` | Dec 3 | [details](https://bf26-deals.pages.dev/deal/burpbountyserver/) |
 | <img src="https://www.google.com/s2/favicons?domain=jutsu.ai&sz=32" width="16" height="16" alt=""> [Jutsu](https://jutsu.ai/cyberweek?ref=Awesome-Black-Friday-Cyber-Monday) | Cybersecurity platform with threat detection, pentesting and SOC 2 readiness. | 33% OFF annual plans, e.g |  | Dec 4 | [details](https://bf26-deals.pages.dev/deal/jutsu/) |
 | <img src="https://www.google.com/s2/favicons?domain=okaytab.app&sz=32" width="16" height="16" alt=""> [OkayTab](https://okaytab.app/) | Browser extension that blocks fake shops, phishing and scam sites before you type. | 30% off your first period, yearly $16.09 | `BLACKFRIDAY2026` | Dec 5 | [details](https://bf26-deals.pages.dev/deal/okaytab/) |
-| <img src="https://www.google.com/s2/favicons?domain=tinyshield.proxyman.com&sz=32" width="16" height="16" alt=""> [TinyShield](https://tinyshield.proxyman.com/pricing) | App firewall and network monitor for macOS. | 30% off all plans, lifetime $69 → $48.30 | `BF2026` | Dec 3 | [details](https://bf26-deals.pages.dev/deal/tinyshield/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.exploitpack.com&sz=32" width="16" height="16" alt=""> [Exploit Pack](https://www.exploitpack.com/products/exploit-pack) | Exploit development and penetration testing framework with 46,000+ exploits. | 20% off plus lifetime upgrade, €1,200 → €960 | `LIFETIME` |  | [details](https://bf26-deals.pages.dev/deal/exploitpack/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.passware.com&sz=32" width="16" height="16" alt=""> [Passware Kit Ultimate](https://www.passware.com/) | Password recovery and digital forensics toolkit. | 20% off | `BFCM2026` | Dec 7 | [details](https://bf26-deals.pages.dev/deal/passwarekitultimate/) |
 | <img src="https://www.google.com/s2/favicons?domain=x.com&sz=32" width="16" height="16" alt=""> [Alias Robotics CSI PRO](https://x.com/AliasRobotics) | Cybersecurity AI for security testing. | Monthly 350 → 199 EUR first month | `BLACKFRIDAY` `BLACKYEAR` |  | [details](https://bf26-deals.pages.dev/deal/aliasroboticscsipro/) |
@@ -94,7 +89,6 @@
 
 | Product | What it is | Offer | Code | Ends | |
 |---|---|---|---|---|---|
-| <img src="https://www.google.com/s2/favicons?domain=internxt.com&sz=32" width="16" height="16" alt=""> [Internxt](https://internxt.com/) | End-to-end encrypted cloud storage. | 87% off, from €1.29/mo, lifetime from €247 |  | Dec 3 | [details](https://bf26-deals.pages.dev/deal/internxt/) |
 | <img src="https://www.google.com/s2/favicons?domain=tresorit.com&sz=32" width="16" height="16" alt=""> [Tresorit](https://tresorit.com/) | End-to-end encrypted cloud storage. | Up to 60% off Personal, 50% off Business | `CYBERSALE2026` | Dec 6 | [details](https://bf26-deals.pages.dev/deal/tresorit/) |
 | <img src="https://www.google.com/s2/favicons?domain=proton.me&sz=32" width="16" height="16" alt=""> [Proton](https://proton.me) | Encrypted email, VPN, password manager and cloud storage. | 50% off 1-year Mail Plus and Unlimited | `BF2026NEW` |  | [details](https://bf26-deals.pages.dev/deal/proton/) |
 | <img src="https://www.google.com/s2/favicons?domain=proton.me&sz=32" width="16" height="16" alt=""> [Proton Mail](https://proton.me/mail/black-friday) | End-to-end encrypted email and calendar based in Switzerland. | 50% off annual plan | `BF2026NEW` |  | [details](https://bf26-deals.pages.dev/deal/protonmail/) |

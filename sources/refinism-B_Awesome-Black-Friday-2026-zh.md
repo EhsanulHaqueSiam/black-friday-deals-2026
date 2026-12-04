@@ -1,7 +1,7 @@
 > [!NOTE]
 > - 本清單為 [trungdq88/Awesome-Black-Friday-Cyber-Monday](https://github.com/trungdq88/Awesome-Black-Friday-Cyber-Monday) 的中文翻譯，僅供輔助閱讀。
 > - 翻譯由 Claude Sonnet 5.5（`claude-sonnet-5-5`）自動產生，建議搭配原版查看，如有歧異以原版為準。
-> - 中文版最後更新：2026-12-02 21:13（UTC+8）
+> - 中文版最後更新：2026-12-04 16:59（UTC+8）
 
 <!-- translation-body -->
 
@@ -106,7 +106,7 @@
 | 📡 | [LLM Radar](https://llm-radar-eta.vercel.app/?utm_source=awesome-black-friday&utm_medium=deal-list&utm_campaign=bf2026) | Mac 上本機 AI 的活動監視器。顯示 Ollama、LM Studio、MLX 和 llama.cpp 在記憶體中載入了哪些模型、由哪個應用程式載入，以及模型檔案佔用多少磁碟空間。監控功能免費。 | Pro 版使用折扣碼 **BF2026** 享 **40% OFF**，一次買斷：1 台 Mac ~~$9.99~~ **$5.99**，3 台 Mac ~~$14.99~~ **$8.99**。優惠至 2026 年 12/1（太平洋時間晚上 11:59） |
 | 🌐 | [Polypane](https://polypane.app) | 專為網頁開發人員打造的瀏覽器 | 年繳商業方案享 **25%** 折扣，年繳個人方案享 **22% off** 折扣。（2026 年 11/23 至 12/1） |
 | 🔑 | [ASO Atlas](https://asoatlas.com/?ref=Awesome-Black-Friday-Cyber-Monday) | 適用於 iOS、Mac 和 Google Play 應用程式的 App Store 關鍵字研究與排名追蹤：熱門度、難度、競爭對手與每日排名。提供網頁應用程式、原生 Mac 應用程式，以及供 AI 代理使用的 MCP。 | 年繳方案第一年 **30% OFF**（~~$100~~ **$70**），結帳時自動套用，或使用折扣碼 **BLACKWEEK30**。應用程式與關鍵字數量無限制。**至 2026 年 11/30** |
-| 🧽 | [Mopup](https://mopup.online/?ref=blackfriday-awesome) | 懂得開發者殘留檔案的 Mac 清理工具：建置快取、舊的 node_modules、已合併的 git worktree、Docker 資料，以及程式碼代理程式遺留執行中的開發伺服器。也能清理快取、重複檔案與舊應用程式。免費掃描。 | **50% OFF** 終身方案：~~$19.99~~ **$9.99** 一次付費，適用於您擁有的每一台 Mac，折扣碼 **BF2026** 於結帳時自動套用。至 2026/11/30 止 |
+| 🧽 | [Mopup](https://mopup.online/?ref=blackfriday-awesome) | 懂得開發者殘留檔案的 Mac 清理工具：建置快取、舊的 node_modules、已合併的 git worktree、Docker 資料，以及程式開發代理遺留在背景執行的開發伺服器。同時也能清理快取、重複檔案和舊應用程式。可免費掃描。 | 終身授權 **50% OFF**：~~$19.99~~ **$9.99** 一次性付費，適用於您擁有的每一台 Mac，折扣碼 **HOLIDAY2026** 於結帳時自動套用。黑色星期五與假期特賣，至 2026 年 12 月 31 日止 |
 | 🎬 | [Oil Studio](https://studio.oiloil.org/en/) | 原生 Apple Silicon（macOS 15+）螢幕錄影與影片剪輯軟體，具備點擊自動縮放、本機裝置端 Whisper 逐字稿剪輯，以及適用於 Claude Code / Codex 的內建 CLI + Agent Skill。一次買斷，可用於 2 台 Mac，無需訂閱。 | 一次性授權 **20% OFF**（~~$39~~ **$31.20**），使用折扣碼 **BFCM2026**。11/20 – 12/2, 2026 |
 | 🏆 | [AppRankHero](https://apprankhero.com/pricing?utm_source=gh-trungdq88&utm_medium=deal&utm_campaign=black_friday_2026) | 原生 Mac ASO 應用程式，每天早上追蹤你的 App Store 與 Google Play 關鍵字排名，具備關鍵字研究、競爭對手追蹤，以及供 AI 工具使用的 MCP 伺服器。免費方案可用於 1 個應用程式與 500 個關鍵字。 | 年繳 Pro 與 Studio 方案 **30% OFF**，使用折扣碼 **BLACKFRIDAY30**：Pro ~~$49.99~~ **$34.99**，Studio ~~$124.99~~ **$87.49**，限第一年。**11/27 – 12/1, 2026** |
 | 🌅 | [MarsDawn](https://apps.apple.com/app/apple-store/id6812925073?pt=128976951&ct=bf-trungdq88&mt=8&platform=mac) | 在 Mac 上閱讀並審閱 AI 代理產生的 Markdown、JSON 和 YAML，支援即時預覽與 Mermaid。 | 一次性解鎖 **50% OFF**：~~$4.99~~ **$2.49 USD**，無需折扣碼（App Store 價格）。提供 14 天免費試用；一次解鎖即可涵蓋 Mac、iPhone 和 iPad。**11/24 – 11/30, 2026**。 |
@@ -182,7 +182,6 @@
 | 📊 | [TelemetryDeck](https://telemetrydeck.com/?utm_source=tonybf&utm_medium=deal-list&utm_campaign=black-week-2026) | 隱私優先的應用程式分析服務，支援 iOS、macOS、Android、Flutter、React Native 與網頁應用程式。設計上即匿名且私密，主機位於歐洲。 | 使用折扣碼 **WEEK26** 12 個月享 **30% OFF**，無最低消費。11/23 – 12/1, 2026 |
 | ⚡ | [DASH](https://dashcanvas.dev/?utm_source=github&utm_medium=deal-list&utm_campaign=bf&utm_content=trungdq88) | 適用於 Windows 與 Mac 的桌面畫布，可使用您自己的訂閱，並排執行 Claude Code、Codex、Cursor、Gemini CLI 及其他代理程式 CLI。每個代理程式都有一張臉，顯示誰正在工作、誰需要您。一次性購買，提供 3 天免費試用。 | 使用折扣碼 **BLACKFRIDAY**，一次性授權享 **40% OFF**：~~$49.99~~ **$29.99**。11/27 – 11/30, 2026。 |
 | ☁️ | [Staxa](https://staxa.dev/#pricing) | 為 SaaS 提供託管服務，每位客戶都有獨立的堆疊：每個租戶在獨立的 Kubernetes 命名空間中擁有自己的應用程式、資料庫、子網域和 SSL，可從儀表板或透過一次 API 呼叫完成佈建。免費方案包含 2 個租戶。 | Starter（~~$49~~ **$24.50**/月）或 Growth（~~$199~~ **$99.50**/月）前 3 個月享 **50% OFF**，折扣碼 **STAXABF50**。月繳、新訂閱、前 100 位客戶。11/27 – 11/30, 2026 |
-| 📡 | [12happy](https://www.12hpy.com/pricing?utm_source=trungdq88&utm_medium=deal-list&utm_campaign=black-friday-2026&utm_content=bf40#bf40) | 正常運作時間監控與狀態頁面：網站、關鍵字、ping、TCP、心跳（cron）和 DNS 檢查，每次失敗都會先從第二個地點確認後才通知任何人。透過電子郵件、Slack、Telegram、SMS 和 webhook 發送警示；狀態頁面可使用您自己的網域；提供 iPhone 和 Android 應用程式。提供免費方案。 | Pro 年繳首年享 **40% OFF**，折扣碼 **BF40**：首年 ~~$144~~ **$86.40**（$7.20/月）。至 12/1, 2026（23:59 UTC） |
 | 🤖 | [OpenComputer](https://opencomputer.dev/blog/black-friday-2026/) | 開源（Apache-2.0）雲端程式開發代理，是 Devin 和 Codex cloud 的替代方案。在 Slack 中提及 @Computer 並交付任務；它會在自己的雲端電腦中運作並開啟 PR。可免費自行託管，或使用託管方案。 | **50% OFF + 2 倍分鐘數**，無需折扣碼：Pro $20 → $10/月，含 4,000 工作分鐘（原為 2,000）；Max $200 → $100/月，含 50,000（原為 25,000）。前 50 個工作區可維持 12 個月，之後為 3 個月。新訂閱，至 2026 年 11/30 太平洋時間晚上 11:59 |
 | 🌐 | [MatchDNS](https://www.matchdns.com/promo/2026-blackfriday) | 智慧型權威 DNS 平台，支援 GeoIP 與 ISP 路由（93–541 條預設線路）、一鍵啟用 DNSSEC、自動續期的託管萬用字元 SSL、Attack Shield、24/7 運作時間與 DNS 劫持警示，以及 OpenAPI。提供免費方案。 | 年繳方案使用折扣碼 **BF2026** 享 **50% OFF recurring**：Pro ~~$19.90~~ **$9.95**/年（每月 50M 次查詢），Enterprise ~~$89.90~~ **$44.95**/年（每月 120M 次查詢）。11/27 – 12/1, 2026（08:00 UTC） |
 | 🐰 | [ScrapingRabbit](https://scrapingrabbit.com/pricing) | 適用於 YouTube、TikTok、Instagram、X、Amazon、Google 與 SEO 資料的網路資料 API，註冊即贈 100 點免費點數，無需信用卡。只有在呼叫回傳資料時才會扣除點數。這是我做的。 | 使用折扣碼 **BLACKFRIDAY40** 享 **40% OFF the first payment**（結帳時自動套用），月繳或年繳皆適用：Starter 首月 ~~$19~~ **$11.40**，或首年 ~~$190~~ **$114**（每月 10,000 點），Pro ~~$49~~ **$29.40** 或 ~~$490~~ **$294**，Scale ~~$99~~ **$59.40** 或 ~~$990~~ **$594**。限新訂閱，至 12/1, 2026（23:59 UTC） |
@@ -191,6 +190,7 @@
 | 🔍 | [ProWebLook](https://proweblook.com/black-friday?utm_source=awesome-bfcm&utm_medium=deal-list&utm_campaign=bf2026) | 開發者驗證與情報 API 套件：WhatsApp 號碼檢查器、電話驗證器、電子郵件驗證器、來電顯示、62 個清單的 DNSBL 黑名單檢查器、10 毫秒以內的邊緣 IP 地理定位、社群爬蟲（Reddit/X/LinkedIn），以及遠端 MCP 伺服器（19 種工具）。一次性點數永不過期。 | 所有一次性點數包與訂閱方案使用折扣碼 **BFCM2026** 享 **30% OFF**（WhatsApp 500 ~~$9.99~~ **$6.99**，電子郵件 10K ~~$29~~ **$20.30**，電話 10K ~~$15~~ **$10.50**，無限邊緣 GeoIP ~~$4.99~~ **$3.49**/月）。11/29 – 12/16，2026 |
 | 🌐 | [Wasmer Pro](https://wasmer.io/black-friday-2026) | 適用於網站、API 與網頁應用程式的雲端主機服務，支援 GitHub 部署、自訂網域、SSH 與 SFTP。 | 使用折扣碼 **BLACKFRIDAY26** 享 **12 個月 50% OFF**：年繳第一年 ~~$100~~ **$50**，之後每年 $100；月繳 ~~$10~~ **$5**/月，持續 12 個月，之後每月 $10。僅限首次購買的客戶；僅適用於 Pro 基本訂閱，計量用量另計。請於 **2026 年 11/30 太平洋時間晚上 11:59** 前兌換。 |
 | 📊 | [DropsTab API](https://dropstab.com/products/commercial-api) | 加密貨幣市場資料 API，除價格外，還提供代幣解鎖、歸屬時程、募資輪次與投資人投資組合。 | 年繳方案比一般年繳價格享 **28% OFF**（Basic $192 → $137/年），結帳時自動套用。優惠至 2026/12/7 結束。 |
+| 📝 | [TranscriptYT](https://transcript-yt.com/pricing) | 為使用者、應用程式和 AI 代理提供的 YouTube 逐字稿服務：免費逐字稿工具、可整個頻道與播放清單批次下載的下載器、逐字稿 API，以及適用於 Claude、ChatGPT 和 Cursor 的 MCP 伺服器。支援 150+ 種語言，並為沒有字幕的影片提供 AI 轉錄。 | 所有方案（前 3 個月）以及所有一次性點數包使用折扣碼 **BF2026** 享 **20% OFF**：Starter ~~$9~~ **$7.20**/月（4,000 份逐字稿）、5,000 點數包 ~~$19~~ **$15.20**、20,000 點數包 ~~$45~~ **$36**。優惠至 2027 年 1 月 5 日 |
 
 
 ⬆️ | [回到頂端](#目錄)
@@ -402,7 +402,7 @@
 | 🎧 | [Aloud](https://aloudapp.app/black-friday/) | 原生 macOS 應用程式，可朗讀選取的文字、PDF、螢幕截圖與網路文章，採用裝置端 Kokoro 語音，無需訂閱。 | 使用折扣碼 **BF30** 享 **30% OFF**（11/27 – 12/1, 2026）：~~$19~~ $13.30 一次性購買 |
 | 🎙️ | [Hushpad](https://selahsoftware.gumroad.com/l/hushpad/BLACKFRIDAY) | Mac 上的私密 AI 聽寫。按住按鍵說話，乾淨且帶標點的文字就會出現在任何應用程式中，並移除贅詞、整理清單格式。語音辨識與清理完全在您的 Mac 上執行，不會上傳任何內容。 | 一次性授權 **30% OFF**，折扣碼 **BLACKFRIDAY**（透過連結自動套用）：~~$20~~ **$14**。無需訂閱，提供 7 天免費試用。11/27 – 12/1, 2026 |
 | 🧠 | [DoubleMemory](https://doublememory.com) | 適用於 iPhone、iPad 和 Mac 的書籤、稍後閱讀與筆記應用程式：儲存連結、筆記和圖片，透過標籤和搜尋找到它們，並透過 iCloud 同步。 | **40% OFF**，至 **2026 年 12 月 7 日**。美國定價：終身版 ~~$79.99~~ **$47.99 USD**，使用折扣碼 **DM40LIFE**；年訂閱首年 ~~$29.99~~ **$17.99 USD**，使用折扣碼 **DM40**（新訂閱者及已過期的訂閱者）。各地區價格可能不同。 |
-| ✉️ | [Briskmail](https://briskmail.app/?ref=w459&utm_source=bf-lists&utm_medium=link&utm_campaign=bf-lists&utm_content=w459) | 專為 Gmail 和 Google Workspace 打造的原生 Mac 應用程式，建構於 Gmail API 之上，因此標籤、分類和封存的運作方式與 Gmail 中完全相同。郵件保存在 Mac 上，並在本機搜尋。macOS 14+，Apple silicon。 | **26% OFF** 一次性購買：~~$39~~ **$29**，使用折扣碼 `BRISK29`，最多可用於三台 Mac，30 天退款保證。11/27 – 12/1 |
+| ✉️ | [Briskmail](https://briskmail.app/?ref=w459&utm_source=bf-lists&utm_medium=link&utm_campaign=bf-lists&utm_content=w459) | 專為 Gmail 和 Google Workspace 打造的原生 Mac 應用程式，以 Gmail API 建置，因此標籤、分類和封存的運作方式與 Gmail 相同。郵件保存在您的 Mac 上，並在本機搜尋。需要 macOS 14+、Apple 晶片。 | 一次性購買 **26% OFF**：~~$39~~ **$29**，使用折扣碼 `BRISK29`，最多可用於三台 Mac，30 天退款保證。11/27 – 12/7 |
 
 ⬆️ | [回到頂端](#目錄)
 
@@ -598,6 +598,7 @@
 | 🔌 | [OpenLLM](https://openllm.sh/pricing) | 只需連結一次您的 AI 訂閱、本機模型和 API 金鑰，即可在任何機器上的任何應用程式中使用。支援 macOS、Linux 和網頁。 | OpenLLM Pro 前 2 個月 **50% OFF**，無需折扣碼：~~$30~~ $15/月。適用於新帳號和免費帳號，11/27 – 12/4, 2026（23:59 UTC） |
 | 💬 | [Raymera Chat](https://raymera.com/business-website-chatbot/?utm_source=awesome-bfcm&utm_medium=github&utm_campaign=bf2026) | 為中小企業和網站代理商打造的 24/7 AI 網站助理。只需 1 行程式碼即可嵌入任何網站，嚴格以您自己的頁面和 PDF 進行訓練，用於回答問題、收集潛在客戶、觸發 webhook，並透過 RBAC 管理工作區。 | 首次付款 **20% OFF** + **15 天免費試用**（今天 $0），使用折扣碼 **BLACKFRIDAY**（結帳時自動套用，可與年繳方案 20% 折扣疊加）。月繳首次付款：Basic ~~$29~~ **$23.20**，Standard ~~$49~~ **$39.20**，Premium ~~$69~~ **$55.20**。11/23 – 12/1, 2026（23:00 UTC） |
 | 🎨 | [Draw3D](https://draw3d.online/pricing) | 網頁版 AI 2D 與 3D 工作室：在空白畫布上放置帶有標籤的空間區域方框、上傳粗略草圖，或匯入 3D 白模，即可渲染出擬真的視覺效果與電影級影片，並精確控制位置。 | 所有方案使用折扣碼 **CYBER30** 享 **30% OFF**（結帳時自動套用）。月繳：Starter ~~$9~~ **$6.30/月**，Basic ~~$15~~ **$10.50/月**，Pro ~~$39~~ **$27.30/月**（也適用於年繳方案）。至 2026 年 12/1 |
+| 🛠️ | [Taskade Genesis](https://www.taskade.com/pricing) | 用白話描述您想要的 CRM、客戶入口網站或預約頁面，Taskade 就會為您建置並代管該應用程式。 | 新訂閱者結帳時使用折扣碼 **CYBER**，首次付款享 **30% OFF**。年繳的 Starter、Pro、Business 和 Max 方案皆適用（例如 Pro 第一年 ~~$120~~ **$84**）。$70 的最低消費門檻也允許月繳 Max；月繳的 Starter、Pro 和 Business、Enterprise 以及一次性授權不適用。限使用 500 次。截止於 2026 年 12 月 31 日太平洋時間晚上 11:59。 |
 
 
 ⬆️ | [回到頂端](#目錄)
@@ -685,6 +686,7 @@
 | 🔗 | [snipzr.com](https://www.snipzr.com/pricing?utm_source=awesome-bfcm&utm_medium=deal-list&utm_campaign=bfcm-2026) | 短網址服務，支援自訂網域、QR 碼、UTM 活動追蹤，以及能分辨真人與機器人的點擊分析，另提供 API 以及適用於 Claude 和 ChatGPT 的 MCP 伺服器。提供免費方案。 | Pro 第一年 **50% OFF**，使用折扣碼 **BFCM26**：~~$90~~ **$45**/年（每月 500 個連結、3 個自訂網域、3 個席位）。限新客戶，至 2026 年 12/1。 |
 | 📱 | [AppTrack Ninja](https://apptrack.ninja/pricing?utm_source=awesome-bfcm&utm_medium=deal_list&utm_campaign=bfcm2026) | 為獨立開發者提供的 App Store 情報與 ASO 工具：新上架與熱門應用程式、關鍵字熱度與排名、發行商作品組合、應用程式轉移和競爭對手的 Apple Search Ads，另提供適用於 Claude 和 Cursor 的 MCP 伺服器。提供免費方案。 | **終身 Pro 只要 $89**，一次付清（原為 $69.99/年），無需折扣碼。至 11/30, 2026 |
 | 🔗 | [refer.is](https://refer.is/pricing?utm_source=awesome-bfcm&utm_medium=deal-list&utm_campaign=bfcm-2026) | 附 QR code 與點擊分析的短網址服務：自訂網域、密碼保護、地區/裝置導向、連結隱藏、UTM 產生器與 API。提供免費方案。 | 所有方案 **30% OFF**，使用折扣碼 **BF2026**：Pro ~~$168~~ **$117.60**/年，Business ~~$468~~ **$327.60**/年。限新客戶，至 2026/12/1。 |
+| 🌱 | [AgentCeres](https://agentceres.com/pricing) | 為小型企業打造的一站式 AI 團隊，負責建置並代管您的網站，接著處理 SEO、社群貼文、Google Ads 和業務開發。預設由您核准貼文、電子郵件和廣告。提供免費方案。 | 前 3 個月 **最高 60% OFF**，無需折扣碼：Basic ~~$15~~ **$9**/月、Pro ~~$39~~ **$19.50**/月、Business ~~$99~~ **$39.60**/月。年繳方案的優惠價涵蓋整個第一年。限新客戶，至 2026 年 12 月 5 日（太平洋時間晚上 11:59）止。 |
 
 
 ⬆️ | [回到頂端](#目錄)

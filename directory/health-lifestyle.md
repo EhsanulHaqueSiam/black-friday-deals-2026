@@ -2,15 +2,15 @@
 
 [All categories](../README.md) · [Browse on the website](https://bf26-deals.pages.dev/c/health-lifestyle/) · [Suggest a deal](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/new?template=deal.yml)
 
-**152 live deals**, 31 with promo codes. Biggest discounts first. Last built 2026-12-03.
+**148 live deals**, 31 with promo codes. Biggest discounts first. Last built 2026-12-04.
 
 - [Fitness & Workouts](#fitness--workouts) (22)
 - [Health & Mental Wellbeing](#health--mental-wellbeing) (22)
 - [Food & Nutrition](#food--nutrition) (10)
-- [Travel & Navigation](#travel--navigation) (31)
+- [Travel & Navigation](#travel--navigation) (29)
 - [Family, Kids & Relationships](#family-kids--relationships) (7)
-- [Hobbies & Home](#hobbies--home) (52)
-- [Weather & Misc](#weather--misc) (7)
+- [Hobbies & Home](#hobbies--home) (51)
+- [Weather & Misc](#weather--misc) (6)
 - [More](#more) (1)
 
 ## Fitness & Workouts
@@ -86,7 +86,6 @@
 
 | Product | What it is | Offer | Code | Ends | |
 |---|---|---|---|---|---|
-| <img src="https://www.google.com/s2/favicons?domain=www.virginvoyages.com&sz=32" width="16" height="16" alt=""> [Virgin Voyages Black Friday](https://www.virginvoyages.com/deals) | Adults-only cruise line. | Up to 80% off for the second sailor plus up to $600 bar credit |  | Dec 3 | [details](https://bf26-deals.pages.dev/deal/virginvoyagesblackfriday/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.stacksocial.com&sz=32" width="16" height="16" alt=""> [aloSIM Travel eSIM Data Credit](https://www.stacksocial.com/sales/alosim-traveler-s-mobile-data-plan-pay-34-99-for-50-credit) | Prepaid travel eSIM mobile data credit. | 62% off | `GET25` |  | [details](https://bf26-deals.pages.dev/deal/alosimtravelesimdatacredit/) |
 | <img src="https://www.google.com/s2/favicons?domain=mokobara.com&sz=32" width="16" height="16" alt=""> [Mokobara Black Friday Sale](https://mokobara.com/) | Suitcases, backpacks and travel bags brand. | Up to 60% off suitcases, backpacks and travel bags in the Black Friday sale. |  |  | [details](https://bf26-deals.pages.dev/deal/mokobarablackfridaysale/) |
 | <img src="https://www.google.com/s2/favicons?domain=x.com&sz=32" width="16" height="16" alt=""> [Dryads Pathfinder](https://x.com/DryadsOutdoors) | Outdoor maps and trail planning app. | 50% off the subscription |  |  | [details](https://bf26-deals.pages.dev/deal/dryadspathfinder/) |
@@ -98,7 +97,6 @@
 | <img src="https://www.google.com/s2/favicons?domain=www.outrigger.com&sz=32" width="16" height="16" alt=""> [Outrigger Cyber Sale](https://www.outrigger.com/) | Beach resorts in Hawaii, Fiji, the Maldives and more. | Up to 45% off Outrigger resorts in Hawaii, Fiji, Maldives, Mauritius and Thailand with… | `CYBER26` | Dec 8 | [details](https://bf26-deals.pages.dev/deal/outriggercybersale/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.silversea.com&sz=32" width="16" height="16" alt=""> [Silversea Black Friday](https://www.silversea.com/) | Luxury cruise line sailing to destinations worldwide. | Up to 45% off 850+ voyages through 2029 |  | Dec 7 | [details](https://bf26-deals.pages.dev/deal/silverseablackfriday/) |
 | <img src="https://www.google.com/s2/favicons?domain=outboundhotels.com&sz=32" width="16" height="16" alt=""> [Outbound Hotels Black Friday](https://outboundhotels.com/) | Hotels in outdoor and adventure destinations. | Up to 40% off Outbound hotels in outdoor destinations for 2027 stays. |  |  | [details](https://bf26-deals.pages.dev/deal/outboundhotelsblackfriday/) |
-| <img src="https://www.google.com/s2/favicons?domain=www.quarkexpeditions.com&sz=32" width="16" height="16" alt=""> [Quark Expeditions Black Friday](https://www.quarkexpeditions.com/black-friday) | Polar expedition cruises to the Arctic and Antarctica. | Up to 40% off select Arctic and Antarctic expeditions booked by Dec 3. |  | Dec 3 | [details](https://bf26-deals.pages.dev/deal/quarkexpeditionsblackfriday/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.amazon.com&sz=32" width="16" height="16" alt=""> [Osprey Daylite Expandable Travel Pack](https://www.amazon.com/dp/B00SZq0f5) | Expandable carry-on travel backpack with a laptop sleeve. | 35% off |  |  | [details](https://bf26-deals.pages.dev/deal/ospreydayliteexpandabletravelpack/) |
 | <img src="https://www.google.com/s2/favicons?domain=virginhotels.com&sz=32" width="16" height="16" alt=""> [Virgin Hotels Black Friday](https://virginhotels.com/) | Boutique hotel chain in US and UK cities. | 35% off stays of two nights or more at participating Virgin Hotels. |  |  | [details](https://bf26-deals.pages.dev/deal/virginhotelsblackfriday/) |
 | <img src="https://www.google.com/s2/favicons?domain=x.com&sz=32" width="16" height="16" alt=""> [Autobarn](https://x.com/Autobarn) | Campervan hire in NZ and Australia. | Up to 33% off NZ, 15% off Australia campervan hire |  |  | [details](https://bf26-deals.pages.dev/deal/autobarn/) |
@@ -175,7 +173,6 @@
 | <img src="https://www.google.com/s2/favicons?domain=x.com&sz=32" width="16" height="16" alt=""> [Skip Barber Racing School](https://x.com/SkipBarberRS) | Racing school driving programs. | 20% off programs | `SAVE20` |  | [details](https://bf26-deals.pages.dev/deal/skipbarberracingschool/) |
 | <img src="https://www.google.com/s2/favicons?domain=vegplotter.com&sz=32" width="16" height="16" alt=""> [VegPlotter](https://vegplotter.com/) | Vegetable garden planner. | 20% off annual Essential and Advanced plans | `20BF26` |  | [details](https://bf26-deals.pages.dev/deal/vegplotter/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.amazon.com&sz=32" width="16" height="16" alt=""> [CASABREWS 5418 Pro Espresso Machine](https://www.amazon.com/CASABREWS-5418-PRO-Stainless-Cappuccino/dp/B0F4DBXT8X) | Stainless steel espresso and cappuccino machine from CASABREWS. | 19% off |  |  | [details](https://bf26-deals.pages.dev/deal/casabrews5418proespressomachine/) |
-| <img src="https://www.google.com/s2/favicons?domain=thealuminumcarpenter.com&sz=32" width="16" height="16" alt=""> [The Aluminum Carpenter](https://thealuminumcarpenter.com/) | Precision woodworking drilling jigs and fixtures. | 15% off jigs, tools, fixtures and designs |  | Dec 3 | [details](https://bf26-deals.pages.dev/deal/thealuminumcarpenter/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.breville.com&sz=32" width="16" height="16" alt=""> [Breville Black Friday](https://www.breville.com/us/en/home/index.html) | Espresso machines, ovens and kitchen appliances. | Black Friday prices on Breville espresso machines and ovens, e.g |  |  | [details](https://bf26-deals.pages.dev/deal/brevilleblackfriday/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.amazon.com&sz=32" width="16" height="16" alt=""> [CASABREWS 3700 Essential Espresso Machine](https://www.amazon.com/CASABREWS-Professional-Cappuccino-Removable-Stainless/dp/B0BRSP8YT6) | Beginner-friendly home espresso machine from CASABREWS. | Price: $98.99 |  |  | [details](https://bf26-deals.pages.dev/deal/casabrews3700essentialespressomachine/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.chestly.app&sz=32" width="16" height="16" alt=""> [Chestly](https://www.chestly.app/) | Photograph household items and find where you stored them. | Lifetime Plus US$4.99 (usually $59.99) with BLACKFRIDAY2026 | `BLACKFRIDAY2026` | Dec 5 | [details](https://bf26-deals.pages.dev/deal/chestly/) |
@@ -195,7 +192,6 @@
 | <img src="https://www.google.com/s2/favicons?domain=www.fortunetelleronline.app&sz=32" width="16" height="16" alt=""> [FortuneTellerOnline](https://www.fortunetelleronline.app/#pricing) | AI tarot and fortune readings for love, career and yes-or-no questions. | 90% off all plans plus 10x bonus credits |  | Dec 31 | [details](https://bf26-deals.pages.dev/deal/fortunetelleronline/) |
 | <img src="https://www.google.com/s2/favicons?domain=apps.apple.com&sz=32" width="16" height="16" alt=""> [Vista Weather](https://apps.apple.com/us/app/vista-weather-forecast-maps/id6768575893) | Weather app with 20+ data sources and native-resolution forecast maps. | 53% off the first year |  |  | [details](https://bf26-deals.pages.dev/deal/vistaweather/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.ups.com&sz=32" width="16" height="16" alt=""> [UPS My Choice Premium Membership](https://www.ups.com/us/en/track/ups-my-choice) | UPS package tracking membership with delivery alerts and rerouting. | 50% off | `HOLIDAY50` |  | [details](https://bf26-deals.pages.dev/deal/upsmychoicepremiummembership/) |
-| <img src="https://www.google.com/s2/favicons?domain=urtti.com&sz=32" width="16" height="16" alt=""> [Big Weather](https://urtti.com/weather) | Mac menu bar weather with on-device written summaries of the forecast. | 33% off Premium lifetime, $29.99 → $19.99 |  | Dec 3 | [details](https://bf26-deals.pages.dev/deal/bigweather/) |
 | <img src="https://www.google.com/s2/favicons?domain=apps.apple.com&sz=32" width="16" height="16" alt=""> [Convo1 iOS app: Full Unlock $1.99](https://apps.apple.com/us/app/convo1/id6801723067) | iPhone app sold with a one-time full unlock. | Free codes for full unlock, normally $1.99 |  |  | [details](https://bf26-deals.pages.dev/deal/convo1iosapp/) |
 | <img src="https://www.google.com/s2/favicons?domain=lucadevelops.com&sz=32" width="16" height="16" alt=""> [PassCollect](https://lucadevelops.com) | Lightweight wallet for loyalty cards. | Lifetime half price, first year $0.99 |  |  | [details](https://bf26-deals.pages.dev/deal/passcollect/) |
 

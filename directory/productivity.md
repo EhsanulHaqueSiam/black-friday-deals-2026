@@ -2,16 +2,16 @@
 
 [All categories](../README.md) · [Browse on the website](https://bf26-deals.pages.dev/c/productivity/) · [Suggest a deal](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/new?template=deal.yml)
 
-**93 live deals**, 30 with promo codes. Biggest discounts first. Last built 2026-12-03.
+**87 live deals**, 30 with promo codes. Biggest discounts first. Last built 2026-12-04.
 
 - [Notes & Writing](#notes--writing) (20)
-- [Tasks & Projects](#tasks--projects) (16)
-- [Calendar & Time Tracking](#calendar--time-tracking) (12)
+- [Tasks & Projects](#tasks--projects) (14)
+- [Calendar & Time Tracking](#calendar--time-tracking) (11)
 - [Focus & Habits](#focus--habits) (4)
 - [Reading & Knowledge](#reading--knowledge) (7)
 - [Email & Communication](#email--communication) (14)
-- [Documents & PDFs](#documents--pdfs) (16)
-- [More](#more) (4)
+- [Documents & PDFs](#documents--pdfs) (15)
+- [More](#more) (2)
 
 ## Notes & Writing
 
@@ -51,13 +51,11 @@
 | <img src="https://www.google.com/s2/favicons?domain=www.onethreadapp.com&sz=32" width="16" height="16" alt=""> [Onethread](https://www.onethreadapp.com/pricing/) | Project management for teams. | 30% off annual plans |  | Dec 31 | [details](https://bf26-deals.pages.dev/deal/onethread/) |
 | <img src="https://www.google.com/s2/favicons?domain=getradar.co&sz=32" width="16" height="16" alt=""> [Radar](https://getradar.co/) | Productivity utility for Mac. | 30% off Radar with code BF26, until Dec 15. | `BF26` | Dec 15 | [details](https://bf26-deals.pages.dev/deal/radar/) |
 | <img src="https://www.google.com/s2/favicons?domain=getmilestones.app&sz=32" width="16" height="16" alt=""> [Milestones - Project Management](https://getmilestones.app/) | Project management app built around timelines and milestones. | 25% off Milestones - Project Management lifetime license, until Dec 5. |  | Dec 5 | [details](https://bf26-deals.pages.dev/deal/milestones/) |
-| <img src="https://www.google.com/s2/favicons?domain=hustla.app&sz=32" width="16" height="16" alt=""> [Hustla](https://hustla.app/black-friday) | Productivity app for iPhone, iPad and Mac. | Pro Lifetime $39.99 → $19.99 |  | Dec 3 | [details](https://bf26-deals.pages.dev/deal/hustla/) |
 | <img src="https://www.google.com/s2/favicons?domain=getkanko.com&sz=32" width="16" height="16" alt=""> [Kanko](https://getkanko.com/?utm_source=boltai&utm_medium=directory&utm_campaign=kanko-cyber-monday) | Mac app for project and task management. | $5 one-time (was $12) |  | Dec 4 | [details](https://bf26-deals.pages.dev/deal/kanko/) |
 | <img src="https://www.google.com/s2/favicons?domain=plane.so&sz=32" width="16" height="16" alt=""> [Plane](https://plane.so) | Open-source project management tool, an alternative to Jira. | Free, open core |  |  | [details](https://bf26-deals.pages.dev/deal/plane/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.proofhub.com&sz=32" width="16" height="16" alt=""> [ProofHub](https://www.proofhub.com/) | Project management and team collaboration platform. | Ultimate Control $135 → $89/mo for 6 months | `HOLIDAY26` |  | [details](https://bf26-deals.pages.dev/deal/proofhub/) |
 | <img src="https://www.google.com/s2/favicons?domain=heysidekick.app&sz=32" width="16" height="16" alt=""> [Sidekick for Google Tasks](https://heysidekick.app/cyber-week/?utm_source=boltai&utm_medium=directory&utm_campaign=black-friday-2026) | Shows Google Tasks as floating cards on the Mac desktop. | Launch price $6 | `CYBERWEEK` | Dec 5 | [details](https://bf26-deals.pages.dev/deal/sidekickforgoogletasks/) |
 | <img src="https://www.google.com/s2/favicons?domain=apps.apple.com&sz=32" width="16" height="16" alt=""> [Tasks](https://apps.apple.com/app/apple-store/id1502903102?mt=8) | To-do list and task planner for iPhone, iPad and Mac. | Lifetime for $29.99 |  |  | [details](https://bf26-deals.pages.dev/deal/tasks/) |
-| <img src="https://www.google.com/s2/favicons?domain=culturedcode.com&sz=32" width="16" height="16" alt=""> [Things](https://culturedcode.com/things/sale/) | To-do list and task manager for Mac, iPhone and iPad. | aplikacja todo na urządzenia Apple - 30% taniej |  |  | [details](https://bf26-deals.pages.dev/deal/things/) |
 
 ## Calendar & Time Tracking
 
@@ -69,7 +67,6 @@
 | <img src="https://www.google.com/s2/favicons?domain=desktime.com&sz=32" width="16" height="16" alt=""> [DeskTime](https://desktime.com/pricing?utm_source=dev.express&utm_medium=github&utm_campaign=black-friday-2026) | Automatic time tracking and productivity monitoring for teams. | 50% off annual plans for teams of 5 or more with code DTBF50 | `DTBF50` | Dec 7 | [details](https://bf26-deals.pages.dev/deal/desktime/) |
 | <img src="https://www.google.com/s2/favicons?domain=apps.apple.com&sz=32" width="16" height="16" alt=""> [TimeGo Clock](https://apps.apple.com/app/apple-store/id6448658165?pt=126247175&ct=bf2026-gh-mrs&mt=12) | Minimal Mac timer and reminder app with a countdown HUD and timer groups. | 50% off, $3.99 → $1.99 |  | Dec 6 | [details](https://bf26-deals.pages.dev/deal/timegoclock/) |
 | <img src="https://www.google.com/s2/favicons?domain=timemator.com&sz=32" width="16" height="16" alt=""> [Timemator](https://timemator.com) | Automatic time tracking for Mac based on files, apps and websites, with timesheets. | 50% off lifetime, $39 → $19.50 | `TM-BLACKFRIDAY26` | Dec 5 | [details](https://bf26-deals.pages.dev/deal/timemator/) |
-| <img src="https://www.google.com/s2/favicons?domain=www.tyme-app.com&sz=32" width="16" height="16" alt=""> [Tyme](https://www.tyme-app.com) | Time tracking for freelancers across Mac, iPhone and Apple Watch. | 40% off the annual plan |  | Dec 3 | [details](https://bf26-deals.pages.dev/deal/tyme/) |
 | <img src="https://www.google.com/s2/favicons?domain=worksnaply.com&sz=32" width="16" height="16" alt=""> [WorkSnaply](https://worksnaply.com/pricing) | Time tracking and workforce monitoring. | 40% off first year on all plans | `BFCM40` `BFCM40Y` | Dec 5 | [details](https://bf26-deals.pages.dev/deal/worksnaply/) |
 | <img src="https://www.google.com/s2/favicons?domain=whatpulse.org&sz=32" width="16" height="16" alt=""> [WhatPulse](https://whatpulse.org) | Tracks keystrokes, clicks, app usage and bandwidth with heatmaps and stats. | 35% off annual plan | `BFCM2026` | Dec 12 | [details](https://bf26-deals.pages.dev/deal/whatpulse/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.timecamp.com&sz=32" width="16" height="16" alt=""> [TimeCamp](https://www.timecamp.com/) | Time tracking with timesheets, billing rates and productivity reports. | 30% off first 12 months of Ultimate annual | `TCBF26` | Dec 5 | [details](https://bf26-deals.pages.dev/deal/timecamp/) |
@@ -129,7 +126,6 @@
 | <img src="https://www.google.com/s2/favicons?domain=apps.apple.com&sz=32" width="16" height="16" alt=""> [MDash, Markdown to PDF](https://apps.apple.com/app/apple-store/id6792581826?pt=129192922&ct=bf26-gh-tr&mt=8) | Mac app that turns Markdown into clean, print-ready PDFs. | 50% OFF the one-time unlock: $39.99 $19.99, no code needed, Nov 25 - Dec 7, 2026. |  | Dec 7 | [details](https://bf26-deals.pages.dev/deal/mdashmarkdowntopdf/) |
 | <img src="https://www.google.com/s2/favicons?domain=apps.apple.com&sz=32" width="16" height="16" alt=""> [Pass Maker - Wallet Pass](https://apps.apple.com/us/app/pass-maker-wallet-pass/id6469374653) | Creates Apple Wallet passes on iPhone and iPad. | 50% off Lifetime Pro: $39.99 $19.99 |  | Dec 6 | [details](https://bf26-deals.pages.dev/deal/passmaker/) |
 | <img src="https://www.google.com/s2/favicons?domain=qrgenie.app&sz=32" width="16" height="16" alt=""> [QRGenie](https://qrgenie.app/black-friday) | QR code generator for iPhone, iPad and Mac with codes that never expire. | 50% off lifetime, $19.99 → $9.99 |  | Dec 4 | [details](https://bf26-deals.pages.dev/deal/qrgenie/) |
-| <img src="https://www.google.com/s2/favicons?domain=yetanotherengineer.com&sz=32" width="16" height="16" alt=""> [Squish](https://yetanotherengineer.com/apps/squish/?ref=Awesome-Black-Friday-Cyber-Monday) | Shrinks PDFs, scans and photos to an exact file size on iPhone and iPad. | 40% OFF Squish Pro (one-time purchase, no subscription), November 26 – December 3, 2026 |  | Dec 3 | [details](https://bf26-deals.pages.dev/deal/squish/) |
 | <img src="https://www.google.com/s2/favicons?domain=datacheck.cc&sz=32" width="16" height="16" alt=""> [DataCheck](https://datacheck.cc/en/pricing) | Rule-based checks for duplicates and anomalies in research data tables. | 30% off one-time packs and desktop licenses |  | Dec 5 | [details](https://bf26-deals.pages.dev/deal/datacheck/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.microsoft.com&sz=32" width="16" height="16" alt=""> [Microsoft 365](https://www.microsoft.com/en-us/microsoft-365/buy/compare-all-microsoft-365-products) | Office apps suite with cloud storage and a built-in AI assistant. | 30% off the first year of Personal or Premium |  |  | [details](https://bf26-deals.pages.dev/deal/microsoft365/) |
 | <img src="https://www.google.com/s2/favicons?domain=pdfflipbook.com&sz=32" width="16" height="16" alt=""> [PDF FlipBook](https://pdfflipbook.com/) | Turns PDFs into page-flipping online flipbooks. | 30% off | `BF2026` | Dec 5 | [details](https://bf26-deals.pages.dev/deal/pdfflipbook/) |
@@ -143,5 +139,3 @@
 |---|---|---|---|---|---|
 | <img src="https://www.google.com/s2/favicons?domain=tailkits.com&sz=32" width="16" height="16" alt=""> [Tailkits UI](https://tailkits.com/ui/?utm_source=dev.express&utm_medium=github&utm_campaign=black-friday-2026) |  | 60% off | `BLACKFRIDAY2026` |  | [details](https://bf26-deals.pages.dev/deal/tailkitsui/) |
 | <img src="https://www.google.com/s2/favicons?domain=mightybench.com&sz=32" width="16" height="16" alt=""> [MightyBench](https://mightybench.com) |  | 25% OFF every plan with code HOLIDAY25, applied automatically at checkout: 1 Mac $19… | `HOLIDAY25` | Dec 31 | [details](https://bf26-deals.pages.dev/deal/mightybench/) |
-| <img src="https://www.google.com/s2/favicons?domain=hexos.com&sz=32" width="16" height="16" alt=""> [HexOS](https://hexos.com/pricing?utm_source=dev.express&utm_medium=github&utm_campaign=black-friday-2026) |  | $50 off |  |  | [details](https://bf26-deals.pages.dev/deal/hexos/) |
-| <img src="https://www.google.com/s2/favicons?domain=httptoolkit.com&sz=32" width="16" height="16" alt=""> [HTTP Toolkit](https://httptoolkit.com/pricing/?utm_source=dev.express&utm_medium=github&utm_campaign=black-friday-2026) |  | Lifetime Pro for the price of 2 years |  |  | [details](https://bf26-deals.pages.dev/deal/httptoolkit/) |

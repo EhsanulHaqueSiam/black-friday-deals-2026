@@ -2,12 +2,12 @@
 
 [All categories](../README.md) · [Browse on the website](https://bf26-deals.pages.dev/c/websites-e-commerce/) · [Suggest a deal](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/new?template=deal.yml)
 
-**135 live deals**, 33 with promo codes. Biggest discounts first. Last built 2026-12-03.
+**134 live deals**, 33 with promo codes. Biggest discounts first. Last built 2026-12-04.
 
 - [Website Builders & No-Code](#website-builders--no-code) (24)
 - [WordPress Themes & Plugins](#wordpress-themes--plugins) (84)
 - [Forms & Surveys](#forms--surveys) (10)
-- [E-commerce & Payments](#e-commerce--payments) (17)
+- [E-commerce & Payments](#e-commerce--payments) (16)
 
 ## Website Builders & No-Code
 
@@ -148,7 +148,6 @@
 |---|---|---|---|---|---|
 | <img src="https://www.google.com/s2/favicons?domain=codexpert.io&sz=32" width="16" height="16" alt=""> [Codexpert and EasyCommerce](https://codexpert.io/coupon/) | WordPress plugins including the EasyCommerce store builder. | Up to 70% off, EasyCommerce Pro from $59.70/yr | `BFCM26` |  | [details](https://bf26-deals.pages.dev/deal/codexpertandeasycommerce/) |
 | <img src="https://www.google.com/s2/favicons?domain=shapedrecover.com&sz=32" width="16" height="16" alt=""> [ShapedRecover](https://shapedrecover.com/) | WooCommerce abandoned cart recovery plugin. | 60% off |  |  | [details](https://bf26-deals.pages.dev/deal/shapedrecover/) |
-| <img src="https://www.google.com/s2/favicons?domain=twominutebilling.com&sz=32" width="16" height="16" alt=""> [Two Minute Billing](https://twominutebilling.com/pricing?utm_source=awesome-bfcm&utm_medium=deal-list&utm_campaign=bf2026) | Open-source subscription billing that runs on your own payment gateway. | 60% OFF the first year of any yearly plan (compared with paying monthly), no code… |  | Dec 3 | [details](https://bf26-deals.pages.dev/deal/twominutebilling/) |
 | <img src="https://www.google.com/s2/favicons?domain=adtribes.io&sz=32" width="16" height="16" alt=""> [AdTribes](https://adtribes.io) | WooCommerce product feeds for Google Shopping, Meta and TikTok. | 50% off every plan |  |  | [details](https://bf26-deals.pages.dev/deal/adtribes/) |
 | <img src="https://www.google.com/s2/favicons?domain=echorewards.pro&sz=32" width="16" height="16" alt=""> [EchoRewards](https://echorewards.pro/pricing/) | Loyalty points and referral rewards for online stores. | Up to 50% off |  | Dec 8 | [details](https://bf26-deals.pages.dev/deal/echorewards/) |
 | <img src="https://www.google.com/s2/favicons?domain=magefan.com&sz=32" width="16" height="16" alt=""> [Magefan](https://magefan.com/) | Magento 2 extensions. | Up to 50% off extensions and renewals |  |  | [details](https://bf26-deals.pages.dev/deal/magefan/) |
