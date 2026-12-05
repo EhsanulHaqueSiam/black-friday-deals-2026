@@ -2,14 +2,14 @@
 
 [All categories](../README.md) · [Browse on the website](https://bf26-deals.pages.dev/c/hardware-electronics/) · [Suggest a deal](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/new?template=deal.yml)
 
-**489 live deals**, 39 with promo codes. Biggest discounts first. Last built 2026-12-04.
+**486 live deals**, 37 with promo codes. Biggest discounts first. Last built 2026-12-05.
 
 - [Phones, Tablets & Computers](#phones-tablets--computers) (93)
 - [Audio](#audio) (43)
 - [Smart Home](#smart-home) (63)
-- [Accessories & Peripherals](#accessories--peripherals) (215)
+- [Accessories & Peripherals](#accessories--peripherals) (214)
 - [Cameras & Drones](#cameras--drones) (22)
-- [Retailer Sales](#retailer-sales) (53)
+- [Retailer Sales](#retailer-sales) (51)
 
 ## Phones, Tablets & Computers
 
@@ -230,7 +230,6 @@
 | Product | What it is | Offer | Code | Ends | |
 |---|---|---|---|---|---|
 | <img src="https://www.google.com/s2/favicons?domain=electronics.woot.com&sz=32" width="16" height="16" alt=""> [Amazon Basics High-Speed 4K HDMI Cable 90-pack](https://electronics.woot.com/offers/amazon-basics-high-speed-4k-ultra-hd-3) | Bulk pack of 90 high-speed 4K HDMI cables. | 90% off |  |  | [details](https://bf26-deals.pages.dev/deal/amazonbasicshighspeed4khdmicable90pack/) |
-| <img src="https://www.google.com/s2/favicons?domain=iallpowers.com&sz=32" width="16" height="16" alt=""> [ALLPOWERS Black Friday Sale](https://iallpowers.com/pages/black-friday-sale-2026) | Portable power stations, solar panels and batteries from ALLPOWERS. | Up to 75% off |  | Dec 4 | [details](https://bf26-deals.pages.dev/deal/allpowersblackfridaysale/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.ringkestore.com&sz=32" width="16" height="16" alt=""> [Ringke](https://www.ringkestore.com/collections/black-friday-2026) | Phone cases and mobile accessories. | Up to 65% off plus BOGO deals |  |  | [details](https://bf26-deals.pages.dev/deal/ringke/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.logitech.com&sz=32" width="16" height="16" alt=""> [Logitech](https://www.logitech.com/en-us) | Mice, keyboards, webcams and other computer peripherals. | Up to 60% off mice, keyboards and gear |  |  | [details](https://bf26-deals.pages.dev/deal/logitech/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.8bitdo.com&sz=32" width="16" height="16" alt=""> [8BitDo Black Friday](https://www.8bitdo.com/) | Game controllers and accessories from 8BitDo. | Up to 50% off select 8BitDo controllers and accessories. |  |  | [details](https://bf26-deals.pages.dev/deal/8bitdoblackfriday/) |
@@ -508,8 +507,6 @@
 | <img src="https://www.google.com/s2/favicons?domain=www.demellierlondon.com&sz=32" width="16" height="16" alt=""> [DeMellier Black Friday](https://www.demellierlondon.com/) | London leather handbag brand. | 20% off bags, incl. the Stockholm, with code BF20. | `BF20` |  | [details](https://bf26-deals.pages.dev/deal/demellierblackfriday/) |
 | <img src="https://www.google.com/s2/favicons?domain=www2.hm.com&sz=32" width="16" height="16" alt=""> [H&M India Black Friday](https://www2.hm.com/en_in/seasonal/black-friday.html) | Fashion retailer for clothing and accessories in India. | Flat 20% off everything online in the Black Friday event |  |  | [details](https://bf26-deals.pages.dev/deal/hmindiablackfriday/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.hackcloth.com&sz=32" width="16" height="16" alt=""> [HackCloth](https://www.hackcloth.com/) | Hacker-themed apparel and merch. | Free shipping + Buy 2 get 20% off storewide |  | Dec 31 | [details](https://bf26-deals.pages.dev/deal/hackcloth/) |
-| <img src="https://www.google.com/s2/favicons?domain=storepickupalert.com&sz=32" width="16" height="16" alt=""> [Store Pickup Alert](https://storepickupalert.com/) | Phone alerts when sold-out iPhones, consoles or GPUs appear for store pickup. | 20% off your first month | `BLACKFRIDAY20` | Dec 4 | [details](https://bf26-deals.pages.dev/deal/storepickupalert/) |
-| <img src="https://www.google.com/s2/favicons?domain=atlas1.co&sz=32" width="16" height="16" alt=""> [ATLAS 1](https://atlas1.co/) | Online store for techwear and cyberpunk clothing, shoes and bags. | 10% OFF with code BFCM2026 (through Dec 4) | `BFCM2026` | Dec 4 | [details](https://bf26-deals.pages.dev/deal/atlas1/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.amazon.in&sz=32" width="16" height="16" alt=""> [Amazon.in Black Friday Sale](https://www.amazon.in/blackfriday) | Indian online store for electronics, home, fashion and beauty. | Amazon India Black Friday Sale from Nov 27 on phones, electronics, home, fashion and… |  |  | [details](https://bf26-deals.pages.dev/deal/amazoninblackfridaysale/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.asus.com&sz=32" width="16" height="16" alt=""> [ASUS India Black Friday](https://www.asus.com/in/deals/asus-blackfriday-sale/) | ASUS India online store for Vivobook, Zenbook, TUF and ROG laptops. | Black Friday offers on Vivobook, Zenbook, TUF and ROG laptops at the ASUS India store. |  |  | [details](https://bf26-deals.pages.dev/deal/asusindiablackfriday/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.bestbuy.com&sz=32" width="16" height="16" alt=""> [Best Buy](https://www.bestbuy.com/black-friday) | US electronics retailer with sales on laptops, TVs and appliances. | Doorbusters like MacBook Air M5 $1,049, save $250 |  | Dec 6 | [details](https://bf26-deals.pages.dev/deal/bestbuy/) |

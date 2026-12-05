@@ -2,13 +2,13 @@
 
 [All categories](../README.md) · [Browse on the website](https://bf26-deals.pages.dev/c/security-privacy/) · [Suggest a deal](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/new?template=deal.yml)
 
-**64 live deals**, 15 with promo codes. Biggest discounts first. Last built 2026-12-04.
+**60 live deals**, 15 with promo codes. Biggest discounts first. Last built 2026-12-05.
 
-- [VPN](#vpn) (19)
+- [VPN](#vpn) (18)
 - [Password Managers](#password-managers) (6)
-- [Antivirus & Security Suites](#antivirus--security-suites) (20)
-- [Privacy & Data Removal](#privacy--data-removal) (10)
-- [Secure Email & Storage](#secure-email--storage) (9)
+- [Antivirus & Security Suites](#antivirus--security-suites) (19)
+- [Privacy & Data Removal](#privacy--data-removal) (9)
+- [Secure Email & Storage](#secure-email--storage) (8)
 
 ## VPN
 
@@ -27,7 +27,6 @@
 | <img src="https://www.google.com/s2/favicons?domain=us.norton.com&sz=32" width="16" height="16" alt=""> [Norton VPN](https://us.norton.com/products/norton-vpn) | VPN service from Norton for private browsing, including on public Wi-Fi. | Up to 72% off plus 3 months free, from $2.59/mo |  |  | [details](https://bf26-deals.pages.dev/deal/nortonvpn/) |
 | <img src="https://www.google.com/s2/favicons?domain=protonvpn.com&sz=32" width="16" height="16" alt=""> [Proton VPN](https://protonvpn.com/black-friday) | Open-source Swiss VPN service. | 70% off VPN Plus 1-year, $2.99/mo |  |  | [details](https://bf26-deals.pages.dev/deal/protonvpn/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.tunnelbear.com&sz=32" width="16" height="16" alt=""> [TunnelBear](https://www.tunnelbear.com/) | Simple VPN service for desktop, mobile and browsers. | 70% off all plans |  |  | [details](https://bf26-deals.pages.dev/deal/tunnelbear/) |
-| <img src="https://www.google.com/s2/favicons?domain=speedify.com&sz=32" width="16" height="16" alt=""> [Speedify](https://speedify.com/store/) | Bonding VPN that combines Wi-Fi, cellular and Ethernet into one connection. | EXTRA 40% OFF 1-year and 3-year Individual and Family plans, no code needed (applied at… |  | Dec 4 | [details](https://bf26-deals.pages.dev/deal/speedify/) |
 | <img src="https://www.google.com/s2/favicons?domain=hide.me&sz=32" width="16" height="16" alt=""> [Hide.me](https://hide.me/) | VPN service for desktop and mobile with a no-logs policy. | $2.33/mo for 24 months plus 6 months free |  |  | [details](https://bf26-deals.pages.dev/deal/hideme/) |
 | <img src="https://www.google.com/s2/favicons?domain=hide.me&sz=32" width="16" height="16" alt=""> [hide.me Premium](https://hide.me/en/) | No-logs VPN service for computers and phones. | Price: $69.99 (was $2.33) |  |  | [details](https://bf26-deals.pages.dev/deal/hidemepremium/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.ipvanish.com&sz=32" width="16" height="16" alt=""> [IPVanish](https://www.ipvanish.com/) | VPN with unlimited simultaneous device connections. | From $2.19/mo on the 2-year plan |  |  | [details](https://bf26-deals.pages.dev/deal/ipvanish/) |
@@ -63,7 +62,6 @@
 | <img src="https://www.google.com/s2/favicons?domain=www.malwarebytes.com&sz=32" width="16" height="16" alt=""> [Malwarebytes](https://www.malwarebytes.com/) | Anti-malware and device protection. | Up to 50% off Premium and Ultimate plans |  |  | [details](https://bf26-deals.pages.dev/deal/malwarebytes/) |
 | <img src="https://www.google.com/s2/favicons?domain=scanify.to&sz=32" width="16" height="16" alt=""> [Scanify](https://scanify.to/pricing?ref=Awesome-Black-Friday-Cyber-Monday) | Scores links, files, QR codes and IPs using 95+ antivirus engines and a sandbox. | 50% off lifetime Pro, $29 → $14.50 | `BLACKFRIDAY` `BFPRO` | Dec 9 | [details](https://bf26-deals.pages.dev/deal/scanify/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.vulnsy.com&sz=32" width="16" height="16" alt=""> [Vulnsy](https://www.vulnsy.com/) | Vulnerability scanning and security testing platform. | 50% off Pro for 6 months | `BLACKFRIDAY` | Dec 31 | [details](https://bf26-deals.pages.dev/deal/vulnsy/) |
-| <img src="https://www.google.com/s2/favicons?domain=jutsu.ai&sz=32" width="16" height="16" alt=""> [Jutsu](https://jutsu.ai/cyberweek?ref=Awesome-Black-Friday-Cyber-Monday) | Cybersecurity platform with threat detection, pentesting and SOC 2 readiness. | 33% OFF annual plans, e.g |  | Dec 4 | [details](https://bf26-deals.pages.dev/deal/jutsu/) |
 | <img src="https://www.google.com/s2/favicons?domain=okaytab.app&sz=32" width="16" height="16" alt=""> [OkayTab](https://okaytab.app/) | Browser extension that blocks fake shops, phishing and scam sites before you type. | 30% off your first period, yearly $16.09 | `BLACKFRIDAY2026` | Dec 5 | [details](https://bf26-deals.pages.dev/deal/okaytab/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.exploitpack.com&sz=32" width="16" height="16" alt=""> [Exploit Pack](https://www.exploitpack.com/products/exploit-pack) | Exploit development and penetration testing framework with 46,000+ exploits. | 20% off plus lifetime upgrade, €1,200 → €960 | `LIFETIME` |  | [details](https://bf26-deals.pages.dev/deal/exploitpack/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.passware.com&sz=32" width="16" height="16" alt=""> [Passware Kit Ultimate](https://www.passware.com/) | Password recovery and digital forensics toolkit. | 20% off | `BFCM2026` | Dec 7 | [details](https://bf26-deals.pages.dev/deal/passwarekitultimate/) |
@@ -78,7 +76,6 @@
 | <img src="https://www.google.com/s2/favicons?domain=adguard.com&sz=32" width="16" height="16" alt=""> [AdGuard Family Plan](https://adguard.com/) | Ad blocker and tracker protection for every device in the family. | 91% off lifetime, $169.99 → $14.97 |  |  | [details](https://bf26-deals.pages.dev/deal/adguardfamilyplan/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.neowin.net&sz=32" width="16" height="16" alt=""> [AdGuard Family Plan lifetime](https://www.neowin.net/deals/early-black-friday-deal-a-lifetime-of-adguard-family-at-91-off/) | Ad and tracker blocker for all your family's devices. | 91% off lifetime family plan, $169.99 → $14.97 |  |  | [details](https://bf26-deals.pages.dev/deal/adguardfamilyplanlifetime/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.aura.com&sz=32" width="16" height="16" alt=""> [Aura Identity Protection](https://www.aura.com/) | Identity theft protection with credit monitoring and insurance. | Up to 66% off, individual from $8/mo |  |  | [details](https://bf26-deals.pages.dev/deal/auraidentityprotection/) |
-| <img src="https://www.google.com/s2/favicons?domain=incogni.com&sz=32" width="16" height="16" alt=""> [Incogni](https://incogni.com/pricing) | Removes your personal data from data brokers. | 50% off annual plans, up to 58% with codes |  | Dec 4 | [details](https://bf26-deals.pages.dev/deal/incogni/) |
 | <img src="https://www.google.com/s2/favicons?domain=payhip.com&sz=32" width="16" height="16" alt=""> [Making Sense of Security](https://payhip.com/MakingSenseofSecurity) | Security guides, checklists and a phone security course. | 50% off | `MSOS50` | Dec 7 | [details](https://bf26-deals.pages.dev/deal/makingsenseofsecurity/) |
 | <img src="https://www.google.com/s2/favicons?domain=x.com&sz=32" width="16" height="16" alt=""> [Psylo](https://x.com/psylo_app) | Privacy-focused web browser for iPhone and iPad. | Up to 50% off an annual subscription |  |  | [details](https://bf26-deals.pages.dev/deal/psylo/) |
 | <img src="https://www.google.com/s2/favicons?domain=anon.li&sz=32" width="16" height="16" alt=""> [anon.li](https://anon.li/pricing) | Open-source privacy suite with email aliases, encrypted file sharing and encrypted forms. | 40% off all paid plans for 12 months | `BLKFRI40` | Dec 6 | [details](https://bf26-deals.pages.dev/deal/anonli/) |
@@ -97,4 +94,3 @@
 | <img src="https://www.google.com/s2/favicons?domain=apps.apple.com&sz=32" width="16" height="16" alt=""> [Vault: Photos, Videos & Files](https://apps.apple.com/us/app/vault-photos-videos-files/id6826777976) | Encrypted offline photo and file vault with no ads or tracking. | 50% off Lifetime Pro |  |  | [details](https://bf26-deals.pages.dev/deal/vault/) |
 | <img src="https://www.google.com/s2/favicons?domain=now.getproton.me&sz=32" width="16" height="16" alt=""> [Proton Workspace](https://now.getproton.me/4fqhzkz1ve4y-ojmzz6) | Encrypted email, calendar, drive and VPN for businesses. | 40% off all annual subscriptions |  |  | [details](https://bf26-deals.pages.dev/deal/protonworkspace/) |
 | <img src="https://www.google.com/s2/favicons?domain=simpleum.com&sz=32" width="16" height="16" alt=""> [SimpleumSafe](https://simpleum.com/en/safe/buy/?utm_source=bf26-trung) | Encrypted vault for private photos and documents on Mac, iPhone and iPad. | 30% off, Mac $99.99 → $69.99 |  | Dec 6 | [details](https://bf26-deals.pages.dev/deal/simpleumsafe/) |
-| <img src="https://www.google.com/s2/favicons?domain=www.hushmail.com&sz=32" width="16" height="16" alt=""> [Hushmail](https://www.hushmail.com) | HIPAA-compliant encrypted email and forms for healthcare. | 25% off the first year for new customers |  | Dec 4 | [details](https://bf26-deals.pages.dev/deal/hushmail/) |

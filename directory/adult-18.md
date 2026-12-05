@@ -2,11 +2,11 @@
 
 [All categories](../README.md) · [Browse on the website](https://bf26-deals.pages.dev/c/adult-18/) · [Suggest a deal](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/new?template=deal.yml)
 
-**20 live deals**, 1 with promo codes. Biggest discounts first. Last built 2026-12-04.
+**19 live deals**, 0 with promo codes. Biggest discounts first. Last built 2026-12-05.
 
 - [Adult Sites & Subscriptions](#adult-sites--subscriptions) (7)
 - [Adult Games](#adult-games) (1)
-- [Adult Toys & Wellness](#adult-toys--wellness) (12)
+- [Adult Toys & Wellness](#adult-toys--wellness) (11)
 
 <details><summary>18+ only. Click to show.</summary>
 
@@ -43,6 +43,5 @@
 | [pjur](https://www.pjur.com/) | German maker of personal lubricants. | 30% off most lubricants |  | Dec 7 | [details](https://www.pjur.com/) |
 | [SheVibe](https://www.shevibe.com/) | Online retailer of intimate wellness products. | 20% off orders under $350, 25% off orders of $350+ |  |  | [details](https://www.shevibe.com/) |
 | [Dame](https://www.dame.com/) | Sexual wellness brand designing toys for women and couples. | 20% off sitewide |  |  | [details](https://www.dame.com/) |
-| [Sex 'n Dolls](https://sexndolls.com/) | Online store for realistic adult dolls and AI robot dolls, worldwide free shipping. | 10% off the whole store | `BFCM2026` | Dec 4 | [details](https://sexndolls.com/) |
 
 </details>

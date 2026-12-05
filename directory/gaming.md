@@ -2,11 +2,11 @@
 
 [All categories](../README.md) · [Browse on the website](https://bf26-deals.pages.dev/c/gaming/) · [Suggest a deal](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/new?template=deal.yml)
 
-**121 live deals**, 14 with promo codes. Biggest discounts first. Last built 2026-12-04.
+**119 live deals**, 14 with promo codes. Biggest discounts first. Last built 2026-12-05.
 
 - [Game Stores & Sales](#game-stores--sales) (18)
 - [Game Subscriptions](#game-subscriptions) (2)
-- [Games & Apps](#games--apps) (101)
+- [Games & Apps](#games--apps) (99)
 
 ## Game Stores & Sales
 
@@ -90,7 +90,6 @@
 | <img src="https://www.google.com/s2/favicons?domain=store.steampowered.com&sz=32" width="16" height="16" alt=""> [007 First Light](https://store.steampowered.com/app/3768760/007_First_Light/) | James Bond stealth action-adventure game for PC. | 50% off |  |  | [details](https://bf26-deals.pages.dev/deal/007firstlight/) |
 | <img src="https://www.google.com/s2/favicons?domain=store.steampowered.com&sz=32" width="16" height="16" alt=""> [1000xRESIST](https://store.steampowered.com/app/1675830/1000xRESIST/) | Narrative sci-fi adventure game about memory and clones. | 50% off |  |  | [details](https://bf26-deals.pages.dev/deal/1000xresist/) |
 | <img src="https://www.google.com/s2/favicons?domain=store.steampowered.com&sz=32" width="16" height="16" alt=""> [BloodDome99](https://store.steampowered.com/app/2351890/BloodDome99/) | Fast arena shooter game with a cyberpunk bloodsport theme. | 50% off |  |  | [details](https://bf26-deals.pages.dev/deal/blooddome99/) |
-| <img src="https://www.google.com/s2/favicons?domain=www.chess.com&sz=32" width="16" height="16" alt=""> [Chess.com](https://www.chess.com/membership) | Online chess with lessons, puzzles and analysis. | 50% off all subscriptions |  | Dec 4 | [details](https://bf26-deals.pages.dev/deal/chess/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.newegg.com&sz=32" width="16" height="16" alt=""> [Dead by Daylight](https://www.newegg.com/behaviour-interactive-inc-dead-by-daylight-chucky-chapter-pc/p/N82E16832968183) | Chucky chapter DLC for the asymmetric horror game Dead by Daylight. | 50% off |  |  | [details](https://bf26-deals.pages.dev/deal/deadbydaylight/) |
 | <img src="https://www.google.com/s2/favicons?domain=apps.apple.com&sz=32" width="16" height="16" alt=""> [Dragon's Gambit: Chess](https://apps.apple.com/app/id6768390263) | Offline chess with story mode, historical scenarios and 2,500 puzzles. | 50% off on iOS and Android |  | Dec 26 | [details](https://bf26-deals.pages.dev/deal/dragonsgambit/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.amazon.com&sz=32" width="16" height="16" alt=""> [EA Sports Madden NFL 27 PS5](https://www.amazon.com/dp/B0boQ0N4v) | American football video game for PlayStation 5 on disc. | 50% off |  |  | [details](https://bf26-deals.pages.dev/deal/easportsmaddennfl27ps5/) |
@@ -139,7 +138,6 @@
 | <img src="https://www.google.com/s2/favicons?domain=www.humblebundle.com&sz=32" width="16" height="16" alt=""> [Humble Generation Zero Complete Bundle 2026](https://www.humblebundle.com/games/generation-zero-complete-bundle-2026) | Open-world co-op shooter with its DLC, as PC keys. | Pay $8 for the base bundle |  |  | [details](https://bf26-deals.pages.dev/deal/humblegenerationzerocompletebundle2026/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.humblebundle.com&sz=32" width="16" height="16" alt=""> [Humble Seriously Unserious Collection](https://www.humblebundle.com/games/seriously-unserious-collection) | Bundle of comedic PC game keys. | Pay $10 for the collection |  |  | [details](https://bf26-deals.pages.dev/deal/humbleseriouslyunseriouscollection/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.digiphile.co&sz=32" width="16" height="16" alt=""> [Jacksepticeye Thankmas 2026 Collection](https://www.digiphile.co/thankmas) | Charity bundle of eight PC game keys. | Pay $10 for 8 games |  |  | [details](https://bf26-deals.pages.dev/deal/jacksepticeyethankmas2026collection/) |
-| <img src="https://www.google.com/s2/favicons?domain=apps.apple.com&sz=32" width="16" height="16" alt=""> [Merchant of the Skies](https://apps.apple.com/us/app/merchant-of-the-skies/id6754459969) | Premium pixel-art trading sim with no ads or in-app purchases. | Lowest price ever, now $4.95 |  | Dec 4 | [details](https://bf26-deals.pages.dev/deal/merchantoftheskies/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.walmart.com&sz=32" width="16" height="16" alt=""> [Nintendo Switch and Switch 2 digital games](https://www.walmart.com/ip/Donkey-Kong-Bananza/16378200850?selectedSellerId=0) | Digital Nintendo Switch and Switch 2 games. | Price: $30 each |  |  | [details](https://bf26-deals.pages.dev/deal/nintendoswitchandswitch2digitalgames/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.gamersgate.com&sz=32" width="16" height="16" alt=""> [The Blood of Dawnwalker](https://www.gamersgate.com/product/the-blood-of-dawnwalker/) | Dark fantasy action RPG about a half-vampire hero. | -20% plus 15% extra with code DAYWALKER | `DAYWALKER` |  | [details](https://bf26-deals.pages.dev/deal/thebloodofdawnwalker/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.greenmangamingbundles.com&sz=32" width="16" height="16" alt=""> [Tripwire Interactive: Mayhem and Combat Bundle](https://www.greenmangamingbundles.com/bundles/tripwire-interactive-mayhem-combat-bundle/) | Bundle of Tripwire games including Killing Floor and Red Orchestra 2. | $1 tier |  |  | [details](https://bf26-deals.pages.dev/deal/tripwireinteractive/) |

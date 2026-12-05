@@ -2,11 +2,11 @@
 
 [All categories](../README.md) · [Browse on the website](https://bf26-deals.pages.dev/c/websites-e-commerce/) · [Suggest a deal](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/new?template=deal.yml)
 
-**134 live deals**, 33 with promo codes. Biggest discounts first. Last built 2026-12-04.
+**130 live deals**, 31 with promo codes. Biggest discounts first. Last built 2026-12-05.
 
-- [Website Builders & No-Code](#website-builders--no-code) (24)
-- [WordPress Themes & Plugins](#wordpress-themes--plugins) (84)
-- [Forms & Surveys](#forms--surveys) (10)
+- [Website Builders & No-Code](#website-builders--no-code) (23)
+- [WordPress Themes & Plugins](#wordpress-themes--plugins) (82)
+- [Forms & Surveys](#forms--surveys) (9)
 - [E-commerce & Payments](#e-commerce--payments) (16)
 
 ## Website Builders & No-Code
@@ -30,7 +30,6 @@
 | <img src="https://www.google.com/s2/favicons?domain=www.wix.com&sz=32" width="16" height="16" alt=""> [Wix](https://www.wix.com/lp-en/website-builder) | Website builder with hosting and e-commerce. | Up to 50% off select Premium plans |  |  | [details](https://bf26-deals.pages.dev/deal/wix/) |
 | <img src="https://www.google.com/s2/favicons?domain=zipwp.com&sz=32" width="16" height="16" alt=""> [ZipWP](https://zipwp.com/black-friday/) | AI WordPress site builder with hosting, domain and email. | Up to 47% off all plans, from $79 |  | Dec 7 | [details](https://bf26-deals.pages.dev/deal/zipwp/) |
 | <img src="https://www.google.com/s2/favicons?domain=blackfriday.systeme.io&sz=32" width="16" height="16" alt=""> [Systeme.io](https://blackfriday.systeme.io/) | All-in-one funnel builder, email marketing and course platform. | 40% off, Startup $170/yr |  |  | [details](https://bf26-deals.pages.dev/deal/systeme/) |
-| <img src="https://www.google.com/s2/favicons?domain=cybernaira.com&sz=32" width="16" height="16" alt=""> [WebSite X5](https://cybernaira.com/website-x5-black-friday-deal/) | Desktop website builder for Windows. | 40% off | `X5BF40` | Dec 4 | [details](https://bf26-deals.pages.dev/deal/websitex5/) |
 | <img src="https://www.google.com/s2/favicons?domain=pageai.pro&sz=32" width="16" height="16" alt=""> [Page AI](https://pageai.pro) | AI website generator that designs pages and writes the code. | 37% off | `BF26` | Jan 1 | [details](https://bf26-deals.pages.dev/deal/pageai/) |
 | <img src="https://www.google.com/s2/favicons?domain=uichemy.com&sz=32" width="16" height="16" alt=""> [UiChemy](https://uichemy.com/pricing/) | Turns Figma or AI briefs into editable Elementor and Gutenberg sites. | Up to 30% off Composer Lifetime plans |  |  | [details](https://bf26-deals.pages.dev/deal/uichemy/) |
 | <img src="https://www.google.com/s2/favicons?domain=gempages.net&sz=32" width="16" height="16" alt=""> [GemPages](https://gempages.net/pages/bfcm-2026) | Drag-and-drop page builder for Shopify stores. | 20% off |  | Dec 31 | [details](https://bf26-deals.pages.dev/deal/gempages/) |
@@ -48,7 +47,6 @@
 | <img src="https://www.google.com/s2/favicons?domain=themewinter.com&sz=32" width="16" height="16" alt=""> [ThemeWinter](https://themewinter.com/deals/) | WordPress plugins for events, restaurants and product options. | Up to 85% off plugins |  | Dec 27 | [details](https://bf26-deals.pages.dev/deal/themewinter/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.bookingpressplugin.com&sz=32" width="16" height="16" alt=""> [BookingPress](https://www.bookingpressplugin.com/pricing) | WordPress plugin for appointment booking and scheduling. | Up to 80% off all plans, including lifetime |  | Dec 5 | [details](https://bf26-deals.pages.dev/deal/bookingpress/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.armemberplugin.com&sz=32" width="16" height="16" alt=""> [ARMember](https://www.armemberplugin.com/pricing/) | WordPress plugin for memberships and content restriction. | Up to 75% off, plans from $99 → $69/yr |  | Dec 5 | [details](https://bf26-deals.pages.dev/deal/armember/) |
-| <img src="https://www.google.com/s2/favicons?domain=wpdeveloper.com&sz=32" width="16" height="16" alt=""> [WPDeveloper](https://wpdeveloper.com/black-friday/) | WordPress plugins such as Essential Addons and Essential Blocks. | Up to 75% off 10+ WordPress plugins |  | Dec 4 | [details](https://bf26-deals.pages.dev/deal/wpdeveloper/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.bitapps.pro&sz=32" width="16" height="16" alt=""> [Bit Apps](https://www.bitapps.pro/) | Suite of WordPress plugins for forms, automation, file management and more. | Up to 74% off |  |  | [details](https://bf26-deals.pages.dev/deal/bitapps/) |
 | <img src="https://www.google.com/s2/favicons?domain=wpamelia.com&sz=32" width="16" height="16" alt=""> [Amelia](https://wpamelia.com/pricing/) | Appointment and event booking plugin for WordPress. | Up to 70% off plans |  |  | [details](https://bf26-deals.pages.dev/deal/amelia/) |
 | <img src="https://www.google.com/s2/favicons?domain=codexpert.io&sz=32" width="16" height="16" alt=""> [Codexpert](https://codexpert.io/) | WooCommerce extensions and WordPress plugins. | Up to 70% off |  |  | [details](https://bf26-deals.pages.dev/deal/codexpert/) |
@@ -64,7 +62,6 @@
 | <img src="https://www.google.com/s2/favicons?domain=themeatelier.net&sz=32" width="16" height="16" alt=""> [ThemeAtelier](https://themeatelier.net/) | Premium WordPress plugins and themes. | 40% off yearly, 60% off lifetime |  | Dec 15 | [details](https://bf26-deals.pages.dev/deal/themeatelier/) |
 | <img src="https://www.google.com/s2/favicons?domain=webappick.com&sz=32" width="16" height="16" alt=""> [WebAppick](https://webappick.com) | WordPress and WooCommerce plugins, including product feed tools. | Up to 60% off |  |  | [details](https://bf26-deals.pages.dev/deal/webappick/) |
 | <img src="https://www.google.com/s2/favicons?domain=cartflows.com&sz=32" width="16" height="16" alt=""> [CartFlows](https://cartflows.com/) | WordPress plugin for sales funnels and WooCommerce checkout pages. | Up to 56% off plans from $79/yr, plus free add-ons |  |  | [details](https://bf26-deals.pages.dev/deal/cartflows/) |
-| <img src="https://www.google.com/s2/favicons?domain=tutorlms.com&sz=32" width="16" height="16" alt=""> [Tutor LMS Agency Suite Lifetime Plan](https://tutorlms.com/checkout/457107/) | WordPress LMS plugin suite for agencies. | 55% off lifetime plan, $3,347 → $1,499 |  | Dec 4 | [details](https://bf26-deals.pages.dev/deal/tutorlmsagencysuitelifetimeplan/) |
 | <img src="https://www.google.com/s2/favicons?domain=archivemaster.pro&sz=32" width="16" height="16" alt=""> [ArchiveMaster](https://archivemaster.pro/pricing/) | WooCommerce plugin that archives old orders to speed up your store. | Up to 50% off, applied automatically |  | Dec 8 | [details](https://bf26-deals.pages.dev/deal/archivemaster/) |
 | <img src="https://www.google.com/s2/favicons?domain=bdthemes.com&sz=32" width="16" height="16" alt=""> [BdThemes](https://bdthemes.com/deals/) | Elementor addons including Element Pack and Prime Slider. | Up to 50% off Elementor addons |  | Dec 5 | [details](https://bf26-deals.pages.dev/deal/bdthemes/) |
 | <img src="https://www.google.com/s2/favicons?domain=crocoblock.com&sz=32" width="16" height="16" alt=""> [Crocoblock](https://crocoblock.com/) | JetPlugins suite of dynamic content plugins for Elementor and Gutenberg. | 50% off lifetime at $499.50, up to 40% off bundles | `bfcroco2026` |  | [details](https://bf26-deals.pages.dev/deal/crocoblock/) |
@@ -138,7 +135,6 @@
 | <img src="https://www.google.com/s2/favicons?domain=fluentforms.com&sz=32" width="16" height="16" alt=""> [Fluent Forms Pro](https://fluentforms.com) | WordPress form builder plugin. | Up to 40% off |  |  | [details](https://bf26-deals.pages.dev/deal/fluentformspro/) |
 | <img src="https://www.google.com/s2/favicons?domain=quiz-plugin.com&sz=32" width="16" height="16" alt=""> [Quiz Maker](https://quiz-plugin.com/) | Quiz builder plugin for WordPress. | 30% off |  | Dec 5 | [details](https://bf26-deals.pages.dev/deal/quizmaker/) |
 | <img src="https://www.google.com/s2/favicons?domain=seacommerce.io&sz=32" width="16" height="16" alt=""> [SEA Post Purchase Survey Quiz](https://seacommerce.io/?utm_source=github&utm_medium=bfcm26&utm_campaign=deal_list#pricing) | Post-purchase surveys for Shopify stores with automated follow-up workflows. | 30% off any plan for 3 months | `BFCMSEA30` | Dec 7 | [details](https://bf26-deals.pages.dev/deal/seapostpurchasesurveyquiz/) |
-| <img src="https://www.google.com/s2/favicons?domain=wsform.com&sz=32" width="16" height="16" alt=""> [WS Form](https://wsform.com/offer/black-friday/) | Form builder plugin for WordPress. | 30% off | `BF30` | Dec 4 | [details](https://bf26-deals.pages.dev/deal/wsform/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.fillout.com&sz=32" width="16" height="16" alt=""> [Fillout](https://www.fillout.com/pricing) | Builder for forms, surveys and booking flows. | Save 20% on annual plans |  |  | [details](https://bf26-deals.pages.dev/deal/fillout/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.typeform.com&sz=32" width="16" height="16" alt=""> [Typeform](https://www.typeform.com/) | Conversational forms, surveys and quizzes. | 20% off annual plans |  |  | [details](https://bf26-deals.pages.dev/deal/typeform/) |
 

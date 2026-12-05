@@ -2,16 +2,16 @@
 
 [All categories](../README.md) · [Browse on the website](https://bf26-deals.pages.dev/c/developer-tools/) · [Suggest a deal](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/new?template=deal.yml)
 
-**69 live deals**, 37 with promo codes. Biggest discounts first. Last built 2026-12-04.
+**62 live deals**, 32 with promo codes. Biggest discounts first. Last built 2026-12-05.
 
 - [Databases & API Clients](#databases--api-clients) (2)
-- [Git, CI & DevOps](#git-ci--devops) (7)
-- [Testing & Debugging](#testing--debugging) (11)
+- [Git, CI & DevOps](#git-ci--devops) (6)
+- [Testing & Debugging](#testing--debugging) (8)
 - [Editors & Terminals](#editors--terminals) (4)
 - [Mac Dev Utilities](#mac-dev-utilities) (9)
 - [Boilerplates & Starter Kits](#boilerplates--starter-kits) (11)
-- [Backend, APIs & Infra](#backend-apis--infra) (15)
-- [Monitoring & Analytics](#monitoring--analytics) (8)
+- [Backend, APIs & Infra](#backend-apis--infra) (14)
+- [Monitoring & Analytics](#monitoring--analytics) (6)
 - [More](#more) (2)
 
 ## Databases & API Clients
@@ -29,7 +29,6 @@
 | <img src="https://www.google.com/s2/favicons?domain=www.deployhq.com&sz=32" width="16" height="16" alt=""> [DeployHQ](https://www.deployhq.com/pricing) | Automated deployments from Git repositories to servers. | 50% off first 3 monthly payments |  | Dec 6 | [details](https://bf26-deals.pages.dev/deal/deployhq/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.git-tower.com&sz=32" width="16" height="16" alt=""> [Tower](https://www.git-tower.com/) | Git client for Mac and Windows. | 50% off new licenses | `BF2026` |  | [details](https://bf26-deals.pages.dev/deal/tower/) |
 | <img src="https://www.google.com/s2/favicons?domain=agentig.app&sz=32" width="16" height="16" alt=""> [agentig](https://agentig.app/#pricing) | Native Git client with a built-in terminal for coding agents. | 30% off the first year of the annual plan ($79.99 → $55.99) |  | Dec 14 | [details](https://bf26-deals.pages.dev/deal/agentig/) |
-| <img src="https://www.google.com/s2/favicons?domain=aptakube.com&sz=32" width="16" height="16" alt=""> [Aptakube](https://aptakube.com/pricing) | Desktop Kubernetes client for browsing and managing clusters. | 30% off Aptakube with code BF2026, until Dec 4. | `BF2026` | Dec 4 | [details](https://bf26-deals.pages.dev/deal/aptakube/) |
 | <img src="https://www.google.com/s2/favicons?domain=pushand.com&sz=32" width="16" height="16" alt=""> [push&](https://pushand.com/pricing?utm_source=mariuslandwehr&utm_medium=listing&utm_campaign=bw2026) | Menu bar app that tracks unpushed commits across repos and worktrees. | 30% off ($99 → $69.30 Pro, $199 → $139.30 Unlimited) |  | Dec 22 | [details](https://bf26-deals.pages.dev/deal/push/) |
 | <img src="https://www.google.com/s2/favicons?domain=serverdog.app&sz=32" width="16" height="16" alt=""> [ServerDog](https://serverdog.app) | Mac app that provisions VPS servers, deploys PHP and Node sites, and monitors them. | Lifetime $199 → $149, Standard $99 → $69 |  |  | [details](https://bf26-deals.pages.dev/deal/serverdog/) |
 
@@ -39,14 +38,11 @@
 |---|---|---|---|---|---|
 | <img src="https://www.google.com/s2/favicons?domain=superdevpro.com&sz=32" width="16" height="16" alt=""> [SuperDev Pro](https://superdevpro.com) | Browser extension with 50+ web developer tools for CSS, fonts, colors and images. | 60% off lifetime, $79 → $31.60 |  |  | [details](https://bf26-deals.pages.dev/deal/superdevpro/) |
 | <img src="https://www.google.com/s2/favicons?domain=hex-rays.com&sz=32" width="16" height="16" alt=""> [Hex-Rays](https://hex-rays.com/cyber-week-2026) | IDA Pro disassembler and decompiler for reverse engineering. | 50% off IDA Pro (individuals), 30% off IDA Pro (companies) (code CYBER50 CYBER30) | `CYBER50` | Dec 6 | [details](https://bf26-deals.pages.dev/deal/hexrays/) |
-| <img src="https://www.google.com/s2/favicons?domain=portdroid.net&sz=32" width="16" height="16" alt=""> [PortDroid](https://portdroid.net/black-friday-2026) | Android network toolkit: port scanner, ping, traceroute, DNS, WHOIS and LAN discovery. | 50% off Pro lifetime, $9.49 → $4.69 | `CYBER_2026` | Dec 4 | [details](https://bf26-deals.pages.dev/deal/portdroid/) |
 | <img src="https://www.google.com/s2/favicons?domain=saasecure.dev&sz=32" width="16" height="16" alt=""> [SaaSecure](https://saasecure.dev/#black-friday) | Offline scanner that finds security vulnerabilities in source code. | 50% off lifetime license | `QO388JR0COPL` | Dec 17 | [details](https://bf26-deals.pages.dev/deal/saasecure/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.vibemass.com&sz=32" width="16" height="16" alt=""> [VibeMass](https://www.vibemass.com) | AI codebase audit with Cursor fix prompts. | 50% off Launch Scan, $4.50 one-time | `BLACKFRIDAYL` |  | [details](https://bf26-deals.pages.dev/deal/vibemass/) |
-| <img src="https://www.google.com/s2/favicons?domain=beaglesecurity.com&sz=32" width="16" height="16" alt=""> [Beagle Security](https://beaglesecurity.com/black-friday-sale) | AI-driven penetration testing for web apps and APIs. | 35% off annual or 20% off monthly, code BFCMM26 | `BFCMM26` | Dec 4 | [details](https://bf26-deals.pages.dev/deal/beaglesecurity/) |
 | <img src="https://www.google.com/s2/favicons?domain=akev.dev&sz=32" width="16" height="16" alt=""> [Akev](https://akev.dev/pricing) | Open-source HTTP(S) debugging proxy to inspect, mock and rewrite traffic from any device. | 30% off Pro license, $49 → $34.30 | `BLACKFRIDAY` | Dec 6 | [details](https://bf26-deals.pages.dev/deal/akev/) |
 | <img src="https://www.google.com/s2/favicons?domain=dedsecops.com&sz=32" width="16" height="16" alt=""> [AppSecD](https://dedsecops.com/pricing?src=bfcm2026) | Application security scanning (SAST, DAST, SCA, secrets, IaC, containers) with AI triage. | 30% off all paid plans, from $14/mo |  | Dec 31 | [details](https://bf26-deals.pages.dev/deal/appsecd/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.browserling.com&sz=32" width="16" height="16" alt=""> [Browserling](https://www.browserling.com/web-testing/pricing) | Cloud browsers for cross-browser testing. | przeglądarka w chmurze - 50% taniej |  |  | [details](https://bf26-deals.pages.dev/deal/browserling/) |
-| <img src="https://www.google.com/s2/favicons?domain=checkview.io&sz=32" width="16" height="16" alt=""> [CheckView](https://checkview.io/black-friday/?utm_source=dev.express&utm_medium=github&utm_campaign=black-friday-2026) | Automated testing of website forms and checkout flows. | Essentials plan at $19 a month, locked for life with code BF26LIFE | `BF26LIFE` | Dec 4 | [details](https://bf26-deals.pages.dev/deal/checkview/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.skynettechnologies.com&sz=32" width="16" height="16" alt=""> [Skynet Technologies USA](https://www.skynettechnologies.com/all-in-one-accessibility?utm_source=gostudio-curated-deals&utm_medium=github&utm_campaign=bfcm2026) | AI accessibility widget for WCAG and ADA compliance on websites. | 20% | `GRAB20` |  | [details](https://bf26-deals.pages.dev/deal/skynettechnologiesusa/) |
 
 ## Editors & Terminals
@@ -92,7 +88,6 @@
 
 | Product | What it is | Offer | Code | Ends | |
 |---|---|---|---|---|---|
-| <img src="https://www.google.com/s2/favicons?domain=bordfeed.com&sz=32" width="16" height="16" alt=""> [Bordfeed](https://bordfeed.com/black-friday?utm_source=bf26deals&utm_medium=github&utm_campaign=bfcm2026) | Job data API: 500,000+ live jobs from company hiring pages, via API, webhooks, email or MCP. | 50% off the first 3 months, Pro $79 → $39.50/mo | `BFCM50` | Dec 4 | [details](https://bf26-deals.pages.dev/deal/bordfeed/) |
 | <img src="https://www.google.com/s2/favicons?domain=cheaplicense.store&sz=32" width="16" height="16" alt=""> [Cheap License Store](https://cheaplicense.store/pricing?utm_source=gostudio-curated-deals&utm_medium=github&utm_campaign=bfcm2026) | IP-based cPanel, LiteSpeed, DirectAdmin and Plesk licenses. | 50% off first eligible month |  |  | [details](https://bf26-deals.pages.dev/deal/cheaplicensestore/) |
 | <img src="https://www.google.com/s2/favicons?domain=netlicensing.io&sz=32" width="16" height="16" alt=""> [Labs64 NetLicensing](https://netlicensing.io/pricing/) | Software licensing and license management service for vendors. | 50% off Labs64 NetLicensing first year with code CYBER2026, until Dec 6. | `CYBER2026` | Dec 6 | [details](https://bf26-deals.pages.dev/deal/labs64netlicensing/) |
 | <img src="https://www.google.com/s2/favicons?domain=react-pdf.org&sz=32" width="16" height="16" alt=""> [React PDF](https://react-pdf.org/) | React component library for generating PDF documents. | 50% off dev and org licenses | `BFCM2026` |  | [details](https://bf26-deals.pages.dev/deal/reactpdf/) |
@@ -112,13 +107,11 @@
 
 | Product | What it is | Offer | Code | Ends | |
 |---|---|---|---|---|---|
-| <img src="https://www.google.com/s2/favicons?domain=uptimecheck.com&sz=32" width="16" height="16" alt=""> [Uptimecheck](https://uptimecheck.com/pricing/?utm_source=tonybf) | Uptime monitoring for websites, APIs, cron jobs and servers. | 70% OFF the first year on yearly plans, no code needed: Start €108 €29/yr, Professional… |  | Dec 4 | [details](https://bf26-deals.pages.dev/deal/uptimecheck/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.aepto.com&sz=32" width="16" height="16" alt=""> [Aepto](https://www.aepto.com) | Monitors uptime, DNS, SSL certificates and domain renewals. | 60% off annual monitoring plans, including renewals | `BF2026` |  | [details](https://bf26-deals.pages.dev/deal/aepto/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.supermonitoring.com&sz=32" width="16" height="16" alt=""> [Super Monitoring](https://www.supermonitoring.com/) | Website uptime and performance monitoring. | **Soon.** 50% off one time for new customers | `SUPERBLACK26` | Dec 15 | [details](https://bf26-deals.pages.dev/deal/supermonitoring/) |
 | <img src="https://www.google.com/s2/favicons?domain=testomato.com&sz=32" width="16" height="16" alt=""> [Testomato](https://testomato.com/black-friday/) | Uptime and website monitoring with content checks and status pages. | 50% off all plans for a year |  |  | [details](https://bf26-deals.pages.dev/deal/testomato/) |
 | <img src="https://www.google.com/s2/favicons?domain=plomer.app&sz=32" width="16" height="16" alt=""> [Plomer](https://plomer.app) | Website uptime and domain monitoring for Mac, iPhone, iPad and Apple Watch. | 33% off yearly, $59.99 → $41.99 | `BLACKFRIDAY2026` | Dec 7 | [details](https://bf26-deals.pages.dev/deal/plomer/) |
 | <img src="https://www.google.com/s2/favicons?domain=alertondown.com&sz=32" width="16" height="16" alt=""> [AlertOnDown](https://alertondown.com/black-friday) | Uptime monitoring with status pages and SSL alerts. | 30% OFF all recurring plans for 12 months with code BFCM2026 (Starter $66 $46.20/yr,… | `BFCM2026` | Dec 16 | [details](https://bf26-deals.pages.dev/deal/alertondown/) |
-| <img src="https://www.google.com/s2/favicons?domain=appsumo.com&sz=32" width="16" height="16" alt=""> [Beamfar](https://appsumo.com/pl/gIBdNAh2EM/) | EU website and security monitoring with SSL, DNS and leak alerts. | 10% OFF Black Friday Lifetime Deal ($62.10 once, normally $69 / $216 retail) |  | Dec 4 | [details](https://bf26-deals.pages.dev/deal/beamfar/) |
 | <img src="https://www.google.com/s2/favicons?domain=pagethen.com&sz=32" width="16" height="16" alt=""> [PageThen](https://pagethen.com/#pricing) | Captures web pages on a schedule and shows visual changes over time. | $79 lifetime deal, one-time payment with 5GB cloud storage, no code needed |  |  | [details](https://bf26-deals.pages.dev/deal/pagethen/) |
 
 ## More

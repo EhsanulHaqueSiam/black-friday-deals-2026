@@ -2,16 +2,16 @@
 
 [All categories](../README.md) · [Browse on the website](https://bf26-deals.pages.dev/c/ai-tools/) · [Suggest a deal](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/new?template=deal.yml)
 
-**115 live deals**, 43 with promo codes. Biggest discounts first. Last built 2026-12-04.
+**109 live deals**, 40 with promo codes. Biggest discounts first. Last built 2026-12-05.
 
 - [Chat & Assistants](#chat--assistants) (12)
-- [Writing & Content](#writing--content) (23)
-- [Image & Video](#image--video) (35)
+- [Writing & Content](#writing--content) (22)
+- [Image & Video](#image--video) (32)
 - [Voice & Audio](#voice--audio) (14)
 - [Coding & Agents](#coding--agents) (9)
-- [Automation & Workflows](#automation--workflows) (13)
+- [Automation & Workflows](#automation--workflows) (12)
 - [Research & Learning](#research--learning) (4)
-- [AI APIs & Credits](#ai-apis--credits) (3)
+- [AI APIs & Credits](#ai-apis--credits) (2)
 - [More](#more) (2)
 
 ## Chat & Assistants
@@ -47,7 +47,6 @@
 | <img src="https://www.google.com/s2/favicons?domain=www.grammarly.com&sz=32" width="16" height="16" alt=""> [Grammarly](https://www.grammarly.com/plans) | AI writing assistant that checks grammar, clarity and tone. | 50% off Pro for one subscription period |  |  | [details](https://bf26-deals.pages.dev/deal/grammarly/) |
 | <img src="https://www.google.com/s2/favicons?domain=logicballs.com&sz=32" width="16" height="16" alt=""> [LogicBalls](https://logicballs.com/blog/black-friday-deals) | AI workspace with thousands of writing, SEO and content tools. | 50% off | `BF2026` | Dec 15 | [details](https://bf26-deals.pages.dev/deal/logicballs/) |
 | <img src="https://www.google.com/s2/favicons?domain=prowritingaid.com&sz=32" width="16" height="16" alt=""> [ProWritingAid](https://prowritingaid.com/) | Grammar checker and style editor for writers, with AI story tools. | 50% off Premium yearly and lifetime plans |  |  | [details](https://bf26-deals.pages.dev/deal/prowritingaid/) |
-| <img src="https://www.google.com/s2/favicons?domain=www.wordfully.ai&sz=32" width="16" height="16" alt=""> [Wordfully](https://www.wordfully.ai/c/BLACKFRIDAY2026) | AI grammar checker with rephrasing, tone changes, translation and definitions. | 50% off first Pro payment, $108 → $54/yr | `BLACKFRIDAY2026` | Dec 4 | [details](https://bf26-deals.pages.dev/deal/wordfully/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.quillbot.com&sz=32" width="16" height="16" alt=""> [QuillBot](https://www.quillbot.com/premium) | AI paraphrasing, grammar checking and summarizing tool. | 40% off Premium |  | Dec 6 | [details](https://bf26-deals.pages.dev/deal/quillbot/) |
 | <img src="https://www.google.com/s2/favicons?domain=seowriting.ai&sz=32" width="16" height="16" alt=""> [SEO Writing](https://seowriting.ai?fp_ref=javin38) | AI writer for SEO articles. | 25% off yearly plus an extra 40% off | `BLACKFRIDAY40` |  | [details](https://bf26-deals.pages.dev/deal/seowriting/) |
 | <img src="https://www.google.com/s2/favicons?domain=contentforce.ai&sz=32" width="16" height="16" alt=""> [ContentForce](https://contentforce.ai/pricing/) | AI tool that writes and refreshes SEO articles for WordPress. | **Soon.** 30% off your first month on all plans | `BLACKFRIDAYAI` | Dec 6 | [details](https://bf26-deals.pages.dev/deal/contentforce/) |
@@ -84,7 +83,6 @@
 | <img src="https://www.google.com/s2/favicons?domain=productshotai.app&sz=32" width="16" height="16" alt=""> [ProductShot AI](https://productshotai.app/) | AI product photo generator for online stores. | Up to 50% off ProductShot AI plans for Black Friday. |  |  | [details](https://bf26-deals.pages.dev/deal/productshotai/) |
 | <img src="https://www.google.com/s2/favicons?domain=x.com&sz=32" width="16" height="16" alt=""> [Renoise AI](https://x.com/renoiseai) | AI video generator with unlimited video models. | 50% off |  |  | [details](https://bf26-deals.pages.dev/deal/renoiseai/) |
 | <img src="https://www.google.com/s2/favicons?domain=videoupscaler.co&sz=32" width="16" height="16" alt=""> [VideoUpscaler](https://videoupscaler.co/) | AI tool that upscales videos to higher resolutions. | Year one at 50% off, applied automatically at checkout. |  |  | [details](https://bf26-deals.pages.dev/deal/videoupscaler/) |
-| <img src="https://www.google.com/s2/favicons?domain=yovid.ai&sz=32" width="16" height="16" alt=""> [Yovid](https://yovid.ai/pricing) | AI video and image generator with Seedance, Kling, Veo, Hailuo and Wan models. | Up to 50% off yearly plans |  | Dec 4 | [details](https://bf26-deals.pages.dev/deal/yovid/) |
 | <img src="https://www.google.com/s2/favicons?domain=getimg.ai&sz=32" width="16" height="16" alt=""> [getimg.ai](https://getimg.ai/pricing?utm_source=dev.express&utm_medium=github&utm_campaign=black-friday-2026) | AI image and video generator with an API for developers. | 40% off your first payment |  |  | [details](https://bf26-deals.pages.dev/deal/getimg/) |
 | <img src="https://www.google.com/s2/favicons?domain=openartai.pxf.io&sz=32" width="16" height="16" alt=""> [OpenArt AI](https://openartai.pxf.io/c/6191520/3106413/38572?utm_source=impact&utm_medium=affiliate&utm_content=link) | AI image and video generation with many models. | Up to 40% off first year on annual plans |  |  | [details](https://bf26-deals.pages.dev/deal/openartai/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.recraft.ai&sz=32" width="16" height="16" alt=""> [Recraft](https://www.recraft.ai) | AI image and vector generation tool for designers. | 40% off new annual design plans, from $6/mo |  |  | [details](https://bf26-deals.pages.dev/deal/recraft/) |
@@ -93,11 +91,9 @@
 | <img src="https://www.google.com/s2/favicons?domain=nanopocket.ai&sz=32" width="16" height="16" alt=""> [NanoPocket](https://nanopocket.ai/black-friday) | Desktop apps for AI face swap in photos and video. | Up to 30% off, $69.90 → $49.90 |  | Dec 24 | [details](https://bf26-deals.pages.dev/deal/nanopocket/) |
 | <img src="https://www.google.com/s2/favicons?domain=suapp.ai&sz=32" width="16" height="16" alt=""> [SUAPP AI](http://suapp.ai) | AI that turns CAD drawings and sketches into 3D renders. | 30% off annual Pro and Max, buy 2 get 1 free |  |  | [details](https://bf26-deals.pages.dev/deal/suappai/) |
 | <img src="https://www.google.com/s2/favicons?domain=x.com&sz=32" width="16" height="16" alt=""> [Shhots AI](https://x.com/shhotsAI) | AI UGC and cinematic ad generator. | 20% off | `BF20` |  | [details](https://bf26-deals.pages.dev/deal/shhotsai/) |
-| <img src="https://www.google.com/s2/favicons?domain=snapdub.ai&sz=32" width="16" height="16" alt=""> [SnapDub](https://snapdub.ai/) | Turns long videos into captioned vertical clips for TikTok, Reels and Shorts. | 20% off your first month | `BLACKFRIDAY20` | Dec 4 | [details](https://bf26-deals.pages.dev/deal/snapdub/) |
 | <img src="https://www.google.com/s2/favicons?domain=pixeldojo.ai&sz=32" width="16" height="16" alt=""> [PixelDojo](https://pixeldojo.ai?utm_source=gostudio-curated-deals&utm_medium=github&utm_campaign=bfcm2026) | One subscription for top AI image and video models. | 10% off first month | `DOJO10` |  | [details](https://bf26-deals.pages.dev/deal/pixeldojo/) |
 | <img src="https://www.google.com/s2/favicons?domain=doc2vid.com&sz=32" width="16" height="16" alt=""> [Doc2Video](https://doc2vid.com/?utm_source=mrsbf#pricing) | Turns docs, web pages or code into narrated animated videos. | Lifetime license with unlimited updates for $119.97 a seat, paid once (a normal license… |  | Dec 6 | [details](https://bf26-deals.pages.dev/deal/doc2video/) |
 | <img src="https://www.google.com/s2/favicons?domain=leadde.ai&sz=32" width="16" height="16" alt=""> [Leadde](https://leadde.ai) | Turns training handbooks into AI videos for staff. | 50% or more off month one, up to 4 months free annually |  |  | [details](https://bf26-deals.pages.dev/deal/leadde/) |
-| <img src="https://www.google.com/s2/favicons?domain=talking-avatar.dev&sz=32" width="16" height="16" alt=""> [Talking Avatar](https://talking-avatar.dev/black-friday?utm_source=mrs-black-friday-deals&utm_medium=deal_listing&utm_campaign=bfcm2026) | Real-time photorealistic AI avatars that speak your voice agent's audio. | 2× credits on your next top-up, up to $100 | `LAUNCH2X` | Dec 4 | [details](https://bf26-deals.pages.dev/deal/talkingavatar/) |
 
 ## Voice & Audio
 
@@ -144,7 +140,6 @@
 | <img src="https://www.google.com/s2/favicons?domain=orchard.5km.tech&sz=32" width="16" height="16" alt=""> [Orchard](https://orchard.5km.tech/black-friday?utm_source=gh-trungdq88&utm_medium=github&utm_campaign=bf2026) | MCP server giving AI assistants 52 local tools across Mail, Calendar and other Apple apps. | 33% off, lifetime $39.99 → $26.79 | `BF2026` | Dec 6 | [details](https://bf26-deals.pages.dev/deal/orchard/) |
 | <img src="https://www.google.com/s2/favicons?domain=n8n.io&sz=32" width="16" height="16" alt=""> [n8n](https://n8n.io/pricing/) | Workflow automation connecting apps and AI agents. | 17% off with annual billing |  |  | [details](https://bf26-deals.pages.dev/deal/n8n/) |
 | <img src="https://www.google.com/s2/favicons?domain=botsify.com&sz=32" width="16" height="16" alt=""> [Botsify](https://botsify.com/) | No-code builder for AI chat agents on websites and messaging apps. | Lifetime plans from $399 |  | Dec 5 | [details](https://bf26-deals.pages.dev/deal/botsify/) |
-| <img src="https://www.google.com/s2/favicons?domain=onbuzz.loxia.ai&sz=32" width="16" height="16" alt=""> [OnBuzz](https://onbuzz.loxia.ai/surprise/lULhJM9vUvF0MY9vIEcNAWj-?utm_source=mrsbf&utm_campaign=bf2026) | Team of AI agents with roles and tools that hand work to each other. | Black Friday gift box: every signed-in account opens one free surprise gift (800 in… |  | Dec 4 | [details](https://bf26-deals.pages.dev/deal/onbuzz/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.robofy.ai&sz=32" width="16" height="16" alt=""> [Robofy](https://www.robofy.ai/black-friday) | White-label platform to build and resell branded AI agents. | $200 off annual plans, from $120/year |  | Dec 6 | [details](https://bf26-deals.pages.dev/deal/robofy/) |
 | <img src="https://www.google.com/s2/favicons?domain=runable.com&sz=32" width="16" height="16" alt=""> [Runable](https://runable.com/pricing) | AI agent that builds websites and content and handles everyday tasks. | Up to $300 in ad credits |  |  | [details](https://bf26-deals.pages.dev/deal/runable/) |
 | <img src="https://www.google.com/s2/favicons?domain=appsumo.com&sz=32" width="16" height="16" alt=""> [Sbl.so](https://appsumo.com/products/sbl/) | AI sales automation for LinkedIn and WhatsApp that books calls. | Lifetime deal $1,188 → $89 once |  |  | [details](https://bf26-deals.pages.dev/deal/sbl/) |
@@ -164,7 +159,6 @@
 | Product | What it is | Offer | Code | Ends | |
 |---|---|---|---|---|---|
 | <img src="https://www.google.com/s2/favicons?domain=degird.com&sz=32" width="16" height="16" alt=""> [Revoye (Degird)](https://degird.com/black-friday) | AI model API that runs in the cloud or on your own device. | 60% off the AI API and other tools in the store | `BFCM60` |  | [details](https://bf26-deals.pages.dev/deal/revoye/) |
-| <img src="https://www.google.com/s2/favicons?domain=openllm.sh&sz=32" width="16" height="16" alt=""> [OpenLLM](https://openllm.sh/pricing) | Connects AI subscriptions, local models and API keys for use in any app. | 50% OFF the first 2 months of OpenLLM Pro, no code needed: $30 $15/mo |  | Dec 4 | [details](https://bf26-deals.pages.dev/deal/openllm/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.atlascloud.ai&sz=32" width="16" height="16" alt=""> [Atlas Cloud](https://www.atlascloud.ai/?utm_source=dev.express&utm_medium=github&utm_campaign=black-friday-2026) | API platform for video, image, audio and LLM models. | Up to 20% extra credits when you top up |  |  | [details](https://bf26-deals.pages.dev/deal/atlascloud/) |
 
 ## More
