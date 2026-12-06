@@ -2,14 +2,14 @@
 
 [All categories](../README.md) · [Browse on the website](https://bf26-deals.pages.dev/c/hosting-cloud/) · [Suggest a deal](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/new?template=deal.yml)
 
-**121 live deals**, 46 with promo codes. Biggest discounts first. Last built 2026-12-05.
+**114 live deals**, 41 with promo codes. Biggest discounts first. Last built 2026-12-06.
 
-- [Domains](#domains) (11)
-- [Web & WordPress Hosting](#web--wordpress-hosting) (34)
+- [Domains](#domains) (10)
+- [Web & WordPress Hosting](#web--wordpress-hosting) (31)
 - [PaaS & Serverless](#paas--serverless) (2)
 - [VPS & Cloud Servers](#vps--cloud-servers) (61)
 - [Databases](#databases) (1)
-- [Cloud Storage & Backup](#cloud-storage--backup) (10)
+- [Cloud Storage & Backup](#cloud-storage--backup) (7)
 - [Email Hosting](#email-hosting) (2)
 
 ## Domains
@@ -20,7 +20,6 @@
 | <img src="https://www.google.com/s2/favicons?domain=www.atom.com&sz=32" width="16" height="16" alt=""> [Atom](https://www.atom.com/black-friday-sale) | Domain marketplace and registrar for premium and standard names. | .com $16.20 → $5, 25% off premium domains | `BFCOM` | Dec 7 | [details](https://bf26-deals.pages.dev/deal/atom/) |
 | <img src="https://www.google.com/s2/favicons?domain=creatednames.com&sz=32" width="16" height="16" alt=""> [CreatedNames](https://CreatedNames.com) | Marketplace of premium brandable domain names. | 25% off premium domains |  |  | [details](https://bf26-deals.pages.dev/deal/creatednames/) |
 | <img src="https://www.google.com/s2/favicons?domain=sudos.com&sz=32" width="16" height="16" alt=""> [Sudos](https://sudos.com/pricing) | Domain portfolio management tool. | 25% off |  | Dec 31 | [details](https://bf26-deals.pages.dev/deal/sudos/) |
-| <img src="https://www.google.com/s2/favicons?domain=www.gname.com&sz=32" width="16" height="16" alt=""> [Gname .co domain](https://www.gname.com/us/price/co.html) | .co domain name registration. | $7.99 first year (was $20.99) |  | Dec 5 | [details](https://bf26-deals.pages.dev/deal/gnamecodomain/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.godaddy.com&sz=32" width="16" height="16" alt=""> [GoDaddy .io domains](https://www.godaddy.com/domains/discount-domain-club) | .io domain name registration from GoDaddy. | $12.99 first year (was $59.99) |  |  | [details](https://bf26-deals.pages.dev/deal/godaddyiodomains/) |
 | <img src="https://www.google.com/s2/favicons?domain=customer.l53.net&sz=32" width="16" height="16" alt=""> [L53 .ggff.net domain](https://customer.l53.net/news/black-friday-special-offer-2026-get-a-free-domain-for-up-to-2-years) | Free .ggff.net domain registration from L53. | Free .ggff.net domain for up to 2 years | `kxu26bf8k2y` |  | [details](https://bf26-deals.pages.dev/deal/l53ggffnetdomain/) |
 | <img src="https://www.google.com/s2/favicons?domain=nicenic.com&sz=32" width="16" height="16" alt=""> [NiceNIC](https://nicenic.com/news/Black-Friday-2026-Get-VIP-COM-at-12-99-Without-the-1-500-Upfront-Deposit-42655) | Domain registrar. | VIP .com $12.99, .net rebate up to $3/domain |  |  | [details](https://bf26-deals.pages.dev/deal/nicenic/) |
@@ -44,9 +43,7 @@
 | <img src="https://www.google.com/s2/favicons?domain=www.hostinger.com&sz=32" width="16" height="16" alt=""> [Hostinger](https://www.hostinger.com/) | Shared, WordPress and cloud web hosting. | Up to 85% off hosting, from $2.24/mo | `BLACKFRIDAYREDDIT` | Dec 14 | [details](https://bf26-deals.pages.dev/deal/hostinger/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.hostinger.in&sz=32" width="16" height="16" alt=""> [Hostinger India Black Friday](https://www.hostinger.in/black-friday) | Web, WordPress and VPS hosting for India. | Up to 85% off web, WordPress and VPS hosting plans in the Black Friday sale. |  |  | [details](https://bf26-deals.pages.dev/deal/hostingerindiablackfriday/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.hostgator.com&sz=32" width="16" height="16" alt=""> [HostGator](https://www.hostgator.com/) | Shared and WordPress web hosting. | Up to 84% off plus free domain |  |  | [details](https://bf26-deals.pages.dev/deal/hostgator/) |
-| <img src="https://www.google.com/s2/favicons?domain=www.cloudways.com&sz=32" width="16" height="16" alt=""> [Cloudways](https://www.cloudways.com/) | Managed cloud hosting for WordPress, PHP apps and online stores. | 80% off for 2 months, plus free migrations | `BFCM802` | Dec 5 | [details](https://bf26-deals.pages.dev/deal/cloudways/) |
 | <img src="https://www.google.com/s2/favicons?domain=santohost.com&sz=32" width="16" height="16" alt=""> [SantoHost](https://santohost.com/black-friday/) | WordPress and web hosting provider. | 80% off hosting |  |  | [details](https://bf26-deals.pages.dev/deal/santohost/) |
-| <img src="https://www.google.com/s2/favicons?domain=www.youstable.com&sz=32" width="16" height="16" alt=""> [YouStable](https://www.youstable.com/coupons/black-friday-web-hosting-deals) | Shared, WordPress and VPS hosting. | Up to 80% off plus extra 10%, from $0.62/mo | `BFCM10` | Dec 5 | [details](https://bf26-deals.pages.dev/deal/youstable/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.inmotionhosting.com&sz=32" width="16" height="16" alt=""> [InMotion](https://www.inmotionhosting.com/) | Shared, WordPress and reseller web hosting. | Up to 75% off hosting, shared from $3.49/mo |  | Dec 16 | [details](https://bf26-deals.pages.dev/deal/inmotion/) |
 | <img src="https://www.google.com/s2/favicons?domain=interdata.vn&sz=32" width="16" height="16" alt=""> [Interdata](https://interdata.vn/blackfriday/) | Vietnamese web hosting and VPS provider. | Up to 75% off hosting, 3 years plus 1 free |  |  | [details](https://bf26-deals.pages.dev/deal/interdata/) |
 | <img src="https://www.google.com/s2/favicons?domain=partnerstack.ultahost.com&sz=32" width="16" height="16" alt=""> [UltaHost](https://partnerstack.ultahost.com/coupon) | Shared, VPS and dedicated hosting. | Up to 70% off hosting, price locked 3 years |  |  | [details](https://bf26-deals.pages.dev/deal/ultahost/) |
@@ -57,7 +54,6 @@
 | <img src="https://www.google.com/s2/favicons?domain=lowendtalk.com&sz=32" width="16" height="16" alt=""> [SmokyHosts](https://lowendtalk.com/discussion/comment/4980552/#Comment_4980552) | cPanel shared web hosting. | 50% off with code bf50offcpanel | `bf50offcpanel` |  | [details](https://bf26-deals.pages.dev/deal/smokyhosts/) |
 | <img src="https://www.google.com/s2/favicons?domain=whmcsglobalservices.com&sz=32" width="16" height="16" alt=""> [WHMCS Global Services](https://whmcsglobalservices.com) | WHMCS modules, themes and order forms for hosting companies. | 50% off all modules, themes and order forms |  |  | [details](https://bf26-deals.pages.dev/deal/whmcsglobalservices/) |
 | <img src="https://www.google.com/s2/favicons?domain=wpmudev.com&sz=32" width="16" height="16" alt=""> [WPMU DEV](https://wpmudev.com/black-friday/) | WordPress hosting and plugins for agencies. | 50% off the Agency plan, kept on renewals, for Black Friday. |  |  | [details](https://bf26-deals.pages.dev/deal/wpmudev/) |
-| <img src="https://www.google.com/s2/favicons?domain=hostwp.io&sz=32" width="16" height="16" alt=""> [HostWP.io](https://hostwp.io/pricing/) | Managed WordPress hosting. | 40% off | `BFCM40` | Dec 5 | [details](https://bf26-deals.pages.dev/deal/hostwp/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.whmcs.com&sz=32" width="16" height="16" alt=""> [WHMCS](https://www.whmcs.com) | Billing and automation platform for hosting businesses. | Up to 33% off MarketConnect, 30% off add-ons |  | Dec 10 | [details](https://bf26-deals.pages.dev/deal/whmcs/) |
 | <img src="https://www.google.com/s2/favicons?domain=x.com&sz=32" width="16" height="16" alt=""> [HostNet India](https://x.com/Im_hostnetindia) | VPS, dedicated and web hosting in India. | 25% off yearly VPS, dedicated and web hosting | `BLACKFRIDAY25` |  | [details](https://bf26-deals.pages.dev/deal/hostnetindia/) |
 | <img src="https://www.google.com/s2/favicons?domain=x.com&sz=32" width="16" height="16" alt=""> [The Kinsmen](https://x.com/TheKinsmenNG) | Business email, hosting and VPS proxies in Nigeria. | 10% off email, hosting and VPS proxy | `BLKFRD26` |  | [details](https://bf26-deals.pages.dev/deal/thekinsmen/) |
@@ -150,8 +146,6 @@
 
 | Product | What it is | Offer | Code | Ends | |
 |---|---|---|---|---|---|
-| <img src="https://www.google.com/s2/favicons?domain=icedrive.net&sz=32" width="16" height="16" alt=""> [Icedrive](https://icedrive.net/) | Encrypted cloud storage service. | 80% off first year of Pro, 1 TB $14.38 |  | Dec 5 | [details](https://bf26-deals.pages.dev/deal/icedrive/) |
-| <img src="https://www.google.com/s2/favicons?domain=infiniteuploads.com&sz=32" width="16" height="16" alt=""> [Infinite Uploads](https://infiniteuploads.com/wordpress-black-friday-deals/) | Cloud storage and CDN for WordPress media files. | 50% off first year of annual plans | `BFCM50OFF` `BFCM30OFF` | Dec 5 | [details](https://bf26-deals.pages.dev/deal/infiniteuploads/) |
 | <img src="https://www.google.com/s2/favicons?domain=cloudbasedbackup.com&sz=32" width="16" height="16" alt=""> [Cloud Based Backup (managed Nextcloud)](https://cloudbasedbackup.com/en/pricing) | Managed Nextcloud hosting for files and backups. | 33% off first year on yearly plans |  |  | [details](https://bf26-deals.pages.dev/deal/cloudbasedbackup/) |
 | <img src="https://www.google.com/s2/favicons?domain=kopialens.com&sz=32" width="16" height="16" alt=""> [KopiaLens](https://kopialens.com/pricing?utm_source=trungdq88&utm_campaign=bf2026) | Open-source backup app that shows what each folder costs across snapshots. | 30% OFF Pro with code BLACKFRIDAY2026 (the Buy buttons fill it in): Lifetime $50 $35… | `BLACKFRIDAY2026` | Jan 1 | [details](https://bf26-deals.pages.dev/deal/kopialens/) |
 | <img src="https://www.google.com/s2/favicons?domain=notionbackups.com&sz=32" width="16" height="16" alt=""> [Notion Backups](https://notionbackups.com) | Automatic backup and restore for Notion workspaces, plus Sheets sync. | 26% off annual plans | `BLACKFRIDAY2026` | Dec 8 | [details](https://bf26-deals.pages.dev/deal/notionbackups/) |
@@ -159,7 +153,6 @@
 | <img src="https://www.google.com/s2/favicons?domain=www.stacksocial.com&sz=32" width="16" height="16" alt=""> [Koofr 1TB lifetime cloud storage](https://www.stacksocial.com/sales/koofr-cloud-storage-plans-lifetime-subscription-1tb?aid=a-x8krt9c9) | European cloud storage service that also connects your other clouds. | Code KOOFR | `KOOFR` |  | [details](https://bf26-deals.pages.dev/deal/koofr1tblifetimecloudstorage/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.newsdemon.com&sz=32" width="16" height="16" alt=""> [NewsDemon](https://www.newsdemon.com/black-friday-2026/) | Unlimited Usenet access with long retention. | $0.50/mo for 2 months, or 15 months $25.05 |  |  | [details](https://bf26-deals.pages.dev/deal/newsdemon/) |
 | <img src="https://www.google.com/s2/favicons?domain=lowendtalk.com&sz=32" width="16" height="16" alt=""> [Pulsed Media](https://lowendtalk.com/discussion/comment/4979641/#Comment_4979641) | Seedboxes and storage servers. | Price: 6.99 EUR/year | `LETBF26-NVME150-8B6E` `LETBF26-STOR32-2999-WC9L` |  | [details](https://bf26-deals.pages.dev/deal/pulsedmedia/) |
-| <img src="https://www.google.com/s2/favicons?domain=www.sync.com&sz=32" width="16" height="16" alt=""> [Sync.com](https://www.sync.com/pricing-individual/) | End-to-end encrypted cloud storage and file sharing. | Pay 1 year, get 2 more free | `BFCM2026` | Dec 5 | [details](https://bf26-deals.pages.dev/deal/sync/) |
 
 ## Email Hosting
 

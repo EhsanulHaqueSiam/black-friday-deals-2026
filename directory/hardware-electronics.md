@@ -2,12 +2,12 @@
 
 [All categories](../README.md) · [Browse on the website](https://bf26-deals.pages.dev/c/hardware-electronics/) · [Suggest a deal](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/new?template=deal.yml)
 
-**486 live deals**, 37 with promo codes. Biggest discounts first. Last built 2026-12-05.
+**484 live deals**, 37 with promo codes. Biggest discounts first. Last built 2026-12-06.
 
-- [Phones, Tablets & Computers](#phones-tablets--computers) (93)
+- [Phones, Tablets & Computers](#phones-tablets--computers) (92)
 - [Audio](#audio) (43)
 - [Smart Home](#smart-home) (63)
-- [Accessories & Peripherals](#accessories--peripherals) (214)
+- [Accessories & Peripherals](#accessories--peripherals) (213)
 - [Cameras & Drones](#cameras--drones) (22)
 - [Retailer Sales](#retailer-sales) (51)
 
@@ -89,7 +89,6 @@
 | <img src="https://www.google.com/s2/favicons?domain=www.bhphotovideo.com&sz=32" width="16" height="16" alt=""> [MSI Codex Z2C Gaming Desktop](https://www.bhphotovideo.com/c/product/1988926-REG) | Compact prebuilt gaming desktop from MSI. | Price: $1540 |  |  | [details](https://bf26-deals.pages.dev/deal/msicodexz2cgamingdesktop/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.costco.com&sz=32" width="16" height="16" alt=""> [MSI Prestige 16 AI+ Copilot+ Laptop](https://www.costco.com/p/-/msi-prestige-16-ai-copilot-laptop---16-oled-2880-x-1800-touchscreen---intel-core-ultra-x7-358h---32gb-ram---1tb-ssd---windows-11/4000445388) | 16-inch OLED Copilot+ laptop with Intel Core Ultra. | $600 off MSRP |  |  | [details](https://bf26-deals.pages.dev/deal/msiprestige16aicopilotlaptop/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.costco.com&sz=32" width="16" height="16" alt=""> [Nintendo Switch 2 + Mario Kart World Bundle + 12-Month Nintendo Switch Online + Expansion Pack](https://www.costco.com/p/-/nintendo-switch-2-with-nso-and-mario-kart-world-digital-code/4201051302) | Nintendo Switch 2 console with Mario Kart World and a year of Switch Online. | Price: $519.99 |  |  | [details](https://bf26-deals.pages.dev/deal/nintendoswitch2mariokartworldbundle12monthnintendoswitchonlineexpansionpack/) |
-| <img src="https://www.google.com/s2/favicons?domain=www.bestbuy.com&sz=32" width="16" height="16" alt=""> [Nintendo Switch 2 + Mario Kart World Bundle: $499](https://www.bestbuy.com/product/switch-2-mario-kart-world-bundle/6689812) | Nintendo Switch 2 console bundled with Mario Kart World. | $50.99 off (reg. $549.99) |  | Dec 5 | [details](https://bf26-deals.pages.dev/deal/nintendoswitch2mariokartworldbundle/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.amazon.com&sz=32" width="16" height="16" alt=""> [Nothing Phone (3)](https://www.amazon.com/dp/B0F9XZ9KDM) | Android flagship smartphone from Nothing. | $200 off |  |  | [details](https://bf26-deals.pages.dev/deal/nothingphone/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.amazon.co.uk&sz=32" width="16" height="16" alt=""> [POCO X8s Smartphone 5G](https://www.amazon.co.uk/dp/B0HJG33PSM) | 5G Android smartphone with Snapdragon 7 Gen 4. | 100 GBP off |  |  | [details](https://bf26-deals.pages.dev/deal/pocox8ssmartphone5g/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.publicmobile.ca&sz=32" width="16" height="16" alt=""> [Public Mobile](https://www.publicmobile.ca/) | Canadian prepaid mobile carrier with 5G phone plans. | 40GB (was 25GB) |  |  | [details](https://bf26-deals.pages.dev/deal/publicmobile/) |
@@ -418,7 +417,6 @@
 | <img src="https://www.google.com/s2/favicons?domain=www.amazon.com&sz=32" width="16" height="16" alt=""> [SanDisk Extreme PRO CFexpress 4.0 Type B 128GB](https://www.amazon.com/dp/B0H63ZCR83) | 128GB CFexpress Type B memory card for cameras. | Price: $169.99 (list $199.99) |  |  | [details](https://bf26-deals.pages.dev/deal/sandiskextremeprocfexpress40typeb128gb/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.amazon.com&sz=32" width="16" height="16" alt=""> [SanDisk Extreme PRO SD Memory Card 128GB](https://www.amazon.com/dp/B0H1WB26VR) | 128GB UHS-II SD memory card for cameras. | Price: $119.99 (list $189.99) |  |  | [details](https://bf26-deals.pages.dev/deal/sandiskextremeprosdmemorycard128gb/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.amazon.com&sz=32" width="16" height="16" alt=""> [SanDisk microSD Express Card 1TB for Nintendo Switch 2](https://www.amazon.com/dp/B0H5T9DX5N) | 1TB microSD Express card for Nintendo Switch 2. | Price: $289.99 (list $359.99) |  |  | [details](https://bf26-deals.pages.dev/deal/sandiskmicrosdexpresscard1tbfornintendoswitch2/) |
-| <img src="https://www.google.com/s2/favicons?domain=secretlab.co&sz=32" width="16" height="16" alt=""> [Secretlab Titan Evo](https://secretlab.co/) | Ergonomic gaming and office chair. | Up to $100 off, from $499 |  | Dec 5 | [details](https://bf26-deals.pages.dev/deal/secretlabtitanevo/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.bestbuy.com&sz=32" width="16" height="16" alt=""> [Sony 27-inch PlayStation Gaming Monitor](https://www.bestbuy.com/product/sony-interactive-entertainment-playstation-27-gaming-monitor-with-dualsense-charging-hook-qhd-black/JXHQ37TRKF) | 27-inch 1440p gaming monitor with a built-in DualSense charger. | $50 off |  |  | [details](https://bf26-deals.pages.dev/deal/sony27inchplaystationgamingmonitor/) |
 | <img src="https://www.google.com/s2/favicons?domain=9to5toys.com&sz=32" width="16" height="16" alt=""> [Sony PlayStation 27-inch QHD Gaming Monitor](https://9to5toys.com/2026/11/16/first-deal-sony-playstation-gaming-monitor-for-black-friday/) | 27-inch QHD PlayStation gaming monitor with a controller charging hook. | $50 off |  |  | [details](https://bf26-deals.pages.dev/deal/sonyplaystation27inchqhdgamingmonitor/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.bestbuy.com&sz=32" width="16" height="16" alt=""> [TCL 32R84 32 inch QD Mini LED 4K UHD 165Hz gaming monitor](https://www.bestbuy.com/product/tcl-r84-32-qd-mini-led-4k-uhd-165hz-1ms-amd-freesync-premium-gaming-monitor-with-displayhdr-1400-usb-c-displayport-hdmi-black-and-white/J36QYTQK9C) | 32-inch 4K 165Hz QD Mini LED gaming monitor from TCL. | Price: $550 |  |  | [details](https://bf26-deals.pages.dev/deal/tcl32r8432inchqdminiled4kuhd165hzgamingmonitor/) |

@@ -2,10 +2,10 @@
 
 [All categories](../README.md) · [Browse on the website](https://bf26-deals.pages.dev/c/entertainment/) · [Suggest a deal](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/new?template=deal.yml)
 
-**47 live deals**, 10 with promo codes. Biggest discounts first. Last built 2026-12-05.
+**46 live deals**, 10 with promo codes. Biggest discounts first. Last built 2026-12-06.
 
 - [Streaming Video](#streaming-video) (18)
-- [Music](#music) (9)
+- [Music](#music) (8)
 - [Audiobooks & Reading](#audiobooks--reading) (6)
 - [News & Magazines](#news--magazines) (14)
 
@@ -38,7 +38,6 @@
 |---|---|---|---|---|---|
 | <img src="https://www.google.com/s2/favicons?domain=apps.apple.com&sz=32" width="16" height="16" alt=""> [Tapewind iOS app](https://apps.apple.com/app/id6819736826) | Plays Apple Music albums and playlists as cassettes on a retro tape deck. | 67% off |  |  | [details](https://bf26-deals.pages.dev/deal/tapewindiosapp/) |
 | <img src="https://www.google.com/s2/favicons?domain=booking-agent.io&sz=32" width="16" height="16" alt=""> [Booking-Agent.io](https://Booking-Agent.io) | Finds venues and talent buyers so musicians can book shows. | 50% off the first month | `BLACKFRIDAY50` |  | [details](https://bf26-deals.pages.dev/deal/bookingagent/) |
-| <img src="https://www.google.com/s2/favicons?domain=getlyricist.com&sz=32" width="16" height="16" alt=""> [Lyricist](https://getlyricist.com/?ref=bfdeals) | Time-synced lyrics for Spotify and Apple Music in a floating card or the notch. | 50% off: $9.99 $4.99 lifetime, applied automatically |  | Dec 5 | [details](https://bf26-deals.pages.dev/deal/lyricist/) |
 | <img src="https://www.google.com/s2/favicons?domain=x.com&sz=32" width="16" height="16" alt=""> [PlaylistSupply](https://x.com/PlaylistSupply) | Finds Spotify playlists and curator contacts for your song. | 50% off your first month or year | `BLACKFRIDAY50` |  | [details](https://bf26-deals.pages.dev/deal/playlistsupply/) |
 | <img src="https://www.google.com/s2/favicons?domain=radiopromo.io&sz=32" width="16" height="16" alt=""> [RadioPromo.io](https://RadioPromo.io) | Finds radio stations playing music like yours to pitch. | 50% off your first month or year | `BLACKFRIDAY50` |  | [details](https://bf26-deals.pages.dev/deal/radiopromo/) |
 | <img src="https://www.google.com/s2/favicons?domain=apps.apple.com&sz=32" width="16" height="16" alt=""> [Soro for Sonos iOS app](https://apps.apple.com/us/app/soro-for-sonos/id1550457805) | Sonos controller app for iPhone with Shortcuts and Apple Music support. | 50% off |  |  | [details](https://bf26-deals.pages.dev/deal/soroforsonosiosapp/) |

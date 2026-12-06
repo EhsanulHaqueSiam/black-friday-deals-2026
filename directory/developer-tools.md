@@ -2,14 +2,14 @@
 
 [All categories](../README.md) · [Browse on the website](https://bf26-deals.pages.dev/c/developer-tools/) · [Suggest a deal](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/new?template=deal.yml)
 
-**62 live deals**, 32 with promo codes. Biggest discounts first. Last built 2026-12-05.
+**60 live deals**, 32 with promo codes. Biggest discounts first. Last built 2026-12-06.
 
-- [Databases & API Clients](#databases--api-clients) (2)
+- [Databases & API Clients](#databases--api-clients) (1)
 - [Git, CI & DevOps](#git-ci--devops) (6)
 - [Testing & Debugging](#testing--debugging) (8)
 - [Editors & Terminals](#editors--terminals) (4)
 - [Mac Dev Utilities](#mac-dev-utilities) (9)
-- [Boilerplates & Starter Kits](#boilerplates--starter-kits) (11)
+- [Boilerplates & Starter Kits](#boilerplates--starter-kits) (10)
 - [Backend, APIs & Infra](#backend-apis--infra) (14)
 - [Monitoring & Analytics](#monitoring--analytics) (6)
 - [More](#more) (2)
@@ -18,7 +18,6 @@
 
 | Product | What it is | Offer | Code | Ends | |
 |---|---|---|---|---|---|
-| <img src="https://www.google.com/s2/favicons?domain=gadwal.dev&sz=32" width="16" height="16" alt=""> [Gadwal](https://gadwal.dev) | Native Mac database client for Postgres, MySQL, SQLite, DuckDB and more, with an MCP server. | Lifetime $29.99 → $9.99 launch price |  | Dec 5 | [details](https://bf26-deals.pages.dev/deal/gadwal/) |
 | <img src="https://www.google.com/s2/favicons?domain=seqora.dev&sz=32" width="16" height="16" alt=""> [Seqora](https://seqora.dev/blog/black-friday/) | Desktop database client for PostgreSQL, MySQL, MariaDB, SQLite and SQL Server. | Pro $5.99 → $2.99/mo for 3 months |  | Dec 6 | [details](https://bf26-deals.pages.dev/deal/seqora/) |
 
 ## Git, CI & DevOps
@@ -74,7 +73,6 @@
 |---|---|---|---|---|---|
 | <img src="https://www.google.com/s2/favicons?domain=zerodirs.com&sz=32" width="16" height="16" alt=""> [ZeroDirs](https://zerodirs.com/#pricing) | SEO-focused directory website boilerplate with free hosting setup. | 73% off, $179 → $49 |  | Dec 20 | [details](https://bf26-deals.pages.dev/deal/zerodirs/) |
 | <img src="https://www.google.com/s2/favicons?domain=thefrontkit.com&sz=32" width="16" height="16" alt=""> [Frontkit](https://thefrontkit.com/templates?utm_source=dev.express&utm_medium=github&utm_campaign=black-friday-2026) | Next.js business app templates and UI kits with full source code. | Up to 70% off kits |  |  | [details](https://bf26-deals.pages.dev/deal/frontkit/) |
-| <img src="https://www.google.com/s2/favicons?domain=shiprust.com&sz=32" width="16" height="16" alt=""> [ShipRust](https://shiprust.com/#pricing) | Generator for a Rust SaaS codebase built on Axum and SQLx. | 70% off lifetime access: $299 once, regularly $999. |  | Dec 5 | [details](https://bf26-deals.pages.dev/deal/shiprust/) |
 | <img src="https://www.google.com/s2/favicons?domain=expokit.in&sz=32" width="16" height="16" alt=""> [ExpoKit](https://expokit.in) | React Native and Expo starter kit for building mobile apps. | 50% off the one-time Pro starter kit with future releases |  |  | [details](https://bf26-deals.pages.dev/deal/expokit/) |
 | <img src="https://www.google.com/s2/favicons?domain=pimjo.com&sz=32" width="16" height="16" alt=""> [SaaSBold](https://pimjo.com/black-friday-cyber-monday-deal) | Full-stack Next.js SaaS boilerplate. | 50% off all plans |  |  | [details](https://bf26-deals.pages.dev/deal/saasbold/) |
 | <img src="https://www.google.com/s2/favicons?domain=saascaffold.com&sz=32" width="16" height="16" alt=""> [SaaScaffold](https://saascaffold.com/pricing) | TypeScript SaaS starter for Cloudflare Workers with agent runbooks and payment providers. | 50% off one-time license, $99 → $49 |  | Dec 6 | [details](https://bf26-deals.pages.dev/deal/saascaffold/) |

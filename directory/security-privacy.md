@@ -2,11 +2,11 @@
 
 [All categories](../README.md) · [Browse on the website](https://bf26-deals.pages.dev/c/security-privacy/) · [Suggest a deal](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/new?template=deal.yml)
 
-**60 live deals**, 15 with promo codes. Biggest discounts first. Last built 2026-12-05.
+**58 live deals**, 14 with promo codes. Biggest discounts first. Last built 2026-12-06.
 
 - [VPN](#vpn) (18)
-- [Password Managers](#password-managers) (6)
-- [Antivirus & Security Suites](#antivirus--security-suites) (19)
+- [Password Managers](#password-managers) (5)
+- [Antivirus & Security Suites](#antivirus--security-suites) (18)
 - [Privacy & Data Removal](#privacy--data-removal) (9)
 - [Secure Email & Storage](#secure-email--storage) (8)
 
@@ -40,7 +40,6 @@
 | <img src="https://www.google.com/s2/favicons?domain=zurl.co&sz=32" width="16" height="16" alt=""> [XenArmor](https://zurl.co/KbV2i) | Password recovery and Windows security software. | Up to 90% off plus an extra 30% off |  |  | [details](https://bf26-deals.pages.dev/deal/xenarmor/) |
 | <img src="https://www.google.com/s2/favicons?domain=passwork.pro&sz=32" width="16" height="16" alt=""> [Passwork](https://passwork.pro/blog/passwork-black-friday-2026/) | Business password manager, self-hosted or cloud. | Self-hosted up to 67% off, cloud top-ups doubled |  | Dec 7 | [details](https://bf26-deals.pages.dev/deal/passwork/) |
 | <img src="https://www.google.com/s2/favicons?domain=roboform.com&sz=32" width="16" height="16" alt=""> [RoboForm](https://roboform.com/) | Cross-platform password manager with form filling. | 64% off annual |  |  | [details](https://bf26-deals.pages.dev/deal/roboform/) |
-| <img src="https://www.google.com/s2/favicons?domain=www.keepersecurity.com&sz=32" width="16" height="16" alt=""> [Keeper, Cyber Week Sale](https://www.keepersecurity.com/affiliate/cyber-week-sale/) | Password manager with breach alerts and secure file storage. | 60% off Personal and Family plans and 30% off Business Starter (5+ users) |  | Dec 5 | [details](https://bf26-deals.pages.dev/deal/keepercyberweeksale/) |
 | <img src="https://www.google.com/s2/favicons?domain=nordpass.com&sz=32" width="16" height="16" alt=""> [NordPass](https://nordpass.com/black-friday/) | Password and passkey manager with autofill. | Up to 50% off plus 3 extra months | `BF20OFF` | Dec 9 | [details](https://bf26-deals.pages.dev/deal/nordpass/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.dashlane.com&sz=32" width="16" height="16" alt=""> [Dashlane](https://www.dashlane.com/pricing) | Password manager with passkeys, secure sharing and dark web monitoring. | 25% off Premium, $4.06/mo |  |  | [details](https://bf26-deals.pages.dev/deal/dashlane/) |
 
@@ -62,7 +61,6 @@
 | <img src="https://www.google.com/s2/favicons?domain=www.malwarebytes.com&sz=32" width="16" height="16" alt=""> [Malwarebytes](https://www.malwarebytes.com/) | Anti-malware and device protection. | Up to 50% off Premium and Ultimate plans |  |  | [details](https://bf26-deals.pages.dev/deal/malwarebytes/) |
 | <img src="https://www.google.com/s2/favicons?domain=scanify.to&sz=32" width="16" height="16" alt=""> [Scanify](https://scanify.to/pricing?ref=Awesome-Black-Friday-Cyber-Monday) | Scores links, files, QR codes and IPs using 95+ antivirus engines and a sandbox. | 50% off lifetime Pro, $29 → $14.50 | `BLACKFRIDAY` `BFPRO` | Dec 9 | [details](https://bf26-deals.pages.dev/deal/scanify/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.vulnsy.com&sz=32" width="16" height="16" alt=""> [Vulnsy](https://www.vulnsy.com/) | Vulnerability scanning and security testing platform. | 50% off Pro for 6 months | `BLACKFRIDAY` | Dec 31 | [details](https://bf26-deals.pages.dev/deal/vulnsy/) |
-| <img src="https://www.google.com/s2/favicons?domain=okaytab.app&sz=32" width="16" height="16" alt=""> [OkayTab](https://okaytab.app/) | Browser extension that blocks fake shops, phishing and scam sites before you type. | 30% off your first period, yearly $16.09 | `BLACKFRIDAY2026` | Dec 5 | [details](https://bf26-deals.pages.dev/deal/okaytab/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.exploitpack.com&sz=32" width="16" height="16" alt=""> [Exploit Pack](https://www.exploitpack.com/products/exploit-pack) | Exploit development and penetration testing framework with 46,000+ exploits. | 20% off plus lifetime upgrade, €1,200 → €960 | `LIFETIME` |  | [details](https://bf26-deals.pages.dev/deal/exploitpack/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.passware.com&sz=32" width="16" height="16" alt=""> [Passware Kit Ultimate](https://www.passware.com/) | Password recovery and digital forensics toolkit. | 20% off | `BFCM2026` | Dec 7 | [details](https://bf26-deals.pages.dev/deal/passwarekitultimate/) |
 | <img src="https://www.google.com/s2/favicons?domain=x.com&sz=32" width="16" height="16" alt=""> [Alias Robotics CSI PRO](https://x.com/AliasRobotics) | Cybersecurity AI for security testing. | Monthly 350 → 199 EUR first month | `BLACKFRIDAY` `BLACKYEAR` |  | [details](https://bf26-deals.pages.dev/deal/aliasroboticscsipro/) |

@@ -2,13 +2,13 @@
 
 [All categories](../README.md) · [Browse on the website](https://bf26-deals.pages.dev/c/business-finance/) · [Suggest a deal](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/new?template=deal.yml)
 
-**71 live deals**, 22 with promo codes. Biggest discounts first. Last built 2026-12-05.
+**68 live deals**, 19 with promo codes. Biggest discounts first. Last built 2026-12-06.
 
-- [Personal Finance & Investing](#personal-finance--investing) (19)
+- [Personal Finance & Investing](#personal-finance--investing) (18)
 - [Accounting & Invoicing](#accounting--invoicing) (10)
 - [Customer Support & Chat](#customer-support--chat) (14)
 - [Team & Operations](#team--operations) (14)
-- [Startup & Indie Tools](#startup--indie-tools) (5)
+- [Startup & Indie Tools](#startup--indie-tools) (3)
 - [Legal & Documents](#legal--documents) (9)
 
 ## Personal Finance & Investing
@@ -17,7 +17,6 @@
 |---|---|---|---|---|---|
 | <img src="https://www.google.com/s2/favicons?domain=apps.apple.com&sz=32" width="16" height="16" alt=""> [Equira Portfolio Tracker](https://apps.apple.com/us/app/equira-portfolio-manager/id6751342549) | iPhone app for tracking an investment portfolio. | Lifetime Plus free for first 100 users, was $99.99 |  |  | [details](https://bf26-deals.pages.dev/deal/equiraportfoliotracker/) |
 | <img src="https://www.google.com/s2/favicons?domain=trytesorin.com&sz=32" width="16" height="16" alt=""> [TESORIN](https://trytesorin.com) | Spending and net worth tracker without bank linking, with Apple Wallet logging. | 80% off Lifetime Premium |  | Dec 31 | [details](https://bf26-deals.pages.dev/deal/tesorin/) |
-| <img src="https://www.google.com/s2/favicons?domain=lp.tipranks.com&sz=32" width="16" height="16" alt=""> [TipRanks Premium](https://lp.tipranks.com/go-pro-affiliates-50off/?coupon=50TRAD002&im_ref=UCVRutVadxyZRTSSfGxdm2A2UkryObxZMxaUX40&sharedid=&llf=75646&irmpname=JKB%20Online%20Media%20Inc.&irpid=75646&custom18=affiliate&utm_source=impact&utm_medium=affiliate&irgwc=1&afsrc=1) | Stock research with analyst ratings and data. | 50% to 75% off Premium | `50TRAD002` | Dec 5 | [details](https://bf26-deals.pages.dev/deal/tiprankspremium/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.investing.com&sz=32" width="16" height="16" alt=""> [Investing.com Pro](https://www.investing.com/pro/pricing) | Stock research and market data platform. | 55% off InvestingPro |  |  | [details](https://bf26-deals.pages.dev/deal/investingcompro/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.algoledger.io&sz=32" width="16" height="16" alt=""> [AlgoLedger](https://www.algoledger.io/signup.html) | Trading journal and performance tracker. | Free month of Starter, 30% off Pro or 50% off Elite annual | `BFSTARTER2026` `BFPRO2026` `BFELITE2026` |  | [details](https://bf26-deals.pages.dev/deal/algoledger/) |
 | <img src="https://www.google.com/s2/favicons?domain=fzn.link&sz=32" width="16" height="16" alt=""> [FlowAlert](https://fzn.link/flowalert) | Options tape, sweeps and custom alerts. | 50% off for as long as you stay subscribed | `FZN200` |  | [details](https://bf26-deals.pages.dev/deal/flowalert/) |
@@ -95,8 +94,6 @@
 | <img src="https://www.google.com/s2/favicons?domain=x.com&sz=32" width="16" height="16" alt=""> [Language Tools Directory](https://x.com/LanguageToolsD) | Directory of language learning apps. | 50% off listings, Plus $25 → $12.50 |  |  | [details](https://bf26-deals.pages.dev/deal/languagetoolsdirectory/) |
 | <img src="https://www.google.com/s2/favicons?domain=launchaf.com&sz=32" width="16" height="16" alt=""> [LaunchAF](https://launchaf.com) | Product launch and directory platform. | Go live for $9.99, featured with review $19.99 |  |  | [details](https://bf26-deals.pages.dev/deal/launchaf/) |
 | <img src="https://www.google.com/s2/favicons?domain=indiegoodies.com&sz=32" width="16" height="16" alt=""> [Starview](https://indiegoodies.com/starview) | Indie software sold through Indie Goodies with a lifetime license. | 50% off lifetime, now $44.50 | `INDIEGOODIESBF26` |  | [details](https://bf26-deals.pages.dev/deal/starview/) |
-| <img src="https://www.google.com/s2/favicons?domain=gumtrends.com&sz=32" width="16" height="16" alt=""> [Gumtrends](https://gumtrends.com) | Dataset of 250k+ Gumroad products with estimated revenue. | 30% off lifetime membership, $99 → $69.30 | `BF2026` | Dec 5 | [details](https://bf26-deals.pages.dev/deal/gumtrends/) |
-| <img src="https://www.google.com/s2/favicons?domain=niftydigits.gumroad.com&sz=32" width="16" height="16" alt=""> [Side Projects Making MRR](https://niftydigits.gumroad.com/l/side-projects/BF2026) | Notion database of profitable side projects shared on Hacker News. | 30% off lifetime access | `BF2026` | Dec 5 | [details](https://bf26-deals.pages.dev/deal/sideprojectsmakingmrr/) |
 
 ## Legal & Documents
 

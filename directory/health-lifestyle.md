@@ -2,16 +2,15 @@
 
 [All categories](../README.md) · [Browse on the website](https://bf26-deals.pages.dev/c/health-lifestyle/) · [Suggest a deal](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/new?template=deal.yml)
 
-**138 live deals**, 31 with promo codes. Biggest discounts first. Last built 2026-12-05.
+**136 live deals**, 30 with promo codes. Biggest discounts first. Last built 2026-12-06.
 
 - [Fitness & Workouts](#fitness--workouts) (21)
 - [Health & Mental Wellbeing](#health--mental-wellbeing) (19)
 - [Food & Nutrition](#food--nutrition) (9)
 - [Travel & Navigation](#travel--navigation) (27)
 - [Family, Kids & Relationships](#family-kids--relationships) (6)
-- [Hobbies & Home](#hobbies--home) (49)
+- [Hobbies & Home](#hobbies--home) (48)
 - [Weather & Misc](#weather--misc) (6)
-- [More](#more) (1)
 
 ## Fitness & Workouts
 
@@ -165,7 +164,6 @@
 | <img src="https://www.google.com/s2/favicons?domain=www.amazon.com&sz=32" width="16" height="16" alt=""> [CASABREWS 5418 Pro Espresso Machine](https://www.amazon.com/CASABREWS-5418-PRO-Stainless-Cappuccino/dp/B0F4DBXT8X) | Stainless steel espresso and cappuccino machine from CASABREWS. | 19% off |  |  | [details](https://bf26-deals.pages.dev/deal/casabrews5418proespressomachine/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.breville.com&sz=32" width="16" height="16" alt=""> [Breville Black Friday](https://www.breville.com/us/en/home/index.html) | Espresso machines, ovens and kitchen appliances. | Black Friday prices on Breville espresso machines and ovens, e.g |  |  | [details](https://bf26-deals.pages.dev/deal/brevilleblackfriday/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.amazon.com&sz=32" width="16" height="16" alt=""> [CASABREWS 3700 Essential Espresso Machine](https://www.amazon.com/CASABREWS-Professional-Cappuccino-Removable-Stainless/dp/B0BRSP8YT6) | Beginner-friendly home espresso machine from CASABREWS. | Price: $98.99 |  |  | [details](https://bf26-deals.pages.dev/deal/casabrews3700essentialespressomachine/) |
-| <img src="https://www.google.com/s2/favicons?domain=www.chestly.app&sz=32" width="16" height="16" alt=""> [Chestly](https://www.chestly.app/) | Photograph household items and find where you stored them. | Lifetime Plus US$4.99 (usually $59.99) with BLACKFRIDAY2026 | `BLACKFRIDAY2026` | Dec 5 | [details](https://bf26-deals.pages.dev/deal/chestly/) |
 | <img src="https://www.google.com/s2/favicons?domain=growspotapp.com&sz=32" width="16" height="16" alt=""> [GrowSpot: Plant Care & Light](https://growspotapp.com/lifetime/?from=lifetime-mrs) | Plant care app that checks whether a plant will thrive in a spot. | Lifetime Plus free with a code until Dec 21, while codes last |  | Dec 21 | [details](https://bf26-deals.pages.dev/deal/growspot/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.lowes.com&sz=32" width="16" height="16" alt=""> [Kreg Pocket-Hole Jig K4](https://www.lowes.com/pd/Kreg-Pocket-Hole-Jig-K4/5016940195) | Pocket-hole jig for woodworking joinery. | Price: $49.98 |  |  | [details](https://bf26-deals.pages.dev/deal/kregpocketholejigk4/) |
 | <img src="https://www.google.com/s2/favicons?domain=evacuumstore.com&sz=32" width="16" height="16" alt=""> [Miele Guard L1 AllFloor](https://evacuumstore.com/products/miele-guard-l1-allfloor) | Canister vacuum cleaner from Miele for all floor types. | Price: $594.30 |  | Dec 7 | [details](https://bf26-deals.pages.dev/deal/mieleguardl1allfloor/) |
@@ -184,9 +182,3 @@
 | <img src="https://www.google.com/s2/favicons?domain=www.ups.com&sz=32" width="16" height="16" alt=""> [UPS My Choice Premium Membership](https://www.ups.com/us/en/track/ups-my-choice) | UPS package tracking membership with delivery alerts and rerouting. | 50% off | `HOLIDAY50` |  | [details](https://bf26-deals.pages.dev/deal/upsmychoicepremiummembership/) |
 | <img src="https://www.google.com/s2/favicons?domain=apps.apple.com&sz=32" width="16" height="16" alt=""> [Convo1 iOS app: Full Unlock $1.99](https://apps.apple.com/us/app/convo1/id6801723067) | iPhone app sold with a one-time full unlock. | Free codes for full unlock, normally $1.99 |  |  | [details](https://bf26-deals.pages.dev/deal/convo1iosapp/) |
 | <img src="https://www.google.com/s2/favicons?domain=lucadevelops.com&sz=32" width="16" height="16" alt=""> [PassCollect](https://lucadevelops.com) | Lightweight wallet for loyalty cards. | Lifetime half price, first year $0.99 |  |  | [details](https://bf26-deals.pages.dev/deal/passcollect/) |
-
-## More
-
-| Product | What it is | Offer | Code | Ends | |
-|---|---|---|---|---|---|
-| <img src="https://www.google.com/s2/favicons?domain=apps.apple.com&sz=32" width="16" height="16" alt=""> [CobbleSteps](https://apps.apple.com/app/apple-store/id6797855237?pt=128429219&ct=dealslist&mt=8) |  | Pro Lifetime (one-time purchase, unlocks everything in Pro): US$39.99, regular US$79.99 |  | Dec 5 | [details](https://bf26-deals.pages.dev/deal/cobblesteps/) |

@@ -1,21 +1,5 @@
 [
  {
-  "id": "agentceres",
-  "name": "AgentCeres",
-  "url": "https://agentceres.com/pricing",
-  "section": "🌈 Marketing Tools > ",
-  "about": "One AI team for small businesses that builds and hosts your website, then handles SEO, social posts, Google Ads and sales outreach. You approve posts, emails and ads by default. Free plan available.",
-  "deal": "Up to 60% OFF the first 3 months, no code needed: Basic $15 $9/mo, Pro $39 $19.50/mo, Business $99 $39.60/mo. On annual plans the offer price covers the whole first year. New customers, until Dec 5, 2026 (11:59 pm PT)."
- },
- {
-  "id": "cobblesteps",
-  "name": "CobbleSteps",
-  "url": "https://apps.apple.com/app/apple-store/id6797855237?pt=128429219&ct=dealslist&mt=8",
-  "section": "🏝 Lifestyle > ",
-  "about": "Travel journal for iPhone and iPad that finds your past trips in your photo library and keeps the journal in private iCloud.",
-  "deal": "Pro Lifetime (one-time purchase, unlocks everything in Pro): US$39.99, regular US$79.99 · In-app purchase on the App Store. Price shown is the US price; other storefronts differ. · Dec 1 – Dec 5"
- },
- {
   "id": "daylanes",
   "name": "Daylanes",
   "url": "https://daylanes.app/?utm_source=dev.express&utm_medium=github&utm_campaign=black-friday-2026",
@@ -46,14 +30,6 @@
   "section": "Software & SaaS: Other Software & SaaS, Black Friday & Cyber Monday 2026 Deals > ",
   "about": "",
   "deal": "60% off · Code BLACKFRIDAY2026. Tailwind CSS page sections in HTML and React, sold as a yearly or one-time plan"
- },
- {
-  "id": "taskadegenesis",
-  "name": "Taskade Genesis",
-  "url": "https://www.taskade.com/pricing",
-  "section": "🤖 AI Tools > ✨ Other AI tools",
-  "about": "Describe a CRM, client portal, or booking page in plain words. Taskade builds and hosts the app.",
-  "deal": "30% OFF the first payment for new subscribers with code CYBER at checkout. Yearly Starter, Pro, Business, and Max qualify (e.g. Pro $120 $84 for the first year). The $70 minimum also allows Max monthly; monthly Starter, Pro, and Business, E"
  },
  {
   "id": "transcriptyt",
