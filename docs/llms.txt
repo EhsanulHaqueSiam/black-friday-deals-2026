@@ -1,6 +1,6 @@
 # BF26 deals: Black Friday & Cyber Monday 2026 deals directory
 
-> 1882 live Black Friday and Cyber Monday 2026 deals (470 with promo codes) on software, AI tools, VPNs, hosting, domains, courses, games and hardware. Merged from 28 community deal lists plus web, X and Reddit research, deduplicated, tagged and updated daily. Built 2026-12-06.
+> 1883 live Black Friday and Cyber Monday 2026 deals (471 with promo codes) on software, AI tools, VPNs, hosting, domains, courses, games and hardware. Merged from 28 community deal lists plus web, X and Reddit research, deduplicated, tagged and updated daily. Built 2026-12-06.
 
 Black Friday 2026 is Friday, November 27. Cyber Monday is Monday, November 30. Prices and codes come from vendors and deal lists; check at checkout.
 
@@ -13,7 +13,7 @@ Updated December 6, 2026. How deals are sourced, checked and ranked: https://bf2
 - [Best Mac Apps Black Friday Deals 2026](https://bf26-deals.pages.dev/best/mac-apps/): Wishbar: About 51% off, 1 Mac $39 → $19, ends Dec 7; 141 deals
 - [Best Online Courses Black Friday Deals 2026](https://bf26-deals.pages.dev/best/online-courses/): Babbel: Up to 33% off lifetime, all languages; 148 deals
 - [Best Password Managers Black Friday Deals 2026](https://bf26-deals.pages.dev/best/password-managers/): NordPass: Up to 50% off plus 3 extra months (code BF20OFF), ends Dec 9; 5 deals
-- [Best Developer Tools Black Friday Deals 2026](https://bf26-deals.pages.dev/best/developer-tools/): Tower: 50% off new licenses (code BF2026); 60 deals
+- [Best Developer Tools Black Friday Deals 2026](https://bf26-deals.pages.dev/best/developer-tools/): Tower: 50% off new licenses (code BF2026); 61 deals
 - [Best Domains Black Friday Deals 2026](https://bf26-deals.pages.dev/best/domains/): Porkbun: Black Friday Bun-anza: new .com registrations for $7 while supplies last, no per-person…; 10 deals
 
 ## Best deal per category

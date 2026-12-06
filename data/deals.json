@@ -6747,6 +6747,28 @@
     "headline": "Price: $32/year"
   },
   {
+    "name": "CheckView",
+    "url": "https://checkview.io/black-friday/?utm_source=dev.express&utm_medium=github&utm_campaign=black-friday-2026",
+    "deal": "Price: $19 · Code BF26LIFE. Automated testing for WordPress forms that checks submissions, notification emails and stored entries",
+    "codes": [
+      "BF26LIFE"
+    ],
+    "sources": [
+      "thuongtin/awesome-bfcm-2026",
+      "meSingh/awesome-black-friday-dev-deals"
+    ],
+    "id": "checkview",
+    "category": "Developer Tools",
+    "subcategory": "Testing & Debugging",
+    "platforms": [
+      "web",
+      "wordpress"
+    ],
+    "pricing": "subscription",
+    "description": "Automated testing of website forms and checkout flows.",
+    "headline": "Price: $19"
+  },
+  {
     "name": "Cheddar Flow",
     "url": "https://cheddarflow.co/x",
     "deal": "45% off all plans",
@@ -33978,6 +34000,7 @@
     "newCustomersOnly": true,
     "sources": [
       "trungdq88/Awesome-Black-Friday-Cyber-Monday",
+      "ps-lo/InfoSec-and-Tech-Black-Friday",
       "refinism-B/Awesome-Black-Friday-2026-zh",
       "meSingh/awesome-black-friday-dev-deals",
       "https://www.taskade.com/pricing"

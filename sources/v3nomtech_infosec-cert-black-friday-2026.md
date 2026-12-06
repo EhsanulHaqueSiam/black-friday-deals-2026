@@ -20,7 +20,7 @@
 > Prices, codes and dates change without notice. **Always confirm on the vendor's checkout page before you pay.** Spot something wrong or a new deal? [Open an issue](../../issues/new/choose) or send a PR.
 
 <!-- DEALS:START -->
-**21 live** · **0 upcoming** · **14 not announced yet** · 16 expired — _statuses auto-refreshed Dec 05, 2026_
+**20 live** · **0 upcoming** · **14 not announced yet** · 17 expired — _statuses auto-refreshed Dec 06, 2026_
 
 ## ⭐ Featured deals
 
@@ -32,11 +32,11 @@
 
 ### ⏰ Ending next
 
-- **[pwn.guide](https://pwn.guide/pricing)** · 20% off forever — code `BLKFRI20` · ends Dec 05, 2026
 - **[CloudBreach](https://cloudbreach.io/blackfriday)** · 30% off — code `BlackFriday26` · ends Dec 07, 2026
 - **[Zero-Point Security](https://www.zeropointsecurity.co.uk/courses)** · 30% - 40% off — code `auto` · ends Dec 07, 2026
 - **[Invictus Incident Response](https://www.invictus-ir.com/academy/plans)** · 20% off your first invoice — code `BLACKFRIDAY26` · ends Dec 07, 2026
 - **[Hexordia](https://learn.hexordia.com/s/store)** · 35% off — code `26BF35` · ends Dec 07, 2026
+- **[GenAI Security Lab](https://genaisecuritylab.com/pricing)** · Get 40% OFF the 4-Month Pass and the first year of the Yearly Plan, plus receive one FREE GSCP certification attempt (worth $199) with your Yearly Plan. · ends Dec 07, 2026
 
 ## 🎓 Certifications & Exam Vouchers
 
@@ -59,7 +59,6 @@
 |---|---|---|---|---|---|---|
 | 🔥 Ending soon | **[Hexordia](https://learn.hexordia.com/s/store)** | Hexordia classes (on-demand and virtual live) and class vouchers<br><sub>HMFA, HDSC, HEWT, HIOT</sub><br><sub>ℹ️ Ends 11:59 PM ET on Dec 7.</sub> | 35% off | `26BF35` | Dec 07, 2026 | ✔️ vendor |
 | 🔥 Ending soon | **[Invictus Incident Response](https://www.invictus-ir.com/academy/plans)** | Invictus Academy cloud incident response training, Standard (labs) and Advanced (labs plus a course) plans<br><sub>ℹ️ First invoice only: first month on monthly plans, first year on yearly plans. Standard and Advanced plans only, Enterprise excluded. Ends 11:59 PM ET on Dec 7.</sub> | 20% off your first invoice | `BLACKFRIDAY26` | Dec 07, 2026 | ✔️ vendor |
-| 🔥 Ending soon | **[pwn.guide](https://pwn.guide/pricing)** | Every plan incl. Lifetime — discount stays on renewals<br><sub>ℹ️ Card checkout only.</sub> | 20% off forever | `BLKFRI20` | Dec 05, 2026 | ✔️ vendor |
 | ✅ Live | **[AppSec.training](https://appsec.training)** | Application security, DevSecOps and secure SDLC training | 50% off | `blackfriday` | Dec 31, 2026 | ✔️ vendor |
 | ✅ Live | **[Blu Raven Academy](https://academy.bluraven.io/black-friday-2026)** | KQL, threat hunting & detection engineering courses<br><sub>ℹ️ Vendor shows a countdown but no end date (community lists say Nov 30).</sub> | Up to 40% off (most courses 40%, Advanced Threat Hunting 25%) | `BFCM25` | — | ✔️ vendor |
 | ✅ Live | **[Practical Networking](https://classes.pracnet.net/courses/practical-tls)** | Practical TLS course<br><sub>ℹ️ Not mentioned on the vendor site; course page and checkout show $297 before a code is applied. Unconfirmed — check at checkout (community lists say ends Dec 6).</sub> | 83% off — $297 → $50 | `BF2026TLS` | — | ⚠️ unconfirmed |
@@ -109,6 +108,7 @@ These vendors usually run a Black Friday promo but haven't announced 2026 terms.
 | [MalDev Academy](https://maldevacademy.com/) | Malware development courses | 25% off | Nov 30, 2026 |
 | [OnlySecurity](https://onlysecurity.com/black-friday/) | Paid courses, first month/year of Plus or Max, All Access pass | 15% off | Nov 30, 2026 |
 | [Practical DevSecOps](https://www.practical-devsecops.com/black-friday-sale-2026/) | All certifications + 2/3-cert bundles (DevSecOps, AI/MCP security, cloud-native, API, threat modelling, supply chain) | 15% off every cert (e.g. CDP $899 → $764.15), up to $600 off bundles | Nov 30, 2026 |
+| [pwn.guide](https://pwn.guide/pricing) | Every plan incl. Lifetime — discount stays on renewals | 20% off forever | Dec 05, 2026 |
 | [SecurityPaths Academy](https://academy.securitypaths.com/courses) | Certified WiFiChallenge Professional (Wi-Fi pentesting) and Certified Recon Professional (recon) courses with exam | 25% off | Nov 30, 2026 |
 | [TCM Security](https://tcm-sec.com/black-friday-deals/) | All 13 certifications, learning paths (3 stacking certs + extra courses), instructor-led live training and Academy memberships | 20% off certs, learning paths & live training · 50% off first Academy payment | Nov 30, 2026 |
 | [The Cyber Instructor](https://learn.thecyberinstructor.com/) | Sitewide sale incl. the 6-week live AI for Cybersecurity bootcamp (AI red teaming, securing LLM apps, agents, governance) and the self-paced TCI Pro subscription | 30% off (AI for Cybersecurity bootcamp $2,099 → $1,469) | Nov 30, 2026 |

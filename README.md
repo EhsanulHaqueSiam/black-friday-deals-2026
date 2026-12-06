@@ -1,8 +1,8 @@
-<p align="center"><a href="https://bf26-deals.pages.dev/"><img src="assets/banner.svg" alt="BF26 deals: 1,901 live Black Friday and Cyber Monday 2026 deals" width="100%"></a></p>
+<p align="center"><a href="https://bf26-deals.pages.dev/"><img src="assets/banner.svg" alt="BF26 deals: 1,902 live Black Friday and Cyber Monday 2026 deals" width="100%"></a></p>
 
 <p align="center">
-<img alt="live deals: 1,901" src="https://img.shields.io/badge/live%20deals-1%2C901-ff6a2b?style=flat-square&labelColor=111">
-<img alt="promo codes: 470" src="https://img.shields.io/badge/promo%20codes-470-fff?style=flat-square&labelColor=111">
+<img alt="live deals: 1,902" src="https://img.shields.io/badge/live%20deals-1%2C902-ff6a2b?style=flat-square&labelColor=111">
+<img alt="promo codes: 471" src="https://img.shields.io/badge/promo%20codes-471-fff?style=flat-square&labelColor=111">
 <img alt="lists merged: 36" src="https://img.shields.io/badge/lists%20merged-36-fff?style=flat-square&labelColor=111">
 <img alt="updated: 2026-12-06" src="https://img.shields.io/badge/updated-2026--12--06-fff?style=flat-square&labelColor=111">
 </p>
@@ -11,7 +11,7 @@
 
 # Black Friday & Cyber Monday 2026 Deals Directory
 
-**1901 live deals**, **470 with promo codes**, from 36 community deal lists on GitHub plus web, X and Reddit research. Duplicates, expired offers and "coming soon" placeholders are removed, and every deal is tagged by category, platform and pricing.
+**1902 live deals**, **471 with promo codes**, from 36 community deal lists on GitHub plus web, X and Reddit research. Duplicates, expired offers and "coming soon" placeholders are removed, and every deal is tagged by category, platform and pricing.
 
 <table><tr>
 <td width="68%"><a href="https://bf26-deals.pages.dev/"><img src="assets/site-desktop.png" alt="The BF26 deals website on desktop"></a></td>
@@ -42,7 +42,7 @@ Black Friday is **Nov 27, 2026**, Cyber Monday is **Nov 30, 2026**. Last built *
 | Category | Deals | Subcategories |
 |---|---|---|
 | 🤖 [AI Tools](directory/ai-tools.md) | 104 | Chat & Assistants 12, Writing & Content 21, Image & Video 31, Voice & Audio 13, Coding & Agents 9, Automation & Workflows 11, Research & Learning 4, AI APIs & Credits 2, More 1 |
-| 🛠️ [Developer Tools](directory/developer-tools.md) | 60 | Databases & API Clients 1, Git, CI & DevOps 6, Testing & Debugging 8, Editors & Terminals 4, Mac Dev Utilities 9, Boilerplates & Starter Kits 10, Backend, APIs & Infra 14, Monitoring & Analytics 6, More 2 |
+| 🛠️ [Developer Tools](directory/developer-tools.md) | 61 | Databases & API Clients 1, Git, CI & DevOps 6, Testing & Debugging 9, Editors & Terminals 4, Mac Dev Utilities 9, Boilerplates & Starter Kits 10, Backend, APIs & Infra 14, Monitoring & Analytics 6, More 2 |
 | 🎨 [Design](directory/design.md) | 61 | UI Kits & Templates 12, Icons, Fonts & Illustrations 4, Design & Prototyping Tools 26, Mockups & Screenshots 1, Stock Photos, Video & Music 17, More 1 |
 | 🎬 [Photo, Video & Audio](directory/photo-video-audio.md) | 108 | Video Editing 12, Screen Recording 9, Photo Editing 21, Music & Audio Production 51, Podcasts & Transcription 15 |
 | ✅ [Productivity](directory/productivity.md) | 70 | Notes & Writing 20, Tasks & Projects 10, Calendar & Time Tracking 6, Focus & Habits 4, Reading & Knowledge 6, Email & Communication 10, Documents & PDFs 12, More 2 |
@@ -157,7 +157,7 @@ Merged from these lists. Thank you to their maintainers and contributors.
 - [OnikurYH/awesome-black-friday-for-creators](https://github.com/OnikurYH/awesome-black-friday-for-creators)
 - Web, X and Reddit research: vendor pages, dated 2026 roundups and posts by the vendors themselves, linked on each deal's page.
 
-15708 rows parsed, 4517 unique deals after merging, 2561 expired and 54 unconfirmed listings removed. Descriptions and headlines are written for this list.
+15708 rows parsed, 4517 unique deals after merging, 2560 expired and 54 unconfirmed listings removed. Descriptions and headlines are written for this list.
 
 ## Rebuild
 

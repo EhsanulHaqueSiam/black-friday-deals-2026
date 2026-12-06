@@ -2,11 +2,11 @@
 
 [All categories](../README.md) · [Browse on the website](https://bf26-deals.pages.dev/c/developer-tools/) · [Suggest a deal](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/new?template=deal.yml)
 
-**60 live deals**, 32 with promo codes. Biggest discounts first. Last built 2026-12-06.
+**61 live deals**, 33 with promo codes. Biggest discounts first. Last built 2026-12-06.
 
 - [Databases & API Clients](#databases--api-clients) (1)
 - [Git, CI & DevOps](#git-ci--devops) (6)
-- [Testing & Debugging](#testing--debugging) (8)
+- [Testing & Debugging](#testing--debugging) (9)
 - [Editors & Terminals](#editors--terminals) (4)
 - [Mac Dev Utilities](#mac-dev-utilities) (9)
 - [Boilerplates & Starter Kits](#boilerplates--starter-kits) (10)
@@ -42,6 +42,7 @@
 | <img src="https://www.google.com/s2/favicons?domain=akev.dev&sz=32" width="16" height="16" alt=""> [Akev](https://akev.dev/pricing) | Open-source HTTP(S) debugging proxy to inspect, mock and rewrite traffic from any device. | 30% off Pro license, $49 → $34.30 | `BLACKFRIDAY` | Dec 6 | [details](https://bf26-deals.pages.dev/deal/akev/) |
 | <img src="https://www.google.com/s2/favicons?domain=dedsecops.com&sz=32" width="16" height="16" alt=""> [AppSecD](https://dedsecops.com/pricing?src=bfcm2026) | Application security scanning (SAST, DAST, SCA, secrets, IaC, containers) with AI triage. | 30% off all paid plans, from $14/mo |  | Dec 31 | [details](https://bf26-deals.pages.dev/deal/appsecd/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.browserling.com&sz=32" width="16" height="16" alt=""> [Browserling](https://www.browserling.com/web-testing/pricing) | Cloud browsers for cross-browser testing. | przeglądarka w chmurze - 50% taniej |  |  | [details](https://bf26-deals.pages.dev/deal/browserling/) |
+| <img src="https://www.google.com/s2/favicons?domain=checkview.io&sz=32" width="16" height="16" alt=""> [CheckView](https://checkview.io/black-friday/?utm_source=dev.express&utm_medium=github&utm_campaign=black-friday-2026) | Automated testing of website forms and checkout flows. | Price: $19 | `BF26LIFE` |  | [details](https://bf26-deals.pages.dev/deal/checkview/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.skynettechnologies.com&sz=32" width="16" height="16" alt=""> [Skynet Technologies USA](https://www.skynettechnologies.com/all-in-one-accessibility?utm_source=gostudio-curated-deals&utm_medium=github&utm_campaign=bfcm2026) | AI accessibility widget for WCAG and ADA compliance on websites. | 20% | `GRAB20` |  | [details](https://bf26-deals.pages.dev/deal/skynettechnologiesusa/) |
 
 ## Editors & Terminals
