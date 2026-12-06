@@ -484,5 +484,28 @@
     "vendor": true,
     "source": "https://www.12hpy.com/pricing#bf40",
     "issue": "https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/34"
+  },
+  {
+    "name": "Taskade",
+    "url": "https://www.taskade.com/pricing",
+    "category": "Productivity",
+    "subcategory": "Tasks & Projects",
+    "platforms": [
+      "web",
+      "mac",
+      "windows",
+      "ios",
+      "android"
+    ],
+    "pricing": "subscription",
+    "description": "One-prompt app builder with hosted apps, tasks, Taskade EVE agents, and automations.",
+    "headline": "30% off first invoice on yearly plans",
+    "deal": "30% off the first invoice on a yearly plan for new subscribers with code CYBER on the payment page at https://www.taskade.com/pricing. Qualifies: yearly Starter, Pro, Business, or Max; Max monthly also qualifies. Monthly Starter, Pro, and Business do not qualify. Not Enterprise or one-time license. Pro is $10/mo billed yearly before the code. 500 uses. Until Dec 31, 2026, 11:59 PM Pacific.",
+    "codes": [
+      "CYBER"
+    ],
+    "ends": "2026-12-31",
+    "vendor": true,
+    "source": "https://www.taskade.com/pricing"
   }
 ]
