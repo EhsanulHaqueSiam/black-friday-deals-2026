@@ -13,9 +13,9 @@ Even if something makes the list, do your due diligence so you aren't getting sc
 
 **Legend:** 💖 training I've taken and liked · ✨ gear or services I've used · ~~struck through~~ means the deal has ended
 
-**48 active deals** of 152 listed
+**42 active deals** of 152 listed
 
-_Last updated: Dec 2, 2026 02:26 PST_
+_Last updated: Dec 4, 2026 08:56 PST_
 
 _Building something with this list? There's a [JSON feed](#machine-readable-feed)._
 
@@ -37,11 +37,6 @@ _Building something with this list? There's a [JSON feed](#machine-readable-feed
 
 | Vendor | Deal | Code | Dates | Focus | Notes |
 |---|---|---|---|---|---|
-| [EnigmaIS](https://myownca.com/) | 80% off Starter Pack | `BLACK-FRIDAY-2026-STARTER-80` | Nov 22 – Dec 2 | Blue / Dev / Networking | Self-hosted PKI and private Certificate Authority management platform. ACME automation, TLS/mTLS certificates, HSM integration, certificate lifecycle management and offline root CA support. [GitHub](https://github.com/EnigmaIS/myOwnCA). Apply the code at checkout. · via [@Walkerovski](https://github.com/Walkerovski) |
-| [OffSeq Breach](https://breach.offseq.com/#pricing) | 50% off the first billing period of any paid plan | `BLACK` | Dec 2 | Blue | Leaked-credential monitoring for your domains across breach datasets, forums and Telegram. Free start. · via [@thistehneisen](https://github.com/thistehneisen) |
-| [OffSeq Pulse](https://pulse.offseq.com/pricing) | 50% off the first year or first month for new customers | — | Dec 2 | Blue | EU-hosted device posture and NIS2/CIS compliance for Windows, macOS and Linux. First 2 devices free. · via [@thistehneisen](https://github.com/thistehneisen) |
-| [Burp Bounty Pro](https://bountysecurity.ai/products/burp-bounty) | 40% off the first year of the yearly plan | `BLACKFRIDAY26` | Dec 3 | Red | Burp Suite extension that turns your methodology into automated vulnerability checks, with a visual profile editor, Smart Scan rules, multi-step scans and an optional AI Scanner. Requires Burp Suite Professional. Includes Burp Bounty Server. · via [@wagiro](https://github.com/wagiro) |
-| [Burp Bounty Server](https://bountysecurity.ai/pages/burp-bounty-server) | 40% off the first year of the yearly plan | `BLACKFRIDAY26` | Dec 3 | Red | Standalone vulnerability scanner written in Go for Linux, macOS and Windows, no Burp Suite required. REST API and MCP integration for AI agents. · via [@wagiro](https://github.com/wagiro) |
 | [Beagle Security](https://beaglesecurity.com/black-friday-sale) | 35% off annual or 20% off monthly plans | `BFCMM26` | Dec 4 | Red / AppSec | AI-driven web app and API pentest SaaS; new or free-plan users only, first year or first 6 months then normal renewal. |
 | [PortDroid](https://portdroid.net/black-friday-2026/) ✨ | 50% off PortDroid Pro | `CYBER_2026` | Dec 4 | general | Android network toolkit with 17 tools. Android only; one-time lifetime purchase. Enter the code inside the app, not on the website. |
 | [Akev](https://akev.dev/pricing) | 30% off the Pro licence (one-time, $49 → $34.30) | `BLACKFRIDAY` | Dec 6 (23:59 UTC) | Dev | Open-source HTTP(S) debugging proxy for intercepting, mocking and rewriting traffic from browsers, apps, phones and containers. · via [@akevdev](https://github.com/akevdev) |
@@ -73,6 +68,11 @@ _Building something with this list? There's a [JSON feed](#machine-readable-feed
 | ~~[Pulsedive](https://pulsedive.com/)~~ | ~~35% off first year of annual Pulsedive Pro plans~~ | ~~`BFCM26`~~ | Ended Dec 1 | Blue | Full-featured freemium community threat intelligence platform providing powerful URL/IP scanning, threat tracking, integration, searching, and bulk enrichment capabilities. |
 | ~~[S4E](https://s4e.io/black-friday)~~ | ~~60% off a full year of S4E Pro ($1,428 → $571.20, about $47.60/mo)~~ | ~~`BLACKFRIDAY2026`~~ | Ended Dec 1 | Blue | Continuous attack surface protection for your websites, domains and IP addresses. 24/7 change-aware monitoring with 12,000+ continuously updated checks, new CVE matching and instant email alerts, AI fix recommendations, dark web and credential integrations, full scan history and a weekly risk summary. Pro covers 1 continuously protected asset. New annual subscriptions only, discount applies to the first year; the code is applied automatically at checkout. Free plan and free online scanners also available. · via [@Eren-Akdag](https://github.com/Eren-Akdag) |
 | ~~[Termalin](https://termal.in/pricing/)~~ | ~~16 months of yearly Pro for the price of 12 ($96, $8 → $6/mo) + 100 GB cloud storage~~ | — | Ended Dec 1 | Dev / Networking | SSH, SFTP and RDP client for Windows, macOS, Linux and iOS with end-to-end encrypted sync. AI agents (ChatGPT, Claude, coding tools) run commands on your servers without being handed SSH keys, limited by a per-server command allowlist and logged to an audit log. Auto-applied at checkout, no code. |
+| ~~[EnigmaIS](https://myownca.com/)~~ | ~~80% off Starter Pack~~ | ~~`BLACK-FRIDAY-2026-STARTER-80`~~ | Ended Dec 2 | Blue / Dev / Networking | Self-hosted PKI and private Certificate Authority management platform. ACME automation, TLS/mTLS certificates, HSM integration, certificate lifecycle management and offline root CA support. [GitHub](https://github.com/EnigmaIS/myOwnCA). Apply the code at checkout. · via [@Walkerovski](https://github.com/Walkerovski) |
+| ~~[OffSeq Breach](https://breach.offseq.com/#pricing)~~ | ~~50% off the first billing period of any paid plan~~ | ~~`BLACK`~~ | Ended Dec 2 | Blue | Leaked-credential monitoring for your domains across breach datasets, forums and Telegram. Free start. · via [@thistehneisen](https://github.com/thistehneisen) |
+| ~~[OffSeq Pulse](https://pulse.offseq.com/pricing)~~ | ~~50% off the first year or first month for new customers~~ | — | Ended Dec 2 | Blue | EU-hosted device posture and NIS2/CIS compliance for Windows, macOS and Linux. First 2 devices free. · via [@thistehneisen](https://github.com/thistehneisen) |
+| ~~[Burp Bounty Pro](https://bountysecurity.ai/products/burp-bounty)~~ | ~~40% off the first year of the yearly plan~~ | ~~`BLACKFRIDAY26`~~ | Ended Dec 3 | Red | Burp Suite extension that turns your methodology into automated vulnerability checks, with a visual profile editor, Smart Scan rules, multi-step scans and an optional AI Scanner. Requires Burp Suite Professional. Includes Burp Bounty Server. · via [@wagiro](https://github.com/wagiro) |
+| ~~[Burp Bounty Server](https://bountysecurity.ai/pages/burp-bounty-server)~~ | ~~40% off the first year of the yearly plan~~ | ~~`BLACKFRIDAY26`~~ | Ended Dec 3 | Red | Standalone vulnerability scanner written in Go for Linux, macOS and Windows, no Burp Suite required. REST API and MCP integration for AI agents. · via [@wagiro](https://github.com/wagiro) |
 
 ## Courses & Training
 
@@ -137,7 +137,6 @@ _Building something with this list? There's a [JSON feed](#machine-readable-feed
 
 | Vendor | Deal | Code | Dates | Focus | Notes |
 |---|---|---|---|---|---|
-| [PentesterLab](https://pentesterlab.com/pro) | PRO 27% off, Student and Code Review for $699 | — | Dec 2 | Red / Dev | via [@noblevk21](https://github.com/noblevk21) |
 | [GenAI Security Lab](https://genaisecuritylab.com/pricing) | Get 40% OFF the 4-Month Pass and the first year of the Yearly Plan, plus receive one FREE GSCP certification attempt (worth $199) with your Yearly Plan. | `BLACKFRIDAY40` | Dec 7 (23:59 UTC) | Security / AI | 200+ hands-on AI security labs (prompt injection, RAG, agents, MCP). Code applies automatically at checkout. |
 | [LabEx Pro (1 Year)](https://labex.io/checkout?type=2&coupon=2026BF30) | 30% off one-year membership | `2026BF30` | Dec 7 | Security / Linux / DevOps / Cloud | Browser-based hands-on labs. Available to new and existing users; code is active now. |
 | [LabEx Pro (2 Years)](https://labex.io/checkout?type=4&coupon=2026BF50) | 50% off two-year membership | `2026BF50` | Dec 7 | Security / Linux / DevOps / Cloud | Browser-based hands-on labs. Available to new and existing users; code is active now. |
@@ -145,6 +144,7 @@ _Building something with this list? There's a [JSON feed](#machine-readable-feed
 | ~~[AppSecEngineer](https://www.appsecengineer.com/individuals/pricing)~~ | ~~40% off Pro Plus annual plans and Bootcamps~~ | ~~`LEVELUP40`~~ | Ended Nov 30 | Security / AI | Hands-on AI security labs for securing AI agents and LLM apps, plus AppSec, cloud, Kubernetes and threat modeling tracks. · via [@abhaybhargav](https://github.com/abhaybhargav) |
 | ~~[Iximiuz Labs](https://labs.iximiuz.com/)~~ 💖 | ~~Discounted Lifetime and Annual Subscriptions~~ | — | Ended Nov 30 | General | Browser-based playgrounds for Linux, containers, Kubernetes and networking. |
 | ~~[SecDim](https://secdim.com/pricing)~~ | ~~Professional 35% off ($155.92/yr, was $239.88); Team 25% off ($261/user/yr, was $348)~~ | ~~`APPSECONABUDGET2026`~~<br>~~`APPSECTEAM2026`~~ | Ended Nov 30 | Dev / AppSec | Secure-coding labs. First code is for Professional, second for Team. |
+| ~~[PentesterLab](https://pentesterlab.com/pro)~~ | ~~PRO 27% off, Student and Code Review for $699~~ | — | Ended Dec 2 | Red / Dev | via [@noblevk21](https://github.com/noblevk21) |
 
 ## Hardware
 
