@@ -2,25 +2,22 @@
 
 [All categories](../README.md) · [Browse on the website](https://bf26-deals.pages.dev/c/health-lifestyle/) · [Suggest a deal](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/new?template=deal.yml)
 
-**136 live deals**, 30 with promo codes. Biggest discounts first. Last built 2026-12-06.
+**129 live deals**, 28 with promo codes. Biggest discounts first. Last built 2026-12-07.
 
-- [Fitness & Workouts](#fitness--workouts) (21)
-- [Health & Mental Wellbeing](#health--mental-wellbeing) (19)
+- [Fitness & Workouts](#fitness--workouts) (17)
+- [Health & Mental Wellbeing](#health--mental-wellbeing) (17)
 - [Food & Nutrition](#food--nutrition) (9)
 - [Travel & Navigation](#travel--navigation) (27)
 - [Family, Kids & Relationships](#family-kids--relationships) (6)
-- [Hobbies & Home](#hobbies--home) (48)
+- [Hobbies & Home](#hobbies--home) (47)
 - [Weather & Misc](#weather--misc) (6)
 
 ## Fitness & Workouts
 
 | Product | What it is | Offer | Code | Ends | |
 |---|---|---|---|---|---|
-| <img src="https://www.google.com/s2/favicons?domain=forza.lorenzofranceschini.it&sz=32" width="16" height="16" alt=""> [Forza Gym Log](https://forza.lorenzofranceschini.it/en/) | Gym workout log that shows only the current step, with rest timers. | 78% off Lifetime ($8.99 → $1.99) |  | Dec 6 | [details](https://bf26-deals.pages.dev/deal/forzagymlog/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.myprotein.com&sz=32" width="16" height="16" alt=""> [Myprotein](https://www.myprotein.com/) | Protein powders, creatine and sports supplements. | Up to 70% off |  |  | [details](https://bf26-deals.pages.dev/deal/myprotein/) |
-| <img src="https://www.google.com/s2/favicons?domain=fondo.lorenzofranceschini.it&sz=32" width="16" height="16" alt=""> [Fondo - Zone 2 Training](https://fondo.lorenzofranceschini.it/en/) | Zone 2 training app for building an aerobic base. | 60% off Lifetime ($4.99 → $1.99) |  | Dec 6 | [details](https://bf26-deals.pages.dev/deal/fondo/) |
 | <img src="https://www.google.com/s2/favicons?domain=x.com&sz=32" width="16" height="16" alt=""> [JOROTO](https://x.com/jorotofit) | Home gym equipment: rowers, bikes, treadmills. | Up to 60% off home gym equipment plus gifts |  |  | [details](https://bf26-deals.pages.dev/deal/joroto/) |
-| <img src="https://www.google.com/s2/favicons?domain=ritmo.lorenzofranceschini.it&sz=32" width="16" height="16" alt=""> [Ritmo Workout Timer](https://ritmo.lorenzofranceschini.it/en/) | Interval training timer with a big countdown and sound cues. | 60% off Lifetime ($7.49 → $3.00) |  | Dec 6 | [details](https://bf26-deals.pages.dev/deal/ritmoworkouttimer/) |
 | <img src="https://www.google.com/s2/favicons?domain=apps.apple.com&sz=32" width="16" height="16" alt=""> [Terry: Pedometer Step Counter](https://apps.apple.com/app/id6818785615) | Step counter with a llama companion whose shape follows your activity. | 60% off first year, $29.99 → $11.99 | `TERRYBF` | Dec 31 | [details](https://bf26-deals.pages.dev/deal/terry/) |
 | <img src="https://www.google.com/s2/favicons?domain=1pixelworkout.com&sz=32" width="16" height="16" alt=""> [1 Pixel Workout](https://1pixelworkout.com/?utm_source=Awesome-Black-Friday-Cyber-Monday) | Fitness game where one-minute workouts grow a base on Mars. | 50% off Pro ($3.75/mo or $37.50/yr) |  | Dec 12 | [details](https://bf26-deals.pages.dev/deal/1pixelworkout/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.jimstoppani.com&sz=32" width="16" height="16" alt=""> [JYM app (Jim Stoppani)](https://www.jimstoppani.com/lp/bfcm) | Workout, nutrition and progress tracking app. | 50% off the fitness app for life for new members |  |  | [details](https://bf26-deals.pages.dev/deal/jymapp/) |
@@ -30,7 +27,6 @@
 | <img src="https://www.google.com/s2/favicons?domain=liftonic.app&sz=32" width="16" height="16" alt=""> [Liftonic](https://liftonic.app) | AI lifting coach and workout tracker for iPhone and Apple Watch. | 33% off first year, $59.99 → $39.99 |  | Dec 31 | [details](https://bf26-deals.pages.dev/deal/liftonic/) |
 | <img src="https://www.google.com/s2/favicons?domain=x.com&sz=32" width="16" height="16" alt=""> [Exxentric](https://x.com/go_exxentric) | Flywheel training equipment. | 30% off Active and Go systems, 15% off sitewide |  |  | [details](https://bf26-deals.pages.dev/deal/exxentric/) |
 | <img src="https://www.google.com/s2/favicons?domain=x.com&sz=32" width="16" height="16" alt=""> [Fit For Golf](https://x.com/dpbrumley) | Golf fitness training app. | 30% off, $140/yr ($11/mo) |  |  | [details](https://bf26-deals.pages.dev/deal/fitforgolf/) |
-| <img src="https://www.google.com/s2/favicons?domain=routesketcher.com&sz=32" width="16" height="16" alt=""> [RouteSketcher](https://routesketcher.com/?utm_source=tonybf) | Draws shape routes that snap to streets for running and cycling. | 30% OFF the lifetime plan ($19.99 → $13.99, one-time payment) with code BLACKFRIDAY,… | `BLACKFRIDAY` | Dec 6 | [details](https://bf26-deals.pages.dev/deal/routesketcher/) |
 | <img src="https://www.google.com/s2/favicons?domain=x.com&sz=32" width="16" height="16" alt=""> [Science of Rowing](https://x.com/ScienceofRowing) | Rowing training memberships and conferences. | 30% off memberships and conferences |  |  | [details](https://bf26-deals.pages.dev/deal/scienceofrowing/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.escapethematrix.app&sz=32" width="16" height="16" alt=""> [RepSquad](https://www.escapethematrix.app/products/ai-rep-counter/) | On-device AI rep counter with form feedback using the iPhone camera. | 20% OFF Lifetime (one-time purchase): $49.99 $39.99 USD with code REP60 (redeem) | `REP60` | Apr 29 | [details](https://bf26-deals.pages.dev/deal/repsquad/) |
 | <img src="https://www.google.com/s2/favicons?domain=x.com&sz=32" width="16" height="16" alt=""> [Baseball Flows](https://x.com/BaseballFlowsHQ) | Mobility training for baseball athletes. | 15% off annual membership |  |  | [details](https://bf26-deals.pages.dev/deal/baseballflows/) |
@@ -42,7 +38,6 @@
 
 | Product | What it is | Offer | Code | Ends | |
 |---|---|---|---|---|---|
-| <img src="https://www.google.com/s2/favicons?domain=apps.apple.com&sz=32" width="16" height="16" alt=""> [Nocala](https://apps.apple.com/app/apple-store/id6804729183?pt=118835098&ct=Nocala:%20Black%20Friday%202026&mt=8) | Turns your wake-up time into a calm evening plan. | 100% off the one-time purchase: $39.99 to free |  | Dec 6 | [details](https://bf26-deals.pages.dev/deal/nocala/) |
 | <img src="https://www.google.com/s2/favicons?domain=snapsana.com&sz=32" width="16" height="16" alt=""> [SnapSana Blood Pressure Log](https://snapsana.com/lifetime.html) | Blood pressure log that reads values from a photo of the monitor. | 100% off Pro Lifetime |  | Dec 31 | [details](https://bf26-deals.pages.dev/deal/snapsanabloodpressurelog/) |
 | <img src="https://www.google.com/s2/favicons?domain=apps.apple.com&sz=32" width="16" height="16" alt=""> [Daylivia](https://apps.apple.com/app/id6794620176) | Private habit, mood and journal app for spotting patterns over time. | 80% off Lifetime Premium |  | Dec 14 | [details](https://bf26-deals.pages.dev/deal/daylivia/) |
 | <img src="https://www.google.com/s2/favicons?domain=deskrest.com&sz=32" width="16" height="16" alt=""> [DeskRest](https://deskrest.com/offers) | Mac break reminder that prompts you to rest your eyes and move. | 80% off lifetime licenses | `BLACKFRIDAY80` | Dec 10 | [details](https://bf26-deals.pages.dev/deal/deskrest/) |
@@ -58,7 +53,6 @@
 | <img src="https://www.google.com/s2/favicons?domain=sorapuff.app&sz=32" width="16" height="16" alt=""> [Sorapuff](https://sorapuff.app/?utm_source=black-friday-2026) | Fear-of-flying app with turbulence forecasts, a bump meter and breathing help. | 33% off Pro, $14.99 → $9.99 |  | Jan 4 | [details](https://bf26-deals.pages.dev/deal/sorapuff/) |
 | <img src="https://www.google.com/s2/favicons?domain=thegoodinside.com&sz=32" width="16" height="16" alt=""> [The Good Inside](https://thegoodinside.com/) | Organic supplements and detox products. | 25% off supplements plus free shipping in most markets | `BFCM2026` |  | [details](https://bf26-deals.pages.dev/deal/thegoodinside/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.noom.com&sz=32" width="16" height="16" alt=""> [Noom](https://www.noom.com/) | Weight loss program and app built on habit coaching. | Discount on select 12-month plans | `BFCM2026` |  | [details](https://bf26-deals.pages.dev/deal/noom/) |
-| <img src="https://www.google.com/s2/favicons?domain=mintlane.io&sz=32" width="16" height="16" alt=""> [Noralia](https://mintlane.io/promo/g-mv6pwf69pa) | Period and cycle tracker app. | Premium IAP $7.99 to free | `g-mv6pwf69pa` | Dec 6 | [details](https://bf26-deals.pages.dev/deal/noralia/) |
 | <img src="https://www.google.com/s2/favicons?domain=x.com&sz=32" width="16" height="16" alt=""> [The Wellness Company medical kits](https://x.com/twc_health) | Emergency medical kits for home and travel. | $50 off any medical kit, applied at checkout |  |  | [details](https://bf26-deals.pages.dev/deal/thewellnesscompanymedicalkits/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.viome.com&sz=32" width="16" height="16" alt=""> [Viome](https://www.viome.com) | At-home gut and full body health tests. | Up to $120 off health tests |  | Dec 7 | [details](https://bf26-deals.pages.dev/deal/viome/) |
 
@@ -145,7 +139,6 @@
 | <img src="https://www.google.com/s2/favicons?domain=www.ninjakitchen.com&sz=32" width="16" height="16" alt=""> [Ninja Black Friday sale](https://www.ninjakitchen.com/black-friday) | Air fryers, blenders, coffee makers and grills. | Up to 40% off Ninja air fryers, blenders, coffee makers and grills. |  |  | [details](https://bf26-deals.pages.dev/deal/ninjablackfridaysale/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.sharkclean.com&sz=32" width="16" height="16" alt=""> [Shark Black Friday sale](https://www.sharkclean.com/black-friday) | Vacuums, robot vacuums and hair tools from Shark. | Up to 40% off Shark vacuums, robot vacuums and hair tools. |  |  | [details](https://bf26-deals.pages.dev/deal/sharkblackfridaysale/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.homedepot.com&sz=32" width="16" height="16" alt=""> [RYOBI ONE+ 18V Cordless High Pressure Digital Inflator](https://www.homedepot.com/p/327406129) | Cordless 18V digital tire inflator from RYOBI. | 38% off |  |  | [details](https://bf26-deals.pages.dev/deal/ryobione18vcordlesshighpressuredigitalinflator/) |
-| <img src="https://www.google.com/s2/favicons?domain=covertinstruments.com&sz=32" width="16" height="16" alt=""> [Covert Instruments](https://covertinstruments.com/) | Lockpicking and physical entry tools. | 20 to 30% off most tools plus free gifts |  | Dec 6 | [details](https://bf26-deals.pages.dev/deal/covertinstruments/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.bestblackfridaydeals.sale&sz=32" width="16" height="16" alt=""> [LEGO Creator 3 in 1 Forest Animals Red Fox (31154)](https://www.bestblackfridaydeals.sale/2026/11/amazon-early-black-friday-deal-lego-creator-3-in-1-forest-animals-red.html) | Three-in-one building set of a red fox and other woodland animals. | Up to 30% off |  |  | [details](https://bf26-deals.pages.dev/deal/legocreator3in1forestanimalsredfox/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.puma.com&sz=32" width="16" height="16" alt=""> [PUMA Black Friday](https://www.puma.com/us/en/black-friday) | Sports shoes, apparel and accessories. | Up to 30% off sitewide plus extra savings on select PUMA shoes and apparel. |  |  | [details](https://bf26-deals.pages.dev/deal/pumablackfriday/) |
 | <img src="https://www.google.com/s2/favicons?domain=in.puma.com&sz=32" width="16" height="16" alt=""> [PUMA India Black Friday](https://in.puma.com/in/en) | Sports shoes, apparel and accessories. | Extra 30% off eligible footwear, apparel and accessories in the Black Friday campaign. |  |  | [details](https://bf26-deals.pages.dev/deal/pumaindiablackfriday/) |

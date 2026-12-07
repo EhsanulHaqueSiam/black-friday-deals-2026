@@ -2,13 +2,13 @@
 
 [All categories](../README.md) · [Browse on the website](https://bf26-deals.pages.dev/c/security-privacy/) · [Suggest a deal](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/new?template=deal.yml)
 
-**58 live deals**, 14 with promo codes. Biggest discounts first. Last built 2026-12-06.
+**55 live deals**, 12 with promo codes. Biggest discounts first. Last built 2026-12-07.
 
 - [VPN](#vpn) (18)
 - [Password Managers](#password-managers) (5)
 - [Antivirus & Security Suites](#antivirus--security-suites) (18)
-- [Privacy & Data Removal](#privacy--data-removal) (9)
-- [Secure Email & Storage](#secure-email--storage) (8)
+- [Privacy & Data Removal](#privacy--data-removal) (8)
+- [Secure Email & Storage](#secure-email--storage) (6)
 
 ## VPN
 
@@ -76,7 +76,6 @@
 | <img src="https://www.google.com/s2/favicons?domain=www.aura.com&sz=32" width="16" height="16" alt=""> [Aura Identity Protection](https://www.aura.com/) | Identity theft protection with credit monitoring and insurance. | Up to 66% off, individual from $8/mo |  |  | [details](https://bf26-deals.pages.dev/deal/auraidentityprotection/) |
 | <img src="https://www.google.com/s2/favicons?domain=payhip.com&sz=32" width="16" height="16" alt=""> [Making Sense of Security](https://payhip.com/MakingSenseofSecurity) | Security guides, checklists and a phone security course. | 50% off | `MSOS50` | Dec 7 | [details](https://bf26-deals.pages.dev/deal/makingsenseofsecurity/) |
 | <img src="https://www.google.com/s2/favicons?domain=x.com&sz=32" width="16" height="16" alt=""> [Psylo](https://x.com/psylo_app) | Privacy-focused web browser for iPhone and iPad. | Up to 50% off an annual subscription |  |  | [details](https://bf26-deals.pages.dev/deal/psylo/) |
-| <img src="https://www.google.com/s2/favicons?domain=anon.li&sz=32" width="16" height="16" alt=""> [anon.li](https://anon.li/pricing) | Open-source privacy suite with email aliases, encrypted file sharing and encrypted forms. | 40% off all paid plans for 12 months | `BLKFRI40` | Dec 6 | [details](https://bf26-deals.pages.dev/deal/anonli/) |
 | <img src="https://www.google.com/s2/favicons?domain=get.optery.com&sz=32" width="16" height="16" alt=""> [Optery](https://get.optery.com/promo) | Removes your personal data from people search sites. | 20% off, plus 17% off annual plans | `FALL2026` |  | [details](https://bf26-deals.pages.dev/deal/optery/) |
 | <img src="https://www.google.com/s2/favicons?domain=apps.apple.com&sz=32" width="16" height="16" alt=""> [Scrub Before Send](https://apps.apple.com/us/app/scrub-before-send/id6807475333) | Finds and removes personal info, faces and GPS data from images before sharing. | $7.99 instead of $12.99 |  |  | [details](https://bf26-deals.pages.dev/deal/scrubbeforesend/) |
 
@@ -84,11 +83,9 @@
 
 | Product | What it is | Offer | Code | Ends | |
 |---|---|---|---|---|---|
-| <img src="https://www.google.com/s2/favicons?domain=tresorit.com&sz=32" width="16" height="16" alt=""> [Tresorit](https://tresorit.com/) | End-to-end encrypted cloud storage. | Up to 60% off Personal, 50% off Business | `CYBERSALE2026` | Dec 6 | [details](https://bf26-deals.pages.dev/deal/tresorit/) |
 | <img src="https://www.google.com/s2/favicons?domain=proton.me&sz=32" width="16" height="16" alt=""> [Proton](https://proton.me) | Encrypted email, VPN, password manager and cloud storage. | 50% off 1-year Mail Plus and Unlimited | `BF2026NEW` |  | [details](https://bf26-deals.pages.dev/deal/proton/) |
 | <img src="https://www.google.com/s2/favicons?domain=proton.me&sz=32" width="16" height="16" alt=""> [Proton Mail](https://proton.me/mail/black-friday) | End-to-end encrypted email and calendar based in Switzerland. | 50% off annual plan | `BF2026NEW` |  | [details](https://bf26-deals.pages.dev/deal/protonmail/) |
 | <img src="https://www.google.com/s2/favicons?domain=proton.me&sz=32" width="16" height="16" alt=""> [Proton Unlimited](https://proton.me/pricing) | Bundle of Proton Mail, VPN, Drive and Pass with end-to-end encryption. | 50% off 1-year plan, $6.49/mo |  |  | [details](https://bf26-deals.pages.dev/deal/protonunlimited/) |
 | <img src="https://www.google.com/s2/favicons?domain=shieldfive.com&sz=32" width="16" height="16" alt=""> [ShieldFive](https://shieldfive.com/pricing?utm_source=github&utm_medium=listing&utm_campaign=mrs-bf-2026) | Cloud storage that encrypts every file on your device before upload. | Up to 50% off the first year of annual plans |  | Dec 7 | [details](https://bf26-deals.pages.dev/deal/shieldfive/) |
 | <img src="https://www.google.com/s2/favicons?domain=apps.apple.com&sz=32" width="16" height="16" alt=""> [Vault: Photos, Videos & Files](https://apps.apple.com/us/app/vault-photos-videos-files/id6826777976) | Encrypted offline photo and file vault with no ads or tracking. | 50% off Lifetime Pro |  |  | [details](https://bf26-deals.pages.dev/deal/vault/) |
 | <img src="https://www.google.com/s2/favicons?domain=now.getproton.me&sz=32" width="16" height="16" alt=""> [Proton Workspace](https://now.getproton.me/4fqhzkz1ve4y-ojmzz6) | Encrypted email, calendar, drive and VPN for businesses. | 40% off all annual subscriptions |  |  | [details](https://bf26-deals.pages.dev/deal/protonworkspace/) |
-| <img src="https://www.google.com/s2/favicons?domain=simpleum.com&sz=32" width="16" height="16" alt=""> [SimpleumSafe](https://simpleum.com/en/safe/buy/?utm_source=bf26-trung) | Encrypted vault for private photos and documents on Mac, iPhone and iPad. | 30% off, Mac $99.99 → $69.99 |  | Dec 6 | [details](https://bf26-deals.pages.dev/deal/simpleumsafe/) |

@@ -2,13 +2,13 @@
 
 [All categories](../README.md) · [Browse on the website](https://bf26-deals.pages.dev/c/design/) · [Suggest a deal](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/new?template=deal.yml)
 
-**61 live deals**, 21 with promo codes. Biggest discounts first. Last built 2026-12-06.
+**57 live deals**, 20 with promo codes. Biggest discounts first. Last built 2026-12-07.
 
-- [UI Kits & Templates](#ui-kits--templates) (12)
+- [UI Kits & Templates](#ui-kits--templates) (11)
 - [Icons, Fonts & Illustrations](#icons-fonts--illustrations) (4)
-- [Design & Prototyping Tools](#design--prototyping-tools) (26)
+- [Design & Prototyping Tools](#design--prototyping-tools) (24)
 - [Mockups & Screenshots](#mockups--screenshots) (1)
-- [Stock Photos, Video & Music](#stock-photos-video--music) (17)
+- [Stock Photos, Video & Music](#stock-photos-video--music) (16)
 - [More](#more) (1)
 
 ## UI Kits & Templates
@@ -22,7 +22,6 @@
 | <img src="https://www.google.com/s2/favicons?domain=templatefc.com&sz=32" width="16" height="16" alt=""> [TemplateFC](https://templatefc.com/shop) | Templates and tools for creators. | 35% off eligible creator templates and tools | `BLACKFRIDAY` |  | [details](https://bf26-deals.pages.dev/deal/templatefc/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.shadcn.io&sz=32" width="16" height="16" alt=""> [Shadcn.io](https://www.shadcn.io/pricing) | React components, blocks and templates built on shadcn/ui. | 33% off annual subscriptions |  |  | [details](https://bf26-deals.pages.dev/deal/shadcn/) |
 | <img src="https://www.google.com/s2/favicons?domain=ui.aceternity.com&sz=32" width="16" height="16" alt=""> [Aceternity UI](https://ui.aceternity.com) | Premium animated React blocks, templates and components. | 30% off all plans | `BLACKFRIDAY30` |  | [details](https://bf26-deals.pages.dev/deal/aceternityui/) |
-| <img src="https://www.google.com/s2/favicons?domain=adminkit.io&sz=32" width="16" height="16" alt=""> [AdminKit](https://adminkit.io/pricing/?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | Bootstrap 5 admin dashboard template in HTML, React and Next.js with dark mode. | 30% off all licenses | `BF2026` | Dec 6 | [details](https://bf26-deals.pages.dev/deal/adminkit/) |
 | <img src="https://www.google.com/s2/favicons?domain=madewithgsap.com&sz=32" width="16" height="16" alt=""> [Made With GSAP](https://madewithgsap.com) | Library of WebGL and GSAP web effects. | 30% off your first subscription | `BLACKFRIDAY30` |  | [details](https://bf26-deals.pages.dev/deal/madewithgsap/) |
 | <img src="https://www.google.com/s2/favicons?domain=mdbootstrap.com&sz=32" width="16" height="16" alt=""> [MDB Bootstrap Pro/Bundle](https://mdbootstrap.com/) | Bootstrap 5 UI component library with Material Design styling. | 30% off other offers, code BF2026 | `BF2026` |  | [details](https://bf26-deals.pages.dev/deal/mdbbootstrapprobundle/) |
 | <img src="https://www.google.com/s2/favicons?domain=motion.dev&sz=32" width="16" height="16" alt=""> [Motion+](https://motion.dev) | Premium animation examples and tools for the Motion library. | 20% off |  |  | [details](https://bf26-deals.pages.dev/deal/motion/) |
@@ -49,7 +48,6 @@
 | <img src="https://www.google.com/s2/favicons?domain=codia.ai&sz=32" width="16" height="16" alt=""> [Codia](https://codia.ai/ai-ui-design-generator) | AI Figma plugins for screenshot to design, UI generation and slides. | Up to 50% off upgrades, slide plugin $120 for year one |  |  | [details](https://bf26-deals.pages.dev/deal/codia/) |
 | <img src="https://www.google.com/s2/favicons?domain=hyper3d.ai&sz=32" width="16" height="16" alt=""> [Hyper3D Rodin](https://hyper3d.ai/) | AI generator that turns text and images into 3D models. | 50% off the first year of Creator or Business |  | Dec 8 | [details](https://bf26-deals.pages.dev/deal/hyper3drodin/) |
 | <img src="https://www.google.com/s2/favicons?domain=lottiefiles.com&sz=32" width="16" height="16" alt=""> [LottieFiles](https://lottiefiles.com/pricing?utm_source=dev.express&utm_medium=github&utm_campaign=black-friday-2026) | Platform for creating, editing and shipping Lottie animations. | 50% off the Individual plan, billed annually |  |  | [details](https://bf26-deals.pages.dev/deal/lottiefiles/) |
-| <img src="https://www.google.com/s2/favicons?domain=lottiego.com&sz=32" width="16" height="16" alt=""> [LottieGo](https://lottiego.com/black-friday?utm_source=gh-mrs&utm_medium=github&utm_campaign=bf2026) | Mac app that shrinks Lottie files and exports them as MP4, MOV or GIF. | 50% off Pro lifetime, $4.99 → $2.49 |  | Dec 6 | [details](https://bf26-deals.pages.dev/deal/lottiego/) |
 | <img src="https://www.google.com/s2/favicons?domain=designtech.so&sz=32" width="16" height="16" alt=""> [QuickTools](https://designtech.so/) | Set of design utilities from DesignTech. | What you get: 50% off QuickTools. |  |  | [details](https://bf26-deals.pages.dev/deal/quicktools/) |
 | <img src="https://www.google.com/s2/favicons?domain=cascadeur.com&sz=32" width="16" height="16" alt=""> [Cascadeur](https://cascadeur.com/) | Physics-assisted 3D character animation software. | **Soon.** 40% off the first year of Indie, Pro or Teams |  | Dec 7 | [details](https://bf26-deals.pages.dev/deal/cascadeur/) |
 | <img src="https://www.google.com/s2/favicons?domain=crafttor.com&sz=32" width="16" height="16" alt=""> [Crafttor](https://crafttor.com/pricing) | Figma plugins for motion, image and PSD import, and audio. | Up to 40% off design plugins and motion tools | `BLACKFRIDAY25` `BLACKFRIDAY30` `BLACKFRIDAY40` |  | [details](https://bf26-deals.pages.dev/deal/crafttor/) |
@@ -57,7 +55,6 @@
 | <img src="https://www.google.com/s2/favicons?domain=nevercenter.com&sz=32" width="16" height="16" alt=""> [Silo](https://nevercenter.com/silo/) | Nevercenter's 3D subdivision surface modeler. | 40% off 3D modeling software | `GATHER` |  | [details](https://bf26-deals.pages.dev/deal/silo/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.vectorstyler.com&sz=32" width="16" height="16" alt=""> [VectorStyler](https://www.vectorstyler.com/?utm_source=gostudio-curated-deals&utm_medium=github&utm_campaign=bfcm2026) | Vector graphics and illustration app. | 40% off |  |  | [details](https://bf26-deals.pages.dev/deal/vectorstyler/) |
 | <img src="https://www.google.com/s2/favicons?domain=litur.app&sz=32" width="16" height="16" alt=""> [Litur](https://litur.app) | Mac color manager for designers and developers. | 30% off lifetime |  | Dec 7 | [details](https://bf26-deals.pages.dev/deal/litur/) |
-| <img src="https://www.google.com/s2/favicons?domain=www.mixos.io&sz=32" width="16" height="16" alt=""> [Mixos](https://www.mixos.io/) | Browser-based 3D creation suite. | **Soon.** 30% off the first 3 months or first year of 3D tools |  | Dec 6 | [details](https://bf26-deals.pages.dev/deal/mixos/) |
 | <img src="https://www.google.com/s2/favicons?domain=poly.cam&sz=32" width="16" height="16" alt=""> [Polycam](https://poly.cam/business) | 3D scanning app for spaces and objects. | 25% off Business plans for 3D scanning | `BF26` |  | [details](https://bf26-deals.pages.dev/deal/polycam/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.sketchup.com&sz=32" width="16" height="16" alt=""> [SketchUp](https://www.sketchup.com/) | 3D modeling software for architecture and design. | 25% off annual Pro and Studio subscriptions | `CYBERSK26` |  | [details](https://bf26-deals.pages.dev/deal/sketchup/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.soft8soft.com&sz=32" width="16" height="16" alt=""> [Verge3D](https://www.soft8soft.com/verge3d/) | Toolkit for publishing interactive 3D web experiences from Blender, 3ds Max and Maya. | **Soon.** 25% off the interactive 3D web toolkit | `BlackFriday` |  | [details](https://bf26-deals.pages.dev/deal/verge3d/) |
@@ -94,7 +91,6 @@
 | <img src="https://www.google.com/s2/favicons?domain=www.thepixellab.net&sz=32" width="16" height="16" alt=""> [The Pixel Lab](https://www.thepixellab.net/) | VFX assets and materials for Octane, Redshift and Unreal Engine. | **Soon.** 30% off all VFX assets and materials | `FALL30` |  | [details](https://bf26-deals.pages.dev/deal/thepixellab/) |
 | <img src="https://www.google.com/s2/favicons?domain=x.com&sz=32" width="16" height="16" alt=""> [The Pose Archives](https://x.com/theposearchives) | Pose reference packs for artists. | 30% off on Gumroad and Ko-fi |  |  | [details](https://bf26-deals.pages.dev/deal/theposearchives/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.123rf.com&sz=32" width="16" height="16" alt=""> [123RF](https://www.123rf.com) | Stock photos, vectors, video and audio. | 20% off all plans |  |  | [details](https://bf26-deals.pages.dev/deal/123rf/) |
-| <img src="https://www.google.com/s2/favicons?domain=flippednormals.com&sz=32" width="16" height="16" alt=""> [FlippedNormals](https://flippednormals.com/) | Marketplace for 3D assets, Blender add-ons and art tutorials. | Discounted Blender add-ons and bundles rotate every 48h |  | Dec 6 | [details](https://bf26-deals.pages.dev/deal/flippednormals/) |
 
 ## More
 

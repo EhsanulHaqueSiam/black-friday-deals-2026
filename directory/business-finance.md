@@ -2,14 +2,15 @@
 
 [All categories](../README.md) · [Browse on the website](https://bf26-deals.pages.dev/c/business-finance/) · [Suggest a deal](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/new?template=deal.yml)
 
-**68 live deals**, 19 with promo codes. Biggest discounts first. Last built 2026-12-06.
+**69 live deals**, 20 with promo codes. Biggest discounts first. Last built 2026-12-07.
 
-- [Personal Finance & Investing](#personal-finance--investing) (18)
+- [Personal Finance & Investing](#personal-finance--investing) (17)
 - [Accounting & Invoicing](#accounting--invoicing) (10)
 - [Customer Support & Chat](#customer-support--chat) (14)
 - [Team & Operations](#team--operations) (14)
 - [Startup & Indie Tools](#startup--indie-tools) (3)
-- [Legal & Documents](#legal--documents) (9)
+- [Legal & Documents](#legal--documents) (10)
+- [More](#more) (1)
 
 ## Personal Finance & Investing
 
@@ -20,7 +21,6 @@
 | <img src="https://www.google.com/s2/favicons?domain=www.investing.com&sz=32" width="16" height="16" alt=""> [Investing.com Pro](https://www.investing.com/pro/pricing) | Stock research and market data platform. | 55% off InvestingPro |  |  | [details](https://bf26-deals.pages.dev/deal/investingcompro/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.algoledger.io&sz=32" width="16" height="16" alt=""> [AlgoLedger](https://www.algoledger.io/signup.html) | Trading journal and performance tracker. | Free month of Starter, 30% off Pro or 50% off Elite annual | `BFSTARTER2026` `BFPRO2026` `BFELITE2026` |  | [details](https://bf26-deals.pages.dev/deal/algoledger/) |
 | <img src="https://www.google.com/s2/favicons?domain=fzn.link&sz=32" width="16" height="16" alt=""> [FlowAlert](https://fzn.link/flowalert) | Options tape, sweeps and custom alerts. | 50% off for as long as you stay subscribed | `FZN200` |  | [details](https://bf26-deals.pages.dev/deal/flowalert/) |
-| <img src="https://www.google.com/s2/favicons?domain=apps.apple.com&sz=32" width="16" height="16" alt=""> [Goaley: Savings Goal Tracker](https://apps.apple.com/us/app/goaley-savings-goal-tracker/id6448198722) | Savings goal planner for iPhone and iPad. | 50% off Lifetime Pro: $59.99 $29.99 |  | Dec 6 | [details](https://bf26-deals.pages.dev/deal/goaley/) |
 | <img src="https://www.google.com/s2/favicons?domain=blackfriday.lifemathmoney.com&sz=32" width="16" height="16" alt=""> [Life Math Money](https://blackfriday.lifemathmoney.com/) | Personal finance spreadsheets and courses. | 50% or more off all products |  |  | [details](https://bf26-deals.pages.dev/deal/lifemathmoney/) |
 | <img src="https://www.google.com/s2/favicons?domain=x.com&sz=32" width="16" height="16" alt=""> [Nimblewit](https://x.com/nimblewitapp) | Dividend income calendar and retirement income planner. | 50% off the Builder and Planner plans |  |  | [details](https://bf26-deals.pages.dev/deal/nimblewit/) |
 | <img src="https://www.google.com/s2/favicons?domain=stockedge.com&sz=32" width="16" height="16" alt=""> [StockEdge](https://stockedge.com/pricing) | Indian stock market scans, analytics and insights app. | About 50% off stock research plans, from ₹124/mo | `GREENEDGE` |  | [details](https://bf26-deals.pages.dev/deal/stockedge/) |
@@ -40,9 +40,9 @@
 |---|---|---|---|---|---|
 | <img src="https://www.google.com/s2/favicons?domain=www.xero.com&sz=32" width="16" height="16" alt=""> [Xero](https://www.xero.com/) | Cloud accounting and invoicing for small businesses. | 90% off for 4 months |  |  | [details](https://bf26-deals.pages.dev/deal/xero/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.freshbooks.com&sz=32" width="16" height="16" alt=""> [FreshBooks](https://www.freshbooks.com/) | Accounting, invoicing and expense tracking for freelancers and small businesses. | 80% off for 4 months, Lite $4.60/mo |  | Dec 31 | [details](https://bf26-deals.pages.dev/deal/freshbooks/) |
+| <img src="https://www.google.com/s2/favicons?domain=apps.microsoft.com&sz=32" width="16" height="16" alt=""> [BooksRail](https://apps.microsoft.com/detail/9PL6X2RTW7T9?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | Windows double-entry accounting for rental property, stored in an encrypted file. | 50% off one-time unlock |  | Jan 10 | [details](https://bf26-deals.pages.dev/deal/booksrail/) |
 | <img src="https://www.google.com/s2/favicons?domain=bigshadex.itch.io&sz=32" width="16" height="16" alt=""> [Client Tracker Spreadsheet](https://bigshadex.itch.io/client-tracker) | Spreadsheet to track freelance clients, projects and invoices. | 50% off: US$12.99 → $6.49, one-time purchase |  | Dec 13 | [details](https://bf26-deals.pages.dev/deal/clienttrackerspreadsheet/) |
 | <img src="https://www.google.com/s2/favicons?domain=x.com&sz=32" width="16" height="16" alt=""> [EasyPay Gibraltar](https://x.com/EasyPay_News) | Payroll and HR software for Gibraltar businesses. | 50% off new subscriptions and upgrades |  |  | [details](https://bf26-deals.pages.dev/deal/easypaygibraltar/) |
-| <img src="https://www.google.com/s2/favicons?domain=apps.apple.com&sz=32" width="16" height="16" alt=""> [Invoice Factory](https://apps.apple.com/us/app/id6744819252?utm_source=awesome-bf-2026&utm_medium=github&utm_campaign=bfcm2026) | Invoice maker and bookkeeping app for freelancers and small businesses. | 50% off first year of Premium, $179.99 → $89.99 |  | Dec 6 | [details](https://bf26-deals.pages.dev/deal/invoicefactory/) |
 | <img src="https://www.google.com/s2/favicons?domain=nexapilot.xyz&sz=32" width="16" height="16" alt=""> [NexaPilot](https://nexapilot.xyz/pricing?utm_source=github&utm_medium=referral&utm_campaign=awesome_bf_2026) | Accounts receivable and payment reminders synced with Xero and QuickBooks. | 40% OFF all monthly & yearly plans with code CYBER40 (Starter $19 $11.40/mo or $190… | `CYBER40` | Dec 7 | [details](https://bf26-deals.pages.dev/deal/nexapilot/) |
 | <img src="https://www.google.com/s2/favicons?domain=waveapps.com&sz=32" width="16" height="16" alt=""> [Wave](https://waveapps.com/) | Invoicing, payments and accounting for small businesses. | Up to 25% off Wave Bookkeeping and up to $40 off coaching from Wave Advisors. |  |  | [details](https://bf26-deals.pages.dev/deal/wave/) |
 | <img src="https://www.google.com/s2/favicons?domain=receiptmakerly.com&sz=32" width="16" height="16" alt=""> [Receiptmakerly](https://receiptmakerly.com/cyber-monday-deal) | Online receipt generator with templates. | 20% off monthly and yearly plans, recurring | `RMCM20` | Dec 20 | [details](https://bf26-deals.pages.dev/deal/receiptmakerly/) |
@@ -103,8 +103,15 @@
 | <img src="https://www.google.com/s2/favicons?domain=gixo.ai&sz=32" width="16" height="16" alt=""> [Gixo Lex](https://gixo.ai/products/legal#plans) | AI drafting and review of legal documents with citations. | 64% OFF Lite, $14 → $5/month in the US after a 14-day no-card trial for eligible new users |  | Dec 14 | [details](https://bf26-deals.pages.dev/deal/gixolex/) |
 | <img src="https://www.google.com/s2/favicons?domain=autenti.com&sz=32" width="16" height="16" alt=""> [Autenti](https://autenti.com/pl/black-weeks) | Platform for signing documents electronically. | 50% off Pro plan, 1,068 → 534 PLN per user |  |  | [details](https://bf26-deals.pages.dev/deal/autenti/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.cookieyes.com&sz=32" width="16" height="16" alt=""> [CookieYes](https://www.cookieyes.com/) | Cookie consent banner and compliance tool for GDPR and CCPA. | Up to 50% off first billing cycle, 55% for agencies |  |  | [details](https://bf26-deals.pages.dev/deal/cookieyes/) |
+| <img src="https://www.google.com/s2/favicons?domain=apps.apple.com&sz=32" width="16" height="16" alt=""> [LeaseRail](https://apps.apple.com/app/id6807973930?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | Turns tenancy contract PDFs into spreadsheet data on your Mac, checked against each page. | 50% off one-time purchase |  | Jan 10 | [details](https://bf26-deals.pages.dev/deal/leaserail/) |
 | <img src="https://www.google.com/s2/favicons?domain=autenti.com&sz=32" width="16" height="16" alt=""> [Autenti eSign](https://autenti.com/pl/black-weeks-2026) | Electronic signature and document workflow platform. | 40% off first year for new customers |  |  | [details](https://bf26-deals.pages.dev/deal/autentiesign/) |
 | <img src="https://www.google.com/s2/favicons?domain=signaturely.com&sz=32" width="16" height="16" alt=""> [Signaturely](https://signaturely.com/) | Online e-signature tool for sending and signing documents. | Up to 35% off Business |  |  | [details](https://bf26-deals.pages.dev/deal/signaturely/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.docusign.com&sz=32" width="16" height="16" alt=""> [DocuSign](https://www.docusign.com/) | Electronic signature and agreement platform. | 20-30% off subscriptions |  |  | [details](https://bf26-deals.pages.dev/deal/docusign/) |
 | <img src="https://www.google.com/s2/favicons?domain=partnerstack.signnow.com&sz=32" width="16" height="16" alt=""> [airSlate](https://partnerstack.signnow.com/coupons) | Document workflow and e-signature platform including SignNow. | Save $144 to $240 on yearly plans |  |  | [details](https://bf26-deals.pages.dev/deal/airslate/) |
 | <img src="https://www.google.com/s2/favicons?domain=dopodpisu.pl&sz=32" width="16" height="16" alt=""> [doPodpisu](https://dopodpisu.pl/kwalifikowany-podpis-jednorazowy/) | Qualified electronic signatures sold in signature packs. | 100 qualified e-signatures 260 → 100 PLN |  |  | [details](https://bf26-deals.pages.dev/deal/dopodpisu/) |
+
+## More
+
+| Product | What it is | Offer | Code | Ends | |
+|---|---|---|---|---|---|
+| <img src="https://www.google.com/s2/favicons?domain=truckersheetworks.gumroad.com&sz=32" width="16" height="16" alt=""> [TruckerSheetWorks](https://truckersheetworks.gumroad.com/l/lquvha?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) |  | 20% OFF the Owner-Operator Complete Toolkit ($59 → $47.20) | `DECEMBER20` | Dec 31 | [details](https://bf26-deals.pages.dev/deal/truckersheetworks/) |

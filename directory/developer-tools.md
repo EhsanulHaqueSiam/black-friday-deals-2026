@@ -2,30 +2,22 @@
 
 [All categories](../README.md) · [Browse on the website](https://bf26-deals.pages.dev/c/developer-tools/) · [Suggest a deal](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/new?template=deal.yml)
 
-**61 live deals**, 33 with promo codes. Biggest discounts first. Last built 2026-12-06.
+**53 live deals**, 28 with promo codes. Biggest discounts first. Last built 2026-12-07.
 
-- [Databases & API Clients](#databases--api-clients) (1)
-- [Git, CI & DevOps](#git-ci--devops) (6)
-- [Testing & Debugging](#testing--debugging) (9)
+- [Git, CI & DevOps](#git-ci--devops) (5)
+- [Testing & Debugging](#testing--debugging) (7)
 - [Editors & Terminals](#editors--terminals) (4)
-- [Mac Dev Utilities](#mac-dev-utilities) (9)
-- [Boilerplates & Starter Kits](#boilerplates--starter-kits) (10)
-- [Backend, APIs & Infra](#backend-apis--infra) (14)
+- [Mac Dev Utilities](#mac-dev-utilities) (7)
+- [Boilerplates & Starter Kits](#boilerplates--starter-kits) (8)
+- [Backend, APIs & Infra](#backend-apis--infra) (13)
 - [Monitoring & Analytics](#monitoring--analytics) (6)
-- [More](#more) (2)
-
-## Databases & API Clients
-
-| Product | What it is | Offer | Code | Ends | |
-|---|---|---|---|---|---|
-| <img src="https://www.google.com/s2/favicons?domain=seqora.dev&sz=32" width="16" height="16" alt=""> [Seqora](https://seqora.dev/blog/black-friday/) | Desktop database client for PostgreSQL, MySQL, MariaDB, SQLite and SQL Server. | Pro $5.99 → $2.99/mo for 3 months |  | Dec 6 | [details](https://bf26-deals.pages.dev/deal/seqora/) |
+- [More](#more) (3)
 
 ## Git, CI & DevOps
 
 | Product | What it is | Offer | Code | Ends | |
 |---|---|---|---|---|---|
 | <img src="https://www.google.com/s2/favicons?domain=bifrost.nativephp.com&sz=32" width="16" height="16" alt=""> [Bifrost (NativePHP)](https://bifrost.nativephp.com/newsletter) | Builds, signs and uploads iOS apps from the cloud, no Mac needed. | Up to 50% off cloud builds for iOS apps |  |  | [details](https://bf26-deals.pages.dev/deal/bifrost/) |
-| <img src="https://www.google.com/s2/favicons?domain=www.deployhq.com&sz=32" width="16" height="16" alt=""> [DeployHQ](https://www.deployhq.com/pricing) | Automated deployments from Git repositories to servers. | 50% off first 3 monthly payments |  | Dec 6 | [details](https://bf26-deals.pages.dev/deal/deployhq/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.git-tower.com&sz=32" width="16" height="16" alt=""> [Tower](https://www.git-tower.com/) | Git client for Mac and Windows. | 50% off new licenses | `BF2026` |  | [details](https://bf26-deals.pages.dev/deal/tower/) |
 | <img src="https://www.google.com/s2/favicons?domain=agentig.app&sz=32" width="16" height="16" alt=""> [agentig](https://agentig.app/#pricing) | Native Git client with a built-in terminal for coding agents. | 30% off the first year of the annual plan ($79.99 → $55.99) |  | Dec 14 | [details](https://bf26-deals.pages.dev/deal/agentig/) |
 | <img src="https://www.google.com/s2/favicons?domain=pushand.com&sz=32" width="16" height="16" alt=""> [push&](https://pushand.com/pricing?utm_source=mariuslandwehr&utm_medium=listing&utm_campaign=bw2026) | Menu bar app that tracks unpushed commits across repos and worktrees. | 30% off ($99 → $69.30 Pro, $199 → $139.30 Unlimited) |  | Dec 22 | [details](https://bf26-deals.pages.dev/deal/push/) |
@@ -36,10 +28,8 @@
 | Product | What it is | Offer | Code | Ends | |
 |---|---|---|---|---|---|
 | <img src="https://www.google.com/s2/favicons?domain=superdevpro.com&sz=32" width="16" height="16" alt=""> [SuperDev Pro](https://superdevpro.com) | Browser extension with 50+ web developer tools for CSS, fonts, colors and images. | 60% off lifetime, $79 → $31.60 |  |  | [details](https://bf26-deals.pages.dev/deal/superdevpro/) |
-| <img src="https://www.google.com/s2/favicons?domain=hex-rays.com&sz=32" width="16" height="16" alt=""> [Hex-Rays](https://hex-rays.com/cyber-week-2026) | IDA Pro disassembler and decompiler for reverse engineering. | 50% off IDA Pro (individuals), 30% off IDA Pro (companies) (code CYBER50 CYBER30) | `CYBER50` | Dec 6 | [details](https://bf26-deals.pages.dev/deal/hexrays/) |
 | <img src="https://www.google.com/s2/favicons?domain=saasecure.dev&sz=32" width="16" height="16" alt=""> [SaaSecure](https://saasecure.dev/#black-friday) | Offline scanner that finds security vulnerabilities in source code. | 50% off lifetime license | `QO388JR0COPL` | Dec 17 | [details](https://bf26-deals.pages.dev/deal/saasecure/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.vibemass.com&sz=32" width="16" height="16" alt=""> [VibeMass](https://www.vibemass.com) | AI codebase audit with Cursor fix prompts. | 50% off Launch Scan, $4.50 one-time | `BLACKFRIDAYL` |  | [details](https://bf26-deals.pages.dev/deal/vibemass/) |
-| <img src="https://www.google.com/s2/favicons?domain=akev.dev&sz=32" width="16" height="16" alt=""> [Akev](https://akev.dev/pricing) | Open-source HTTP(S) debugging proxy to inspect, mock and rewrite traffic from any device. | 30% off Pro license, $49 → $34.30 | `BLACKFRIDAY` | Dec 6 | [details](https://bf26-deals.pages.dev/deal/akev/) |
 | <img src="https://www.google.com/s2/favicons?domain=dedsecops.com&sz=32" width="16" height="16" alt=""> [AppSecD](https://dedsecops.com/pricing?src=bfcm2026) | Application security scanning (SAST, DAST, SCA, secrets, IaC, containers) with AI triage. | 30% off all paid plans, from $14/mo |  | Dec 31 | [details](https://bf26-deals.pages.dev/deal/appsecd/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.browserling.com&sz=32" width="16" height="16" alt=""> [Browserling](https://www.browserling.com/web-testing/pricing) | Cloud browsers for cross-browser testing. | przeglądarka w chmurze - 50% taniej |  |  | [details](https://bf26-deals.pages.dev/deal/browserling/) |
 | <img src="https://www.google.com/s2/favicons?domain=checkview.io&sz=32" width="16" height="16" alt=""> [CheckView](https://checkview.io/black-friday/?utm_source=dev.express&utm_medium=github&utm_campaign=black-friday-2026) | Automated testing of website forms and checkout flows. | Price: $19 | `BF26LIFE` |  | [details](https://bf26-deals.pages.dev/deal/checkview/) |
@@ -61,11 +51,9 @@
 | <img src="https://www.google.com/s2/favicons?domain=apps.apple.com&sz=32" width="16" height="16" alt=""> [EzClean](https://apps.apple.com/us/app/ezclean-your-disk-cleaner/id6581486175?mt=12) | Mac disk cleaner that clears the caches developer tools rebuild. | 80% OFF Premium yearly: $14.99 $2.99 with offer code BLACKFRIDAY2026 (redeem on the Mac… | `BLACKFRIDAY2026` | Dec 31 | [details](https://bf26-deals.pages.dev/deal/ezclean/) |
 | <img src="https://www.google.com/s2/favicons?domain=devutils.com&sz=32" width="16" height="16" alt=""> [DevUtils](https://devutils.com/?utm_source=mrsbf) | Offline toolbox of developer utilities for Mac, such as formatters, converters and decoders. | 60% off all plans | `BLACKFRIDAY2026` | Dec 30 | [details](https://bf26-deals.pages.dev/deal/devutils/) |
 | <img src="https://www.google.com/s2/favicons?domain=foyer.pinweb.io&sz=32" width="16" height="16" alt=""> [Foyer](https://foyer.pinweb.io/) | Menu bar app that keeps local dev servers and Ollama models running. | $6 → $3 for a lifetime license for up to 3 Macs | `BLACKFRIDAY` |  | [details](https://bf26-deals.pages.dev/deal/foyer/) |
-| <img src="https://www.google.com/s2/favicons?domain=keygengo.5km.tech&sz=32" width="16" height="16" alt=""> [KeygenGo](https://keygengo.5km.tech/black-friday?utm_source=gh-mrs&utm_medium=github&utm_campaign=bf2026) | Native Mac client for managing Keygen.sh products, licenses and machines. | 50% off, lifetime $39.99 → $19.99 | `BF2026YEAR` | Dec 6 | [details](https://bf26-deals.pages.dev/deal/keygengo/) |
 | <img src="https://www.google.com/s2/favicons?domain=devworkspacepro.com&sz=32" width="16" height="16" alt=""> [DevWorkspace Pro](https://devworkspacepro.com/?ref=Awesome-Black-Friday-Cyber-Monday) | Desktop workspace that groups each project's files, terminals, services and logs. | 40% off all plans | `BLACKFRIDAY40OFF` | Dec 10 | [details](https://bf26-deals.pages.dev/deal/devworkspacepro/) |
 | <img src="https://www.google.com/s2/favicons?domain=dmgkit.app&sz=32" width="16" height="16" alt=""> [DMGKit](https://dmgkit.app) | Builds, signs and notarizes custom DMG and PKG installers for Mac apps. | 40% off the one-time license | `DMGKIT40BF` |  | [details](https://bf26-deals.pages.dev/deal/dmgkit/) |
 | <img src="https://www.google.com/s2/favicons?domain=spacewisemac.in&sz=32" width="16" height="16" alt=""> [Spacewise](https://spacewisemac.in/) | Cleans developer caches and build files to free disk space. | 25% off lifetime, $7.99 → $5.99 | `BLACKFRI25` | Jan 7 | [details](https://bf26-deals.pages.dev/deal/spacewise/) |
-| <img src="https://www.google.com/s2/favicons?domain=kloudutils.com&sz=32" width="16" height="16" alt=""> [KloudUtils](https://kloudutils.com/?utm_source=trungdq88-blackfriday) | Toolbox of 55+ developer utilities for code, APIs, files, secrets and AI agents. | $30 off Pro license, $79 → $49 | `BFCM2026_PRO` `BFCM2026_STD` | Dec 6 | [details](https://bf26-deals.pages.dev/deal/kloudutils/) |
 | <img src="https://www.google.com/s2/favicons?domain=latentmac.com&sz=32" width="16" height="16" alt=""> [Latent](https://latentmac.com) | Mac disk cleaner that understands leftovers from coding agents, Xcode and Docker. | $9.99 instead of $12.99 |  |  | [details](https://bf26-deals.pages.dev/deal/latent/) |
 
 ## Boilerplates & Starter Kits
@@ -76,8 +64,6 @@
 | <img src="https://www.google.com/s2/favicons?domain=thefrontkit.com&sz=32" width="16" height="16" alt=""> [Frontkit](https://thefrontkit.com/templates?utm_source=dev.express&utm_medium=github&utm_campaign=black-friday-2026) | Next.js business app templates and UI kits with full source code. | Up to 70% off kits |  |  | [details](https://bf26-deals.pages.dev/deal/frontkit/) |
 | <img src="https://www.google.com/s2/favicons?domain=expokit.in&sz=32" width="16" height="16" alt=""> [ExpoKit](https://expokit.in) | React Native and Expo starter kit for building mobile apps. | 50% off the one-time Pro starter kit with future releases |  |  | [details](https://bf26-deals.pages.dev/deal/expokit/) |
 | <img src="https://www.google.com/s2/favicons?domain=pimjo.com&sz=32" width="16" height="16" alt=""> [SaaSBold](https://pimjo.com/black-friday-cyber-monday-deal) | Full-stack Next.js SaaS boilerplate. | 50% off all plans |  |  | [details](https://bf26-deals.pages.dev/deal/saasbold/) |
-| <img src="https://www.google.com/s2/favicons?domain=saascaffold.com&sz=32" width="16" height="16" alt=""> [SaaScaffold](https://saascaffold.com/pricing) | TypeScript SaaS starter for Cloudflare Workers with agent runbooks and payment providers. | 50% off one-time license, $99 → $49 |  | Dec 6 | [details](https://bf26-deals.pages.dev/deal/saascaffold/) |
-| <img src="https://www.google.com/s2/favicons?domain=saasykit.com&sz=32" width="16" height="16" alt=""> [SaaSykit](https://saasykit.com/) | Laravel SaaS boilerplate with billing, auth, admin panel and multi-tenancy. | 50% off all versions, from $119.50 | `BLACKFRIDAY26` | Dec 6 | [details](https://bf26-deals.pages.dev/deal/saasykit/) |
 | <img src="https://www.google.com/s2/favicons?domain=shipahe.ad&sz=32" width="16" height="16" alt=""> [ShipAhead](https://shipahe.ad) | Nuxt starter kit for building and launching a SaaS product. | 50% off |  | Dec 31 | [details](https://bf26-deals.pages.dev/deal/shipahead/) |
 | <img src="https://www.google.com/s2/favicons?domain=divjoy.com&sz=32" width="16" height="16" alt=""> [DivJoy](https://divjoy.com/) | React codebase generator with prebuilt UI, auth and payments. | 40% off |  |  | [details](https://bf26-deals.pages.dev/deal/divjoy/) |
 | <img src="https://www.google.com/s2/favicons?domain=makerkit.dev&sz=32" width="16" height="16" alt=""> [MakerKit](https://makerkit.dev/pricing) | SaaS starter kits for Next.js, React Router and TanStack Start. | 35% off Supabase, Drizzle and Prisma kits | `BLACKFRIDAY2026` |  | [details](https://bf26-deals.pages.dev/deal/makerkit/) |
@@ -88,7 +74,6 @@
 | Product | What it is | Offer | Code | Ends | |
 |---|---|---|---|---|---|
 | <img src="https://www.google.com/s2/favicons?domain=cheaplicense.store&sz=32" width="16" height="16" alt=""> [Cheap License Store](https://cheaplicense.store/pricing?utm_source=gostudio-curated-deals&utm_medium=github&utm_campaign=bfcm2026) | IP-based cPanel, LiteSpeed, DirectAdmin and Plesk licenses. | 50% off first eligible month |  |  | [details](https://bf26-deals.pages.dev/deal/cheaplicensestore/) |
-| <img src="https://www.google.com/s2/favicons?domain=netlicensing.io&sz=32" width="16" height="16" alt=""> [Labs64 NetLicensing](https://netlicensing.io/pricing/) | Software licensing and license management service for vendors. | 50% off Labs64 NetLicensing first year with code CYBER2026, until Dec 6. | `CYBER2026` | Dec 6 | [details](https://bf26-deals.pages.dev/deal/labs64netlicensing/) |
 | <img src="https://www.google.com/s2/favicons?domain=react-pdf.org&sz=32" width="16" height="16" alt=""> [React PDF](https://react-pdf.org/) | React component library for generating PDF documents. | 50% off dev and org licenses | `BFCM2026` |  | [details](https://bf26-deals.pages.dev/deal/reactpdf/) |
 | <img src="https://www.google.com/s2/favicons?domain=x.com&sz=32" width="16" height="16" alt=""> [ZoomCharts JS](https://x.com/ZoomChartsJS) | Interactive JavaScript charting library. | 50% off your first billing period |  |  | [details](https://bf26-deals.pages.dev/deal/zoomchartsjs/) |
 | <img src="https://www.google.com/s2/favicons?domain=nuntly.com&sz=32" width="16" height="16" alt=""> [Nuntly](https://nuntly.com/black-friday?utm_source=dev.express&utm_medium=github&utm_campaign=black-friday-2026) | Transactional email API for developers with EU hosting. | 40% off the first 12 monthly payments with code BLACKFRIDAY26 | `BLACKFRIDAY26` | Dec 31 | [details](https://bf26-deals.pages.dev/deal/nuntly/) |
@@ -119,3 +104,4 @@
 |---|---|---|---|---|---|
 | <img src="https://www.google.com/s2/favicons?domain=mopup.online&sz=32" width="16" height="16" alt=""> [Mopup](https://mopup.online/?ref=blackfriday-awesome) |  | 50% OFF lifetime: $19.99 $9.99 one-time for every Mac you own, code HOLIDAY2026 applied… | `HOLIDAY2026` | Dec 31 | [details](https://bf26-deals.pages.dev/deal/mopup/) |
 | <img src="https://www.google.com/s2/favicons?domain=transcript-yt.com&sz=32" width="16" height="16" alt=""> [TranscriptYT](https://transcript-yt.com/pricing) |  | 20% OFF all plans (first 3 months) and all one-time credit packs with code BF2026:… | `BF2026` | Jan 5 | [details](https://bf26-deals.pages.dev/deal/transcriptyt/) |
+| <img src="https://www.google.com/s2/favicons?domain=ofox.ai&sz=32" width="16" height="16" alt=""> [Ofox](https://ofox.ai/promo/gpt-api-december-2026?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) |  | 15% OFF eligible rates on 29 GPT models and Gemini text input/output | `gpt-api-december-2026` | Dec 31 | [details](https://bf26-deals.pages.dev/deal/ofox/) |

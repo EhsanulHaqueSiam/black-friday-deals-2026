@@ -2,11 +2,11 @@
 
 [All categories](../README.md) · [Browse on the website](https://bf26-deals.pages.dev/c/entertainment/) · [Suggest a deal](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/new?template=deal.yml)
 
-**46 live deals**, 10 with promo codes. Biggest discounts first. Last built 2026-12-06.
+**45 live deals**, 10 with promo codes. Biggest discounts first. Last built 2026-12-07.
 
 - [Streaming Video](#streaming-video) (18)
 - [Music](#music) (8)
-- [Audiobooks & Reading](#audiobooks--reading) (6)
+- [Audiobooks & Reading](#audiobooks--reading) (5)
 - [News & Magazines](#news--magazines) (14)
 
 ## Streaming Video
@@ -51,7 +51,6 @@
 |---|---|---|---|---|---|
 | <img src="https://www.google.com/s2/favicons?domain=www.blinkist.com&sz=32" width="16" height="16" alt=""> [Blinkist](https://www.blinkist.com/) | Short text and audio summaries of nonfiction books. | 70% off first year of Pro |  |  | [details](https://bf26-deals.pages.dev/deal/blinkist/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.everand.com&sz=32" width="16" height="16" alt=""> [Everand Black Friday](https://www.everand.com/) | Subscription for ebooks, audiobooks, magazines and podcasts. | One month free, then 50% off the next three months of Plus or Deluxe with code COZY50. | `COZY50` | Dec 11 | [details](https://bf26-deals.pages.dev/deal/everandblackfriday/) |
-| <img src="https://www.google.com/s2/favicons?domain=ianflemingshop.com&sz=32" width="16" height="16" alt=""> [Ian Fleming eBooks](https://ianflemingshop.com) | Ian Fleming's James Bond books as ebooks and audiobooks. | 50% off ebooks and audiobooks for all 14 Bond books |  | Dec 6 | [details](https://bf26-deals.pages.dev/deal/ianflemingebooks/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.storytel.com&sz=32" width="16" height="16" alt=""> [Storytel](https://www.storytel.com/) | Audiobook and ebook streaming subscription popular in Europe. | 50% off for 3 to 6 months, varies by country |  |  | [details](https://bf26-deals.pages.dev/deal/storytel/) |
 | <img src="https://www.google.com/s2/favicons?domain=apps.apple.com&sz=32" width="16" height="16" alt=""> [BookWorm](https://apps.apple.com/app/id6804252010) | iOS reading tracker with a 3D bookshelf and reading timer. | 31% off |  |  | [details](https://bf26-deals.pages.dev/deal/bookworm/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.audible.com&sz=32" width="16" height="16" alt=""> [Audible](https://www.audible.com/) | Audiobook and podcast subscription service. | $0.99/mo for 3 months plus $20 credit |  | Dec 28 | [details](https://bf26-deals.pages.dev/deal/audible/) |

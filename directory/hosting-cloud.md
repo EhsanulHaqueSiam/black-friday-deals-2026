@@ -2,21 +2,20 @@
 
 [All categories](../README.md) · [Browse on the website](https://bf26-deals.pages.dev/c/hosting-cloud/) · [Suggest a deal](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/new?template=deal.yml)
 
-**114 live deals**, 41 with promo codes. Biggest discounts first. Last built 2026-12-06.
+**110 live deals**, 38 with promo codes. Biggest discounts first. Last built 2026-12-07.
 
-- [Domains](#domains) (10)
+- [Domains](#domains) (9)
 - [Web & WordPress Hosting](#web--wordpress-hosting) (31)
-- [PaaS & Serverless](#paas--serverless) (2)
-- [VPS & Cloud Servers](#vps--cloud-servers) (61)
+- [PaaS & Serverless](#paas--serverless) (1)
+- [VPS & Cloud Servers](#vps--cloud-servers) (60)
 - [Databases](#databases) (1)
 - [Cloud Storage & Backup](#cloud-storage--backup) (7)
-- [Email Hosting](#email-hosting) (2)
+- [Email Hosting](#email-hosting) (1)
 
 ## Domains
 
 | Product | What it is | Offer | Code | Ends | |
 |---|---|---|---|---|---|
-| <img src="https://www.google.com/s2/favicons?domain=www.dynadot.com&sz=32" width="16" height="16" alt=""> [Dynadot](https://www.dynadot.com/black-friday-sale) | Domain registrar for registering, transferring and renewing domains. | .com $8.99 first year, TLDs from under €1 | `899COM` `BFCOM26` | Dec 6 | [details](https://bf26-deals.pages.dev/deal/dynadot/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.atom.com&sz=32" width="16" height="16" alt=""> [Atom](https://www.atom.com/black-friday-sale) | Domain marketplace and registrar for premium and standard names. | .com $16.20 → $5, 25% off premium domains | `BFCOM` | Dec 7 | [details](https://bf26-deals.pages.dev/deal/atom/) |
 | <img src="https://www.google.com/s2/favicons?domain=creatednames.com&sz=32" width="16" height="16" alt=""> [CreatedNames](https://CreatedNames.com) | Marketplace of premium brandable domain names. | 25% off premium domains |  |  | [details](https://bf26-deals.pages.dev/deal/creatednames/) |
 | <img src="https://www.google.com/s2/favicons?domain=sudos.com&sz=32" width="16" height="16" alt=""> [Sudos](https://sudos.com/pricing) | Domain portfolio management tool. | 25% off |  | Dec 31 | [details](https://bf26-deals.pages.dev/deal/sudos/) |
@@ -68,7 +67,6 @@
 | Product | What it is | Offer | Code | Ends | |
 |---|---|---|---|---|---|
 | <img src="https://www.google.com/s2/favicons?domain=bithut.app&sz=32" width="16" height="16" alt=""> [BitHut](https://bithut.app/pricing) | Hosting for apps, bots and sites that AI coding tools deploy. | 58% OFF Plus for 3 months, code SHASHANKT2-A8S89Y ($12 → $5/mo, new customers) (Nov 24… | `SHASHANKT2-A8S89Y` | Dec 7 | [details](https://bf26-deals.pages.dev/deal/bithut/) |
-| <img src="https://www.google.com/s2/favicons?domain=dochost.io&sz=32" width="16" height="16" alt=""> [dochost](https://dochost.io/) | Hosting service for documentation sites. | 30% off the first year of Pro or Max yearly with code BLACKFRIDAY30. | `BLACKFRIDAY30` | Dec 6 | [details](https://bf26-deals.pages.dev/deal/dochost/) |
 
 ## VPS & Cloud Servers
 
@@ -94,7 +92,7 @@
 | <img src="https://www.google.com/s2/favicons?domain=tlfhost.com&sz=32" width="16" height="16" alt=""> [TLFHost](https://tlfhost.com/black-friday-server-deals-2026/) | NVMe servers with DDoS protection. | 30% off annual pricing, recurring |  |  | [details](https://bf26-deals.pages.dev/deal/tlfhost/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.adkynet.com&sz=32" width="16" height="16" alt=""> [AdKyNet VPS NVMe from 2.80 EUR per month](https://www.adkynet.com/en/vps/nvme/) | NVMe VPS hosting in Europe. | 25% off VPS, €3.50 → €2.80/mo | `BLACKFRIDAY26` |  | [details](https://bf26-deals.pages.dev/deal/adkynetvpsnvmefrom280eurpermonth/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.edisglobal.com&sz=32" width="16" height="16" alt=""> [EDIS](https://www.edisglobal.com/zh-Hans/black-friday) | VPS hosting in many global locations. | 25% off annual: pay 11 months, get 12 | `EDIS-SELECT25` |  | [details](https://bf26-deals.pages.dev/deal/edis/) |
-| <img src="https://www.google.com/s2/favicons?domain=www.edisglobal.com&sz=32" width="16" height="16" alt=""> [EDIS Global](https://www.edisglobal.com/black-friday?utm_source=dev.express&utm_medium=github&utm_campaign=black-friday-2026) | VPS hosting across many global locations. | 25% off annual VPS orders at eight locations with code EDIS-BF-2026 | `EDIS-BF-2026` | Dec 6 | [details](https://bf26-deals.pages.dev/deal/edisglobal/) |
+| <img src="https://www.google.com/s2/favicons?domain=www.edisglobal.com&sz=32" width="16" height="16" alt=""> [EDIS Global](https://www.edisglobal.com/black-friday?utm_source=dev.express&utm_medium=github&utm_campaign=black-friday-2026) | VPS hosting across many global locations. | 25% off | `EDIS-BF-2026` |  | [details](https://bf26-deals.pages.dev/deal/edisglobal/) |
 | <img src="https://www.google.com/s2/favicons?domain=vncoupon.com&sz=32" width="16" height="16" alt=""> [AvaHost](https://vncoupon.com/avahost-vps-dedicated-servers-coupon-deals/) | Shared hosting, VPS and dedicated servers. | 20% off any plan, VPS from €11/year |  |  | [details](https://bf26-deals.pages.dev/deal/avahost/) |
 | <img src="https://www.google.com/s2/favicons?domain=servarica.com&sz=32" width="16" height="16" alt=""> [ServaRica](https://servarica.com/black-friday/) | VPS and dedicated server hosting in Canada. | 20% off dedicated-core plans |  | Dec 26 | [details](https://bf26-deals.pages.dev/deal/servarica/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.bodhost.com&sz=32" width="16" height="16" alt=""> [bodHOST](https://www.bodhost.com) | VPS and web hosting provider. | 15% off VPS hosting |  |  | [details](https://bf26-deals.pages.dev/deal/bodhost/) |
@@ -102,7 +100,6 @@
 | <img src="https://www.google.com/s2/favicons?domain=lowendtalk.com&sz=32" width="16" height="16" alt=""> [C-Servers](https://lowendtalk.com/discussion/comment/4982717/#Comment_4982717) | VPS provider with Intel Xeon servers. | Price: $45/year |  |  | [details](https://bf26-deals.pages.dev/deal/cservers/) |
 | <img src="https://www.google.com/s2/favicons?domain=lowendtalk.com&sz=32" width="16" height="16" alt=""> [CheapWindowsVPS](https://lowendtalk.com/discussion/comment/4984102/#Comment_4984102) | Windows VPS hosting provider. | Price: $32/year | `LETMEGA2GBWINDOWS` |  | [details](https://bf26-deals.pages.dev/deal/cheapwindowsvps/) |
 | <img src="https://www.google.com/s2/favicons?domain=cloudserver.net&sz=32" width="16" height="16" alt=""> [CloudServer](https://cloudserver.net/billing/index.php?rp=/store/black-friday-2026/1gb-vps-bf-2026) | Budget VPS hosting provider. | $11.99/year |  |  | [details](https://bf26-deals.pages.dev/deal/cloudserver/) |
-| <img src="https://www.google.com/s2/favicons?domain=portal.cometvps.com&sz=32" width="16" height="16" alt=""> [CometVPS](https://portal.cometvps.com/get-started/black-friday-vps/standard-1gb) | Budget NVMe VPS hosting provider. | $12.99/year |  | Dec 6 | [details](https://bf26-deals.pages.dev/deal/cometvps/) |
 | <img src="https://www.google.com/s2/favicons?domain=dedirock.com&sz=32" width="16" height="16" alt=""> [DediRock](https://dedirock.com/) | Budget VPS and storage servers billed yearly. | VPS from $9.88/yr |  |  | [details](https://bf26-deals.pages.dev/deal/dedirock/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.dewlance.com&sz=32" width="16" height="16" alt=""> [Dewlance EPYC VPS](https://www.dewlance.com/) | AMD EPYC KVM VPS hosting with NVMe storage. | VPS from $64/yr |  |  | [details](https://bf26-deals.pages.dev/deal/dewlanceepycvps/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.digitalocean.com&sz=32" width="16" height="16" alt=""> [DigitalOcean](https://www.digitalocean.com/) | Cloud VPS, managed databases and app hosting. | $200 free credit for 60 days |  |  | [details](https://bf26-deals.pages.dev/deal/digitalocean/) |
@@ -158,5 +155,4 @@
 
 | Product | What it is | Offer | Code | Ends | |
 |---|---|---|---|---|---|
-| <img src="https://www.google.com/s2/favicons?domain=getsimple.net&sz=32" width="16" height="16" alt=""> [SimpleSource Mailboxes](https://getsimple.net/news/hosting/black-friday-hosting-sale-2026/) | Business email mailboxes hosted by SimpleSource. | 50% off first year, Business from $245 | `BLACKFRIDAY2026` | Dec 6 | [details](https://bf26-deals.pages.dev/deal/simplesourcemailboxes/) |
 | <img src="https://www.google.com/s2/favicons?domain=inbox.simplomail.com&sz=32" width="16" height="16" alt=""> [SimploMail](https://inbox.simplomail.com) | Business email on your own domain. | $9.99/yr ($0.83/mo) | `BlackFriday` |  | [details](https://bf26-deals.pages.dev/deal/simplomail/) |

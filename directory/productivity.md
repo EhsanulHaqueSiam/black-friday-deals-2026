@@ -2,16 +2,16 @@
 
 [All categories](../README.md) · [Browse on the website](https://bf26-deals.pages.dev/c/productivity/) · [Suggest a deal](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/new?template=deal.yml)
 
-**70 live deals**, 22 with promo codes. Biggest discounts first. Last built 2026-12-06.
+**64 live deals**, 23 with promo codes. Biggest discounts first. Last built 2026-12-07.
 
-- [Notes & Writing](#notes--writing) (20)
-- [Tasks & Projects](#tasks--projects) (10)
-- [Calendar & Time Tracking](#calendar--time-tracking) (6)
+- [Notes & Writing](#notes--writing) (16)
+- [Tasks & Projects](#tasks--projects) (9)
+- [Calendar & Time Tracking](#calendar--time-tracking) (5)
 - [Focus & Habits](#focus--habits) (4)
 - [Reading & Knowledge](#reading--knowledge) (6)
 - [Email & Communication](#email--communication) (10)
-- [Documents & PDFs](#documents--pdfs) (12)
-- [More](#more) (2)
+- [Documents & PDFs](#documents--pdfs) (11)
+- [More](#more) (3)
 
 ## Notes & Writing
 
@@ -27,14 +27,10 @@
 | <img src="https://www.google.com/s2/favicons?domain=apps.apple.com&sz=32" width="16" height="16" alt=""> [Sticky Notes: Notes & Todos](https://apps.apple.com/app/id6754217076) | Sticky notes and checklists on the iPhone and iPad Home Screen. | 50% off lifetime unlock, $39.99 → $19.99 |  | Dec 31 | [details](https://bf26-deals.pages.dev/deal/stickynotes/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.craft.do&sz=32" width="16" height="16" alt=""> [Craft](https://www.craft.do/pricing?ref=Awesome-Black-Friday-Cyber-Monday) | Notes, docs and tasks in one app, with whiteboards, diagrams and databases. | 40% off yearly Plus for life, $8 → $4.80/mo | `BLACKFRIDAY26-A` `BLACKFRIDAY26-M` | Dec 9 | [details](https://bf26-deals.pages.dev/deal/craft/) |
 | <img src="https://www.google.com/s2/favicons?domain=etona.app&sz=32" width="16" height="16" alt=""> [Etona: Notes & Ideas](https://etona.app) | AI notes app that groups ideas into themed pages and answers from them. | 40% OFF the first year with code ETONALAUNCH (redeem): Yearly $49.99 $29.99, then… | `ETONALAUNCH` | Dec 7 | [details](https://bf26-deals.pages.dev/deal/etona/) |
-| <img src="https://www.google.com/s2/favicons?domain=www.apptorium.com&sz=32" width="16" height="16" alt=""> [SideNotes Mobile](https://www.apptorium.com/sidenotes-mobile) | Markdown notes for iPhone and iPad with folders and iCloud sync to the Mac app. | 40% off one-time purchase, $9.99 → $5.99 |  | Dec 6 | [details](https://bf26-deals.pages.dev/deal/sidenotesmobile/) |
 | <img src="https://www.google.com/s2/favicons?domain=thezenjournal.com&sz=32" width="16" height="16" alt=""> [ZenJournal](https://thezenjournal.com) | Minimalist journal for thoughts, voice notes and photos on one timeline. | 40% OFF, until December 7, 2026 | `ZEN40LIFE` `ZEN40` | Dec 7 | [details](https://bf26-deals.pages.dev/deal/zenjournal/) |
-| <img src="https://www.google.com/s2/favicons?domain=www.apptorium.com&sz=32" width="16" height="16" alt=""> [SideNotes](https://www.apptorium.com/sidenotes) | Mac notes app that slides in from the screen edge. | 35% off, $19.99 → $12.99 one-time |  | Dec 6 | [details](https://bf26-deals.pages.dev/deal/sidenotes/) |
 | <img src="https://www.google.com/s2/favicons?domain=cloisterink.com&sz=32" width="16" height="16" alt=""> [Cloister Ink](https://cloisterink.com/) | Markdown writing app for Mac, iPad and iPhone using plain files in iCloud. | 33% off one-time unlock, $59.99 → $39.99 |  | Mar 9 | [details](https://bf26-deals.pages.dev/deal/cloisterink/) |
 | <img src="https://www.google.com/s2/favicons?domain=thinkdown.app&sz=32" width="16" height="16" alt=""> [Thinkdown](https://thinkdown.app) | AI voice journal and voice notes for iPhone, iPad, Mac, Apple Watch and web. | 33% off first year of Pro, $59.99 → $39.99 |  | Dec 31 | [details](https://bf26-deals.pages.dev/deal/thinkdown/) |
 | <img src="https://www.google.com/s2/favicons?domain=gorby.app&sz=32" width="16" height="16" alt=""> [Gorby](https://gorby.app/offers/black-friday-2026/?utm_source=awesome-bfcm&utm_campaign=black-friday-2026) | Self-editing app that flags long sentences, reading level and words to cut. | 30% OFF the 1-year license ($75 $52.50) and the Lifetime license ($150 $105) with code… | `GORBYBF26` | Dec 15 | [details](https://bf26-deals.pages.dev/deal/gorby/) |
-| <img src="https://www.google.com/s2/favicons?domain=whispermemos.com&sz=32" width="16" height="16" alt=""> [Whisper Memos](https://whispermemos.com/changelog/2026-11-black-friday) | Voice memos for iPhone and Apple Watch with transcripts and summaries sent to email. | 30% off yearly, $69.99 → $49.99/yr |  | Dec 6 | [details](https://bf26-deals.pages.dev/deal/whispermemos/) |
-| <img src="https://www.google.com/s2/favicons?domain=www.apptorium.com&sz=32" width="16" height="16" alt=""> [FiveNotes Mobile](https://www.apptorium.com/fivenotes/mobile) | Five focused Markdown notes on iPhone, iPad and Apple Watch with iCloud sync. | 25% off, $3.99 → $2.99 one-time |  | Dec 6 | [details](https://bf26-deals.pages.dev/deal/fivenotesmobile/) |
 | <img src="https://www.google.com/s2/favicons?domain=coffeetext.app&sz=32" width="16" height="16" alt=""> [Coffee](https://coffeetext.app/#pricing) | Native Markdown notes app for Mac, iPhone and iPad. | Launch price $24.50 | `14-day` | Dec 8 | [details](https://bf26-deals.pages.dev/deal/coffee/) |
 | <img src="https://www.google.com/s2/favicons?domain=partners.dub.co&sz=32" width="16" height="16" alt=""> [Granola](https://partners.dub.co/granola) | AI meeting notes that work without a bot joining the call. | First paid month free |  |  | [details](https://bf26-deals.pages.dev/deal/granola/) |
 
@@ -44,7 +40,6 @@
 |---|---|---|---|---|---|
 | <img src="https://www.google.com/s2/favicons?domain=monday.com&sz=32" width="16" height="16" alt=""> [Monday.com](https://monday.com/) | Work management platform for projects, CRM and automations. | Up to 70% off CRM, automations and project tools |  |  | [details](https://bf26-deals.pages.dev/deal/monday/) |
 | <img src="https://www.google.com/s2/favicons?domain=taskip.net&sz=32" width="16" height="16" alt=""> [Taskip](https://taskip.net/) | Project management with client portal, invoicing and CRM for agencies. | 70% off annual, $39 → $11.70/mo |  |  | [details](https://bf26-deals.pages.dev/deal/taskip/) |
-| <img src="https://www.google.com/s2/favicons?domain=doeverything.app&sz=32" width="16" height="16" alt=""> [Do Everything](https://doeverything.app/pricing?utm_source=trungdq88&utm_medium=github&utm_campaign=bf26) | Tasks, notes, daily journal and day planner in one app. | 50% OFF the first year of PRO, November 24 – December 6, 2026 |  | Dec 6 | [details](https://bf26-deals.pages.dev/deal/doeverything/) |
 | <img src="https://www.google.com/s2/favicons?domain=apps.apple.com&sz=32" width="16" height="16" alt=""> [Podium Presenter](https://apps.apple.com/app/id6758131024) | Cue a speaker from a Mac to an iPad on the lectern; viewer app is free. | 40% off the one-time unlock |  |  | [details](https://bf26-deals.pages.dev/deal/podiumpresenter/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.onethreadapp.com&sz=32" width="16" height="16" alt=""> [Onethread](https://www.onethreadapp.com/pricing/) | Project management for teams. | 30% off annual plans |  | Dec 31 | [details](https://bf26-deals.pages.dev/deal/onethread/) |
 | <img src="https://www.google.com/s2/favicons?domain=getradar.co&sz=32" width="16" height="16" alt=""> [Radar](https://getradar.co/) | Productivity utility for Mac. | 30% off Radar with code BF26, until Dec 15. | `BF26` | Dec 15 | [details](https://bf26-deals.pages.dev/deal/radar/) |
@@ -59,7 +54,6 @@
 |---|---|---|---|---|---|
 | <img src="https://www.google.com/s2/favicons?domain=accuratescheduler.com&sz=32" width="16" height="16" alt=""> [Accurate Scheduler](https://accuratescheduler.com/pricing/) | Online appointment booking with staff calendars and payments for service businesses. | 50% off monthly and yearly plans, from $1.50/mo | `FSBFCM2026` |  | [details](https://bf26-deals.pages.dev/deal/accuratescheduler/) |
 | <img src="https://www.google.com/s2/favicons?domain=desktime.com&sz=32" width="16" height="16" alt=""> [DeskTime](https://desktime.com/pricing?utm_source=dev.express&utm_medium=github&utm_campaign=black-friday-2026) | Automatic time tracking and productivity monitoring for teams. | 50% off annual plans for teams of 5 or more with code DTBF50 | `DTBF50` | Dec 7 | [details](https://bf26-deals.pages.dev/deal/desktime/) |
-| <img src="https://www.google.com/s2/favicons?domain=apps.apple.com&sz=32" width="16" height="16" alt=""> [TimeGo Clock](https://apps.apple.com/app/apple-store/id6448658165?pt=126247175&ct=bf2026-gh-mrs&mt=12) | Minimal Mac timer and reminder app with a countdown HUD and timer groups. | 50% off, $3.99 → $1.99 |  | Dec 6 | [details](https://bf26-deals.pages.dev/deal/timegoclock/) |
 | <img src="https://www.google.com/s2/favicons?domain=whatpulse.org&sz=32" width="16" height="16" alt=""> [WhatPulse](https://whatpulse.org) | Tracks keystrokes, clicks, app usage and bandwidth with heatmaps and stats. | 35% off annual plan | `BFCM2026` | Dec 12 | [details](https://bf26-deals.pages.dev/deal/whatpulse/) |
 | <img src="https://www.google.com/s2/favicons?domain=partners.dub.co&sz=32" width="16" height="16" alt=""> [Cal.com](https://partners.dub.co/cal) | Open-source scheduling platform with booking links and workflows. | 20% off for 12 months |  |  | [details](https://bf26-deals.pages.dev/deal/cal/) |
 | <img src="https://www.google.com/s2/favicons?domain=apploye.com&sz=32" width="16" height="16" alt=""> [Apploye](https://apploye.com/) | Employee time tracking with screenshots and timesheets. | 15% off all plans | `apploye-15` | Dec 10 | [details](https://bf26-deals.pages.dev/deal/apploye/) |
@@ -110,7 +104,6 @@
 | <img src="https://www.google.com/s2/favicons?domain=x.com&sz=32" width="16" height="16" alt=""> [DoxFlowy](https://x.com/DoxFlowy) | Document workflows with PDF editing and approvals. | 50% off for life on yearly Core and Team |  |  | [details](https://bf26-deals.pages.dev/deal/doxflowy/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.jobscan.co&sz=32" width="16" height="16" alt=""> [Jobscan](https://www.jobscan.co/pricing) | Resume scanner that matches your resume to a job description and applicant tracking systems. | 50% off Jobscan Premium |  |  | [details](https://bf26-deals.pages.dev/deal/jobscan/) |
 | <img src="https://www.google.com/s2/favicons?domain=apps.apple.com&sz=32" width="16" height="16" alt=""> [MDash, Markdown to PDF](https://apps.apple.com/app/apple-store/id6792581826?pt=129192922&ct=bf26-gh-tr&mt=8) | Mac app that turns Markdown into clean, print-ready PDFs. | 50% OFF the one-time unlock: $39.99 $19.99, no code needed, Nov 25 - Dec 7, 2026. |  | Dec 7 | [details](https://bf26-deals.pages.dev/deal/mdashmarkdowntopdf/) |
-| <img src="https://www.google.com/s2/favicons?domain=apps.apple.com&sz=32" width="16" height="16" alt=""> [Pass Maker - Wallet Pass](https://apps.apple.com/us/app/pass-maker-wallet-pass/id6469374653) | Creates Apple Wallet passes on iPhone and iPad. | 50% off Lifetime Pro: $39.99 $19.99 |  | Dec 6 | [details](https://bf26-deals.pages.dev/deal/passmaker/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.microsoft.com&sz=32" width="16" height="16" alt=""> [Microsoft 365](https://www.microsoft.com/en-us/microsoft-365/buy/compare-all-microsoft-365-products) | Office apps suite with cloud storage and a built-in AI assistant. | 30% off the first year of Personal or Premium |  |  | [details](https://bf26-deals.pages.dev/deal/microsoft365/) |
 | <img src="https://www.google.com/s2/favicons?domain=xlguru.ca&sz=32" width="16" height="16" alt=""> [Monkey Tools](https://xlguru.ca/mt26) | Power BI and Excel productivity add-in. | 20% off annual or lifetime, courses 25% off | `MONKEYDEAL26` `CYBERDEAL26` |  | [details](https://bf26-deals.pages.dev/deal/monkeytools/) |
 | <img src="https://www.google.com/s2/favicons?domain=partners.dub.co&sz=32" width="16" height="16" alt=""> [Papermark](https://partners.dub.co/papermark) | Shares documents and data rooms with access controls and view analytics. | 20% off for three months |  |  | [details](https://bf26-deals.pages.dev/deal/papermark/) |
@@ -121,4 +114,5 @@
 | Product | What it is | Offer | Code | Ends | |
 |---|---|---|---|---|---|
 | <img src="https://www.google.com/s2/favicons?domain=tailkits.com&sz=32" width="16" height="16" alt=""> [Tailkits UI](https://tailkits.com/ui/?utm_source=dev.express&utm_medium=github&utm_campaign=black-friday-2026) |  | 60% off | `BLACKFRIDAY2026` |  | [details](https://bf26-deals.pages.dev/deal/tailkitsui/) |
+| <img src="https://www.google.com/s2/favicons?domain=clipverb.app&sz=32" width="16" height="16" alt=""> [Clipverb](https://clipverb.app/?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) |  | 50% OFF one-time licence key from clipverb.app | `NY50` | Jan 10 | [details](https://bf26-deals.pages.dev/deal/clipverb/) |
 | <img src="https://www.google.com/s2/favicons?domain=mightybench.com&sz=32" width="16" height="16" alt=""> [MightyBench](https://mightybench.com) |  | 25% OFF every plan with code HOLIDAY25, applied automatically at checkout: 1 Mac $19… | `HOLIDAY25` | Dec 31 | [details](https://bf26-deals.pages.dev/deal/mightybench/) |

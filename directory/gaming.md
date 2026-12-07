@@ -2,11 +2,11 @@
 
 [All categories](../README.md) · [Browse on the website](https://bf26-deals.pages.dev/c/gaming/) · [Suggest a deal](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/new?template=deal.yml)
 
-**119 live deals**, 14 with promo codes. Biggest discounts first. Last built 2026-12-06.
+**118 live deals**, 13 with promo codes. Biggest discounts first. Last built 2026-12-07.
 
 - [Game Stores & Sales](#game-stores--sales) (18)
 - [Game Subscriptions](#game-subscriptions) (2)
-- [Games & Apps](#games--apps) (99)
+- [Games & Apps](#games--apps) (98)
 
 ## Game Stores & Sales
 
@@ -116,7 +116,6 @@
 | <img src="https://www.google.com/s2/favicons?domain=store.steampowered.com&sz=32" width="16" height="16" alt=""> [Shroomwood](https://store.steampowered.com/app/3504020/) | Indie PC game sold on Steam. | 30% off |  |  | [details](https://bf26-deals.pages.dev/deal/shroomwood/) |
 | <img src="https://www.google.com/s2/favicons?domain=x.com&sz=32" width="16" height="16" alt=""> [StreamGames](https://x.com/StreamGamesTV) | Interactive game shows for Twitch streams. | 30% off interactive game shows for livestreams |  |  | [details](https://bf26-deals.pages.dev/deal/streamgames/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.bestbuy.com&sz=32" width="16" height="16" alt=""> [Elden Ring: Tarnished Edition (Switch 2)](https://www.bestbuy.com/product/elden-ring-tarnished-edition-nintendo-switch-2/JXWPJ4489V) | Open-world action RPG for Nintendo Switch 2. | 25% off, lowest price ever |  |  | [details](https://bf26-deals.pages.dev/deal/eldenring/) |
-| <img src="https://www.google.com/s2/favicons?domain=gopaddock.gg&sz=32" width="16" height="16" alt=""> [GO (gopaddock.gg)](https://gopaddock.gg/pricing) | Sim racing setups and coaching platform. | 25% off the annual sim racing plan | `BF26` | Dec 6 | [details](https://bf26-deals.pages.dev/deal/go/) |
 | <img src="https://www.google.com/s2/favicons?domain=x.com&sz=32" width="16" height="16" alt=""> [R-Type Tactics I and II Cosmos](https://x.com/rtypetactics) | Fleet strategy game. | 25% off on Steam |  |  | [details](https://bf26-deals.pages.dev/deal/rtypetacticsiandiicosmos/) |
 | <img src="https://www.google.com/s2/favicons?domain=x.com&sz=32" width="16" height="16" alt=""> [TJStats](https://x.com/TJStats) | Baseball stats and fantasy tools. | 25% off a new subscription | `TJBLACKFRIDAY` |  | [details](https://bf26-deals.pages.dev/deal/tjstats/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.eneba.com&sz=32" width="16" height="16" alt=""> [Grand Theft Auto VI (Xbox Series Digital Code)](https://www.eneba.com/us/xbox-grand-theft-auto-vi-xbox-series-x-s-xbox-live-key-united-states/gedonix?af_id=consoledeals5&currency=USD) | Open-world crime game for Xbox Series X\|S, sold as a digital code. | 23% off | `CD13` |  | [details](https://bf26-deals.pages.dev/deal/grandtheftautovi/) |
