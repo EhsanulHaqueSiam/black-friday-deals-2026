@@ -20,30 +20,19 @@
 > Prices, codes and dates change without notice. **Always confirm on the vendor's checkout page before you pay.** Spot something wrong or a new deal? [Open an issue](../../issues/new/choose) or send a PR.
 
 <!-- DEALS:START -->
-**20 live** · **0 upcoming** · **14 not announced yet** · 17 expired — _statuses auto-refreshed Dec 07, 2026_
-
-## ⭐ Featured deals
-
-> Hand-picked by the maintainer: the best value right now.
-
-| Vendor | Deal | Code | Ends | Status |
-|---|---|---|---|---|
-| <a href="https://genaisecuritylab.com/pricing"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/logos/genai-security-lab-dark.png"><img src="assets/logos/genai-security-lab.png" alt="GenAI Security Lab" width="140"></picture></a><br>**[GenAI Security Lab](https://genaisecuritylab.com/pricing)** | Get 40% OFF the 4-Month Pass and the first year of the Yearly Plan, plus receive one FREE GSCP certification attempt (worth $199) with your Yearly Plan.<br><sub>⭐ Annual members get an extra 25% off certs (GSCP $149.25, GSCE $299.25).</sub> | _auto_ | Dec 07, 2026 | 🔥 Ending soon |
+**15 live** · **0 upcoming** · **14 not announced yet** · 22 expired — _statuses auto-refreshed Dec 08, 2026_
 
 ### ⏰ Ending next
 
-- **[CloudBreach](https://cloudbreach.io/blackfriday)** · 30% off — code `BlackFriday26` · ends Dec 07, 2026
-- **[Zero-Point Security](https://www.zeropointsecurity.co.uk/courses)** · 30% - 40% off — code `auto` · ends Dec 07, 2026
-- **[Invictus Incident Response](https://www.invictus-ir.com/academy/plans)** · 20% off your first invoice — code `BLACKFRIDAY26` · ends Dec 07, 2026
-- **[Hexordia](https://learn.hexordia.com/s/store)** · 35% off — code `26BF35` · ends Dec 07, 2026
-- **[GenAI Security Lab](https://genaisecuritylab.com/pricing)** · Get 40% OFF the 4-Month Pass and the first year of the Yearly Plan, plus receive one FREE GSCP certification attempt (worth $199) with your Yearly Plan. · ends Dec 07, 2026
+- **[White Knight Labs](https://training.whiteknightlabs.com/)** · 50% off — code `WKLBLACKFRIDAY26` · ends Dec 18, 2026
+- **[AppSec.training](https://appsec.training)** · 50% off — code `blackfriday` · ends Dec 31, 2026
+- **[OffSec](https://www.offsec.com/products/learn-one/)** · $550 off (20%) — $2,749 → $2,199/year · ends Jan 04, 2027
+- **[Modern Security](https://www.modernsecurity.io/courses/ai-security-certification)** · 20% off — code `msec-bf20` · ends Jan 04, 2027
 
 ## 🎓 Certifications & Exam Vouchers
 
 | Status | Vendor | Offer | Discount | Code | Ends | Verified |
 |---|---|---|---|---|---|---|
-| 🔥 Ending soon | **[CloudBreach](https://cloudbreach.io/blackfriday)** | Advanced offensive Azure & AWS Security Trainings and Certifications<br><sub>OASP, OAWSP, OASE</sub> | 30% off | `BlackFriday26` | Dec 07, 2026 | ✔️ vendor |
-| 🔥 Ending soon | **[Zero-Point Security](https://www.zeropointsecurity.co.uk/courses)** | Get up to 40% off.<br><sub>CRTO, CRTL</sub> | 30% - 40% off | `auto` | Dec 07, 2026 | ✔️ vendor |
 | ✅ Live | **[CyberWarFare Labs](https://cyberwarfare.live/bundles)** | 40+ red/blue/cloud/AI-security certification courses + themed bundles<br><sub>CRTA, AI-RTA, MCRTA, CRTS v2, CARTS, AzRTS, GCRTS, CCDA, CTIA</sub><br><sub>ℹ️ No code needed for bundles/courses. Extra 10% off carts ≥ $99 and 20% off ≥ $149 (code required). Premium Membership $1,999 → $1,499, All Access $1,799 → $999 (code given at checkout). End date not published.</sub> | Up to 91% off — most courses $9, cloud red team $49, bundles $29–$149 | _auto_ | — | ✔️ vendor |
 | ✅ Live | **[HackTricks Training](https://hacktricks-training.com/bundles/)** | Cloud red team course bundles (AWS / GCP / Azure)<br><sub>ARTE, ARTA, GRTE, GRTA, AzRTE, AzRTA</sub><br><sub>ℹ️ Prices in EUR. End date not published. Community lists also report 20% off single courses and 15% off labs & exams — not shown on the vendor site.</sub> | Extra 10% off bundles on top of the 25% bundle discount (e.g. €4,396 → €2,857) | _auto_ | — | ✔️ vendor |
 | ✅ Live | **[Modern Security](https://www.modernsecurity.io/courses/ai-security-certification)** | AI Security Certification<br><sub>ℹ️ Hands-on AI Security training from trainers who presented at Northsec, Defcon and Blackhat. Code msec-bf20 at checkout; offer ends Jan 4, 2027.</sub> | 20% off | `msec-bf20` | Jan 04, 2027 | ✔️ vendor |
@@ -57,8 +46,6 @@
 
 | Status | Vendor | Offer | Discount | Code | Ends | Verified |
 |---|---|---|---|---|---|---|
-| 🔥 Ending soon | **[Hexordia](https://learn.hexordia.com/s/store)** | Hexordia classes (on-demand and virtual live) and class vouchers<br><sub>HMFA, HDSC, HEWT, HIOT</sub><br><sub>ℹ️ Ends 11:59 PM ET on Dec 7.</sub> | 35% off | `26BF35` | Dec 07, 2026 | ✔️ vendor |
-| 🔥 Ending soon | **[Invictus Incident Response](https://www.invictus-ir.com/academy/plans)** | Invictus Academy cloud incident response training, Standard (labs) and Advanced (labs plus a course) plans<br><sub>ℹ️ First invoice only: first month on monthly plans, first year on yearly plans. Standard and Advanced plans only, Enterprise excluded. Ends 11:59 PM ET on Dec 7.</sub> | 20% off your first invoice | `BLACKFRIDAY26` | Dec 07, 2026 | ✔️ vendor |
 | ✅ Live | **[AppSec.training](https://appsec.training)** | Application security, DevSecOps and secure SDLC training | 50% off | `blackfriday` | Dec 31, 2026 | ✔️ vendor |
 | ✅ Live | **[Blu Raven Academy](https://academy.bluraven.io/black-friday-2026)** | KQL, threat hunting & detection engineering courses<br><sub>ℹ️ Vendor shows a countdown but no end date (community lists say Nov 30).</sub> | Up to 40% off (most courses 40%, Advanced Threat Hunting 25%) | `BFCM25` | — | ✔️ vendor |
 | ✅ Live | **[Practical Networking](https://classes.pracnet.net/courses/practical-tls)** | Practical TLS course<br><sub>ℹ️ Not mentioned on the vendor site; course page and checkout show $297 before a code is applied. Unconfirmed — check at checkout (community lists say ends Dec 6).</sub> | 83% off — $297 → $50 | `BF2026TLS` | — | ⚠️ unconfirmed |
@@ -68,7 +55,6 @@
 
 | Status | Vendor | Offer | Discount | Code | Ends | Verified |
 |---|---|---|---|---|---|---|
-| 🔥 Ending soon | **[GenAI Security Lab](https://genaisecuritylab.com/pricing)** | 200+ hands-on AI security labs against deliberately vulnerable LLM, RAG, agent and MCP apps<br><sub>ℹ️ Auto-applied, ends Nov 30. Discounts don't stack: you get the larger one. 7-day money-back guarantee.</sub> | Get 40% OFF the 4-Month Pass and the first year of the Yearly Plan, plus receive one FREE GSCP certification attempt (worth $199) with your Yearly Plan. | _auto_ | Dec 07, 2026 | ✔️ vendor |
 | ✅ Live | **[AppSecEngineer](https://www.appsecengineer.com/individuals/pricing)** | Hands-on AI security labs (securing AI agents & LLM apps) plus AppSec, cloud security, Kubernetes and threat modeling training<br><sub>ℹ️ Banner on appsecengineer.com. End date not published (community lists say Nov 30).</sub> | 40% off Pro Plus annual plans and Bootcamps (Pro Plus $499 → ~$299/year) | `LEVELUP40` | — | ✔️ vendor |
 | ✅ Live | **[CyberWarFare Labs](https://cyberwarfare.live/cwl-cyber-infinity)** | CWL Cyber Infinity — yearly access (incl. CRTA & AI-RTA) or monthly access<br><sub>CRTA, AI-RTA</sub><br><sub>ℹ️ INFINITY49 = yearly, INFINITY5 = monthly. End date not published.</sub> | Yearly $99 → $49 · Monthly $9 → $5 | `INFINITY49 / INFINITY5` | — | ✔️ vendor |
 | ✅ Live | **[LabEx](https://labex.io/pricing)** | LabEx Pro (Linux, cybersecurity, DevOps hands-on labs)<br><sub>ℹ️ 2026BF30 = 1-year plan, 2026BF50 = 2-year plan. End date not published (community lists say Dec 7).</sub> | Pro 1 yr $99 → $69.90 (30% off) · Pro 2 yr $199 → $99.90 (50% off) | `2026BF30 / 2026BF50` | — | ✔️ vendor |
@@ -101,8 +87,12 @@ These vendors usually run a Black Friday promo but haven't announced 2026 terms.
 | [8kSec Academy](https://academy.8ksec.io/) | On-demand mobile and AI security training (five certification tracks) with hands-on labs | 15% off all on-demand courses | Dec 04, 2026 |
 | [Blue Cape Security](https://bluecapesecurity.com/training-tracks/) | HERO incident-response training bundle ("Black Friday price lock") | $700 off — $2,197 → $1,497 | Nov 30, 2026 |
 | [ByteBlind](https://training.byteblind.com/products/courses/android-app-hacking) | Android app pentesting course — 55 lessons, vulnerable APKs, lifetime access | 40% off — $149 → $89.40 | Nov 30, 2026 |
+| [CloudBreach](https://cloudbreach.io/blackfriday) | Advanced offensive Azure & AWS Security Trainings and Certifications | 30% off | Dec 07, 2026 |
 | [CYBRIXEN](https://cybrixen.com) | All CYBRIXEN cybersecurity certifications | 70% off | Nov 27, 2026 |
+| [GenAI Security Lab](https://genaisecuritylab.com/pricing) | 200+ hands-on AI security labs against deliberately vulnerable LLM, RAG, agent and MCP apps | Get 40% OFF the 4-Month Pass and the first year of the Yearly Plan, plus receive one FREE GSCP certification attempt (worth $199) with your Yearly Plan. | Dec 07, 2026 |
 | [GIAC](https://www.giac.org/#specials) | Applied Knowledge certifications, certification attempt extensions, practice exams and demo questions | 30% off | Dec 01, 2026 |
+| [Hexordia](https://learn.hexordia.com/s/store) | Hexordia classes (on-demand and virtual live) and class vouchers | 35% off | Dec 07, 2026 |
+| [Invictus Incident Response](https://www.invictus-ir.com/academy/plans) | Invictus Academy cloud incident response training, Standard (labs) and Advanced (labs plus a course) plans | 20% off your first invoice | Dec 07, 2026 |
 | [Invoke RE](https://training.invokere.com/pricing) | Reverse engineering and malware analysis training courses | 20% off all courses | Dec 01, 2026 |
 | [Just Hacking Training](https://www.justhacking.com/deals/) | Everything — courses, paths, CTFs | 25% off | Nov 30, 2026 |
 | [MalDev Academy](https://maldevacademy.com/) | Malware development courses | 25% off | Nov 30, 2026 |
@@ -115,6 +105,7 @@ These vendors usually run a Black Friday promo but haven't announced 2026 terms.
 | [TheXero Training Academy](https://training.thexero.co.uk/blackfriday) | Wireless Operator (Wi-Fi pentesting) course — founding-member price | 67% off — $599 → $197 | Dec 01, 2026 |
 | [TrainSec](https://trainsec.net/cybersecurity-courses-black-friday-2026/) | Most individual courses — malware analysis, EDR internals, Windows internals, hardware hacking, detection engineering | 40% off | Nov 30, 2026 |
 | [Wireshark Labs](https://wiresharklabs.org/) | Hands-on Wireshark packet-analysis labs — WCA Labs (Wireshark Certified Analyst exam prep) and Ranger Lab (real-world troubleshooting and security cases) | WCA Labs $199.99 → $99.99 · Ranger Lab $249.99 → $179.99 | Dec 01, 2026 |
+| [Zero-Point Security](https://www.zeropointsecurity.co.uk/courses) | Get up to 40% off. | 30% - 40% off | Dec 07, 2026 |
 
 </details>
 

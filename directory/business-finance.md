@@ -2,12 +2,12 @@
 
 [All categories](../README.md) · [Browse on the website](https://bf26-deals.pages.dev/c/business-finance/) · [Suggest a deal](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/new?template=deal.yml)
 
-**69 live deals**, 20 with promo codes. Biggest discounts first. Last built 2026-12-07.
+**66 live deals**, 18 with promo codes. Biggest discounts first. Last built 2026-12-08.
 
-- [Personal Finance & Investing](#personal-finance--investing) (17)
-- [Accounting & Invoicing](#accounting--invoicing) (10)
+- [Personal Finance & Investing](#personal-finance--investing) (16)
+- [Accounting & Invoicing](#accounting--invoicing) (9)
 - [Customer Support & Chat](#customer-support--chat) (14)
-- [Team & Operations](#team--operations) (14)
+- [Team & Operations](#team--operations) (13)
 - [Startup & Indie Tools](#startup--indie-tools) (3)
 - [Legal & Documents](#legal--documents) (10)
 - [More](#more) (1)
@@ -29,7 +29,6 @@
 | <img src="https://www.google.com/s2/favicons?domain=www.ynab.com&sz=32" width="16" height="16" alt=""> [YNAB](https://www.ynab.com/) | Zero-based budgeting app for planning every dollar. | 50% off annual |  |  | [details](https://bf26-deals.pages.dev/deal/ynab/) |
 | <img src="https://www.google.com/s2/favicons?domain=cheddarflow.co&sz=32" width="16" height="16" alt=""> [Cheddar Flow](https://cheddarflow.co/x) | Real-time options flow, dark pool and gamma exposure data. | 45% off all options flow plans |  |  | [details](https://bf26-deals.pages.dev/deal/cheddarflow/) |
 | <img src="https://www.google.com/s2/favicons?domain=x.com&sz=32" width="16" height="16" alt=""> [ProTrader Scans](https://x.com/ProTraderScans) | Stock scanner with charts and indicators. | 40% off annual Premium, A$759 → A$455.40 | `BF40X` |  | [details](https://bf26-deals.pages.dev/deal/protraderscans/) |
-| <img src="https://www.google.com/s2/favicons?domain=www.mycapitally.com&sz=32" width="16" height="16" alt=""> [Capitally](https://www.mycapitally.com/?ref=bf-trung&discount=BLACK26) | End-to-end encrypted portfolio tracker for DIY investors. | 30% OFF yearly and 5-year Navigator and Captain plans with code BLACK26: Navigator €150… | `BLACK26` | Dec 7 | [details](https://bf26-deals.pages.dev/deal/capitally/) |
 | <img src="https://www.google.com/s2/favicons?domain=mastrules.com&sz=32" width="16" height="16" alt=""> [Mast](https://mastrules.com/en/founders?utm_source=github-mrs&utm_medium=launch&utm_campaign=bf2026) | Trading rule locks that delay loosening your daily loss limit by 24 hours. | 2 years of Core for $249 once (normally $478) |  | Dec 31 | [details](https://bf26-deals.pages.dev/deal/mast/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.sofi.com&sz=32" width="16" height="16" alt=""> [SoFi Invest](https://www.sofi.com/) | Investing app for stocks, ETFs and other assets. | $50 cash back plus up to $1,000 in stock |  |  | [details](https://bf26-deals.pages.dev/deal/sofiinvest/) |
 | <img src="https://www.google.com/s2/favicons?domain=x.com&sz=32" width="16" height="16" alt=""> [Top Dividend ETFs PRO](https://x.com/TopDividendETFs) | Dividend ETF research data. | $97 → $67 for lifetime dividend ETF research |  |  | [details](https://bf26-deals.pages.dev/deal/topdividendetfspro/) |
@@ -43,7 +42,6 @@
 | <img src="https://www.google.com/s2/favicons?domain=apps.microsoft.com&sz=32" width="16" height="16" alt=""> [BooksRail](https://apps.microsoft.com/detail/9PL6X2RTW7T9?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | Windows double-entry accounting for rental property, stored in an encrypted file. | 50% off one-time unlock |  | Jan 10 | [details](https://bf26-deals.pages.dev/deal/booksrail/) |
 | <img src="https://www.google.com/s2/favicons?domain=bigshadex.itch.io&sz=32" width="16" height="16" alt=""> [Client Tracker Spreadsheet](https://bigshadex.itch.io/client-tracker) | Spreadsheet to track freelance clients, projects and invoices. | 50% off: US$12.99 → $6.49, one-time purchase |  | Dec 13 | [details](https://bf26-deals.pages.dev/deal/clienttrackerspreadsheet/) |
 | <img src="https://www.google.com/s2/favicons?domain=x.com&sz=32" width="16" height="16" alt=""> [EasyPay Gibraltar](https://x.com/EasyPay_News) | Payroll and HR software for Gibraltar businesses. | 50% off new subscriptions and upgrades |  |  | [details](https://bf26-deals.pages.dev/deal/easypaygibraltar/) |
-| <img src="https://www.google.com/s2/favicons?domain=nexapilot.xyz&sz=32" width="16" height="16" alt=""> [NexaPilot](https://nexapilot.xyz/pricing?utm_source=github&utm_medium=referral&utm_campaign=awesome_bf_2026) | Accounts receivable and payment reminders synced with Xero and QuickBooks. | 40% OFF all monthly & yearly plans with code CYBER40 (Starter $19 $11.40/mo or $190… | `CYBER40` | Dec 7 | [details](https://bf26-deals.pages.dev/deal/nexapilot/) |
 | <img src="https://www.google.com/s2/favicons?domain=waveapps.com&sz=32" width="16" height="16" alt=""> [Wave](https://waveapps.com/) | Invoicing, payments and accounting for small businesses. | Up to 25% off Wave Bookkeeping and up to $40 off coaching from Wave Advisors. |  |  | [details](https://bf26-deals.pages.dev/deal/wave/) |
 | <img src="https://www.google.com/s2/favicons?domain=receiptmakerly.com&sz=32" width="16" height="16" alt=""> [Receiptmakerly](https://receiptmakerly.com/cyber-monday-deal) | Online receipt generator with templates. | 20% off monthly and yearly plans, recurring | `RMCM20` | Dec 20 | [details](https://bf26-deals.pages.dev/deal/receiptmakerly/) |
 | <img src="https://www.google.com/s2/favicons?domain=join.dext.com&sz=32" width="16" height="16" alt=""> [Dext](https://join.dext.com/coupon) | Extracts receipt and invoice data for bookkeeping. | 15% off for 12 months |  |  | [details](https://bf26-deals.pages.dev/deal/dext/) |
@@ -81,7 +79,6 @@
 | <img src="https://www.google.com/s2/favicons?domain=app.gettenacity.com&sz=32" width="16" height="16" alt=""> [Tenacity](https://app.gettenacity.com/create-account?promocode=GOODBYE) | All-in-one business platform for solo founders. | 50% off your first year | `GOODBYE` |  | [details](https://bf26-deals.pages.dev/deal/tenacity/) |
 | <img src="https://www.google.com/s2/favicons?domain=needlz.app&sz=32" width="16" height="16" alt=""> [needlz](https://needlz.app/en/pricing) | Studio management iPhone app for independent tattoo artists. | 34% OFF Founder offer (€19/mo or €190/yr instead of €29/mo or €290/yr, locked while… |  | Dec 31 | [details](https://bf26-deals.pages.dev/deal/needlz/) |
 | <img src="https://www.google.com/s2/favicons?domain=onesuite.io&sz=32" width="16" height="16" alt=""> [OneSuite](https://onesuite.io/) | Client portal and operations suite for agencies, with white-label options. | 30% off for 6 months |  | Dec 10 | [details](https://bf26-deals.pages.dev/deal/onesuite/) |
-| <img src="https://www.google.com/s2/favicons?domain=chekin.com&sz=32" width="16" height="16" alt=""> [Chekin](https://chekin.com) | Guest check-in, ID verification and digital keys for rentals and hotels. | Extra 25% off the first year for new customers |  | Dec 7 | [details](https://bf26-deals.pages.dev/deal/chekin/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.fieldservicely.com&sz=32" width="16" height="16" alt=""> [FieldServicely](https://www.fieldservicely.com/) | Field service software for scheduling, dispatch and invoicing. | 25% off all plans | `CMFSLY26` | Dec 10 | [details](https://bf26-deals.pages.dev/deal/fieldservicely/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.coupler.io&sz=32" width="16" height="16" alt=""> [Coupler.io](https://www.coupler.io/) | Pulls data from business apps into spreadsheets, BI tools and dashboards. | 20% off all plans |  |  | [details](https://bf26-deals.pages.dev/deal/coupler/) |
 | <img src="https://www.google.com/s2/favicons?domain=baserow.io&sz=32" width="16" height="16" alt=""> [Baserow](https://baserow.io) | Open-source no-code database, an alternative to Airtable. | Free self-hosted |  |  | [details](https://bf26-deals.pages.dev/deal/baserow/) |

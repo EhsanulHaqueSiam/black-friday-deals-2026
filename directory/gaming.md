@@ -2,11 +2,11 @@
 
 [All categories](../README.md) · [Browse on the website](https://bf26-deals.pages.dev/c/gaming/) · [Suggest a deal](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/new?template=deal.yml)
 
-**118 live deals**, 13 with promo codes. Biggest discounts first. Last built 2026-12-07.
+**117 live deals**, 13 with promo codes. Biggest discounts first. Last built 2026-12-08.
 
 - [Game Stores & Sales](#game-stores--sales) (18)
 - [Game Subscriptions](#game-subscriptions) (2)
-- [Games & Apps](#games--apps) (98)
+- [Games & Apps](#games--apps) (97)
 
 ## Game Stores & Sales
 
@@ -122,7 +122,6 @@
 | <img src="https://www.google.com/s2/favicons?domain=store.steampowered.com&sz=32" width="16" height="16" alt=""> [Kats Trigger: $7.19](https://store.steampowered.com/app/3324650) | Indie PC game sold on Steam. | 20% off |  |  | [details](https://bf26-deals.pages.dev/deal/katstrigger/) |
 | <img src="https://www.google.com/s2/favicons?domain=store.steampowered.com&sz=32" width="16" height="16" alt=""> [Order of the Sinking Star](https://store.steampowered.com/app/499170/Order_of_the_Sinking_Star/) | Large puzzle adventure game. | 20% off |  |  | [details](https://bf26-deals.pages.dev/deal/orderofthesinkingstar/) |
 | <img src="https://www.google.com/s2/favicons?domain=store.steampowered.com&sz=32" width="16" height="16" alt=""> [Reperta](https://store.steampowered.com/app/5493090/Reperta/) | Indie PC game on Steam. | 20% off |  |  | [details](https://bf26-deals.pages.dev/deal/reperta/) |
-| <img src="https://www.google.com/s2/favicons?domain=x.com&sz=32" width="16" height="16" alt=""> [Studio WyldFurr](https://x.com/WyldFurr) | Virtual tabletop roleplaying packs for Foundry VTT. | **Soon.** 20% off in the Foundry Marketplace |  | Dec 7 | [details](https://bf26-deals.pages.dev/deal/studiowyldfurr/) |
 | <img src="https://www.google.com/s2/favicons?domain=store.steampowered.com&sz=32" width="16" height="16" alt=""> [Cloudy with a Chance of Kittens](https://store.steampowered.com/app/3237870/Cloudy_with_a_Chance_of_Kittens/) | Cozy indie game about cats for PC. | 15% off |  |  | [details](https://bf26-deals.pages.dev/deal/cloudywithachanceofkittens/) |
 | <img src="https://www.google.com/s2/favicons?domain=store.steampowered.com&sz=32" width="16" height="16" alt=""> [Micro Grid: Racing Team Manager](https://store.steampowered.com/app/5434480/) | Racing team management sim game. | 10% off |  |  | [details](https://bf26-deals.pages.dev/deal/microgrid/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.fanatical.com&sz=32" width="16" height="16" alt=""> [Fanatical Build Your Own Boomer Shooter Bundle](https://www.fanatical.com/en/pick-and-mix/build-your-own-boomer-shooter-bundle) | Pick-your-own bundle of retro-style shooter PC game keys. | Build your own bundle |  |  | [details](https://bf26-deals.pages.dev/deal/fanaticalbuildyourownboomershooterbundle/) |

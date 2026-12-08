@@ -2,11 +2,11 @@
 
 [All categories](../README.md) · [Browse on the website](https://bf26-deals.pages.dev/c/websites-e-commerce/) · [Suggest a deal](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/new?template=deal.yml)
 
-**103 live deals**, 23 with promo codes. Biggest discounts first. Last built 2026-12-07.
+**99 live deals**, 21 with promo codes. Biggest discounts first. Last built 2026-12-08.
 
-- [Website Builders & No-Code](#website-builders--no-code) (22)
-- [WordPress Themes & Plugins](#wordpress-themes--plugins) (60)
-- [Forms & Surveys](#forms--surveys) (7)
+- [Website Builders & No-Code](#website-builders--no-code) (21)
+- [WordPress Themes & Plugins](#wordpress-themes--plugins) (58)
+- [Forms & Surveys](#forms--surveys) (6)
 - [E-commerce & Payments](#e-commerce--payments) (14)
 
 ## Website Builders & No-Code
@@ -27,7 +27,6 @@
 | <img src="https://www.google.com/s2/favicons?domain=thunkable.com&sz=32" width="16" height="16" alt=""> [Thunkable](https://thunkable.com/pricing) | No-code builder for iOS and Android apps. | 50% off Thunkable on monthly plans. |  |  | [details](https://bf26-deals.pages.dev/deal/thunkable/) |
 | <img src="https://www.google.com/s2/favicons?domain=webflow.com&sz=32" width="16" height="16" alt=""> [Webflow](https://webflow.com/) | Visual web design and development platform with hosting and CMS. | Up to 50% off annual |  |  | [details](https://bf26-deals.pages.dev/deal/webflow/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.wix.com&sz=32" width="16" height="16" alt=""> [Wix](https://www.wix.com/lp-en/website-builder) | Website builder with hosting and e-commerce. | Up to 50% off select Premium plans |  |  | [details](https://bf26-deals.pages.dev/deal/wix/) |
-| <img src="https://www.google.com/s2/favicons?domain=zipwp.com&sz=32" width="16" height="16" alt=""> [ZipWP](https://zipwp.com/black-friday/) | AI WordPress site builder with hosting, domain and email. | Up to 47% off all plans, from $79 |  | Dec 7 | [details](https://bf26-deals.pages.dev/deal/zipwp/) |
 | <img src="https://www.google.com/s2/favicons?domain=blackfriday.systeme.io&sz=32" width="16" height="16" alt=""> [Systeme.io](https://blackfriday.systeme.io/) | All-in-one funnel builder, email marketing and course platform. | 40% off, Startup $170/yr |  |  | [details](https://bf26-deals.pages.dev/deal/systeme/) |
 | <img src="https://www.google.com/s2/favicons?domain=pageai.pro&sz=32" width="16" height="16" alt=""> [Page AI](https://pageai.pro) | AI website generator that designs pages and writes the code. | 37% off | `BF26` | Jan 1 | [details](https://bf26-deals.pages.dev/deal/pageai/) |
 | <img src="https://www.google.com/s2/favicons?domain=uichemy.com&sz=32" width="16" height="16" alt=""> [UiChemy](https://uichemy.com/pricing/) | Turns Figma or AI briefs into editable Elementor and Gutenberg sites. | Up to 30% off Composer Lifetime plans |  |  | [details](https://bf26-deals.pages.dev/deal/uichemy/) |
@@ -68,9 +67,7 @@
 | <img src="https://www.google.com/s2/favicons?domain=getlinkcentral.com&sz=32" width="16" height="16" alt=""> [LinkCentral](https://getlinkcentral.com/) | WordPress URL shortener with click and conversion tracking. | 30% off lifetime plans, 50% off yearly |  |  | [details](https://bf26-deals.pages.dev/deal/linkcentral/) |
 | <img src="https://www.google.com/s2/favicons?domain=rometheme.net&sz=32" width="16" height="16" alt=""> [Rometheme Pro](https://rometheme.net/black-friday/) | Elementor templates and add-ons for WordPress. | Up to 50% off lifetime Elementor templates and add-ons |  |  | [details](https://bf26-deals.pages.dev/deal/romethemepro/) |
 | <img src="https://www.google.com/s2/favicons?domain=beta.scrollsequence.com&sz=32" width="16" height="16" alt=""> [Scrollsequence](https://beta.scrollsequence.com/black-friday-cyber-monday-deals) | Builds scroll-driven image sequence animations for websites. | 50% off all plans | `BFCM2026` | Dec 31 | [details](https://bf26-deals.pages.dev/deal/scrollsequence/) |
-| <img src="https://www.google.com/s2/favicons?domain=translatewp.ai&sz=32" width="16" height="16" alt=""> [TranslateWP](https://translatewp.ai/black-friday/) | AI translation plugin for WordPress with unlimited sites and languages. | 50% off, kept on renewals |  | Dec 7 | [details](https://bf26-deals.pages.dev/deal/translatewp/) |
 | <img src="https://www.google.com/s2/favicons?domain=unlimited-elements.com&sz=32" width="16" height="16" alt=""> [Unlimited Elements](https://unlimited-elements.com/pricing/) | Widget and template add-on library for Elementor. | Up to 50% off, from $24.50/yr |  |  | [details](https://bf26-deals.pages.dev/deal/unlimitedelements/) |
-| <img src="https://www.google.com/s2/favicons?domain=wpdataaccess.com&sz=32" width="16" height="16" alt=""> [WP Data Access](https://wpdataaccess.com/pricing/) | WordPress plugin for data tables, apps and charts. | 50% off | `BFCM2026` | Dec 7 | [details](https://bf26-deals.pages.dev/deal/wpdataaccess/) |
 | <img src="https://www.google.com/s2/favicons?domain=wpgridbuilder.com&sz=32" width="16" height="16" alt=""> [WP Grid Builder](https://wpgridbuilder.com/pricing) | WordPress plugin for filterable grids and layouts. | 50% off all licenses |  |  | [details](https://bf26-deals.pages.dev/deal/wpgridbuilder/) |
 | <img src="https://www.google.com/s2/favicons?domain=wedevs.com&sz=32" width="16" height="16" alt=""> [WP User Frontend Pro](https://wedevs.com/wp-user-frontend-pro/pricing/) | WordPress plugin for frontend post submission, memberships and user profiles. | Up to 50% off, lifetime $398 |  |  | [details](https://bf26-deals.pages.dev/deal/wpuserfrontendpro/) |
 | <img src="https://www.google.com/s2/favicons?domain=wppool.dev&sz=32" width="16" height="16" alt=""> [WPPOOL](https://wppool.dev) | WordPress plugins for dark mode, Sheets sync and WooCommerce. | Up to 50% off all products incl. lifetime |  |  | [details](https://bf26-deals.pages.dev/deal/wppool/) |
@@ -109,7 +106,6 @@
 | <img src="https://www.google.com/s2/favicons?domain=formnx.com&sz=32" width="16" height="16" alt=""> [FormNX](https://formnx.com) | No-code form builder plugin for WordPress. | 50% off all plans | `BFCM26` |  | [details](https://bf26-deals.pages.dev/deal/formnx/) |
 | <img src="https://www.google.com/s2/favicons?domain=paperform.co&sz=32" width="16" height="16" alt=""> [Paperform](https://paperform.co/) | No-code builder for forms, surveys, quizzes and payment pages. | 50% off first 12 months of Pro and Business | `PFBF26` |  | [details](https://bf26-deals.pages.dev/deal/paperform/) |
 | <img src="https://www.google.com/s2/favicons?domain=fluentforms.com&sz=32" width="16" height="16" alt=""> [Fluent Forms Pro](https://fluentforms.com) | WordPress form builder plugin. | Up to 40% off |  |  | [details](https://bf26-deals.pages.dev/deal/fluentformspro/) |
-| <img src="https://www.google.com/s2/favicons?domain=seacommerce.io&sz=32" width="16" height="16" alt=""> [SEA Post Purchase Survey Quiz](https://seacommerce.io/?utm_source=github&utm_medium=bfcm26&utm_campaign=deal_list#pricing) | Post-purchase surveys for Shopify stores with automated follow-up workflows. | 30% off any plan for 3 months | `BFCMSEA30` | Dec 7 | [details](https://bf26-deals.pages.dev/deal/seapostpurchasesurveyquiz/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.fillout.com&sz=32" width="16" height="16" alt=""> [Fillout](https://www.fillout.com/pricing) | Builder for forms, surveys and booking flows. | Save 20% on annual plans |  |  | [details](https://bf26-deals.pages.dev/deal/fillout/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.typeform.com&sz=32" width="16" height="16" alt=""> [Typeform](https://www.typeform.com/) | Conversational forms, surveys and quizzes. | 20% off annual plans |  |  | [details](https://bf26-deals.pages.dev/deal/typeform/) |
 

@@ -2,14 +2,14 @@
 
 [All categories](../README.md) · [Browse on the website](https://bf26-deals.pages.dev/c/health-lifestyle/) · [Suggest a deal](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/new?template=deal.yml)
 
-**129 live deals**, 28 with promo codes. Biggest discounts first. Last built 2026-12-07.
+**125 live deals**, 28 with promo codes. Biggest discounts first. Last built 2026-12-08.
 
 - [Fitness & Workouts](#fitness--workouts) (17)
-- [Health & Mental Wellbeing](#health--mental-wellbeing) (17)
+- [Health & Mental Wellbeing](#health--mental-wellbeing) (15)
 - [Food & Nutrition](#food--nutrition) (9)
-- [Travel & Navigation](#travel--navigation) (27)
+- [Travel & Navigation](#travel--navigation) (26)
 - [Family, Kids & Relationships](#family-kids--relationships) (6)
-- [Hobbies & Home](#hobbies--home) (47)
+- [Hobbies & Home](#hobbies--home) (46)
 - [Weather & Misc](#weather--misc) (6)
 
 ## Fitness & Workouts
@@ -47,14 +47,12 @@
 | <img src="https://www.google.com/s2/favicons?domain=colourpop.com&sz=32" width="16" height="16" alt=""> [ColourPop](https://colourpop.com) | Affordable cosmetics brand. | 50% off Bare Necessities palette, $17.50 |  |  | [details](https://bf26-deals.pages.dev/deal/colourpop/) |
 | <img src="https://www.google.com/s2/favicons?domain=lookaway.com&sz=32" width="16" height="16" alt=""> [LookAway](https://lookaway.com/) | Mac screen break and posture reminder with custom wellness prompts. | 50% off all licenses | `BF2026` |  | [details](https://bf26-deals.pages.dev/deal/lookaway/) |
 | <img src="https://www.google.com/s2/favicons?domain=apps.apple.com&sz=32" width="16" height="16" alt=""> [Sleep Widget and Tracker](https://apps.apple.com/us/app/sleep-widget-tracker-zzz/id6772411346) | Sleep tracker with home screen widgets for iPhone and iPad. | 50% off lifetime, $24.99 → $12.99 |  |  | [details](https://bf26-deals.pages.dev/deal/sleepwidgetandtracker/) |
-| <img src="https://www.google.com/s2/favicons?domain=apps.apple.com&sz=32" width="16" height="16" alt=""> [Undersleep](https://apps.apple.com/app/apple-store/id6803688584?pt=129192922&ct=bf26-gh-tr&mt=8) | Shows your sleep debt over two weeks from Apple Health data. | Black Friday: 50% OFF the one-time unlock: $24.99 $12.49 US, local prices vary |  | Dec 7 | [details](https://bf26-deals.pages.dev/deal/undersleep/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.amazon.com&sz=32" width="16" height="16" alt=""> [Oral-B iO Series 3 Limited electric toothbrush](https://www.amazon.com/Oral-B-iO-Electric-Toothbrush-Rechargeable/dp/B0B5HRWH1S) | Rechargeable electric toothbrush from Oral-B. | 45% off |  |  | [details](https://bf26-deals.pages.dev/deal/oralbioseries3limitedelectrictoothbrush/) |
 | <img src="https://www.google.com/s2/favicons?domain=yornaath.com&sz=32" width="16" height="16" alt=""> [Pranayama Foundations](https://yornaath.com/pranayama-foundations?promo=BFS40) | Yoga breathwork course. | 40% off | `BFS40` |  | [details](https://bf26-deals.pages.dev/deal/pranayamafoundations/) |
 | <img src="https://www.google.com/s2/favicons?domain=sorapuff.app&sz=32" width="16" height="16" alt=""> [Sorapuff](https://sorapuff.app/?utm_source=black-friday-2026) | Fear-of-flying app with turbulence forecasts, a bump meter and breathing help. | 33% off Pro, $14.99 → $9.99 |  | Jan 4 | [details](https://bf26-deals.pages.dev/deal/sorapuff/) |
 | <img src="https://www.google.com/s2/favicons?domain=thegoodinside.com&sz=32" width="16" height="16" alt=""> [The Good Inside](https://thegoodinside.com/) | Organic supplements and detox products. | 25% off supplements plus free shipping in most markets | `BFCM2026` |  | [details](https://bf26-deals.pages.dev/deal/thegoodinside/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.noom.com&sz=32" width="16" height="16" alt=""> [Noom](https://www.noom.com/) | Weight loss program and app built on habit coaching. | Discount on select 12-month plans | `BFCM2026` |  | [details](https://bf26-deals.pages.dev/deal/noom/) |
 | <img src="https://www.google.com/s2/favicons?domain=x.com&sz=32" width="16" height="16" alt=""> [The Wellness Company medical kits](https://x.com/twc_health) | Emergency medical kits for home and travel. | $50 off any medical kit, applied at checkout |  |  | [details](https://bf26-deals.pages.dev/deal/thewellnesscompanymedicalkits/) |
-| <img src="https://www.google.com/s2/favicons?domain=www.viome.com&sz=32" width="16" height="16" alt=""> [Viome](https://www.viome.com) | At-home gut and full body health tests. | Up to $120 off health tests |  | Dec 7 | [details](https://bf26-deals.pages.dev/deal/viome/) |
 
 ## Food & Nutrition
 
@@ -83,7 +81,6 @@
 | <img src="https://www.google.com/s2/favicons?domain=tripsy.app&sz=32" width="16" height="16" alt=""> [Tripsy Pro](https://tripsy.app/black-friday) | Trip planner app that organizes itineraries, flights and bookings. | 50% off Tripsy Pro lifetime license. |  |  | [details](https://bf26-deals.pages.dev/deal/tripsypro/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.uniworld.com&sz=32" width="16" height="16" alt=""> [Uniworld Black Friday](https://www.uniworld.com/us/) | Luxury river cruise line. | 50% off the second guest on select 2027 river cruises. |  |  | [details](https://bf26-deals.pages.dev/deal/uniworldblackfriday/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.outrigger.com&sz=32" width="16" height="16" alt=""> [Outrigger Cyber Sale](https://www.outrigger.com/) | Beach resorts in Hawaii, Fiji, the Maldives and more. | Up to 45% off Outrigger resorts in Hawaii, Fiji, Maldives, Mauritius and Thailand with… | `CYBER26` | Dec 8 | [details](https://bf26-deals.pages.dev/deal/outriggercybersale/) |
-| <img src="https://www.google.com/s2/favicons?domain=www.silversea.com&sz=32" width="16" height="16" alt=""> [Silversea Black Friday](https://www.silversea.com/) | Luxury cruise line sailing to destinations worldwide. | Up to 45% off 850+ voyages through 2029 |  | Dec 7 | [details](https://bf26-deals.pages.dev/deal/silverseablackfriday/) |
 | <img src="https://www.google.com/s2/favicons?domain=outboundhotels.com&sz=32" width="16" height="16" alt=""> [Outbound Hotels Black Friday](https://outboundhotels.com/) | Hotels in outdoor and adventure destinations. | Up to 40% off Outbound hotels in outdoor destinations for 2027 stays. |  |  | [details](https://bf26-deals.pages.dev/deal/outboundhotelsblackfriday/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.amazon.com&sz=32" width="16" height="16" alt=""> [Osprey Daylite Expandable Travel Pack](https://www.amazon.com/dp/B00SZq0f5) | Expandable carry-on travel backpack with a laptop sleeve. | 35% off |  |  | [details](https://bf26-deals.pages.dev/deal/ospreydayliteexpandabletravelpack/) |
 | <img src="https://www.google.com/s2/favicons?domain=virginhotels.com&sz=32" width="16" height="16" alt=""> [Virgin Hotels Black Friday](https://virginhotels.com/) | Boutique hotel chain in US and UK cities. | 35% off stays of two nights or more at participating Virgin Hotels. |  |  | [details](https://bf26-deals.pages.dev/deal/virginhotelsblackfriday/) |
@@ -159,7 +156,6 @@
 | <img src="https://www.google.com/s2/favicons?domain=www.amazon.com&sz=32" width="16" height="16" alt=""> [CASABREWS 3700 Essential Espresso Machine](https://www.amazon.com/CASABREWS-Professional-Cappuccino-Removable-Stainless/dp/B0BRSP8YT6) | Beginner-friendly home espresso machine from CASABREWS. | Price: $98.99 |  |  | [details](https://bf26-deals.pages.dev/deal/casabrews3700essentialespressomachine/) |
 | <img src="https://www.google.com/s2/favicons?domain=growspotapp.com&sz=32" width="16" height="16" alt=""> [GrowSpot: Plant Care & Light](https://growspotapp.com/lifetime/?from=lifetime-mrs) | Plant care app that checks whether a plant will thrive in a spot. | Lifetime Plus free with a code until Dec 21, while codes last |  | Dec 21 | [details](https://bf26-deals.pages.dev/deal/growspot/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.lowes.com&sz=32" width="16" height="16" alt=""> [Kreg Pocket-Hole Jig K4](https://www.lowes.com/pd/Kreg-Pocket-Hole-Jig-K4/5016940195) | Pocket-hole jig for woodworking joinery. | Price: $49.98 |  |  | [details](https://bf26-deals.pages.dev/deal/kregpocketholejigk4/) |
-| <img src="https://www.google.com/s2/favicons?domain=evacuumstore.com&sz=32" width="16" height="16" alt=""> [Miele Guard L1 AllFloor](https://evacuumstore.com/products/miele-guard-l1-allfloor) | Canister vacuum cleaner from Miele for all floor types. | Price: $594.30 |  | Dec 7 | [details](https://bf26-deals.pages.dev/deal/mieleguardl1allfloor/) |
 | <img src="https://www.google.com/s2/favicons?domain=sellout.woot.com&sz=32" width="16" height="16" alt=""> [Olympia Tools Foldable Push Cart Dolly 600 Lb](https://sellout.woot.com/offers/olympia-tools-foldable-push-cart-dolly-3) | Foldable push cart dolly rated for 600 lb. | Price: $19.99 |  |  | [details](https://bf26-deals.pages.dev/deal/olympiatoolsfoldablepushcartdolly600lb/) |
 | <img src="https://www.google.com/s2/favicons?domain=apps.apple.com&sz=32" width="16" height="16" alt=""> [SmartBox: Find your stuff](https://apps.apple.com/us/app/id6751839278) | Home and storage box organizer with QR codes, NFC tags and photo search. | $69.99 instead of $149.99 | `BLACKDAYS` | Dec 12 | [details](https://bf26-deals.pages.dev/deal/smartbox/) |
 | <img src="https://www.google.com/s2/favicons?domain=smrtmugg.com&sz=32" width="16" height="16" alt=""> [SmrtMugg](https://smrtmugg.com) | Self-heating smart mug. | Go $79.99 → $49.99, 2 for $79.99 |  |  | [details](https://bf26-deals.pages.dev/deal/smrtmugg/) |

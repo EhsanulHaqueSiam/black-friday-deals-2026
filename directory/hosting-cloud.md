@@ -2,12 +2,11 @@
 
 [All categories](../README.md) · [Browse on the website](https://bf26-deals.pages.dev/c/hosting-cloud/) · [Suggest a deal](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/new?template=deal.yml)
 
-**110 live deals**, 38 with promo codes. Biggest discounts first. Last built 2026-12-07.
+**105 live deals**, 36 with promo codes. Biggest discounts first. Last built 2026-12-08.
 
-- [Domains](#domains) (9)
-- [Web & WordPress Hosting](#web--wordpress-hosting) (31)
-- [PaaS & Serverless](#paas--serverless) (1)
-- [VPS & Cloud Servers](#vps--cloud-servers) (60)
+- [Domains](#domains) (8)
+- [Web & WordPress Hosting](#web--wordpress-hosting) (29)
+- [VPS & Cloud Servers](#vps--cloud-servers) (59)
 - [Databases](#databases) (1)
 - [Cloud Storage & Backup](#cloud-storage--backup) (7)
 - [Email Hosting](#email-hosting) (1)
@@ -16,7 +15,6 @@
 
 | Product | What it is | Offer | Code | Ends | |
 |---|---|---|---|---|---|
-| <img src="https://www.google.com/s2/favicons?domain=www.atom.com&sz=32" width="16" height="16" alt=""> [Atom](https://www.atom.com/black-friday-sale) | Domain marketplace and registrar for premium and standard names. | .com $16.20 → $5, 25% off premium domains | `BFCOM` | Dec 7 | [details](https://bf26-deals.pages.dev/deal/atom/) |
 | <img src="https://www.google.com/s2/favicons?domain=creatednames.com&sz=32" width="16" height="16" alt=""> [CreatedNames](https://CreatedNames.com) | Marketplace of premium brandable domain names. | 25% off premium domains |  |  | [details](https://bf26-deals.pages.dev/deal/creatednames/) |
 | <img src="https://www.google.com/s2/favicons?domain=sudos.com&sz=32" width="16" height="16" alt=""> [Sudos](https://sudos.com/pricing) | Domain portfolio management tool. | 25% off |  | Dec 31 | [details](https://bf26-deals.pages.dev/deal/sudos/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.godaddy.com&sz=32" width="16" height="16" alt=""> [GoDaddy .io domains](https://www.godaddy.com/domains/discount-domain-club) | .io domain name registration from GoDaddy. | $12.99 first year (was $59.99) |  |  | [details](https://bf26-deals.pages.dev/deal/godaddyiodomains/) |
@@ -31,7 +29,6 @@
 | Product | What it is | Offer | Code | Ends | |
 |---|---|---|---|---|---|
 | <img src="https://www.google.com/s2/favicons?domain=www.ionos.com&sz=32" width="16" height="16" alt=""> [IONOS](https://www.ionos.com/) | Web hosting, domains and website services. | Up to 94% off, from $1/mo |  |  | [details](https://bf26-deals.pages.dev/deal/ionos/) |
-| <img src="https://www.google.com/s2/favicons?domain=www.hostpapa.com&sz=32" width="16" height="16" alt=""> [HostPapa](https://www.hostpapa.com/deals/) | Shared, WordPress, VPS and dedicated web hosting. | Up to 90% off, hosting from $1.25/mo |  | Dec 7 | [details](https://bf26-deals.pages.dev/deal/hostpapa/) |
 | <img src="https://www.google.com/s2/favicons?domain=verpex.com&sz=32" width="16" height="16" alt=""> [Verpex](https://verpex.com/) | Shared, cloud and WordPress hosting. | Up to 90% off your first hosting order | `MOVEME` |  | [details](https://bf26-deals.pages.dev/deal/verpex/) |
 | <img src="https://www.google.com/s2/favicons?domain=wpxhosting.com&sz=32" width="16" height="16" alt=""> [WPX Hosting](https://wpxhosting.com/) | Managed WordPress hosting. | Up to 90% off |  |  | [details](https://bf26-deals.pages.dev/deal/wpxhosting/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.a2hosting.com&sz=32" width="16" height="16" alt=""> [A2 Hosting (hosting.com)](https://www.a2hosting.com/black-friday/) | Shared, WordPress and VPS web hosting provider. | Up to 89% off A2 Hosting (hosting.com). |  |  | [details](https://bf26-deals.pages.dev/deal/a2hosting/) |
@@ -49,7 +46,6 @@
 | <img src="https://www.google.com/s2/favicons?domain=www.host-fusion.com&sz=32" width="16" height="16" alt=""> [Host-Fusion](https://www.host-fusion.com) | Spanish NVMe web hosting. | 50% off forever on new hosting signups |  |  | [details](https://bf26-deals.pages.dev/deal/hostfusion/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.hostingwp.es&sz=32" width="16" height="16" alt=""> [HostFusion WordPress Hosting](https://www.hostingwp.es/) | NVMe WordPress hosting. | 50% off forever on WordPress hosting |  |  | [details](https://bf26-deals.pages.dev/deal/hostfusionwordpresshosting/) |
 | <img src="https://www.google.com/s2/favicons?domain=x.com&sz=32" width="16" height="16" alt=""> [MonsterMegs](https://x.com/MonsterMegsHost) | Web hosting and domains. | Up to 50% off web hosting, 40% off semi-dedicated |  |  | [details](https://bf26-deals.pages.dev/deal/monstermegs/) |
-| <img src="https://www.google.com/s2/favicons?domain=try.plesk.com&sz=32" width="16" height="16" alt=""> [Plesk](https://try.plesk.com/coupon) | Web hosting control panel and server management. | 50% off licenses |  | Dec 7 | [details](https://bf26-deals.pages.dev/deal/plesk/) |
 | <img src="https://www.google.com/s2/favicons?domain=lowendtalk.com&sz=32" width="16" height="16" alt=""> [SmokyHosts](https://lowendtalk.com/discussion/comment/4980552/#Comment_4980552) | cPanel shared web hosting. | 50% off with code bf50offcpanel | `bf50offcpanel` |  | [details](https://bf26-deals.pages.dev/deal/smokyhosts/) |
 | <img src="https://www.google.com/s2/favicons?domain=whmcsglobalservices.com&sz=32" width="16" height="16" alt=""> [WHMCS Global Services](https://whmcsglobalservices.com) | WHMCS modules, themes and order forms for hosting companies. | 50% off all modules, themes and order forms |  |  | [details](https://bf26-deals.pages.dev/deal/whmcsglobalservices/) |
 | <img src="https://www.google.com/s2/favicons?domain=wpmudev.com&sz=32" width="16" height="16" alt=""> [WPMU DEV](https://wpmudev.com/black-friday/) | WordPress hosting and plugins for agencies. | 50% off the Agency plan, kept on renewals, for Black Friday. |  |  | [details](https://bf26-deals.pages.dev/deal/wpmudev/) |
@@ -62,12 +58,6 @@
 | <img src="https://www.google.com/s2/favicons?domain=promos.stablehost.com&sz=32" width="16" height="16" alt=""> [StableHost](https://promos.stablehost.com/) | Web hosting with business starter bundles. | Business bundle $19.99/mo for 6 months |  |  | [details](https://bf26-deals.pages.dev/deal/stablehost/) |
 | <img src="https://www.google.com/s2/favicons?domain=lowendtalk.com&sz=32" width="16" height="16" alt=""> [VisualWebTechnologies](https://lowendtalk.com/discussion/comment/4983892/#Comment_4983892) | DirectAdmin shared web hosting. | Price: $22.22 lifetime |  |  | [details](https://bf26-deals.pages.dev/deal/visualwebtechnologies/) |
 
-## PaaS & Serverless
-
-| Product | What it is | Offer | Code | Ends | |
-|---|---|---|---|---|---|
-| <img src="https://www.google.com/s2/favicons?domain=bithut.app&sz=32" width="16" height="16" alt=""> [BitHut](https://bithut.app/pricing) | Hosting for apps, bots and sites that AI coding tools deploy. | 58% OFF Plus for 3 months, code SHASHANKT2-A8S89Y ($12 → $5/mo, new customers) (Nov 24… | `SHASHANKT2-A8S89Y` | Dec 7 | [details](https://bf26-deals.pages.dev/deal/bithut/) |
-
 ## VPS & Cloud Servers
 
 | Product | What it is | Offer | Code | Ends | |
@@ -76,7 +66,6 @@
 | <img src="https://www.google.com/s2/favicons?domain=www.databasemart.com&sz=32" width="16" height="16" alt=""> [Database Mart Black Friday Sale 2026](https://www.databasemart.com/vps-hosting) | VPS, dedicated and GPU server hosting. | Up to 75% off, VPS from $1/mo |  |  | [details](https://bf26-deals.pages.dev/deal/databasemartblackfridaysale2026/) |
 | <img src="https://www.google.com/s2/favicons?domain=lowendtalk.com&sz=32" width="16" height="16" alt=""> [Mejiro Network](https://lowendtalk.com/discussion/comment/4983322/#Comment_4983322) | VPS hosting in Hong Kong and Singapore. | 75% off first year | `BF20262G-Gq466f7d` |  | [details](https://bf26-deals.pages.dev/deal/mejironetwork/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.gpu-mart.com&sz=32" width="16" height="16" alt=""> [GPUMART Black Friday GPU deals 2026](https://www.gpu-mart.com/gpu-vps) | GPU VPS and dedicated GPU server hosting. | Up to 60% off GPU hosting, from $11.60/mo |  |  | [details](https://bf26-deals.pages.dev/deal/gpumartblackfridaygpudeals2026/) |
-| <img src="https://www.google.com/s2/favicons?domain=shockbyte.com&sz=32" width="16" height="16" alt=""> [Shockbyte](https://shockbyte.com) | Game server hosting for Minecraft, Rust and 80+ games. | Up to 60% off annual game servers, locked for life |  | Dec 7 | [details](https://bf26-deals.pages.dev/deal/shockbyte/) |
 | <img src="https://www.google.com/s2/favicons?domain=x.com&sz=32" width="16" height="16" alt=""> [BreezeHost](https://x.com/breezehostIO) | VPS and bare metal server hosting. | VPS 20-50% off, Bare Metal 30% off month one |  |  | [details](https://bf26-deals.pages.dev/deal/breezehost/) |
 | <img src="https://www.google.com/s2/favicons?domain=fluxorus.com&sz=32" width="16" height="16" alt=""> [Fluxorus Networks](https://fluxorus.com) | Game servers, VPS and dedicated server hosting. | 50% off the first month of any hosting service |  |  | [details](https://bf26-deals.pages.dev/deal/fluxorusnetworks/) |
 | <img src="https://www.google.com/s2/favicons?domain=account.lightlayer.net&sz=32" width="16" height="16" alt=""> [LightLayer](https://account.lightlayer.net/?cmd=cart&action=add&id=330) | Cloud VPS and dedicated servers. | 50% off VPS, 1 GB from $3.50/mo | `SGCLOUD50` |  | [details](https://bf26-deals.pages.dev/deal/lightlayer/) |

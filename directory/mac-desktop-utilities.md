@@ -2,27 +2,24 @@
 
 [All categories](../README.md) · [Browse on the website](https://bf26-deals.pages.dev/c/mac-desktop-utilities/) · [Suggest a deal](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/new?template=deal.yml)
 
-**77 live deals**, 37 with promo codes. Biggest discounts first. Last built 2026-12-07.
+**67 live deals**, 33 with promo codes. Biggest discounts first. Last built 2026-12-08.
 
-- [Menu Bar & Dock](#menu-bar--dock) (16)
-- [Windows & Screens](#windows--screens) (10)
-- [Clipboard, Launchers & Keyboard](#clipboard-launchers--keyboard) (13)
-- [Files, Storage & System](#files-storage--system) (35)
-- [Browser Extensions](#browser-extensions) (2)
+- [Menu Bar & Dock](#menu-bar--dock) (13)
+- [Windows & Screens](#windows--screens) (8)
+- [Clipboard, Launchers & Keyboard](#clipboard-launchers--keyboard) (11)
+- [Files, Storage & System](#files-storage--system) (33)
+- [Browser Extensions](#browser-extensions) (1)
 - [More](#more) (1)
 
 ## Menu Bar & Dock
 
 | Product | What it is | Offer | Code | Ends | |
 |---|---|---|---|---|---|
-| <img src="https://www.google.com/s2/favicons?domain=supayatta.com&sz=32" width="16" height="16" alt=""> [SupaYatta](https://supayatta.com?ref=mrs) | Notch alerts on Mac when Claude, Cursor or other AI agents need you. | 65% off lifetime, $19.99 → $6.99 | `YATTADEAL` | Dec 7 | [details](https://bf26-deals.pages.dev/deal/supayatta/) |
-| <img src="https://www.google.com/s2/favicons?domain=wishbar.app&sz=32" width="16" height="16" alt=""> [Wishbar](https://wishbar.app/black-friday) | Mac menu bar app that builds live widgets from plain English requests. | About 51% off, 1 Mac $39 → $19 |  | Dec 7 | [details](https://bf26-deals.pages.dev/deal/wishbar/) |
 | <img src="https://www.google.com/s2/favicons?domain=aqibjaved.dev&sz=32" width="16" height="16" alt=""> [Aqib Javed Mac apps Black Friday sale](https://aqibjaved.dev/black-friday/?ref=reddit-macapps) | Mac utilities including Notchet, Offload and DisplayShift. | Up to 50% off |  | Dec 25 | [details](https://bf26-deals.pages.dev/deal/aqibjavedmacappsblackfridaysale/) |
 | <img src="https://www.google.com/s2/favicons?domain=chirpy.pro&sz=32" width="16" height="16" alt=""> [Chirpy](https://chirpy.pro/) | Productivity utility app with a lifetime license option. | 50% off Chirpy lifetime license. |  |  | [details](https://bf26-deals.pages.dev/deal/chirpy/) |
 | <img src="https://www.google.com/s2/favicons?domain=bjango.com&sz=32" width="16" height="16" alt=""> [iStat Menus](https://bjango.com/mac/istatmenus/?utm_source=dev.express&utm_medium=github&utm_campaign=black-friday-2026) | Mac menu bar system monitor for CPU, GPU, memory, disk and network. | 50% off |  |  | [details](https://bf26-deals.pages.dev/deal/istatmenus/) |
 | <img src="https://www.google.com/s2/favicons?domain=magicdock.app&sz=32" width="16" height="16" alt=""> [Magic Dock](https://magicdock.app/) | Dock customization utility for Mac. | 50% off: $7.50 instead of $15. |  |  | [details](https://bf26-deals.pages.dev/deal/magicdock/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.koingosw.com&sz=32" width="16" height="16" alt=""> [MenuGlide](https://www.koingosw.com/blog/?action=view&id=722) | Menu bar utility for Mac from Koingo Software. | 50% off MenuGlide with code KOINGO50, until Jan 1. | `KOINGO50` | Jan 1 | [details](https://bf26-deals.pages.dev/deal/menuglide/) |
-| <img src="https://www.google.com/s2/favicons?domain=micronotch.app&sz=32" width="16" height="16" alt=""> [MicroNotch](http://micronotch.app) | Mac notch utility with themes and an app launcher. | 50% off, 7.50 GBP | `BF50` | Dec 7 | [details](https://bf26-deals.pages.dev/deal/micronotch/) |
 | <img src="https://www.google.com/s2/favicons?domain=notchnook.pro&sz=32" width="16" height="16" alt=""> [NotchNook Pro](https://notchnook.pro/) | Turns the MacBook notch into a widget and file shelf. | 50% off NotchNook Pro lifetime or monthly. |  |  | [details](https://bf26-deals.pages.dev/deal/notchnookpro/) |
 | <img src="https://www.google.com/s2/favicons?domain=indiegoodies.com&sz=32" width="16" height="16" alt=""> [SaveMode](https://indiegoodies.com/savemode) | Blocks selected Mac apps from using data when connected to a mobile hotspot. | 50% off the Mac utility for limiting hotspot data use | `INDIEGOODIESBF26` |  | [details](https://bf26-deals.pages.dev/deal/savemode/) |
 | <img src="https://www.google.com/s2/favicons?domain=chocolatebar.app&sz=32" width="16" height="16" alt=""> [ChocolateBar](https://chocolatebar.app/) | Mac menu bar manager that hides and groups icons. | 33% off ChocolateBar with code BLACKFRIDAY, until Dec 30. | `BLACKFRIDAY` | Dec 30 | [details](https://bf26-deals.pages.dev/deal/chocolatebar/) |
@@ -37,8 +34,6 @@
 | Product | What it is | Offer | Code | Ends | |
 |---|---|---|---|---|---|
 | <img src="https://www.google.com/s2/favicons?domain=www.apptorium.com&sz=32" width="16" height="16" alt=""> [Apptorium Black Friday 2026](https://www.apptorium.com/black-friday-2026) | Mac utilities including SideNotes, Workspaces and Cursor Teleporter. | Up to 50% off |  |  | [details](https://bf26-deals.pages.dev/deal/apptoriumblackfriday2026/) |
-| <img src="https://www.google.com/s2/favicons?domain=www.apptorium.com&sz=32" width="16" height="16" alt=""> [Cursor Teleporter 2](https://www.apptorium.com/cursor-teleporter) | Moves the mouse cursor instantly between displays on a Mac. | 50% off, $7.99 → $3.99 |  | Dec 7 | [details](https://bf26-deals.pages.dev/deal/cursorteleporter2/) |
-| <img src="https://www.google.com/s2/favicons?domain=www.apptorium.com&sz=32" width="16" height="16" alt=""> [Desktop Composer](https://www.apptorium.com/desktop-composer) | Mac app that applies desktop and app themes in one click. | 50% off, $19.99 → $9.99 |  | Dec 7 | [details](https://bf26-deals.pages.dev/deal/desktopcomposer/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.trylasso.online&sz=32" width="16" height="16" alt=""> [Lasso](https://www.trylasso.online/?utm_source=trungdq88&utm_medium=deals&utm_campaign=bf2026) | Draw arrows, circles and highlights over any app on your Mac screen. | 50% off one-time purchase, $9.99 → $4.99 | `LASSOBF50` | Dec 31 | [details](https://bf26-deals.pages.dev/deal/lasso/) |
 | <img src="https://www.google.com/s2/favicons?domain=getrotara.app&sz=32" width="16" height="16" alt=""> [Rotara](https://getrotara.app/?ref=bfcm) | Per-project workspaces for Mac, switched with a pie menu. | About 35% off | `14-day` | Dec 31 | [details](https://bf26-deals.pages.dev/deal/rotara/) |
 | <img src="https://www.google.com/s2/favicons?domain=displaybuddy.app&sz=32" width="16" height="16" alt=""> [DisplayBuddy](https://displaybuddy.app/pricing) | Controls external monitor brightness and settings from your Mac. | 33% off | `BLACKFRIDAY26` | Dec 15 | [details](https://bf26-deals.pages.dev/deal/displaybuddy/) |
@@ -55,8 +50,6 @@
 | <img src="https://www.google.com/s2/favicons?domain=clipbook.app&sz=32" width="16" height="16" alt=""> [ClipBook](https://clipbook.app/) | Open source keyboard-first clipboard manager with tags, paste stacks and text transforms. | 50% off, now $7.49 | `BLACK26` | Dec 15 | [details](https://bf26-deals.pages.dev/deal/clipbook/) |
 | <img src="https://www.google.com/s2/favicons?domain=copyshelf.app&sz=32" width="16" height="16" alt=""> [CopyShelf](https://copyshelf.app/download/?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | Windows clipboard manager that sorts text, images, links and files into four tabs. | 50% off one-time purchase | `NY50` | Jan 10 | [details](https://bf26-deals.pages.dev/deal/copyshelf/) |
 | <img src="https://www.google.com/s2/favicons?domain=ergonis.com&sz=32" width="16" height="16" alt=""> [KeyCue](https://ergonis.com/en/keycue/) | Shows all keyboard shortcuts available in the current Mac app. | 50% off KeyCue first year with code BLACK. | `BLACK` |  | [details](https://bf26-deals.pages.dev/deal/keycue/) |
-| <img src="https://www.google.com/s2/favicons?domain=supasidebar.com&sz=32" width="16" height="16" alt=""> [SupaSidebar](https://supasidebar.com?r=mrs) | Arc-style sidebar for any browser to search tabs, bookmarks and Finder files. | 50% off lifetime | `SIDEBARBF50` | Dec 7 | [details](https://bf26-deals.pages.dev/deal/supasidebar/) |
-| <img src="https://www.google.com/s2/favicons?domain=www.apptorium.com&sz=32" width="16" height="16" alt=""> [Workspaces 2](https://www.apptorium.com/workspaces) | Project launcher that opens a set of files, folders, websites and apps in one click. | 50% off, $19.99 → $9.99 |  | Dec 7 | [details](https://bf26-deals.pages.dev/deal/workspaces2/) |
 | <img src="https://www.google.com/s2/favicons?domain=macbase.app&sz=32" width="16" height="16" alt=""> [ZenVoice](https://macbase.app/apps/zenvoice) | Mac dictation app that cleans filler words and punctuation in any app. | 40% off Mac dictation software, one-time payment | `BLACKFRIDAY` |  | [details](https://bf26-deals.pages.dev/deal/zenvoice/) |
 | <img src="https://www.google.com/s2/favicons?domain=clipy.online&sz=32" width="16" height="16" alt=""> [Clipy](https://clipy.online/pricing?code=CLIPYBF26) | Clipboard manager app with yearly plans. | 32% off Clipy first year with code CLIPYBF26, until Jan 2. | `CLIPYBF26` | Jan 2 | [details](https://bf26-deals.pages.dev/deal/clipy/) |
 | <img src="https://www.google.com/s2/favicons?domain=pricing.cleanclip.cc&sz=32" width="16" height="16" alt=""> [CleanClip](https://pricing.cleanclip.cc/src?ref=tonybf2026) | Mac clipboard manager with searchable history, lists and quick paste shortcuts. | 30% off one-time, from $19.99 → $13.99 | `BF2026` | Dec 15 | [details](https://bf26-deals.pages.dev/deal/cleanclip/) |
@@ -78,7 +71,6 @@
 | <img src="https://www.google.com/s2/favicons?domain=onemacapp.com&sz=32" width="16" height="16" alt=""> [OneMacApp](https://onemacapp.com) | 43 on-device Mac tools for working with video, audio, images and PDFs. | 60% off all plans, 1 Mac $29 → $11.60 |  |  | [details](https://bf26-deals.pages.dev/deal/onemacapp/) |
 | <img src="https://www.google.com/s2/favicons?domain=bytesweep.app&sz=32" width="16" height="16" alt=""> [ByteSweep](https://bytesweep.app/) | Disk cleaner that shows what fills your drive and lets you undo any clean for 7 days. | 50% off one-time purchase, $29.99 → $15 |  | Dec 31 | [details](https://bf26-deals.pages.dev/deal/bytesweep/) |
 | <img src="https://www.google.com/s2/favicons?domain=doubl.one&sz=32" width="16" height="16" alt=""> [DoublOne Studios Mac apps](http://doubl.one/catalog) | Mac utilities including Paperman, LeedPDF and DoublShot. | Up to 50% off |  |  | [details](https://bf26-deals.pages.dev/deal/doublonestudiosmacapps/) |
-| <img src="https://www.google.com/s2/favicons?domain=getfindy.xyz&sz=32" width="16" height="16" alt=""> [Findy](https://getfindy.xyz/) | Mac file search from plain-language queries, including text in images and PDFs. | 50% off one-time licenses, from $11 → $5.50 | `GITFRIDAY50` | Dec 7 | [details](https://bf26-deals.pages.dev/deal/findy/) |
 | <img src="https://www.google.com/s2/favicons?domain=tryhomy.app&sz=32" width="16" height="16" alt=""> [Homy](https://tryhomy.app) | Finder alternative for Mac with big thumbnails and smart search. | 50% off the Mac app |  |  | [details](https://bf26-deals.pages.dev/deal/homy/) |
 | <img src="https://www.google.com/s2/favicons?domain=nameshot.app&sz=32" width="16" height="16" alt=""> [Nameshot](https://nameshot.app) | Renames Mac screenshots automatically with on-device intelligence. | 50% off, now $4.99 |  |  | [details](https://bf26-deals.pages.dev/deal/nameshot/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.parallels.com&sz=32" width="16" height="16" alt=""> [Parallels Desktop](https://www.parallels.com/) | Virtual machine app for running Windows and Linux on a Mac. | Up to 50% off first year, Standard and Pro |  |  | [details](https://bf26-deals.pages.dev/deal/parallelsdesktop/) |
@@ -100,7 +92,6 @@
 | <img src="https://www.google.com/s2/favicons?domain=www.macrium.com&sz=32" width="16" height="16" alt=""> [Macrium Reflect](https://www.macrium.com/products/home) | Disk imaging and backup software for Windows. | $42/yr → $25/yr |  |  | [details](https://bf26-deals.pages.dev/deal/macriumreflect/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.stacksocial.com&sz=32" width="16" height="16" alt=""> [Microsoft Windows 11 Home / Pro Lifetime License](https://www.stacksocial.com/sales/microsoft-windows-11-home-5) | Lifetime license for Windows 11 Home or Pro. | $9.47 with code Get25 (lifetime license) | `Get25` |  | [details](https://bf26-deals.pages.dev/deal/microsoftwindows11homeprolifetimelicense/) |
 | <img src="https://www.google.com/s2/favicons?domain=panestack.app&sz=32" width="16" height="16" alt=""> [PaneStack](https://panestack.app) | Finder alternative file manager for Mac. | Launch price $4.99 for first 20 copies |  |  | [details](https://bf26-deals.pages.dev/deal/panestack/) |
-| <img src="https://www.google.com/s2/favicons?domain=pulsarmac.app&sz=32" width="16" height="16" alt=""> [Pulsar](https://pulsarmac.app/en/#early) | Logs performance spikes on your Mac and replays which processes caused them. | Launch price $7 |  | Dec 7 | [details](https://bf26-deals.pages.dev/deal/pulsar/) |
 | <img src="https://www.google.com/s2/favicons?domain=shedi.app&sz=32" width="16" height="16" alt=""> [Shedi](https://shedi.app) | Mac cleaner for Xcode, Docker and node_modules leftovers. | Lifetime $19.99 → $9 |  |  | [details](https://bf26-deals.pages.dev/deal/shedi/) |
 | <img src="https://www.google.com/s2/favicons?domain=trailback.app&sz=32" width="16" height="16" alt=""> [Trailback](https://trailback.app/) | Local searchable history of files, screenshots and clipboard on your computer. | Lifetime for $9 |  |  | [details](https://bf26-deals.pages.dev/deal/trailback/) |
 | <img src="https://www.google.com/s2/favicons?domain=shop.win-rar.com&sz=32" width="16" height="16" alt=""> [WinRAR od Rarlabs](https://shop.win-rar.com/16/uurl-m6xeiaqdh3?coupon=wdl20off) | File compression and archive tool. | 184 PLN → 69 PLN | `wdl20off` |  | [details](https://bf26-deals.pages.dev/deal/winrarodrarlabs/) |
@@ -110,7 +101,6 @@
 | Product | What it is | Offer | Code | Ends | |
 |---|---|---|---|---|---|
 | <img src="https://www.google.com/s2/favicons?domain=macappkit.com&sz=32" width="16" height="16" alt=""> [Fillhand](https://macappkit.com/chrome/fillhand/pricing) | Chrome extension that fills web forms row by row from Excel or CSV files. | 40% off Fillhand Pro (Lifetime $99 → $59.40, Yearly $69 → $41.40, Monthly $8.99 → $5.39) | `CYBER40` | Dec 31 | [details](https://bf26-deals.pages.dev/deal/fillhand/) |
-| <img src="https://www.google.com/s2/favicons?domain=simplefill.app&sz=32" width="16" height="16" alt=""> [SimpleFill](https://simplefill.app) | Browser extension for text expansion, AI actions and form filling. | 25% off, $29 → $21.75 one-time |  | Dec 7 | [details](https://bf26-deals.pages.dev/deal/simplefill/) |
 
 ## More
 

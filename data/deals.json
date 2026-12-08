@@ -2219,25 +2219,6 @@
     "description": "Vocal pitch correction and tuning software."
   },
   {
-    "name": "ANTHBOT",
-    "url": "https://anthbot.com/pages/black-friday-sale",
-    "deal": "Up to $700 off, plus gift card bonuses and 30-day price guarantee · M9 $699 (was $899); Genie 1000 $799 (was $1,199); M5 $679 (was $799) · Expires: 2026-12-07 · Early Access Nov 1-9, Black Friday Mega Sale Nov 10-30, Last Chance Dec 1-7. Free shipping over $99, 30-day returns, 3-year warranty. Verified on official Black Friday page Nov…",
-    "codes": [],
-    "ends": "2026-12-07",
-    "sources": [
-      "thuongtin/awesome-bfcm-2026"
-    ],
-    "id": "anthbot",
-    "category": "Hardware & Electronics",
-    "subcategory": "Smart Home",
-    "platforms": [
-      "physical"
-    ],
-    "pricing": "physical",
-    "description": "Robotic lawn mowers from ANTHBOT.",
-    "headline": "Up to $700 off, plus gift card bonuses and 30-day price guarantee"
-  },
-  {
     "name": "Antigravity A1",
     "url": "https://x.com/Antigravity_HQ",
     "deal": "Up to 35% off Antigravity A1",
@@ -3800,29 +3781,6 @@
     "headline": "Up to 20% extra credits when you top up"
   },
   {
-    "name": "Atom",
-    "url": "https://www.atom.com/black-friday-sale",
-    "deal": "25% off premium domains; .com $5.00 with code BFCOM · Price: $5.00 .com (was $16.20) · Expires: 2026-12-07 · Collapsed from per-TLD rows in the MichaelCyger domain list.",
-    "codes": [
-      "BFCOM"
-    ],
-    "ends": "2026-12-07",
-    "discount": 25,
-    "sources": [
-      "thuongtin/awesome-bfcm-2026",
-      "MichaelCyger/Domains-Black-Friday-Cyber-Monday"
-    ],
-    "id": "atom",
-    "category": "Hosting & Cloud",
-    "subcategory": "Domains",
-    "platforms": [
-      "web"
-    ],
-    "pricing": "one-time",
-    "description": "Domain marketplace and registrar for premium and standard names.",
-    "headline": ".com $16.20 → $5, 25% off premium domains"
-  },
-  {
     "name": "Atom11",
     "url": "https://www.atom11.co/offer-bfcm",
     "deal": "30% off the first month of subscription on the Pro and Enterprise plans. For new customers. Nov 1 to Dec 31",
@@ -4910,30 +4868,6 @@
     "headline": "70% off all business security products"
   },
   {
-    "name": "BitHut",
-    "url": "https://bithut.app/pricing",
-    "deal": "58% OFF Plus for 3 months, code SHASHANKT2-A8S89Y ($12 → $5/mo, new customers) (Nov 24 – Dec 7)",
-    "codes": [
-      "SHASHANKT2-A8S89Y"
-    ],
-    "ends": "2026-12-07",
-    "discount": 58,
-    "newCustomersOnly": true,
-    "sources": [
-      "Shashankt255/black-friday-deals-2026",
-      "thuongtin/awesome-bfcm-2026"
-    ],
-    "id": "bithut",
-    "category": "Hosting & Cloud",
-    "subcategory": "PaaS & Serverless",
-    "platforms": [
-      "web"
-    ],
-    "pricing": "subscription",
-    "description": "Hosting for apps, bots and sites that AI coding tools deploy.",
-    "headline": "58% OFF Plus for 3 months, code SHASHANKT2-A8S89Y ($12 → $5/mo, new customers) (Nov 24…"
-  },
-  {
     "name": "Bitrig",
     "url": "https://bitrig.com/pricing",
     "deal": "New annual plan: first year $120, 33% off the monthly rate",
@@ -4970,28 +4904,6 @@
     "pricing": "physical",
     "description": "8TB network storage with four SSDs in RAID from Blackmagic.",
     "headline": "Price: $559"
-  },
-  {
-    "name": "Blark",
-    "url": "https://blark.app",
-    "deal": "30% OFF Lifetime with code BFCM2026LIFETIME. Starts on 2026-11-20 · 2026-12-07",
-    "codes": [
-      "BFCM2026LIFETIME"
-    ],
-    "ends": "2026-12-07",
-    "discount": 30,
-    "sources": [
-      "danmindru/rare-big-deal"
-    ],
-    "id": "blark",
-    "category": "Photo, Video & Audio",
-    "subcategory": "Photo Editing",
-    "platforms": [
-      "ios"
-    ],
-    "pricing": "one-time",
-    "description": "Camera app for black and white photos and videos on iPhone and iPad.",
-    "headline": "30% off lifetime"
   },
   {
     "name": "BlazeTV",
@@ -5621,33 +5533,6 @@
     "description": "Interactive lessons in math, science, data and computer science."
   },
   {
-    "name": "Briskmail",
-    "url": "https://briskmail.app/?ref=w459&utm_source=bf-lists&utm_medium=link&utm_campaign=bf-lists&utm_content=w459",
-    "deal": "26% OFF one-time purchase: $39 $29 with code BRISK29, up to three Macs, 30-day refund. Nov 27 - Dec 7",
-    "codes": [
-      "BRISK29"
-    ],
-    "ends": "2026-12-07",
-    "discount": 26,
-    "sources": [
-      "trungdq88/Awesome-Black-Friday-Cyber-Monday",
-      "mRs-/Black-Friday-Deals",
-      "twf-nikhila/Awesome-Black-Friday-Cyber-Monday-deals",
-      "thuongtin/awesome-bfcm-2026",
-      "refinism-B/Awesome-Black-Friday-2026-zh",
-      "s1ntoneli/Awesome-Black-Friday-Cyber-Monday-for-Mac-Apps"
-    ],
-    "id": "briskmail",
-    "category": "Productivity",
-    "subcategory": "Email & Communication",
-    "platforms": [
-      "mac"
-    ],
-    "pricing": "one-time",
-    "description": "Native Mac Gmail client built on the Gmail API.",
-    "headline": "One-time launch price $39"
-  },
-  {
     "name": "Brother Wireless MFC-L2760DW laser printer",
     "url": "https://www.walmart.com/ip/seort/5066099136",
     "deal": "$89 with codes SAVE3X, FAST30, DOUBLE10, TRIPLE10 or MARKET10 · Price: $89 (was $199.99) · Brother Wireless MFC-L2760DW compact monochrome all-in-one laser printer with copy, scan and fax, duplex and mobile printing. Posted in r/buildapcsales on Nov 15, 2026, score 94.",
@@ -5862,33 +5747,6 @@
     "headline": "50% off annual"
   },
   {
-    "name": "bytemail",
-    "url": "https://bytemailapp.com/black-friday?ref=awesome-bf",
-    "deal": "30% OFF lifetime licence: $99 $69, one payment, up to 5 devices, no code needed. Nov 17 - Dec 7, 2026",
-    "codes": [],
-    "ends": "2026-12-07",
-    "discount": 30,
-    "sources": [
-      "trungdq88/Awesome-Black-Friday-Cyber-Monday",
-      "danmindru/rare-big-deal",
-      "Pimjo/black-friday-deals",
-      "thuongtin/awesome-bfcm-2026",
-      "longseespace/mac-black-friday",
-      "refinism-B/Awesome-Black-Friday-2026-zh",
-      "s1ntoneli/Awesome-Black-Friday-Cyber-Monday-for-Mac-Apps",
-      "nick-choudhary/dealsdrop"
-    ],
-    "id": "bytemail",
-    "category": "Productivity",
-    "subcategory": "Email & Communication",
-    "platforms": [
-      "mac"
-    ],
-    "pricing": "one-time",
-    "description": "Native Mac email app with unified inbox, rules, an AI assistant and MCP support.",
-    "headline": "30% off lifetime license, $99 → $69"
-  },
-  {
     "name": "ByteSweep",
     "url": "https://bytesweep.app/",
     "deal": "50% off, a one-time purchase ($29.99 → $15) · Applied automatically at checkout, no code needed; free trial · until Dec 31",
@@ -6041,31 +5899,6 @@
     "headline": "90% off first year of Pro"
   },
   {
-    "name": "Capitally",
-    "url": "https://www.mycapitally.com/?ref=bf-trung&discount=BLACK26",
-    "deal": "30% OFF yearly and 5-year Navigator and Captain plans with code BLACK26: Navigator €150 €105/year, Captain €300 €210/year. 14-day free trial, no credit card. Nov 24 - Dec 7, 2026",
-    "codes": [
-      "BLACK26"
-    ],
-    "ends": "2026-12-07",
-    "discount": 30,
-    "sources": [
-      "trungdq88/Awesome-Black-Friday-Cyber-Monday",
-      "thuongtin/awesome-bfcm-2026",
-      "refinism-B/Awesome-Black-Friday-2026-zh",
-      "greatfrontend/black-friday-cyber-monday-deals"
-    ],
-    "id": "capitally",
-    "category": "Business & Finance",
-    "subcategory": "Personal Finance & Investing",
-    "platforms": [
-      "web"
-    ],
-    "pricing": "subscription",
-    "description": "End-to-end encrypted portfolio tracker for DIY investors.",
-    "headline": "30% OFF yearly and 5-year Navigator and Captain plans with code BLACK26: Navigator €150…"
-  },
-  {
     "name": "Captivate",
     "url": "https://www.captivate.fm/podcast-industry-news/black-friday-podcast-deals",
     "deal": "15 months for the price of 12 on annual plans (Ends Dec 11)",
@@ -6201,29 +6034,6 @@
     "pricing": "physical",
     "description": "Stainless steel espresso and cappuccino machine from CASABREWS.",
     "headline": "19% off"
-  },
-  {
-    "name": "Cascadeur",
-    "url": "https://cascadeur.com/",
-    "deal": "40% off the first year of Indie, Pro and Teams annual subscriptions, Nov 26 to Dec 7, 2026",
-    "codes": [],
-    "ends": "2026-12-07",
-    "discount": 40,
-    "upcoming": true,
-    "sources": [
-      "https://www.cgchannel.com/2026/11/black-friday-cyber-week-and-new-year-2026-deals-for-cg-artists/"
-    ],
-    "headline": "40% off the first year of Indie, Pro or Teams",
-    "id": "cascadeur",
-    "category": "Design",
-    "subcategory": "Design & Prototyping Tools",
-    "platforms": [
-      "mac",
-      "windows",
-      "linux"
-    ],
-    "pricing": "subscription",
-    "description": "Physics-assisted 3D character animation software."
   },
   {
     "name": "Case-Mate Jelly Pop Soap Bubble iPhone 18 Pro Max Case",
@@ -6441,6 +6251,39 @@
     "headline": "Price: $32/year"
   },
   {
+    "name": "Check Engine SEO",
+    "url": "https://checkengineseo.com/pricing/?utm_source=github&utm_medium=deal-list&utm_campaign=holiday-2026",
+    "deal": "50% OFF one-time licence ($39 → $19.50) · code HOLIDAY · 🟢 Dec 6, 2026 - Dec 31, 2026",
+    "codes": [
+      "HOLIDAY"
+    ],
+    "ends": "2026-12-31",
+    "discount": 50,
+    "sources": [
+      "mRs-/Black-Friday-Deals",
+      "danmindru/rare-big-deal",
+      "twf-nikhila/Awesome-Black-Friday-Cyber-Monday-deals",
+      "Pimjo/black-friday-deals",
+      "thuongtin/awesome-bfcm-2026",
+      "labex-labs/black-friday-cyber-monday-deals",
+      "longseespace/mac-black-friday",
+      "s1ntoneli/Awesome-Black-Friday-Cyber-Monday-for-Mac-Apps",
+      "nick-choudhary/dealsdrop",
+      "gostudio-ai/curated-black-friday-cyber-monday-deals"
+    ],
+    "id": "checkengineseo",
+    "category": "Marketing & Sales",
+    "subcategory": "SEO",
+    "platforms": [
+      "mac",
+      "windows",
+      "linux"
+    ],
+    "pricing": "one-time",
+    "description": "SEO audit app that runs locally on your own computer.",
+    "headline": "$39 → $19.99 once"
+  },
+  {
     "name": "CheckView",
     "url": "https://checkview.io/black-friday/?utm_source=dev.express&utm_medium=github&utm_campaign=black-friday-2026",
     "deal": "Price: $19 · Code BF26LIFE. Automated testing for WordPress forms that checks submissions, notification emails and stored entries",
@@ -6480,27 +6323,6 @@
     ],
     "pricing": "subscription",
     "description": "Real-time options flow, dark pool and gamma exposure data."
-  },
-  {
-    "name": "Chekin",
-    "url": "https://chekin.com",
-    "deal": "Extra 25% off the annual plan for 12 months, new customers, until Dec 7",
-    "codes": [],
-    "ends": "2026-12-07",
-    "discount": 25,
-    "newCustomersOnly": true,
-    "sources": [
-      "https://x.com/CheKinapp/status/2124841258514325632"
-    ],
-    "headline": "Extra 25% off the first year for new customers",
-    "id": "chekin",
-    "category": "Business & Finance",
-    "subcategory": "Team & Operations",
-    "platforms": [
-      "web"
-    ],
-    "pricing": "subscription",
-    "description": "Guest check-in, ID verification and digital keys for rentals and hotels."
   },
   {
     "name": "ChemiCloud",
@@ -6981,30 +6803,6 @@
     "pricing": "subscription",
     "description": "Managed Nextcloud hosting for files and backups.",
     "headline": "33% off first year on yearly plans"
-  },
-  {
-    "name": "CloudBreach",
-    "url": "https://cloudbreach.io/blackfriday",
-    "deal": "Advanced offensive Azure & AWS Security Trainings and Certifications · OASP, OAWSP, OASE · 30% off · Code: BlackFriday26 · Ends: Dec 07, 2026",
-    "codes": [
-      "BlackFriday26"
-    ],
-    "ends": "2026-12-07",
-    "discount": 30,
-    "sources": [
-      "v3nomtech/infosec-cert-black-friday-2026",
-      "thuongtin/awesome-bfcm-2026",
-      "ps-lo/InfoSec-and-Tech-Black-Friday"
-    ],
-    "id": "cloudbreach",
-    "category": "Learning",
-    "subcategory": "Cybersecurity Certs & Training",
-    "platforms": [
-      "web"
-    ],
-    "pricing": "one-time",
-    "description": "Offensive cloud security courses for Azure and AWS.",
-    "headline": "30% off all courses and plans, from $349"
   },
   {
     "name": "CloudServer",
@@ -7727,6 +7525,38 @@
     "description": "Marketplace of premium brandable domain names."
   },
   {
+    "name": "Crisp",
+    "url": "https://crispvideo.app/pricing/?utm_source=github&utm_medium=deal-list&utm_campaign=holiday-2026",
+    "deal": "50% OFF one-time licence ($29 → $14.50) · code HOLIDAY · 🟢 Dec 6, 2026 - Dec 31, 2026",
+    "codes": [
+      "HOLIDAY"
+    ],
+    "ends": "2026-12-31",
+    "discount": 50,
+    "sources": [
+      "mRs-/Black-Friday-Deals",
+      "danmindru/rare-big-deal",
+      "twf-nikhila/Awesome-Black-Friday-Cyber-Monday-deals",
+      "thuongtin/awesome-bfcm-2026",
+      "labex-labs/black-friday-cyber-monday-deals",
+      "longseespace/mac-black-friday",
+      "thephux/awesome-ios-black-friday",
+      "s1ntoneli/Awesome-Black-Friday-Cyber-Monday-for-Mac-Apps",
+      "nick-choudhary/dealsdrop",
+      "gostudio-ai/curated-black-friday-cyber-monday-deals"
+    ],
+    "id": "crisp",
+    "category": "Photo, Video & Audio",
+    "subcategory": "Video Editing",
+    "platforms": [
+      "mac",
+      "windows"
+    ],
+    "pricing": "one-time",
+    "description": "Offline AI upscaler and restorer for videos and photos on Mac and Windows.",
+    "headline": "One-time purchase $29 → $9.99"
+  },
+  {
     "name": "Crocoblock",
     "url": "https://crocoblock.com/",
     "deal": "50% off Lifetime ($499.50, limited to 600 licenses), 40% off All-Inclusive Plus, 30% off All-Inclusive, 20% off plugins",
@@ -7906,33 +7736,6 @@
     ],
     "pricing": "subscription",
     "description": "Streaming service for science, nature and history documentaries."
-  },
-  {
-    "name": "Cursor Teleporter 2",
-    "url": "https://www.apptorium.com/cursor-teleporter",
-    "deal": "50% off ($7.99 -> $3.99) · until Dec 7",
-    "codes": [],
-    "ends": "2026-12-07",
-    "discount": 50,
-    "sources": [
-      "mRs-/Black-Friday-Deals",
-      "danmindru/rare-big-deal",
-      "twf-nikhila/Awesome-Black-Friday-Cyber-Monday-deals",
-      "Pimjo/black-friday-deals",
-      "thuongtin/awesome-bfcm-2026",
-      "longseespace/mac-black-friday",
-      "s1ntoneli/Awesome-Black-Friday-Cyber-Monday-for-Mac-Apps",
-      "gostudio-ai/curated-black-friday-cyber-monday-deals"
-    ],
-    "id": "cursorteleporter2",
-    "category": "Mac & Desktop Utilities",
-    "subcategory": "Windows & Screens",
-    "platforms": [
-      "mac"
-    ],
-    "pricing": "one-time",
-    "description": "Moves the mouse cursor instantly between displays on a Mac.",
-    "headline": "50% off, $7.99 → $3.99"
   },
   {
     "name": "CutBay",
@@ -8330,27 +8133,6 @@
     "description": "Private habit, mood and journal app for spotting patterns over time."
   },
   {
-    "name": "DDMF",
-    "url": "https://ddmf.eu/",
-    "deal": "50% off sitewide, through Dec 7.",
-    "codes": [],
-    "ends": "2026-12-07",
-    "discount": 50,
-    "sources": [
-      "https://www.reddit.com/r/AudioProductionDeals/comments/1y231p5/ddmf_black_friday_sale_50_off_site_wide_until_7/"
-    ],
-    "headline": "50% off sitewide",
-    "id": "ddmf",
-    "category": "Photo, Video & Audio",
-    "subcategory": "Music & Audio Production",
-    "platforms": [
-      "mac",
-      "windows"
-    ],
-    "pricing": "one-time",
-    "description": "Mixing and EQ plugin developer."
-  },
-  {
     "name": "De'Longhi Black Friday",
     "url": "https://www.delonghi.com/en-us/",
     "deal": "Up to 40% off De'Longhi espresso machines.",
@@ -8690,58 +8472,6 @@
     "pricing": "one-time",
     "description": "Mac break reminder that prompts you to rest your eyes and move.",
     "headline": "80% off lifetime licenses"
-  },
-  {
-    "name": "DeskTime",
-    "url": "https://desktime.com/pricing?utm_source=dev.express&utm_medium=github&utm_campaign=black-friday-2026",
-    "deal": "50% off annual plans for teams of 5 or more with code DTBF50 · Expires: 2026-12-07 · Time tracking app for teams that records hours, projects and app usage automatically",
-    "codes": [
-      "DTBF50"
-    ],
-    "ends": "2026-12-07",
-    "discount": 50,
-    "sources": [
-      "thuongtin/awesome-bfcm-2026",
-      "meSingh/awesome-black-friday-dev-deals"
-    ],
-    "id": "desktime",
-    "category": "Productivity",
-    "subcategory": "Calendar & Time Tracking",
-    "platforms": [
-      "web",
-      "mac",
-      "windows"
-    ],
-    "pricing": "subscription",
-    "description": "Automatic time tracking and productivity monitoring for teams.",
-    "headline": "50% off annual plans for teams of 5 or more with code DTBF50"
-  },
-  {
-    "name": "Desktop Composer",
-    "url": "https://www.apptorium.com/desktop-composer",
-    "deal": "50% off ($19.99 -> $9.99) · until Dec 7",
-    "codes": [],
-    "ends": "2026-12-07",
-    "discount": 50,
-    "sources": [
-      "mRs-/Black-Friday-Deals",
-      "danmindru/rare-big-deal",
-      "twf-nikhila/Awesome-Black-Friday-Cyber-Monday-deals",
-      "Pimjo/black-friday-deals",
-      "thuongtin/awesome-bfcm-2026",
-      "longseespace/mac-black-friday",
-      "s1ntoneli/Awesome-Black-Friday-Cyber-Monday-for-Mac-Apps",
-      "gostudio-ai/curated-black-friday-cyber-monday-deals"
-    ],
-    "id": "desktopcomposer",
-    "category": "Mac & Desktop Utilities",
-    "subcategory": "Windows & Screens",
-    "platforms": [
-      "mac"
-    ],
-    "pricing": "one-time",
-    "description": "Mac app that applies desktop and app themes in one click.",
-    "headline": "50% off, $19.99 → $9.99"
   },
   {
     "name": "Detroit: Become Human",
@@ -9361,33 +9091,6 @@
     "headline": "60% off"
   },
   {
-    "name": "DoubleMemory",
-    "url": "https://doublememory.com",
-    "deal": "40% OFF, until December 7, 2026. US pricing: Lifetime $79.99 $47.99 USD with code DM40LIFE, first year of Yearly $29.99 $17.99 USD with code DM40 (new and lapsed subscribers). Local prices vary.",
-    "codes": [
-      "DM40LIFE",
-      "DM40"
-    ],
-    "ends": "2026-12-07",
-    "discount": 40,
-    "sources": [
-      "trungdq88/Awesome-Black-Friday-Cyber-Monday",
-      "mRs-/Black-Friday-Deals",
-      "thuongtin/awesome-bfcm-2026",
-      "refinism-B/Awesome-Black-Friday-2026-zh"
-    ],
-    "id": "doublememory",
-    "category": "Productivity",
-    "subcategory": "Reading & Knowledge",
-    "platforms": [
-      "ios",
-      "mac"
-    ],
-    "pricing": "one-time",
-    "description": "Bookmark, read-later and notes app for iPhone, iPad and Mac.",
-    "headline": "40% OFF, until December 7, 2026"
-  },
-  {
     "name": "DoublOne Studios Mac apps",
     "url": "http://doubl.one/catalog",
     "deal": "Up to 50% off · Black Friday sale across four Mac utilities this weekend: Paperman 25% off, LeedPDF 40% off, DoublShot Pro 50% off (free to try), Glucose Subtitles Safari extension (no discount…",
@@ -9640,30 +9343,6 @@
     "pricing": "one-time",
     "description": "Uploads screenshots and files to your own storage and copies a share link.",
     "headline": "$39 → $29"
-  },
-  {
-    "name": "DropsTab API",
-    "url": "https://dropstab.com/products/commercial-api",
-    "deal": "28% OFF yearly plans vs the regular yearly price (Basic $192 → $137/year), applied automatically at checkout. Ends Dec 7, 2026.",
-    "codes": [],
-    "ends": "2026-12-07",
-    "discount": 28,
-    "sources": [
-      "trungdq88/Awesome-Black-Friday-Cyber-Monday",
-      "mRs-/Black-Friday-Deals",
-      "danmindru/rare-big-deal",
-      "twf-nikhila/Awesome-Black-Friday-Cyber-Monday-deals",
-      "refinism-B/Awesome-Black-Friday-2026-zh"
-    ],
-    "id": "dropstabapi",
-    "category": "Developer Tools",
-    "subcategory": "Backend, APIs & Infra",
-    "platforms": [
-      "web"
-    ],
-    "pricing": "subscription",
-    "description": "Crypto market data API with token unlocks and fundraising rounds.",
-    "headline": "28% OFF yearly plans vs the regular yearly price (Basic $192 → $137/year), applied…"
   },
   {
     "name": "DrunkDeer",
@@ -10179,34 +9858,6 @@
     "headline": "72% off unlimited plans"
   },
   {
-    "name": "Elaichi",
-    "url": "https://elaichi.ai/pricing/?utm_source=awesome-bfcm&utm_medium=deal-list&utm_campaign=bf2026",
-    "deal": "50% OFF the first year of any yearly plan with code BLACKFRIDAY: Gold $120 $60/user/yr, Black $216 $108/user/yr. New customers, Nov 25 - Dec 7, 2026",
-    "codes": [
-      "BLACKFRIDAY"
-    ],
-    "ends": "2026-12-07",
-    "discount": 50,
-    "newCustomersOnly": true,
-    "sources": [
-      "trungdq88/Awesome-Black-Friday-Cyber-Monday",
-      "twf-nikhila/Awesome-Black-Friday-Cyber-Monday-deals",
-      "Pimjo/black-friday-deals",
-      "thuongtin/awesome-bfcm-2026",
-      "refinism-B/Awesome-Black-Friday-2026-zh",
-      "gostudio-ai/curated-black-friday-cyber-monday-deals"
-    ],
-    "id": "elaichi",
-    "category": "AI Tools",
-    "subcategory": "Automation & Workflows",
-    "platforms": [
-      "web"
-    ],
-    "pricing": "subscription",
-    "description": "Connects AI apps to 1000+ work apps through one MCP endpoint with permissions.",
-    "headline": "50% OFF the first year of any yearly plan with code BLACKFRIDAY: Gold $120 $60/user/yr,…"
-  },
-  {
     "name": "Elastic Instruments",
     "url": "https://elasticinstruments.com",
     "deal": "All apps about 50% off: Elastic OSC iOS $8.99, Elastic Drums $4.99, Molli Looper $4.99, desktop Elastic OSC $34",
@@ -10329,44 +9980,6 @@
     "headline": "50% off all plans (Standard $100/yr, Pro $1,000/yr, Team $1,500/yr) with code…"
   },
   {
-    "name": "Enconvo",
-    "url": "https://enconvo.com/pricing",
-    "deal": "30% off lifetime licenses, no code needed · Lifetime \\$59 to \\$41.30; Premium \\$119 to \\$83.30; Teams \\$159 to \\$111.30; plus 30% off first Cloud payment · Expires: 2026-12-07 · Mac AI agent. 30% off lifetime licenses, Nov 20 to Dec 7, 2026, auto-applied, no code needed. Listed in the shash, trungdq88 and tushargugnani lists. Code BLACKFRIDAY2026 retired…",
-    "codes": [
-      "BLACKFRIDAY2026"
-    ],
-    "ends": "2026-12-07",
-    "discount": 30,
-    "sources": [
-      "trungdq88/Awesome-Black-Friday-Cyber-Monday",
-      "mRs-/Black-Friday-Deals",
-      "danmindru/rare-big-deal",
-      "twf-nikhila/Awesome-Black-Friday-Cyber-Monday-deals",
-      "Pimjo/black-friday-deals",
-      "dqhieu/black-friday-deals",
-      "Shashankt255/black-friday-deals-2026",
-      "thuongtin/awesome-bfcm-2026",
-      "labex-labs/black-friday-cyber-monday-deals",
-      "thoughtcook/verified-black-friday",
-      "longseespace/mac-black-friday",
-      "tushargugnani/awesome-black-friday-for-developers",
-      "carmentune/best-black-friday-saas-deals",
-      "Somi-AI/black-friday-deals",
-      "refinism-B/Awesome-Black-Friday-2026-zh",
-      "nick-choudhary/dealsdrop",
-      "gostudio-ai/curated-black-friday-cyber-monday-deals"
-    ],
-    "id": "enconvo",
-    "category": "AI Tools",
-    "subcategory": "Chat & Assistants",
-    "platforms": [
-      "mac"
-    ],
-    "pricing": "one-time",
-    "description": "AI assistant and agent for Mac that automates tasks, dictates and searches documents.",
-    "headline": "30% off lifetime licenses, $59 → $41.30"
-  },
-  {
     "name": "Enter",
     "url": "https://x.com/EnterProAI",
     "deal": "30% off plus up to 18,000 bonus credits",
@@ -10403,27 +10016,6 @@
     "pricing": "subscription",
     "description": "Subscription library of templates, stock media, fonts and graphics.",
     "headline": "What you get: Up to 40% off Envato."
-  },
-  {
-    "name": "Epicomposer",
-    "url": "https://epicomposer.com/store/",
-    "deal": "Everything 50% off, through Dec 7.",
-    "codes": [],
-    "ends": "2026-12-07",
-    "discount": 50,
-    "sources": [
-      "https://www.reddit.com/r/AudioProductionDeals/comments/1y3npr4/epicomposer_black_friday_sale_50_off_sound_packs/"
-    ],
-    "headline": "Everything 50% off",
-    "id": "epicomposer",
-    "category": "Photo, Video & Audio",
-    "subcategory": "Music & Audio Production",
-    "platforms": [
-      "mac",
-      "windows"
-    ],
-    "pricing": "one-time",
-    "description": "Sound packs and film scoring templates."
   },
   {
     "name": "Epubor",
@@ -10504,32 +10096,6 @@
     ],
     "pricing": "subscription",
     "description": "Antivirus and internet security for home devices."
-  },
-  {
-    "name": "Etona: Notes & Ideas",
-    "url": "https://etona.app",
-    "deal": "40% OFF the first year with code ETONALAUNCH (redeem): Yearly $49.99 $29.99, then $49.99/yr. New and returning subscribers; the 14-day free trial is kept. US App Store. Until Dec 7, 2026.",
-    "codes": [
-      "ETONALAUNCH"
-    ],
-    "ends": "2026-12-07",
-    "discount": 40,
-    "sources": [
-      "trungdq88/Awesome-Black-Friday-Cyber-Monday",
-      "mRs-/Black-Friday-Deals",
-      "thuongtin/awesome-bfcm-2026",
-      "refinism-B/Awesome-Black-Friday-2026-zh"
-    ],
-    "id": "etona",
-    "category": "Productivity",
-    "subcategory": "Notes & Writing",
-    "platforms": [
-      "mac",
-      "ios"
-    ],
-    "pricing": "subscription",
-    "description": "AI notes app that groups ideas into themed pages and answers from them.",
-    "headline": "40% OFF the first year with code ETONALAUNCH (redeem): Yearly $49.99 $29.99, then…"
   },
   {
     "name": "eufy Black Friday sale",
@@ -10901,27 +10467,6 @@
     "pricing": "subscription",
     "description": "Mac disk cleaner that clears the caches developer tools rebuild.",
     "headline": "80% OFF Premium yearly: $14.99 $2.99 with offer code BLACKFRIDAY2026 (redeem on the Mac…"
-  },
-  {
-    "name": "EZmob",
-    "url": "https://x.com/EZmob_Marketing",
-    "deal": "+15% bonus ad credit on a $300+ deposit (up to $250) with code EZBACK26 until Dec 7",
-    "codes": [
-      "EZBACK26"
-    ],
-    "ends": "2026-12-07",
-    "sources": [
-      "https://x.com/EZmob_Marketing/status/2123340913208418730"
-    ],
-    "headline": "+15% ad credit on $300+ deposits, up to $250",
-    "id": "ezmob",
-    "category": "Marketing & Sales",
-    "subcategory": "Ads, Leads & Outreach",
-    "platforms": [
-      "web"
-    ],
-    "pricing": "credits",
-    "description": "Self-serve ad network for performance traffic."
   },
   {
     "name": "Fabric",
@@ -11303,34 +10848,6 @@
     "description": "File search by content, inside screenshots and documents."
   },
   {
-    "name": "Findy",
-    "url": "https://getfindy.xyz/",
-    "deal": "50% off one-time licenses: 1 Mac $11 → $5.50, 2 Macs $19 → $9.50 · GITFRIDAY50 · early-bird prices; one-time purchase, no subscription · Nov 18 – Dec 7",
-    "codes": [
-      "GITFRIDAY50"
-    ],
-    "ends": "2026-12-07",
-    "discount": 50,
-    "sources": [
-      "mRs-/Black-Friday-Deals",
-      "danmindru/rare-big-deal",
-      "twf-nikhila/Awesome-Black-Friday-Cyber-Monday-deals",
-      "Pimjo/black-friday-deals",
-      "Shashankt255/black-friday-deals-2026",
-      "thuongtin/awesome-bfcm-2026",
-      "gostudio-ai/curated-black-friday-cyber-monday-deals"
-    ],
-    "id": "findy",
-    "category": "Mac & Desktop Utilities",
-    "subcategory": "Files, Storage & System",
-    "platforms": [
-      "mac"
-    ],
-    "pricing": "one-time",
-    "description": "Mac file search from plain-language queries, including text in images and PDFs.",
-    "headline": "50% off one-time licenses, from $11 → $5.50"
-  },
-  {
     "name": "FineVoice AI",
     "url": "https://apps.apple.com/app/id6832481120?utm_source=gostudio-curated-deals&utm_medium=github&utm_campaign=bfcm2026",
     "deal": "15% off · code GOSTUDIO15 · 🗓 🟢 See deal page",
@@ -11468,32 +10985,6 @@
     ],
     "pricing": "subscription",
     "description": "Golf fitness training app."
-  },
-  {
-    "name": "FiveNotes",
-    "url": "https://www.apptorium.com/fivenotes",
-    "deal": "50% off ($7.99 -> $3.99) · until Dec 7",
-    "codes": [],
-    "ends": "2026-12-07",
-    "discount": 50,
-    "sources": [
-      "mRs-/Black-Friday-Deals",
-      "danmindru/rare-big-deal",
-      "twf-nikhila/Awesome-Black-Friday-Cyber-Monday-deals",
-      "Pimjo/black-friday-deals",
-      "thuongtin/awesome-bfcm-2026",
-      "s1ntoneli/Awesome-Black-Friday-Cyber-Monday-for-Mac-Apps",
-      "gostudio-ai/curated-black-friday-cyber-monday-deals"
-    ],
-    "id": "fivenotes",
-    "category": "Productivity",
-    "subcategory": "Notes & Writing",
-    "platforms": [
-      "mac"
-    ],
-    "pricing": "one-time",
-    "description": "Five quick notes kept in the Mac menu bar.",
-    "headline": "50% off, $7.99 → $3.99"
   },
   {
     "name": "FL Studio (All Plugins)",
@@ -11958,26 +11449,6 @@
     ],
     "pricing": "credits",
     "description": "Cloud render farm for 3D and VFX projects."
-  },
-  {
-    "name": "FoxData",
-    "url": "https://x.com/foxdata_com",
-    "deal": "35% off ASO and Apple Ads plans (new), 25% off annual Growth/Pro (returning), Nov 19 - Dec 7",
-    "codes": [],
-    "ends": "2026-12-07",
-    "discount": 35,
-    "sources": [
-      "https://x.com/foxdata_com/status/2122928256223420466"
-    ],
-    "headline": "35% off ASO and Apple Ads plans for new users",
-    "id": "foxdata",
-    "category": "Marketing & Sales",
-    "subcategory": "Ads, Leads & Outreach",
-    "platforms": [
-      "web"
-    ],
-    "pricing": "subscription",
-    "description": "ASO and Apple Ads analytics platform."
   },
   {
     "name": "Foyer",
@@ -13314,27 +12785,6 @@
     "headline": "Up to 90% off"
   },
   {
-    "name": "Goodhertz",
-    "url": "https://goodhertz.com/",
-    "deal": "35% off every plugin, through Dec 7.",
-    "codes": [],
-    "ends": "2026-12-07",
-    "discount": 35,
-    "sources": [
-      "https://www.reddit.com/r/AudioProductionDeals/comments/1y37dlg/goodhertz_black_friday_sale_up_to_34_off_plugins/"
-    ],
-    "headline": "35% off every plugin",
-    "id": "goodhertz",
-    "category": "Photo, Video & Audio",
-    "subcategory": "Music & Audio Production",
-    "platforms": [
-      "mac",
-      "windows"
-    ],
-    "pricing": "one-time",
-    "description": "Audio effect plugins such as Lossy and Vulf Compressor."
-  },
-  {
     "name": "Google Pixel 10 Pro 256GB",
     "url": "https://www.amazon.co.uk/dp/B0H62T8RPM",
     "deal": "27% off · Price: 789 GBP (RRP 1079 GBP) · Tweet labels it Pixel 11 Pro; 6.3-inch, Obsidian, 256GB and RRP 1079 GBP match Pixel 10 Pro",
@@ -14432,33 +13882,6 @@
     "headline": "Up to 52% off HexClad cookware sets and accessories."
   },
   {
-    "name": "Hexordia",
-    "url": "https://learn.hexordia.com/s/store",
-    "deal": "Hexordia classes (on-demand and virtual live) and class vouchers · HMFA, HDSC, HEWT, HIOT · Ends 11:59 PM ET on Dec 7. · 35% off · Code: 26BF35 · Ends: Dec 07, 2026",
-    "codes": [
-      "26BF35"
-    ],
-    "ends": "2026-12-07",
-    "discount": 35,
-    "sources": [
-      "v3nomtech/infosec-cert-black-friday-2026",
-      "Shashankt255/black-friday-deals-2026",
-      "KevinKaul/black-friday-deals-2026",
-      "thuongtin/awesome-bfcm-2026",
-      "ps-lo/InfoSec-and-Tech-Black-Friday",
-      "Dutchosintguy/osint-black-friday-2026"
-    ],
-    "id": "hexordia",
-    "category": "Learning",
-    "subcategory": "Cybersecurity Certs & Training",
-    "platforms": [
-      "web"
-    ],
-    "pricing": "one-time",
-    "description": "Digital forensics classes, on demand and live, with class vouchers.",
-    "headline": "35% off classes and vouchers"
-  },
-  {
     "name": "Heyy",
     "url": "https://www.heyy.io/pricing",
     "deal": "Two months free with yearly billing Heyy advertises two months of savings on yearly Hobby, Pro, and Ultra subscriptions compared with monthly billing. Annual payment is required. Extra credits, WhatsApp messages, and optional add-ons can cost more; confirm the total and renewal terms..",
@@ -14734,28 +14157,6 @@
     "pricing": "physical",
     "description": "98-inch 4K QLED smart TV with Fire TV built in from Hisense.",
     "headline": "Price: $799"
-  },
-  {
-    "name": "HitPaw",
-    "url": "https://www.hitpaw.com/",
-    "deal": "60% off · Expires: 2026-12-07 · AI video and photo tools. Source: bfstack, checked 16 Nov 2026.",
-    "codes": [],
-    "ends": "2026-12-07",
-    "discount": 60,
-    "sources": [
-      "thuongtin/awesome-bfcm-2026",
-      "OnikurYH/awesome-black-friday-for-creators"
-    ],
-    "id": "hitpaw",
-    "category": "AI Tools",
-    "subcategory": "Image & Video",
-    "platforms": [
-      "mac",
-      "windows"
-    ],
-    "pricing": "subscription",
-    "description": "Uses AI to enhance photo and video quality.",
-    "headline": "60% off AI video and photo tools"
   },
   {
     "name": "HiveCRM",
@@ -15115,31 +14516,6 @@
     ],
     "pricing": "subscription",
     "description": "VPS, dedicated and web hosting in India."
-  },
-  {
-    "name": "HostPapa",
-    "url": "https://www.hostpapa.com/deals/",
-    "deal": "Official /deals (Nov 20): still a live Black Friday, up to 90% off, valid until December 7, 2026 11:59 pm EST. Printed example: Web Hosting Essentials on a 3-year term is $1.25/mo for the first term, then renews at $8.99/mo (baseline example was renews $7.29/mo, disclosed renewal is worse). First-term $1.25 unchanged. VPS-from $2.95 and Dedicated-from $47.96 were not printed in this-run /deals HTML and are not restated. No code (auto at checkout). · Valid until Dec 7, 2026 11:59 pm EST · Ends: 2026-12-07",
-    "codes": [],
-    "ends": "2026-12-07",
-    "discount": 90,
-    "sources": [
-      "Shashankt255/black-friday-deals-2026",
-      "KevinKaul/black-friday-deals-2026",
-      "thuongtin/awesome-bfcm-2026",
-      "labex-labs/black-friday-cyber-monday-deals",
-      "thoughtcook/verified-black-friday",
-      "nick-choudhary/dealsdrop"
-    ],
-    "id": "hostpapa",
-    "category": "Hosting & Cloud",
-    "subcategory": "Web & WordPress Hosting",
-    "platforms": [
-      "web"
-    ],
-    "pricing": "subscription",
-    "description": "Shared, WordPress, VPS and dedicated web hosting.",
-    "headline": "Up to 90% off, hosting from $1.25/mo"
   },
   {
     "name": "HostSailor",
@@ -16014,28 +15390,6 @@
     "headline": "40% off"
   },
   {
-    "name": "Insta360",
-    "url": "https://store.insta360.com/",
-    "deal": "Official sale Nov 19 to Dec 7: 10% off X6 bundles and up to 20% off action and waterproof cameras such as GO 3S; popular bundles can sell out",
-    "codes": [],
-    "ends": "2026-12-07",
-    "discount": 20,
-    "sources": [
-      "thuongtin/awesome-bfcm-2026",
-      "OnikurYH/awesome-black-friday-for-creators",
-      "https://www.insta360.com/blog/tips/best-action-camera-black-friday-deals.html"
-    ],
-    "headline": "Up to 20% off cameras, 10% off X6 bundles",
-    "id": "insta360",
-    "category": "Hardware & Electronics",
-    "subcategory": "Cameras & Drones",
-    "platforms": [
-      "physical"
-    ],
-    "pricing": "physical",
-    "description": "360-degree and action cameras."
-  },
-  {
     "name": "Intego ONE Mac security suite",
     "url": "https://offer.intego.com/MacGMPBBF_g2biyw6xv",
     "deal": "About 50% off · Price: 66 EUR for 2 years · Mac security suite: antimalware protection, firewall and cleanup. Another plan adds a VPN and an iPhone app.",
@@ -16225,29 +15579,6 @@
     ],
     "pricing": "subscription",
     "description": "Stock research and market data platform."
-  },
-  {
-    "name": "Invictus Incident Response",
-    "url": "https://www.invictus-ir.com/academy/plans",
-    "deal": "Invictus Academy cloud incident response training, Standard (labs) and Advanced (labs plus a course) plans · First invoice only: first month on monthly plans, first year on yearly plans. Standard and Advanced plans only, Enterprise excluded. Ends 11:59 PM ET on Dec 7. · 20% off your first invoice · Code: BLACKFRIDAY26 · Ends: Dec 07, 2026",
-    "codes": [
-      "BLACKFRIDAY26"
-    ],
-    "ends": "2026-12-07",
-    "discount": 20,
-    "sources": [
-      "v3nomtech/infosec-cert-black-friday-2026",
-      "thuongtin/awesome-bfcm-2026"
-    ],
-    "id": "invictusincidentresponse",
-    "category": "Learning",
-    "subcategory": "Cybersecurity Certs & Training",
-    "platforms": [
-      "web"
-    ],
-    "pricing": "subscription",
-    "description": "Cloud incident response training with labs and courses.",
-    "headline": "20% off your first invoice"
   },
   {
     "name": "IONOS",
@@ -16459,27 +15790,6 @@
     ],
     "pricing": "subscription",
     "description": "Microsoft 365, Power Platform and Copilot Studio training."
-  },
-  {
-    "name": "iZotope",
-    "url": "https://www.izotope.com/en/shop/deals.html",
-    "deal": "25% off flagship products, other deals from $29 (Ends Dec 7)",
-    "codes": [],
-    "ends": "2026-12-07",
-    "discount": 25,
-    "sources": [
-      "OnikurYH/awesome-black-friday-for-creators"
-    ],
-    "id": "izotope",
-    "category": "Photo, Video & Audio",
-    "subcategory": "Music & Audio Production",
-    "platforms": [
-      "mac",
-      "windows"
-    ],
-    "pricing": "one-time",
-    "description": "Audio repair, mixing and mastering plugins.",
-    "headline": "25% off flagship products, other deals from $29 (Ends Dec 7)"
   },
   {
     "name": "Jackbox Games",
@@ -16756,28 +16066,6 @@
     "pricing": "physical",
     "description": "Open-source KVM over IP device for remote computer control.",
     "headline": "Price: $72.79"
-  },
-  {
-    "name": "Jiggicons",
-    "url": "https://jiggicons.com/?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026#pricing",
-    "deal": "Up to 40% OFF lifetime licences (Personal $79 → $49, Team $199 → $129, Business $499 → $299) · no code needed · 🟢 Nov 23, 2026 - Dec 7, 2026",
-    "codes": [],
-    "ends": "2026-12-07",
-    "discount": 40,
-    "sources": [
-      "twf-nikhila/Awesome-Black-Friday-Cyber-Monday-deals",
-      "thuongtin/awesome-bfcm-2026",
-      "gostudio-ai/curated-black-friday-cyber-monday-deals"
-    ],
-    "id": "jiggicons",
-    "category": "Design",
-    "subcategory": "Icons, Fonts & Illustrations",
-    "platforms": [
-      "web"
-    ],
-    "pricing": "one-time",
-    "description": "Animated SVG icon library with components for many frameworks.",
-    "headline": "Up to 40% OFF lifetime licences (Personal $79 → $49, Team $199 → $129, Business $499 →…"
   },
   {
     "name": "JJC",
@@ -17593,45 +16881,6 @@
     "headline": "Free .ggff.net domain for up to 2 years"
   },
   {
-    "name": "LabEx Pro",
-    "url": "https://labex.io/",
-    "deal": "50% off two years; 30% off one year · Two years: 2026BF50; One year: 2026BF30; ends 2026-12-07",
-    "codes": [
-      "2026BF50",
-      "2026BF30"
-    ],
-    "ends": "2026-12-07",
-    "discount": 50,
-    "sources": [
-      "mRs-/Black-Friday-Deals",
-      "danmindru/rare-big-deal",
-      "twf-nikhila/Awesome-Black-Friday-Cyber-Monday-deals",
-      "Pimjo/black-friday-deals",
-      "dqhieu/black-friday-deals",
-      "v3nomtech/infosec-cert-black-friday-2026",
-      "sprfrkr/awesome-black-friday-for-developers",
-      "Shashankt255/black-friday-deals-2026",
-      "KevinKaul/black-friday-deals-2026",
-      "thuongtin/awesome-bfcm-2026",
-      "labex-labs/black-friday-cyber-monday-deals",
-      "tushargugnani/awesome-black-friday-for-developers",
-      "ps-lo/InfoSec-and-Tech-Black-Friday",
-      "javabuddy/best-black-friday-cyber-monday-deals-for-developers",
-      "greatfrontend/black-friday-cyber-monday-deals",
-      "meSingh/awesome-black-friday-dev-deals",
-      "gostudio-ai/curated-black-friday-cyber-monday-deals"
-    ],
-    "id": "labexpro",
-    "category": "Learning",
-    "subcategory": "Cloud & DevOps Certs",
-    "platforms": [
-      "web"
-    ],
-    "pricing": "subscription",
-    "description": "Hands-on labs for Linux, DevOps, cybersecurity and cloud.",
-    "headline": "50% off 2 years, 30% off 1 year"
-  },
-  {
     "name": "LALAL.AI",
     "url": "https://www.lalal.ai",
     "deal": "Annual PRO 40% off, $108 for year one instead of $180; minute packs also 40% off",
@@ -18109,27 +17358,6 @@
     "pricing": "subscription",
     "description": "Blue team training platform with SOC analyst labs.",
     "headline": "55% off annual VIP, 444.99 PLN → 200.25 PLN"
-  },
-  {
-    "name": "Level Effect",
-    "url": "https://www.leveleffect.com/pricing",
-    "deal": "About 17% off the first year · Adventurer $243.60; Guardian $663.60 · Expires: 2026-12-07 · Vendor advertises 30% off, but that is against monthly billing; against the normal yearly price it is about 17%. Renews at $295 or $805. Listed in…",
-    "codes": [],
-    "ends": "2026-12-07",
-    "discount": 30,
-    "sources": [
-      "thuongtin/awesome-bfcm-2026",
-      "ps-lo/InfoSec-and-Tech-Black-Friday"
-    ],
-    "id": "leveleffect",
-    "category": "Learning",
-    "subcategory": "Cybersecurity Certs & Training",
-    "platforms": [
-      "web"
-    ],
-    "pricing": "subscription",
-    "description": "Cybersecurity training and SOC analyst courses with labs.",
-    "headline": "About 17% off the first year"
   },
   {
     "name": "Levi's India Black Friday Sale",
@@ -18675,26 +17903,6 @@
     "headline": "Price: 29 EUR/year"
   },
   {
-    "name": "Litur",
-    "url": "https://litur.app",
-    "deal": "30% OFF Lifetime, no code needed. Starts on 2026-11-20 · 2026-12-07",
-    "codes": [],
-    "ends": "2026-12-07",
-    "discount": 30,
-    "sources": [
-      "danmindru/rare-big-deal"
-    ],
-    "id": "litur",
-    "category": "Design",
-    "subcategory": "Design & Prototyping Tools",
-    "platforms": [
-      "mac"
-    ],
-    "pricing": "one-time",
-    "description": "Mac color manager for designers and developers.",
-    "headline": "30% off lifetime"
-  },
-  {
     "name": "LiveAgent",
     "url": "https://www.liveagent.com/pricing/",
     "deal": "40% OFF the first year of annual billing with code BLACKFRIDAY40Y (Team $29 $17.40/agent/mo), or 33% OFF 12 months of monthly billing with code BLACKFRIDAY33M ($35 $23.45/agent/mo). Until Dec 15, 2026",
@@ -18762,56 +17970,6 @@
     ],
     "pricing": "one-time",
     "description": "Digital store for PC and console game keys."
-  },
-  {
-    "name": "LocalInbox",
-    "url": "https://localinbox.app",
-    "deal": "50% OFF · BLACKFRIDAY · until Dec 7",
-    "codes": [
-      "BLACKFRIDAY"
-    ],
-    "ends": "2026-12-07",
-    "discount": 50,
-    "sources": [
-      "mRs-/Black-Friday-Deals",
-      "twf-nikhila/Awesome-Black-Friday-Cyber-Monday-deals",
-      "thuongtin/awesome-bfcm-2026",
-      "gostudio-ai/curated-black-friday-cyber-monday-deals"
-    ],
-    "id": "localinbox",
-    "category": "Productivity",
-    "subcategory": "Email & Communication",
-    "platforms": [
-      "mac",
-      "windows",
-      "linux",
-      "ios"
-    ],
-    "pricing": "subscription",
-    "description": "Native email client that unifies accounts with on-device AI sorting and drafts.",
-    "headline": "50% OFF"
-  },
-  {
-    "name": "Loganix",
-    "url": "https://loganix.com/black-friday-sale/",
-    "deal": "10% off sitewide with code BF2026, until Dec 7",
-    "codes": [
-      "BF2026"
-    ],
-    "ends": "2026-12-07",
-    "discount": 10,
-    "sources": [
-      "https://x.com/AdamGSteele/status/2124820271332839887"
-    ],
-    "headline": "10% off sitewide SEO services",
-    "id": "loganix",
-    "category": "Marketing & Sales",
-    "subcategory": "SEO",
-    "platforms": [
-      "web"
-    ],
-    "pricing": "one-time",
-    "description": "Link building, citations and SEO services for agencies and site owners."
   },
   {
     "name": "LogicBalls",
@@ -19057,26 +18215,6 @@
     ],
     "pricing": "physical",
     "description": "Large online retailer of intimate products, lingerie and wellness gear."
-  },
-  {
-    "name": "Lovense",
-    "url": "https://www.lovense.com/",
-    "deal": "Early Black Friday: up to 70% off select toys and 55% off bundles; phase two runs Nov 18-24, deals continue through Dec 7.",
-    "codes": [],
-    "ends": "2026-12-07",
-    "discount": 70,
-    "sources": [
-      "https://www.lovense.com/black-friday-terms-and-conditions"
-    ],
-    "headline": "Up to 70% off select toys and 55% off bundles",
-    "id": "lovense",
-    "category": "Adult (18+)",
-    "subcategory": "Adult Toys & Wellness",
-    "platforms": [
-      "physical"
-    ],
-    "pricing": "physical",
-    "description": "App-controlled intimate wellness devices for solo and long-distance use."
   },
   {
     "name": "Lucete AI Lab",
@@ -19588,28 +18726,6 @@
     "headline": "35% off Supabase, Drizzle and Prisma kits"
   },
   {
-    "name": "Making Sense of Security",
-    "url": "https://payhip.com/MakingSenseofSecurity",
-    "deal": "50% off with code MSOS50 through Dec 7",
-    "codes": [
-      "MSOS50"
-    ],
-    "ends": "2026-12-07",
-    "discount": 50,
-    "sources": [
-      "https://x.com/MSOSecurity/status/2123054271545368739"
-    ],
-    "headline": "50% off",
-    "id": "makingsenseofsecurity",
-    "category": "Security & Privacy",
-    "subcategory": "Privacy & Data Removal",
-    "platforms": [
-      "web"
-    ],
-    "pricing": "one-time",
-    "description": "Security guides, checklists and a phone security course."
-  },
-  {
     "name": "Malwarebytes",
     "url": "https://www.malwarebytes.com/",
     "deal": "Up to 50% OFF Premium & Ultimate plans",
@@ -19872,26 +18988,6 @@
     "description": "In-depth frontend and full-stack courses from expert teachers, formerly Frontend Masters."
   },
   {
-    "name": "Mastering Laravel Testing",
-    "url": "https://masteringlaravel.io/courses/testing?utm_source=dev.express&utm_medium=github&utm_campaign=black-friday-2026",
-    "deal": "$149 instead of $249 · Price: $149 instead of $249 · Expires: 2026-12-07 · Course on testing Laravel applications",
-    "codes": [],
-    "ends": "2026-12-07",
-    "sources": [
-      "thuongtin/awesome-bfcm-2026",
-      "meSingh/awesome-black-friday-dev-deals"
-    ],
-    "id": "masteringlaraveltesting",
-    "category": "Learning",
-    "subcategory": "Programming & Tech",
-    "platforms": [
-      "web"
-    ],
-    "pricing": "one-time",
-    "description": "Video course on testing Laravel applications.",
-    "headline": "$149 instead of $249"
-  },
-  {
     "name": "Mastering Windows Internals",
     "url": "https://gtworek.com/mastering-windows-internals",
     "deal": "zaawansowany kurs o bezpieczeństwie Windows - $249 zamiast $499",
@@ -19968,28 +19064,6 @@
     ],
     "pricing": "subscription",
     "description": "Antivirus with identity and privacy protection."
-  },
-  {
-    "name": "MDash, Markdown to PDF",
-    "url": "https://apps.apple.com/app/apple-store/id6792581826?pt=129192922&ct=bf26-gh-tr&mt=8",
-    "deal": "50% OFF the one-time unlock: $39.99 $19.99, no code needed, Nov 25 - Dec 7, 2026.",
-    "codes": [],
-    "ends": "2026-12-07",
-    "discount": 50,
-    "sources": [
-      "trungdq88/Awesome-Black-Friday-Cyber-Monday",
-      "mRs-/Black-Friday-Deals",
-      "refinism-B/Awesome-Black-Friday-2026-zh"
-    ],
-    "id": "mdashmarkdowntopdf",
-    "category": "Productivity",
-    "subcategory": "Documents & PDFs",
-    "platforms": [
-      "mac"
-    ],
-    "pricing": "one-time",
-    "description": "Mac app that turns Markdown into clean, print-ready PDFs.",
-    "headline": "50% OFF the one-time unlock: $39.99 $19.99, no code needed, Nov 25 - Dec 7, 2026."
   },
   {
     "name": "MDB Bootstrap Pro/Bundle",
@@ -20310,30 +19384,6 @@
     "headline": "10% off any plan"
   },
   {
-    "name": "MicroNotch",
-    "url": "http://micronotch.app",
-    "deal": "Half price, 7.50 GBP with code BF50, until Dec 7",
-    "codes": [
-      "BF50"
-    ],
-    "ends": "2026-12-07",
-    "discount": 50,
-    "sources": [
-      "mRs-/Black-Friday-Deals",
-      "danmindru/rare-big-deal",
-      "https://x.com/godsall_dev/status/2124808262604271637"
-    ],
-    "headline": "50% off, 7.50 GBP",
-    "id": "micronotch",
-    "category": "Mac & Desktop Utilities",
-    "subcategory": "Menu Bar & Dock",
-    "platforms": [
-      "mac"
-    ],
-    "pricing": "one-time",
-    "description": "Mac notch utility with themes and an app launcher."
-  },
-  {
     "name": "Microsoft 365",
     "url": "https://www.microsoft.com/en-us/microsoft-365/buy/compare-all-microsoft-365-products",
     "deal": "Limited-time 30% off: Personal $69.99 first year (reg $99.99) or $6.99 first month, Premium $139.99 first year (reg $199.99) or $13.99 first month. Renews at regular price, cannot be combined with the free trial, no end date given.",
@@ -20453,25 +19503,6 @@
     ],
     "pricing": "one-time",
     "description": "Middle Eastern percussion groove app."
-  },
-  {
-    "name": "Miele Guard L1 AllFloor",
-    "url": "https://evacuumstore.com/products/miele-guard-l1-allfloor",
-    "deal": "Price: $594.30 · Expires: 2026-12-07 · Sale runs Nov 9 to Dec 7, 2026; merchant post from eVacuumStore",
-    "codes": [],
-    "ends": "2026-12-07",
-    "sources": [
-      "thuongtin/awesome-bfcm-2026"
-    ],
-    "id": "mieleguardl1allfloor",
-    "category": "Health & Lifestyle",
-    "subcategory": "Hobbies & Home",
-    "platforms": [
-      "physical"
-    ],
-    "pricing": "physical",
-    "description": "Canister vacuum cleaner from Miele for all floor types.",
-    "headline": "Price: $594.30"
   },
   {
     "name": "MightyBench",
@@ -21393,27 +20424,6 @@
     "headline": "Price: $147.99"
   },
   {
-    "name": "Muletone Audio",
-    "url": "https://www.muletoneaudio.com/",
-    "deal": "Up to 80% off all libraries, through Dec 7.",
-    "codes": [],
-    "ends": "2026-12-07",
-    "discount": 80,
-    "sources": [
-      "https://www.reddit.com/r/AudioProductionDeals/comments/1y3lyk4/muletone_audio_black_friday_sale_up_to_80_off_all/"
-    ],
-    "headline": "Up to 80% off libraries",
-    "id": "muletoneaudio",
-    "category": "Photo, Video & Audio",
-    "subcategory": "Music & Audio Production",
-    "platforms": [
-      "mac",
-      "windows"
-    ],
-    "pricing": "one-time",
-    "description": "Sampled instrument libraries."
-  },
-  {
     "name": "Mycosis",
     "url": "https://store.steampowered.com/app/1879040/Mycosis/",
     "deal": "80% off · Notes: Found on r/GameDeals",
@@ -21816,31 +20826,6 @@
     "pricing": "subscription",
     "description": "Provides long-retention Usenet access, a searchable newsreader and VPN service.",
     "headline": "92% off Usenet and VPN, $1.67/mo for 15 months"
-  },
-  {
-    "name": "NexaPilot",
-    "url": "https://nexapilot.xyz/pricing?utm_source=github&utm_medium=referral&utm_campaign=awesome_bf_2026",
-    "deal": "40% OFF all monthly & yearly plans with code CYBER40 (Starter $19 $11.40/mo or $190 $114/yr, Growth $49 $29.40/mo, Business $99 $59.40/mo). 14-day free trial, no credit card required. Nov 29 – Dec 7, 2026",
-    "codes": [
-      "CYBER40"
-    ],
-    "ends": "2026-12-07",
-    "discount": 40,
-    "sources": [
-      "trungdq88/Awesome-Black-Friday-Cyber-Monday",
-      "twf-nikhila/Awesome-Black-Friday-Cyber-Monday-deals",
-      "thuongtin/awesome-bfcm-2026",
-      "refinism-B/Awesome-Black-Friday-2026-zh"
-    ],
-    "id": "nexapilot",
-    "category": "Business & Finance",
-    "subcategory": "Accounting & Invoicing",
-    "platforms": [
-      "web"
-    ],
-    "pricing": "subscription",
-    "description": "Accounts receivable and payment reminders synced with Xero and QuickBooks.",
-    "headline": "40% OFF all monthly & yearly plans with code CYBER40 (Starter $19 $11.40/mo or $190…"
   },
   {
     "name": "nexos.ai",
@@ -22706,26 +21691,6 @@
     "headline": "60% off first year, $49.99 → $19.99"
   },
   {
-    "name": "Nykaa Pink Friday Sale",
-    "url": "https://www.nykaa.com/",
-    "deal": "Pink Friday beauty sale Nov 27-Dec 7 with up to 60% off, buy-2-get-1 and gift offers. · Ends: Dec 7",
-    "codes": [],
-    "ends": "2026-12-07",
-    "discount": 60,
-    "sources": [
-      "nick-choudhary/dealsdrop"
-    ],
-    "id": "nykaapinkfridaysale",
-    "category": "Hardware & Electronics",
-    "subcategory": "Retailer Sales",
-    "platforms": [
-      "physical"
-    ],
-    "pricing": "physical",
-    "description": "Indian beauty and fashion retailer.",
-    "headline": "Pink Friday beauty sale Nov 27-Dec 7 with up to 60% off, buy-2-get-1 and gift offers."
-  },
-  {
     "name": "Octane Fundamentals",
     "url": "https://www.motionpunk-courses.com/p/octane-fundamentals",
     "deal": "Discount with code BF2026, free updates for life",
@@ -23325,28 +22290,6 @@
     "headline": "20% off"
   },
   {
-    "name": "ORICO",
-    "url": "https://oricotechs.com/pages/black-friday-2026",
-    "deal": "15-20% off NAS and DAS, plus spend-more tiers · Expires: 2026-12-07 · Storage enclosures and small NAS units for homelab builds. No code. Cart-tier discounts do not apply to NAS or enclosures.",
-    "codes": [],
-    "ends": "2026-12-07",
-    "discount": 20,
-    "sources": [
-      "thuongtin/awesome-bfcm-2026",
-      "ps-lo/InfoSec-and-Tech-Black-Friday",
-      "Dutchosintguy/osint-black-friday-2026"
-    ],
-    "id": "orico",
-    "category": "Hardware & Electronics",
-    "subcategory": "Accessories & Peripherals",
-    "platforms": [
-      "physical"
-    ],
-    "pricing": "physical",
-    "description": "NAS, drive enclosures and storage accessories.",
-    "headline": "15 to 20% off NAS and DAS enclosures"
-  },
-  {
     "name": "Orwellix",
     "url": "https://orwellix.com/lifetime-deal?utm_source=awesome-bfcm&utm_medium=deal-directory&utm_campaign=lifetime-deal-2026",
     "deal": "Black Friday Lifetime plan: $468/year (Premium) $249 one-time, with more AI credits, grammar characters and plagiarism words than Premium every month. No code needed. Only 300 deals, until Dec 31, 2026.",
@@ -23578,6 +22521,39 @@
     "pricing": "one-time",
     "description": "Space exploration mystery game built around a time loop.",
     "headline": "59% off"
+  },
+  {
+    "name": "Outlier",
+    "url": "https://outlier.host/pricing/?utm_source=github&utm_medium=deal-list&utm_campaign=holiday-2026",
+    "deal": "50% OFF one-time licence ($39 → $19.50) · code HOLIDAY · 🟢 Dec 6, 2026 - Dec 31, 2026",
+    "codes": [
+      "HOLIDAY"
+    ],
+    "ends": "2026-12-31",
+    "discount": 50,
+    "sources": [
+      "mRs-/Black-Friday-Deals",
+      "danmindru/rare-big-deal",
+      "twf-nikhila/Awesome-Black-Friday-Cyber-Monday-deals",
+      "Pimjo/black-friday-deals",
+      "Shashankt255/black-friday-deals-2026",
+      "thuongtin/awesome-bfcm-2026",
+      "labex-labs/black-friday-cyber-monday-deals",
+      "longseespace/mac-black-friday",
+      "tushargugnani/awesome-black-friday-for-developers",
+      "s1ntoneli/Awesome-Black-Friday-Cyber-Monday-for-Mac-Apps",
+      "nick-choudhary/dealsdrop",
+      "gostudio-ai/curated-black-friday-cyber-monday-deals"
+    ],
+    "id": "outlier",
+    "category": "AI Tools",
+    "subcategory": "Chat & Assistants",
+    "platforms": [
+      "mac"
+    ],
+    "pricing": "one-time",
+    "description": "Private local AI assistant for Apple silicon Macs.",
+    "headline": "One-time purchase $39 → $16.99"
   },
   {
     "name": "Outrigger Cyber Sale",
@@ -23929,49 +22905,6 @@
     "description": "Lightweight wallet for loyalty cards."
   },
   {
-    "name": "Passware Kit Ultimate",
-    "url": "https://www.passware.com/",
-    "deal": "20% off · Expires: 2026-12-07 · 20% off Passware Kit Ultimate, new licenses, renewals and upgrades; code BFCM2026. List price not shown on the banner.",
-    "codes": [
-      "BFCM2026"
-    ],
-    "ends": "2026-12-07",
-    "discount": 20,
-    "sources": [
-      "thuongtin/awesome-bfcm-2026",
-      "Dutchosintguy/osint-black-friday-2026"
-    ],
-    "id": "passwarekitultimate",
-    "category": "Security & Privacy",
-    "subcategory": "Antivirus & Security Suites",
-    "platforms": [
-      "windows"
-    ],
-    "pricing": "one-time",
-    "description": "Password recovery and digital forensics toolkit.",
-    "headline": "20% off"
-  },
-  {
-    "name": "Passwork",
-    "url": "https://passwork.pro/blog/passwork-black-friday-2026/",
-    "deal": "Self-Hosted up to 67% off until Dec 7 plus a gift; Cloud top-ups doubled",
-    "codes": [],
-    "ends": "2026-12-07",
-    "discount": 67,
-    "sources": [
-      "https://x.com/passwork_pro/status/2122691539247784336"
-    ],
-    "headline": "Self-hosted up to 67% off, cloud top-ups doubled",
-    "id": "passwork",
-    "category": "Security & Privacy",
-    "subcategory": "Password Managers",
-    "platforms": [
-      "web"
-    ],
-    "pricing": "subscription",
-    "description": "Business password manager, self-hosted or cloud."
-  },
-  {
     "name": "Paulmi & Harsh Black Friday",
     "url": "https://paulmiandharsh.com/",
     "deal": "Up to 50% off sarees, lehengas and Indian silhouettes.",
@@ -24310,26 +23243,6 @@
     "headline": "55% off annual plans"
   },
   {
-    "name": "pjur",
-    "url": "https://www.pjur.com/",
-    "deal": "30% off almost the entire lubricant range Nov 2 to Dec 7.",
-    "codes": [],
-    "ends": "2026-12-07",
-    "discount": 30,
-    "sources": [
-      "https://www.psynmedia.com/article/black-friday-sex-toy-deals-2026"
-    ],
-    "headline": "30% off most lubricants",
-    "id": "pjur",
-    "category": "Adult (18+)",
-    "subcategory": "Adult Toys & Wellness",
-    "platforms": [
-      "physical"
-    ],
-    "pricing": "physical",
-    "description": "German maker of personal lubricants."
-  },
-  {
     "name": "Placester",
     "url": "https://buff.ly/tkhlhd8",
     "deal": "50% off first year annual or 25% off first 12 months monthly, plus free social and content automation for a year",
@@ -24427,27 +23340,6 @@
     "headline": "$30.99 off"
   },
   {
-    "name": "Plesk",
-    "url": "https://try.plesk.com/coupon",
-    "deal": "50% off Plesk licenses, Nov 23 – Dec 7",
-    "codes": [],
-    "ends": "2026-12-07",
-    "discount": 50,
-    "sources": [
-      "carmentune/best-black-friday-saas-deals"
-    ],
-    "id": "plesk",
-    "category": "Hosting & Cloud",
-    "subcategory": "Web & WordPress Hosting",
-    "platforms": [
-      "linux",
-      "windows"
-    ],
-    "pricing": "subscription",
-    "description": "Web hosting control panel and server management.",
-    "headline": "50% off licenses"
-  },
-  {
     "name": "Plex",
     "url": "https://www.plex.tv",
     "deal": "Black Friday sale with code FANFRIDAY40",
@@ -24468,35 +23360,6 @@
     ],
     "pricing": "subscription",
     "description": "Media server and streaming app."
-  },
-  {
-    "name": "Plomer",
-    "url": "https://plomer.app",
-    "deal": "33% OFF yearly plan with code BLACKFRIDAY2026. $59.99 $41.99. Same plan works on Mac, iOS, IPadOS and WatchOS. Nov 19 - Dec 7, 2026",
-    "codes": [
-      "BLACKFRIDAY2026"
-    ],
-    "ends": "2026-12-07",
-    "discount": 33,
-    "sources": [
-      "trungdq88/Awesome-Black-Friday-Cyber-Monday",
-      "danmindru/rare-big-deal",
-      "twf-nikhila/Awesome-Black-Friday-Cyber-Monday-deals",
-      "Shashankt255/black-friday-deals-2026",
-      "thuongtin/awesome-bfcm-2026",
-      "refinism-B/Awesome-Black-Friday-2026-zh",
-      "gostudio-ai/curated-black-friday-cyber-monday-deals"
-    ],
-    "id": "plomer",
-    "category": "Developer Tools",
-    "subcategory": "Monitoring & Analytics",
-    "platforms": [
-      "mac",
-      "ios"
-    ],
-    "pricing": "subscription",
-    "description": "Website uptime and domain monitoring for Mac, iPhone, iPad and Apple Watch.",
-    "headline": "33% off yearly, $59.99 → $41.99"
   },
   {
     "name": "Plugin Boutique",
@@ -24784,35 +23647,6 @@
     ],
     "pricing": "subscription",
     "description": "Affiliate program tracking and management software."
-  },
-  {
-    "name": "post2all",
-    "url": "https://www.post2all.com/pricing?utm_source=awesome-bfcm&utm_medium=deal-list&utm_campaign=bfcm2026",
-    "deal": "25% OFF the first year of any annual plan with code BFCM25 (Creator $90 $67.50, Business $190 $142.50, Agency $390 $292.50), Nov 18 - Dec 7, 2026",
-    "codes": [
-      "BFCM25"
-    ],
-    "ends": "2026-12-07",
-    "discount": 25,
-    "sources": [
-      "trungdq88/Awesome-Black-Friday-Cyber-Monday",
-      "mRs-/Black-Friday-Deals",
-      "danmindru/rare-big-deal",
-      "Pimjo/black-friday-deals",
-      "dqhieu/black-friday-deals",
-      "thuongtin/awesome-bfcm-2026",
-      "refinism-B/Awesome-Black-Friday-2026-zh",
-      "nick-choudhary/dealsdrop"
-    ],
-    "id": "post2all",
-    "category": "Marketing & Sales",
-    "subcategory": "Social Media",
-    "platforms": [
-      "web"
-    ],
-    "pricing": "subscription",
-    "description": "Social media scheduler for 15 networks that AI agents can draft and post through.",
-    "headline": "25% off first year of annual plans"
   },
   {
     "name": "Postiz",
@@ -25515,26 +24349,6 @@
     "pricing": "one-time",
     "description": "Desktop tool for creating ebooks and publications.",
     "headline": "62% off PubToo lifetime license, until Dec 31."
-  },
-  {
-    "name": "Pulsar",
-    "url": "https://pulsarmac.app/en/#early",
-    "deal": "Launch price $7 · Pro (2 Macs) $7 (regular $14) · Supporter (5 Macs) $14.50 (regular… · Price: $7, $7, $14 · Expires: 2026-12-07 · Pulsar logs performance spikes on your Mac. With Replay, you can go back to a slowdown and see which processes were busiest at the time.",
-    "codes": [],
-    "ends": "2026-12-07",
-    "sources": [
-      "thuongtin/awesome-bfcm-2026",
-      "longseespace/mac-black-friday"
-    ],
-    "id": "pulsar",
-    "category": "Mac & Desktop Utilities",
-    "subcategory": "Files, Storage & System",
-    "platforms": [
-      "mac"
-    ],
-    "pricing": "one-time",
-    "description": "Logs performance spikes on your Mac and replays which processes caused them.",
-    "headline": "Launch price $7"
   },
   {
     "name": "Pulse Audio",
@@ -28335,30 +27149,6 @@
     "description": "Finds and removes personal info, faces and GPS data from images before sharing."
   },
   {
-    "name": "SEA Post Purchase Survey Quiz",
-    "url": "https://seacommerce.io/?utm_source=github&utm_medium=bfcm26&utm_campaign=deal_list#pricing",
-    "deal": "30% OFF any plan for 3 months, limited spots, with code BFCMSEA30: Starter $19 $13.30/mo, Growth $49 $34.30/mo. Enter the code on the Plans page in the app, until Dec 7, 2026",
-    "codes": [
-      "BFCMSEA30"
-    ],
-    "ends": "2026-12-07",
-    "discount": 30,
-    "sources": [
-      "trungdq88/Awesome-Black-Friday-Cyber-Monday",
-      "thuongtin/awesome-bfcm-2026",
-      "refinism-B/Awesome-Black-Friday-2026-zh"
-    ],
-    "id": "seapostpurchasesurveyquiz",
-    "category": "Websites & E-commerce",
-    "subcategory": "Forms & Surveys",
-    "platforms": [
-      "web"
-    ],
-    "pricing": "subscription",
-    "description": "Post-purchase surveys for Shopify stores with automated follow-up workflows.",
-    "headline": "30% off any plan for 3 months"
-  },
-  {
     "name": "Seamless.AI",
     "url": "https://get.seamless.ai/discount",
     "deal": "Up to 28% off annual subscriptions · Real-time B2B contact and company lead search engine.",
@@ -28623,6 +27413,23 @@
     "headline": "14-day free trial"
   },
   {
+    "name": "Sendtern",
+    "url": "https://sendtern.com/pricing?promo=GITHUB30&utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026",
+    "deal": "30% OFF your first month or first year on any paid plan (Hobby $3 → $2.10/mo, Team $10 → $7/mo) · code GITHUB30 · 🟢 Dec 8, 2026 - Jan 31, 2027",
+    "codes": [
+      "GITHUB30"
+    ],
+    "ends": "2027-01-31",
+    "discount": 30,
+    "sources": [
+      "twf-nikhila/Awesome-Black-Friday-Cyber-Monday-deals"
+    ],
+    "id": "sendtern",
+    "category": "Developer Tools",
+    "platforms": [],
+    "headline": "30% OFF your first month or first year on any paid plan (Hobby $3 → $2.10/mo, Team $10…"
+  },
+  {
     "name": "Sendy",
     "url": "https://sendy.co/",
     "deal": "What you get: $14 off Sendy.",
@@ -28715,34 +27522,6 @@
     "pricing": "subscription",
     "description": "Desktop SEO suite for rank tracking, site audits and backlinks.",
     "headline": "82% off"
-  },
-  {
-    "name": "SEO Utils",
-    "url": "https://seoutils.app/?utm_source=tonybf&utm_medium=github&utm_campaign=bf2026",
-    "deal": "20% OFF the Desktop License Key with code BF26: $79 $63.20, one-time payment with a year of updates. Until Dec 7, 2026.",
-    "codes": [
-      "BF26"
-    ],
-    "ends": "2026-12-07",
-    "discount": 20,
-    "sources": [
-      "trungdq88/Awesome-Black-Friday-Cyber-Monday",
-      "mRs-/Black-Friday-Deals",
-      "dqhieu/black-friday-deals",
-      "thuongtin/awesome-bfcm-2026",
-      "longseespace/mac-black-friday",
-      "refinism-B/Awesome-Black-Friday-2026-zh"
-    ],
-    "id": "seoutils",
-    "category": "Marketing & Sales",
-    "subcategory": "SEO",
-    "platforms": [
-      "mac",
-      "windows"
-    ],
-    "pricing": "one-time",
-    "description": "Desktop SEO toolkit for keyword research and Search Console data.",
-    "headline": "Lifetime license, or 20% off regular license"
   },
   {
     "name": "SEO Writing",
@@ -29145,34 +27924,6 @@
     "description": "AI UGC and cinematic ad generator."
   },
   {
-    "name": "ShieldFive",
-    "url": "https://shieldfive.com/pricing?utm_source=github&utm_medium=listing&utm_campaign=mrs-bf-2026",
-    "deal": "Up to 50% off the first year of annual plans · New customers, applied automatically: 1 TB €30, 2 TB €48, 5 TB €115 for the first year, then the normal yearly price. Or 5 TB Lifetime €249 one-time until Nov 30. 30-day full refund. · until Dec 7",
-    "codes": [],
-    "ends": "2026-12-07",
-    "discount": 50,
-    "newCustomersOnly": true,
-    "sources": [
-      "mRs-/Black-Friday-Deals",
-      "Pimjo/black-friday-deals",
-      "dqhieu/black-friday-deals",
-      "thuongtin/awesome-bfcm-2026",
-      "nick-choudhary/dealsdrop"
-    ],
-    "id": "shieldfive",
-    "category": "Security & Privacy",
-    "subcategory": "Secure Email & Storage",
-    "platforms": [
-      "web",
-      "android",
-      "windows",
-      "mac"
-    ],
-    "pricing": "subscription",
-    "description": "Cloud storage that encrypts every file on your device before upload.",
-    "headline": "Up to 50% off the first year of annual plans"
-  },
-  {
     "name": "ShiftApp",
     "url": "https://shiftapp.com/black-friday",
     "deal": "88% off the first 8 months on new Essential monthly orders, then regular monthly pricing. Code BLACKFRIDAY2026 is applied automatically. Ends Dec 12, 2026.",
@@ -29238,26 +27989,6 @@
     "pricing": "one-time",
     "description": "Nuxt starter kit for building and launching a SaaS product.",
     "headline": "50% off"
-  },
-  {
-    "name": "Shockbyte",
-    "url": "https://shockbyte.com",
-    "deal": "Up to 60% off annual game server plans, locked in for life, ends Dec 7",
-    "codes": [],
-    "ends": "2026-12-07",
-    "discount": 60,
-    "sources": [
-      "https://x.com/Shockbyte/status/2124803191380250702"
-    ],
-    "headline": "Up to 60% off annual game servers, locked for life",
-    "id": "shockbyte",
-    "category": "Hosting & Cloud",
-    "subcategory": "VPS & Cloud Servers",
-    "platforms": [
-      "web"
-    ],
-    "pricing": "subscription",
-    "description": "Game server hosting for Minecraft, Rust and 80+ games."
   },
   {
     "name": "Shooting The Blues",
@@ -29511,55 +28242,6 @@
     ],
     "pricing": "one-time",
     "description": "Nevercenter's 3D subdivision surface modeler."
-  },
-  {
-    "name": "Silversea Black Friday",
-    "url": "https://www.silversea.com/",
-    "deal": "Up to 45% off 850+ voyages through 2029; book by Dec 7. · Ends: Dec 7",
-    "codes": [],
-    "ends": "2026-12-07",
-    "discount": 45,
-    "sources": [
-      "nick-choudhary/dealsdrop"
-    ],
-    "id": "silverseablackfriday",
-    "category": "Health & Lifestyle",
-    "subcategory": "Travel & Navigation",
-    "platforms": [
-      "web"
-    ],
-    "pricing": "one-time",
-    "description": "Luxury cruise line sailing to destinations worldwide.",
-    "headline": "Up to 45% off 850+ voyages through 2029"
-  },
-  {
-    "name": "SimpleFill",
-    "url": "https://simplefill.app",
-    "deal": "25% off ($29 → $21.75) · LAUNCH · one-time payment, Standard and Pro plans; Chrome, Firefox, and Edge checkout (Safari is sold on the Mac App Store) · Nov 10 – Dec 7",
-    "codes": [],
-    "ends": "2026-12-07",
-    "discount": 25,
-    "sources": [
-      "mRs-/Black-Friday-Deals",
-      "danmindru/rare-big-deal",
-      "twf-nikhila/Awesome-Black-Friday-Cyber-Monday-deals",
-      "Pimjo/black-friday-deals",
-      "dqhieu/black-friday-deals",
-      "Shashankt255/black-friday-deals-2026",
-      "KevinKaul/black-friday-deals-2026",
-      "thuongtin/awesome-bfcm-2026",
-      "nick-choudhary/dealsdrop",
-      "gostudio-ai/curated-black-friday-cyber-monday-deals"
-    ],
-    "id": "simplefill",
-    "category": "Mac & Desktop Utilities",
-    "subcategory": "Browser Extensions",
-    "platforms": [
-      "browser-extension"
-    ],
-    "pricing": "one-time",
-    "description": "Browser extension for text expansion, AI actions and form filling.",
-    "headline": "25% off, $29 → $21.75 one-time"
   },
   {
     "name": "SimpleStats",
@@ -30186,30 +28868,6 @@
     ],
     "pricing": "subscription",
     "description": "Social media scheduling and analytics."
-  },
-  {
-    "name": "Social0",
-    "url": "https://social0.app/pricing?utm_source=awesome-bfcm&utm_medium=deal-list&utm_campaign=bf2026",
-    "deal": "20% OFF for as long as you stay subscribed with code BLACKFRIDAY: Creator (15 accounts) $29.90 $23.92/mo, Agency (59 accounts) $59.90 $47.92/mo. Nov 24 - Dec 7, 2026",
-    "codes": [
-      "BLACKFRIDAY"
-    ],
-    "ends": "2026-12-07",
-    "discount": 20,
-    "sources": [
-      "trungdq88/Awesome-Black-Friday-Cyber-Monday",
-      "thuongtin/awesome-bfcm-2026",
-      "refinism-B/Awesome-Black-Friday-2026-zh"
-    ],
-    "id": "social0",
-    "category": "Marketing & Sales",
-    "subcategory": "Social Media",
-    "platforms": [
-      "web"
-    ],
-    "pricing": "subscription",
-    "description": "Social media scheduler for X, LinkedIn, Instagram, TikTok and more.",
-    "headline": "20% OFF for as long as you stay subscribed with code BLACKFRIDAY: Creator (15 accounts)…"
   },
   {
     "name": "Social9",
@@ -30848,33 +29506,6 @@
     "headline": "Price: $48/year"
   },
   {
-    "name": "Speakmac",
-    "url": "https://www.speakmac.app/buy?utm_source=github_trungdq88&utm_medium=deal_list&utm_campaign=bf2026",
-    "deal": "35% OFF one-time licenses: $29 $18.85 (1 Mac) / $39 $25.35 (2 Macs), code BF2026 (auto-applied at checkout). Nov 26 - Dec 7, 2026",
-    "codes": [
-      "BF2026"
-    ],
-    "ends": "2026-12-07",
-    "discount": 35,
-    "sources": [
-      "trungdq88/Awesome-Black-Friday-Cyber-Monday",
-      "mRs-/Black-Friday-Deals",
-      "twf-nikhila/Awesome-Black-Friday-Cyber-Monday-deals",
-      "thuongtin/awesome-bfcm-2026",
-      "refinism-B/Awesome-Black-Friday-2026-zh",
-      "gostudio-ai/curated-black-friday-cyber-monday-deals"
-    ],
-    "id": "speakmac",
-    "category": "AI Tools",
-    "subcategory": "Voice & Audio",
-    "platforms": [
-      "mac"
-    ],
-    "pricing": "one-time",
-    "description": "Offline voice dictation for any Mac app, plus local meeting notes.",
-    "headline": "35% OFF one-time licenses: $29 $18.85 (1 Mac) / $39 $25.35 (2 Macs), code BF2026…"
-  },
-  {
     "name": "Special Album",
     "url": "https://specialalbum.com/?utm_source=gostudio-curated-deals&utm_medium=github&utm_campaign=bfcm2026",
     "deal": "25% off all plans · code BLACKFRIDAY25 · 🗓 🟢 See deal page",
@@ -31492,27 +30123,6 @@
     "description": "Interactive game shows for Twitch streams."
   },
   {
-    "name": "Studio WyldFurr",
-    "url": "https://x.com/WyldFurr",
-    "deal": "20% off in the Foundry Marketplace holiday sale, Nov 27 - Dec 7",
-    "codes": [],
-    "ends": "2026-12-07",
-    "discount": 20,
-    "upcoming": true,
-    "sources": [
-      "https://x.com/WyldFurr/status/2124635701291454781"
-    ],
-    "headline": "20% off in the Foundry Marketplace",
-    "id": "studiowyldfurr",
-    "category": "Gaming",
-    "subcategory": "Games & Apps",
-    "platforms": [
-      "web"
-    ],
-    "pricing": "one-time",
-    "description": "Virtual tabletop roleplaying packs for Foundry VTT."
-  },
-  {
     "name": "SUAPP AI",
     "url": "http://suapp.ai",
     "deal": "30% off Pro and Max annual plans, buy 2 get 1 free",
@@ -31682,77 +30292,6 @@
     "pricing": "one-time",
     "description": "Hosted workspace for building and running teams of AI agents.",
     "headline": "Lifetime access from $69"
-  },
-  {
-    "name": "SupaSidebar",
-    "url": "https://supasidebar.com?r=mrs",
-    "deal": "50% off Lifetime · SIDEBARBF50 · one-time purchase · Nov 9 – Dec 7",
-    "codes": [
-      "SIDEBARBF50"
-    ],
-    "ends": "2026-12-07",
-    "discount": 50,
-    "sources": [
-      "trungdq88/Awesome-Black-Friday-Cyber-Monday",
-      "mRs-/Black-Friday-Deals",
-      "danmindru/rare-big-deal",
-      "twf-nikhila/Awesome-Black-Friday-Cyber-Monday-deals",
-      "Pimjo/black-friday-deals",
-      "dqhieu/black-friday-deals",
-      "Shashankt255/black-friday-deals-2026",
-      "thuongtin/awesome-bfcm-2026",
-      "labex-labs/black-friday-cyber-monday-deals",
-      "longseespace/mac-black-friday",
-      "thephux/awesome-ios-black-friday",
-      "fansize/awesome-black-friday",
-      "refinism-B/Awesome-Black-Friday-2026-zh",
-      "s1ntoneli/Awesome-Black-Friday-Cyber-Monday-for-Mac-Apps",
-      "nick-choudhary/dealsdrop",
-      "gostudio-ai/curated-black-friday-cyber-monday-deals"
-    ],
-    "id": "supasidebar",
-    "category": "Mac & Desktop Utilities",
-    "subcategory": "Clipboard, Launchers & Keyboard",
-    "platforms": [
-      "mac"
-    ],
-    "pricing": "one-time",
-    "description": "Arc-style sidebar for any browser to search tabs, bookmarks and Finder files.",
-    "headline": "50% off lifetime"
-  },
-  {
-    "name": "SupaYatta",
-    "url": "https://supayatta.com?ref=mrs",
-    "deal": "65% off Lifetime ($19.99 → $6.99) · YATTADEAL · one-time purchase · Nov 9 – Dec 7",
-    "codes": [
-      "YATTADEAL"
-    ],
-    "ends": "2026-12-07",
-    "discount": 65,
-    "sources": [
-      "trungdq88/Awesome-Black-Friday-Cyber-Monday",
-      "mRs-/Black-Friday-Deals",
-      "danmindru/rare-big-deal",
-      "twf-nikhila/Awesome-Black-Friday-Cyber-Monday-deals",
-      "Pimjo/black-friday-deals",
-      "dqhieu/black-friday-deals",
-      "Shashankt255/black-friday-deals-2026",
-      "thuongtin/awesome-bfcm-2026",
-      "refinism-B/Awesome-Black-Friday-2026-zh",
-      "s1ntoneli/Awesome-Black-Friday-Cyber-Monday-for-Mac-Apps",
-      "nick-choudhary/dealsdrop",
-      "gostudio-ai/curated-black-friday-cyber-monday-deals",
-      "hehachris/awesome-black-friday-for-vibe-coders"
-    ],
-    "id": "supayatta",
-    "category": "Mac & Desktop Utilities",
-    "subcategory": "Menu Bar & Dock",
-    "platforms": [
-      "mac"
-    ],
-    "pricing": "one-time",
-    "description": "Notch alerts on Mac when Claude, Cursor or other AI agents need you.",
-    "headline": "65% off lifetime, $19.99 → $6.99"
   },
   {
     "name": "Super Monitoring",
@@ -32010,31 +30549,6 @@
     ],
     "pricing": "one-time",
     "description": "Vocal alignment and tuning plugins like VocAlign and RePitch."
-  },
-  {
-    "name": "Synthesia",
-    "url": "https://www.synthesia.io/pricing",
-    "deal": "Black Friday and Cyber Week offer: Pro first month as low as $19 (reg $89/mo, $49 during early access), or up to 51% off yearly Pro. New customers and free users only, Nov 23 to Dec 7, 2026.",
-    "codes": [],
-    "ends": "2026-12-07",
-    "discount": 51,
-    "newCustomersOnly": true,
-    "sources": [
-      "thuongtin/awesome-bfcm-2026",
-      "meSingh/awesome-black-friday-dev-deals",
-      "nick-choudhary/dealsdrop",
-      "OnikurYH/awesome-black-friday-for-creators",
-      "https://www.synthesia.io/pricing"
-    ],
-    "headline": "Pro from $19 first month, up to 51% off yearly",
-    "id": "synthesia",
-    "category": "AI Tools",
-    "subcategory": "Image & Video",
-    "platforms": [
-      "web"
-    ],
-    "pricing": "subscription",
-    "description": "AI avatar video maker for training, sales and explainer videos."
   },
   {
     "name": "Synty Store",
@@ -33876,46 +32390,6 @@
     "headline": "50% off new licenses"
   },
   {
-    "name": "TP-Link",
-    "url": "https://www.tp-link.com/us/",
-    "deal": "Black Friday deals on TP-Link and Tapo gear; routers on Amazon from $44.99 with up to $100 off, Deco 7 Pro BE63 Wi-Fi 7 mesh 2-pack $279.99",
-    "codes": [],
-    "ends": "2026-12-07",
-    "sources": [
-      "https://lifehacker.com/tech/tp-link-wi-fi-routers-amazon-early-black-friday-2026"
-    ],
-    "headline": "Routers from $44.99, up to $100 off",
-    "id": "tplink",
-    "category": "Hardware & Electronics",
-    "subcategory": "Accessories & Peripherals",
-    "platforms": [
-      "physical"
-    ],
-    "pricing": "physical",
-    "description": "Routers, mesh Wi-Fi and Tapo smart home devices."
-  },
-  {
-    "name": "Tracktion",
-    "url": "https://www.tracktion.com/",
-    "deal": "Up to 60% off sitewide, through Dec 7.",
-    "codes": [],
-    "ends": "2026-12-07",
-    "discount": 60,
-    "sources": [
-      "https://www.reddit.com/r/AudioProductionDeals/comments/1y24hsb/tracktion_black_friday_sale_40_off_site_wide/"
-    ],
-    "headline": "Up to 60% off sitewide",
-    "id": "tracktion",
-    "category": "Photo, Video & Audio",
-    "subcategory": "Music & Audio Production",
-    "platforms": [
-      "mac",
-      "windows"
-    ],
-    "pricing": "one-time",
-    "description": "Maker of the Waveform DAW and audio plugins."
-  },
-  {
     "name": "Trailback",
     "url": "https://trailback.app/",
     "deal": "$9 lifetime · Price: $9 lifetime · Searchable private memory of computer activity; files, screenshots, images, PDFs, clipboard history; 100% local and offline",
@@ -33993,27 +32467,6 @@
     ],
     "pricing": "subscription",
     "description": "WordPress plugin for translating a site from the front end."
-  },
-  {
-    "name": "TranslateWP",
-    "url": "https://translatewp.ai/black-friday/",
-    "deal": "50% OFF Founders deal. Subscription renewals stay at the discounted rate while the subscription remains active. · 2026-12-07",
-    "codes": [],
-    "ends": "2026-12-07",
-    "discount": 50,
-    "sources": [
-      "danmindru/rare-big-deal",
-      "thuongtin/awesome-bfcm-2026"
-    ],
-    "id": "translatewp",
-    "category": "Websites & E-commerce",
-    "subcategory": "WordPress Themes & Plugins",
-    "platforms": [
-      "wordpress"
-    ],
-    "pricing": "subscription",
-    "description": "AI translation plugin for WordPress with unlimited sites and languages.",
-    "headline": "50% off, kept on renewals"
   },
   {
     "name": "Trayage",
@@ -34637,29 +33090,6 @@
     "pricing": "one-time",
     "description": "Narrative underwater adventure game.",
     "headline": "92% off"
-  },
-  {
-    "name": "Undersleep",
-    "url": "https://apps.apple.com/app/apple-store/id6803688584?pt=129192922&ct=bf26-gh-tr&mt=8",
-    "deal": "Black Friday: 50% OFF the one-time unlock: $24.99 $12.49 US, local prices vary. No code required. November 25 – December 7, 2026.",
-    "codes": [],
-    "ends": "2026-12-07",
-    "discount": 50,
-    "sources": [
-      "trungdq88/Awesome-Black-Friday-Cyber-Monday",
-      "mRs-/Black-Friday-Deals",
-      "thuongtin/awesome-bfcm-2026",
-      "refinism-B/Awesome-Black-Friday-2026-zh"
-    ],
-    "id": "undersleep",
-    "category": "Health & Lifestyle",
-    "subcategory": "Health & Mental Wellbeing",
-    "platforms": [
-      "ios"
-    ],
-    "pricing": "one-time",
-    "description": "Shows your sleep debt over two weeks from Apple Health data.",
-    "headline": "Black Friday: 50% OFF the one-time unlock: $24.99 $12.49 US, local prices vary"
   },
   {
     "name": "Unity Asset Store",
@@ -35327,25 +33757,6 @@
     "description": "Camera lenses and flashes."
   },
   {
-    "name": "Viome",
-    "url": "https://www.viome.com",
-    "deal": "$120 off Full Body Intelligence, $90 off Food Allergy, $70 off Gut Intelligence, ends Dec 7",
-    "codes": [],
-    "ends": "2026-12-07",
-    "sources": [
-      "https://x.com/MyViome/status/2124564706362859722"
-    ],
-    "headline": "Up to $120 off health tests",
-    "id": "viome",
-    "category": "Health & Lifestyle",
-    "subcategory": "Health & Mental Wellbeing",
-    "platforms": [
-      "physical"
-    ],
-    "pricing": "physical",
-    "description": "At-home gut and full body health tests."
-  },
-  {
     "name": "Viral Audio",
     "url": "https://viral-audio.com/",
     "deal": "30% off all Kontakt libraries.",
@@ -35887,26 +34298,6 @@
     "headline": "37% off"
   },
   {
-    "name": "We-Vibe",
-    "url": "https://www.we-vibe.com/",
-    "deal": "Black Friday: up to 50% off toys, sets and advent calendars, plus a free toy on orders over $199; through Dec 7.",
-    "codes": [],
-    "ends": "2026-12-07",
-    "discount": 50,
-    "sources": [
-      "https://www.wired.com/story/we-vibe-discount-code/"
-    ],
-    "headline": "Up to 50% off toys and sets, free toy on orders over $199",
-    "id": "wevibe",
-    "category": "Adult (18+)",
-    "subcategory": "Adult Toys & Wellness",
-    "platforms": [
-      "physical"
-    ],
-    "pricing": "physical",
-    "description": "Couples and solo intimate wellness devices with app control."
-  },
-  {
     "name": "WebAppick",
     "url": "https://webappick.com",
     "deal": "Up to 60% off",
@@ -36252,46 +34643,6 @@
     "description": "Windows PC tools like Wise Care 365 Pro."
   },
   {
-    "name": "Wishbar",
-    "url": "https://wishbar.app/black-friday",
-    "deal": "Half price, pay once (correction: the regular Solo price is $39, not $29). Solo (1 Mac) $39 to $19, Personal (2 Macs) $49 to $24, Family (5 Macs) $69 to $34. About 51% off. 7-day free trial. Until Dec 7, 2026.",
-    "codes": [],
-    "ends": "2026-12-07",
-    "discount": 51,
-    "sources": [
-      "trungdq88/Awesome-Black-Friday-Cyber-Monday",
-      "mRs-/Black-Friday-Deals",
-      "danmindru/rare-big-deal",
-      "twf-nikhila/Awesome-Black-Friday-Cyber-Monday-deals",
-      "Pimjo/black-friday-deals",
-      "dqhieu/black-friday-deals",
-      "Shashankt255/black-friday-deals-2026",
-      "KevinKaul/black-friday-deals-2026",
-      "thuongtin/awesome-bfcm-2026",
-      "labex-labs/black-friday-cyber-monday-deals",
-      "longseespace/mac-black-friday",
-      "thephux/awesome-ios-black-friday",
-      "carmentune/best-black-friday-saas-deals",
-      "imrishit98/Black-Friday-and-Cyber-Monday-Deals",
-      "refinism-B/Awesome-Black-Friday-2026-zh",
-      "s1ntoneli/Awesome-Black-Friday-Cyber-Monday-for-Mac-Apps",
-      "meSingh/awesome-black-friday-dev-deals",
-      "nick-choudhary/dealsdrop",
-      "gostudio-ai/curated-black-friday-cyber-monday-deals",
-      "https://wishbar.app/black-friday"
-    ],
-    "headline": "About 51% off, 1 Mac $39 → $19",
-    "vendor": true,
-    "id": "wishbar",
-    "category": "Mac & Desktop Utilities",
-    "subcategory": "Menu Bar & Dock",
-    "platforms": [
-      "mac"
-    ],
-    "pricing": "one-time",
-    "description": "Mac menu bar app that builds live widgets from plain English requests."
-  },
-  {
     "name": "Wix",
     "url": "https://www.wix.com/lp-en/website-builder",
     "deal": "Up to 50% off selected Premium plans (Light, Core, Business, Business Elite); discount varies by plan, billing and location. New premium purchases",
@@ -36405,33 +34756,6 @@
     "headline": "Price: $59.99"
   },
   {
-    "name": "Workspaces 2",
-    "url": "https://www.apptorium.com/workspaces",
-    "deal": "50% off ($19.99 -> $9.99) · until Dec 7",
-    "codes": [],
-    "ends": "2026-12-07",
-    "discount": 50,
-    "sources": [
-      "mRs-/Black-Friday-Deals",
-      "danmindru/rare-big-deal",
-      "twf-nikhila/Awesome-Black-Friday-Cyber-Monday-deals",
-      "Pimjo/black-friday-deals",
-      "thuongtin/awesome-bfcm-2026",
-      "longseespace/mac-black-friday",
-      "s1ntoneli/Awesome-Black-Friday-Cyber-Monday-for-Mac-Apps",
-      "gostudio-ai/curated-black-friday-cyber-monday-deals"
-    ],
-    "id": "workspaces2",
-    "category": "Mac & Desktop Utilities",
-    "subcategory": "Clipboard, Launchers & Keyboard",
-    "platforms": [
-      "mac"
-    ],
-    "pricing": "one-time",
-    "description": "Project launcher that opens a set of files, folders, websites and apps in one click.",
-    "headline": "50% off, $19.99 → $9.99"
-  },
-  {
     "name": "World Radio League",
     "url": "https://x.com/WorldRadioLeag",
     "deal": "Lifetime VIP $695 instead of $895",
@@ -36522,28 +34846,6 @@
     "pricing": "subscription",
     "description": "MCP server that lets an AI agent act across all your computers.",
     "headline": "50% off yearly, Pro $144 → $72/yr"
-  },
-  {
-    "name": "WP Data Access",
-    "url": "https://wpdataaccess.com/pricing/",
-    "deal": "50% off. Nov 20 to Dec 7",
-    "codes": [
-      "BFCM2026"
-    ],
-    "ends": "2026-12-07",
-    "discount": 50,
-    "sources": [
-      "https://www.engagebay.com/blog/black-friday-saas-deals/"
-    ],
-    "headline": "50% off",
-    "id": "wpdataaccess",
-    "category": "Websites & E-commerce",
-    "subcategory": "WordPress Themes & Plugins",
-    "platforms": [
-      "wordpress"
-    ],
-    "pricing": "subscription",
-    "description": "WordPress plugin for data tables, apps and charts."
   },
   {
     "name": "WP Films",
@@ -37319,32 +35621,6 @@
     "headline": "55% off Zen Mode lifetime license."
   },
   {
-    "name": "ZenJournal",
-    "url": "https://thezenjournal.com",
-    "deal": "40% OFF, until December 7, 2026. US pricing: Lifetime $99.99 $59.99 USD with code ZEN40LIFE, first year of Yearly $29.99 $17.99 USD with code ZEN40 (new and lapsed subscribers). Local prices vary.",
-    "codes": [
-      "ZEN40LIFE",
-      "ZEN40"
-    ],
-    "ends": "2026-12-07",
-    "discount": 40,
-    "sources": [
-      "trungdq88/Awesome-Black-Friday-Cyber-Monday",
-      "mRs-/Black-Friday-Deals",
-      "thuongtin/awesome-bfcm-2026",
-      "refinism-B/Awesome-Black-Friday-2026-zh"
-    ],
-    "id": "zenjournal",
-    "category": "Productivity",
-    "subcategory": "Notes & Writing",
-    "platforms": [
-      "ios"
-    ],
-    "pricing": "subscription",
-    "description": "Minimalist journal for thoughts, voice notes and photos on one timeline.",
-    "headline": "40% OFF, until December 7, 2026"
-  },
-  {
     "name": "Zenni Black Friday",
     "url": "https://www.zennioptical.com/",
     "deal": "Up to 30% off your order with code BFS. · Code: BFS",
@@ -37385,28 +35661,6 @@
     ],
     "pricing": "one-time",
     "description": "Mac dictation app that cleans filler words and punctuation in any app."
-  },
-  {
-    "name": "Zero-Point Security",
-    "url": "https://www.zeropointsecurity.co.uk/courses",
-    "deal": "Get up to 40% off. · CRTO, CRTL · 30% - 40% off · Code: auto · Ends: Dec 07, 2026",
-    "codes": [],
-    "ends": "2026-12-07",
-    "discount": 40,
-    "sources": [
-      "v3nomtech/infosec-cert-black-friday-2026",
-      "thuongtin/awesome-bfcm-2026",
-      "ps-lo/InfoSec-and-Tech-Black-Friday"
-    ],
-    "id": "zeropointsecurity",
-    "category": "Learning",
-    "subcategory": "Cybersecurity Certs & Training",
-    "platforms": [
-      "web"
-    ],
-    "pricing": "one-time",
-    "description": "Red team training courses, including CRTO.",
-    "headline": "40% off courses"
   },
   {
     "name": "ZeroDirs",
@@ -37451,31 +35705,6 @@
     "pricing": "subscription",
     "description": "Budget VPS hosting billed yearly.",
     "headline": "VPS from $12.90/year"
-  },
-  {
-    "name": "ZipWP",
-    "url": "https://zipwp.com/black-friday/",
-    "deal": "Up to 47% off all plans, from $79 · Automatically applied at checkout · Nov 5 – Dec 7",
-    "codes": [],
-    "ends": "2026-12-07",
-    "discount": 47,
-    "sources": [
-      "mRs-/Black-Friday-Deals",
-      "danmindru/rare-big-deal",
-      "Shashankt255/black-friday-deals-2026",
-      "thuongtin/awesome-bfcm-2026",
-      "labex-labs/black-friday-cyber-monday-deals",
-      "nick-choudhary/dealsdrop"
-    ],
-    "id": "zipwp",
-    "category": "Websites & E-commerce",
-    "subcategory": "Website Builders & No-Code",
-    "platforms": [
-      "web"
-    ],
-    "pricing": "subscription",
-    "description": "AI WordPress site builder with hosting, domain and email.",
-    "headline": "Up to 47% off all plans, from $79"
   },
   {
     "name": "Zmina",

@@ -2,13 +2,13 @@
 
 [All categories](../README.md) · [Browse on the website](https://bf26-deals.pages.dev/c/security-privacy/) · [Suggest a deal](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/new?template=deal.yml)
 
-**55 live deals**, 12 with promo codes. Biggest discounts first. Last built 2026-12-07.
+**51 live deals**, 10 with promo codes. Biggest discounts first. Last built 2026-12-08.
 
 - [VPN](#vpn) (18)
-- [Password Managers](#password-managers) (5)
-- [Antivirus & Security Suites](#antivirus--security-suites) (18)
-- [Privacy & Data Removal](#privacy--data-removal) (8)
-- [Secure Email & Storage](#secure-email--storage) (6)
+- [Password Managers](#password-managers) (4)
+- [Antivirus & Security Suites](#antivirus--security-suites) (17)
+- [Privacy & Data Removal](#privacy--data-removal) (7)
+- [Secure Email & Storage](#secure-email--storage) (5)
 
 ## VPN
 
@@ -38,7 +38,6 @@
 | Product | What it is | Offer | Code | Ends | |
 |---|---|---|---|---|---|
 | <img src="https://www.google.com/s2/favicons?domain=zurl.co&sz=32" width="16" height="16" alt=""> [XenArmor](https://zurl.co/KbV2i) | Password recovery and Windows security software. | Up to 90% off plus an extra 30% off |  |  | [details](https://bf26-deals.pages.dev/deal/xenarmor/) |
-| <img src="https://www.google.com/s2/favicons?domain=passwork.pro&sz=32" width="16" height="16" alt=""> [Passwork](https://passwork.pro/blog/passwork-black-friday-2026/) | Business password manager, self-hosted or cloud. | Self-hosted up to 67% off, cloud top-ups doubled |  | Dec 7 | [details](https://bf26-deals.pages.dev/deal/passwork/) |
 | <img src="https://www.google.com/s2/favicons?domain=roboform.com&sz=32" width="16" height="16" alt=""> [RoboForm](https://roboform.com/) | Cross-platform password manager with form filling. | 64% off annual |  |  | [details](https://bf26-deals.pages.dev/deal/roboform/) |
 | <img src="https://www.google.com/s2/favicons?domain=nordpass.com&sz=32" width="16" height="16" alt=""> [NordPass](https://nordpass.com/black-friday/) | Password and passkey manager with autofill. | Up to 50% off plus 3 extra months | `BF20OFF` | Dec 9 | [details](https://bf26-deals.pages.dev/deal/nordpass/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.dashlane.com&sz=32" width="16" height="16" alt=""> [Dashlane](https://www.dashlane.com/pricing) | Password manager with passkeys, secure sharing and dark web monitoring. | 25% off Premium, $4.06/mo |  |  | [details](https://bf26-deals.pages.dev/deal/dashlane/) |
@@ -62,7 +61,6 @@
 | <img src="https://www.google.com/s2/favicons?domain=scanify.to&sz=32" width="16" height="16" alt=""> [Scanify](https://scanify.to/pricing?ref=Awesome-Black-Friday-Cyber-Monday) | Scores links, files, QR codes and IPs using 95+ antivirus engines and a sandbox. | 50% off lifetime Pro, $29 → $14.50 | `BLACKFRIDAY` `BFPRO` | Dec 9 | [details](https://bf26-deals.pages.dev/deal/scanify/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.vulnsy.com&sz=32" width="16" height="16" alt=""> [Vulnsy](https://www.vulnsy.com/) | Vulnerability scanning and security testing platform. | 50% off Pro for 6 months | `BLACKFRIDAY` | Dec 31 | [details](https://bf26-deals.pages.dev/deal/vulnsy/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.exploitpack.com&sz=32" width="16" height="16" alt=""> [Exploit Pack](https://www.exploitpack.com/products/exploit-pack) | Exploit development and penetration testing framework with 46,000+ exploits. | 20% off plus lifetime upgrade, €1,200 → €960 | `LIFETIME` |  | [details](https://bf26-deals.pages.dev/deal/exploitpack/) |
-| <img src="https://www.google.com/s2/favicons?domain=www.passware.com&sz=32" width="16" height="16" alt=""> [Passware Kit Ultimate](https://www.passware.com/) | Password recovery and digital forensics toolkit. | 20% off | `BFCM2026` | Dec 7 | [details](https://bf26-deals.pages.dev/deal/passwarekitultimate/) |
 | <img src="https://www.google.com/s2/favicons?domain=x.com&sz=32" width="16" height="16" alt=""> [Alias Robotics CSI PRO](https://x.com/AliasRobotics) | Cybersecurity AI for security testing. | Monthly 350 → 199 EUR first month | `BLACKFRIDAY` `BLACKYEAR` |  | [details](https://bf26-deals.pages.dev/deal/aliasroboticscsipro/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.malwarebytes.com&sz=32" width="16" height="16" alt=""> [Malwarebytes Black Friday](https://www.malwarebytes.com/black-friday) | Antivirus and malware protection with an optional VPN. | Standard for $29.99 (3 devices) or Plus with VPN for $39.99 for the first year. ($29.99) |  |  | [details](https://bf26-deals.pages.dev/deal/malwarebytesblackfriday/) |
 
@@ -74,7 +72,6 @@
 | <img src="https://www.google.com/s2/favicons?domain=adguard.com&sz=32" width="16" height="16" alt=""> [AdGuard Family Plan](https://adguard.com/) | Ad blocker and tracker protection for every device in the family. | 91% off lifetime, $169.99 → $14.97 |  |  | [details](https://bf26-deals.pages.dev/deal/adguardfamilyplan/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.neowin.net&sz=32" width="16" height="16" alt=""> [AdGuard Family Plan lifetime](https://www.neowin.net/deals/early-black-friday-deal-a-lifetime-of-adguard-family-at-91-off/) | Ad and tracker blocker for all your family's devices. | 91% off lifetime family plan, $169.99 → $14.97 |  |  | [details](https://bf26-deals.pages.dev/deal/adguardfamilyplanlifetime/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.aura.com&sz=32" width="16" height="16" alt=""> [Aura Identity Protection](https://www.aura.com/) | Identity theft protection with credit monitoring and insurance. | Up to 66% off, individual from $8/mo |  |  | [details](https://bf26-deals.pages.dev/deal/auraidentityprotection/) |
-| <img src="https://www.google.com/s2/favicons?domain=payhip.com&sz=32" width="16" height="16" alt=""> [Making Sense of Security](https://payhip.com/MakingSenseofSecurity) | Security guides, checklists and a phone security course. | 50% off | `MSOS50` | Dec 7 | [details](https://bf26-deals.pages.dev/deal/makingsenseofsecurity/) |
 | <img src="https://www.google.com/s2/favicons?domain=x.com&sz=32" width="16" height="16" alt=""> [Psylo](https://x.com/psylo_app) | Privacy-focused web browser for iPhone and iPad. | Up to 50% off an annual subscription |  |  | [details](https://bf26-deals.pages.dev/deal/psylo/) |
 | <img src="https://www.google.com/s2/favicons?domain=get.optery.com&sz=32" width="16" height="16" alt=""> [Optery](https://get.optery.com/promo) | Removes your personal data from people search sites. | 20% off, plus 17% off annual plans | `FALL2026` |  | [details](https://bf26-deals.pages.dev/deal/optery/) |
 | <img src="https://www.google.com/s2/favicons?domain=apps.apple.com&sz=32" width="16" height="16" alt=""> [Scrub Before Send](https://apps.apple.com/us/app/scrub-before-send/id6807475333) | Finds and removes personal info, faces and GPS data from images before sharing. | $7.99 instead of $12.99 |  |  | [details](https://bf26-deals.pages.dev/deal/scrubbeforesend/) |
@@ -86,6 +83,5 @@
 | <img src="https://www.google.com/s2/favicons?domain=proton.me&sz=32" width="16" height="16" alt=""> [Proton](https://proton.me) | Encrypted email, VPN, password manager and cloud storage. | 50% off 1-year Mail Plus and Unlimited | `BF2026NEW` |  | [details](https://bf26-deals.pages.dev/deal/proton/) |
 | <img src="https://www.google.com/s2/favicons?domain=proton.me&sz=32" width="16" height="16" alt=""> [Proton Mail](https://proton.me/mail/black-friday) | End-to-end encrypted email and calendar based in Switzerland. | 50% off annual plan | `BF2026NEW` |  | [details](https://bf26-deals.pages.dev/deal/protonmail/) |
 | <img src="https://www.google.com/s2/favicons?domain=proton.me&sz=32" width="16" height="16" alt=""> [Proton Unlimited](https://proton.me/pricing) | Bundle of Proton Mail, VPN, Drive and Pass with end-to-end encryption. | 50% off 1-year plan, $6.49/mo |  |  | [details](https://bf26-deals.pages.dev/deal/protonunlimited/) |
-| <img src="https://www.google.com/s2/favicons?domain=shieldfive.com&sz=32" width="16" height="16" alt=""> [ShieldFive](https://shieldfive.com/pricing?utm_source=github&utm_medium=listing&utm_campaign=mrs-bf-2026) | Cloud storage that encrypts every file on your device before upload. | Up to 50% off the first year of annual plans |  | Dec 7 | [details](https://bf26-deals.pages.dev/deal/shieldfive/) |
 | <img src="https://www.google.com/s2/favicons?domain=apps.apple.com&sz=32" width="16" height="16" alt=""> [Vault: Photos, Videos & Files](https://apps.apple.com/us/app/vault-photos-videos-files/id6826777976) | Encrypted offline photo and file vault with no ads or tracking. | 50% off Lifetime Pro |  |  | [details](https://bf26-deals.pages.dev/deal/vault/) |
 | <img src="https://www.google.com/s2/favicons?domain=now.getproton.me&sz=32" width="16" height="16" alt=""> [Proton Workspace](https://now.getproton.me/4fqhzkz1ve4y-ojmzz6) | Encrypted email, calendar, drive and VPN for businesses. | 40% off all annual subscriptions |  |  | [details](https://bf26-deals.pages.dev/deal/protonworkspace/) |
