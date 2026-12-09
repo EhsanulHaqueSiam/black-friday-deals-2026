@@ -2,11 +2,11 @@
 
 [All categories](../README.md) · [Browse on the website](https://bf26-deals.pages.dev/c/design/) · [Suggest a deal](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/new?template=deal.yml)
 
-**54 live deals**, 20 with promo codes. Biggest discounts first. Last built 2026-12-08.
+**52 live deals**, 20 with promo codes. Biggest discounts first. Last built 2026-12-09.
 
 - [UI Kits & Templates](#ui-kits--templates) (11)
 - [Icons, Fonts & Illustrations](#icons-fonts--illustrations) (3)
-- [Design & Prototyping Tools](#design--prototyping-tools) (22)
+- [Design & Prototyping Tools](#design--prototyping-tools) (20)
 - [Mockups & Screenshots](#mockups--screenshots) (1)
 - [Stock Photos, Video & Music](#stock-photos-video--music) (16)
 - [More](#more) (1)
@@ -39,13 +39,11 @@
 
 | Product | What it is | Offer | Code | Ends | |
 |---|---|---|---|---|---|
-| <img src="https://www.google.com/s2/favicons?domain=flowdraw.com&sz=32" width="16" height="16" alt=""> [FlowDraw](https://flowdraw.com/black-friday) | AI diagram and whiteboard tool that turns prompts and documents into diagrams. | Up to 80% OFF lifetime plans, no code needed |  | Dec 8 | [details](https://bf26-deals.pages.dev/deal/flowdraw/) |
 | <img src="https://www.google.com/s2/favicons?domain=x.com&sz=32" width="16" height="16" alt=""> [Ripplix](https://x.com/ripplix_) | Motion design references with AI prompts, Figma plugin and MCP server. | 70% off lifetime Pro for motion design references |  |  | [details](https://bf26-deals.pages.dev/deal/ripplix/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.mockplus.com&sz=32" width="16" height="16" alt=""> [Mockplus](https://www.mockplus.com/black-friday-deals-2026) | Prototyping and design collaboration tools. | Up to 60% off all products |  |  | [details](https://bf26-deals.pages.dev/deal/mockplus/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.microspot.com&sz=32" width="16" height="16" alt=""> [MacDraft Pro](https://www.microspot.com/) | 2D CAD and drafting app for Mac for floor plans and technical drawings. | What you get: 55% off MacDraft Pro. |  |  | [details](https://bf26-deals.pages.dev/deal/macdraftpro/) |
 | <img src="https://www.google.com/s2/favicons?domain=briefpic.app&sz=32" width="16" height="16" alt=""> [BriefPic](https://briefpic.app/en/trial?utm_source=mrs-deals&utm_medium=directory&utm_campaign=holiday2026) | Browser tool to make printable gift certificates, menus and table tents. | 50% off the one-time Starter Pack, $3.99 to $1.99 | `XMAS50` | Dec 25 | [details](https://bf26-deals.pages.dev/deal/briefpic/) |
 | <img src="https://www.google.com/s2/favicons?domain=codia.ai&sz=32" width="16" height="16" alt=""> [Codia](https://codia.ai/ai-ui-design-generator) | AI Figma plugins for screenshot to design, UI generation and slides. | Up to 50% off upgrades, slide plugin $120 for year one |  |  | [details](https://bf26-deals.pages.dev/deal/codia/) |
-| <img src="https://www.google.com/s2/favicons?domain=hyper3d.ai&sz=32" width="16" height="16" alt=""> [Hyper3D Rodin](https://hyper3d.ai/) | AI generator that turns text and images into 3D models. | 50% off the first year of Creator or Business |  | Dec 8 | [details](https://bf26-deals.pages.dev/deal/hyper3drodin/) |
 | <img src="https://www.google.com/s2/favicons?domain=lottiefiles.com&sz=32" width="16" height="16" alt=""> [LottieFiles](https://lottiefiles.com/pricing?utm_source=dev.express&utm_medium=github&utm_campaign=black-friday-2026) | Platform for creating, editing and shipping Lottie animations. | 50% off the Individual plan, billed annually |  |  | [details](https://bf26-deals.pages.dev/deal/lottiefiles/) |
 | <img src="https://www.google.com/s2/favicons?domain=designtech.so&sz=32" width="16" height="16" alt=""> [QuickTools](https://designtech.so/) | Set of design utilities from DesignTech. | What you get: 50% off QuickTools. |  |  | [details](https://bf26-deals.pages.dev/deal/quicktools/) |
 | <img src="https://www.google.com/s2/favicons?domain=crafttor.com&sz=32" width="16" height="16" alt=""> [Crafttor](https://crafttor.com/pricing) | Figma plugins for motion, image and PSD import, and audio. | Up to 40% off design plugins and motion tools | `BLACKFRIDAY25` `BLACKFRIDAY30` `BLACKFRIDAY40` |  | [details](https://bf26-deals.pages.dev/deal/crafttor/) |

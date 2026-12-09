@@ -2,12 +2,12 @@
 
 [All categories](../README.md) · [Browse on the website](https://bf26-deals.pages.dev/c/photo-video-audio/) · [Suggest a deal](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/new?template=deal.yml)
 
-**91 live deals**, 21 with promo codes. Biggest discounts first. Last built 2026-12-08.
+**89 live deals**, 21 with promo codes. Biggest discounts first. Last built 2026-12-09.
 
-- [Video Editing](#video-editing) (13)
+- [Video Editing](#video-editing) (12)
 - [Screen Recording](#screen-recording) (8)
 - [Photo Editing](#photo-editing) (16)
-- [Music & Audio Production](#music--audio-production) (42)
+- [Music & Audio Production](#music--audio-production) (41)
 - [Podcasts & Transcription](#podcasts--transcription) (12)
 
 ## Video Editing
@@ -26,7 +26,6 @@
 | <img src="https://www.google.com/s2/favicons?domain=www.cutbay.ai&sz=32" width="16" height="16" alt=""> [CutBay](https://www.cutbay.ai/) | AI video editor for cutting and repurposing video clips. | 30% off all plans | `CUTBAY30` | Dec 31 | [details](https://bf26-deals.pages.dev/deal/cutbay/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.doza.ai&sz=32" width="16" height="16" alt=""> [Doza Assist](https://www.doza.ai) | AI story editing assistant and multicam auto editing for Final Cut Pro. | 30% off Assist and Cuts, 30% off Studio year one |  |  | [details](https://bf26-deals.pages.dev/deal/dozaassist/) |
 | <img src="https://www.google.com/s2/favicons?domain=fast-video-frame-grabber.codystools.online&sz=32" width="16" height="16" alt=""> [Fast Video Frame Grabber](https://fast-video-frame-grabber.codystools.online/?utm_source=github&utm_medium=listing&utm_campaign=blackfriday&utm_content=awesome-black-friday) | Steps through videos frame by frame and saves exact frames as full-resolution images. | 30% off, $19 → $13.30 one-time | `BLACKFRIDAY30` | Dec 15 | [details](https://bf26-deals.pages.dev/deal/fastvideoframegrabber/) |
-| <img src="https://www.google.com/s2/favicons?domain=filmora.wondershare.com&sz=32" width="16" height="16" alt=""> [Filmora](https://filmora.wondershare.com/sales-promotion.html) | Desktop and mobile video editor with templates and effects. | Up to 30% off (Ends Dec 8) |  | Dec 8 | [details](https://bf26-deals.pages.dev/deal/filmora/) |
 
 ## Screen Recording
 
@@ -98,7 +97,6 @@
 | <img src="https://www.google.com/s2/favicons?domain=apps.apple.com&sz=32" width="16" height="16" alt=""> [Mid East Drummer](https://apps.apple.com/app/id1326542395) | Middle Eastern percussion groove app. | 30% off |  |  | [details](https://bf26-deals.pages.dev/deal/mideastdrummer/) |
 | <img src="https://www.google.com/s2/favicons?domain=viral-audio.com&sz=32" width="16" height="16" alt=""> [Viral Audio](https://viral-audio.com/) | Kontakt instrument libraries. | 30% off all libraries |  |  | [details](https://bf26-deals.pages.dev/deal/viralaudio/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.voidandvista.com&sz=32" width="16" height="16" alt=""> [Void & Vista](https://www.voidandvista.com/en-us/blogs/news/black-friday-2026-30-off) | Sample packs and sound design tools. | 30% off everything |  | Dec 18 | [details](https://bf26-deals.pages.dev/deal/voidvista/) |
-| <img src="https://www.google.com/s2/favicons?domain=www.soundradix.com&sz=32" width="16" height="16" alt=""> [Sound Radix](https://www.soundradix.com/shop/) | Auto-Align, Drum Leveler and phase plugins. | 25% off everything |  | Dec 8 | [details](https://bf26-deals.pages.dev/deal/soundradix/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.ableton.com&sz=32" width="16" height="16" alt=""> [Ableton Live 12](https://www.ableton.com/) | Digital audio workstation for recording, producing and performing music. | 20% off all licenses, free upgrade to Live 13 |  | Jan 1 | [details](https://bf26-deals.pages.dev/deal/abletonlive12/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.inletaudio.com&sz=32" width="16" height="16" alt=""> [Inlet Audio](https://www.inletaudio.com/collections/instruments) | Sampled string and woodwind instruments. | Up to 20% off bundles |  |  | [details](https://bf26-deals.pages.dev/deal/inletaudio/) |
 | <img src="https://www.google.com/s2/favicons?domain=noiseengineering.us&sz=32" width="16" height="16" alt=""> [Noise Engineering](https://noiseengineering.us/collections/all/) | Eurorack modules and plugins. | 15% off modules and plugins |  |  | [details](https://bf26-deals.pages.dev/deal/noiseengineering/) |

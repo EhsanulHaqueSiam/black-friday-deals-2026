@@ -2,11 +2,11 @@
 
 [All categories](../README.md) · [Browse on the website](https://bf26-deals.pages.dev/c/mac-desktop-utilities/) · [Suggest a deal](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/new?template=deal.yml)
 
-**67 live deals**, 33 with promo codes. Biggest discounts first. Last built 2026-12-08.
+**66 live deals**, 32 with promo codes. Biggest discounts first. Last built 2026-12-09.
 
 - [Menu Bar & Dock](#menu-bar--dock) (13)
 - [Windows & Screens](#windows--screens) (8)
-- [Clipboard, Launchers & Keyboard](#clipboard-launchers--keyboard) (11)
+- [Clipboard, Launchers & Keyboard](#clipboard-launchers--keyboard) (10)
 - [Files, Storage & System](#files-storage--system) (33)
 - [Browser Extensions](#browser-extensions) (1)
 - [More](#more) (1)
@@ -56,7 +56,6 @@
 | <img src="https://www.google.com/s2/favicons?domain=edgebar.xyz&sz=32" width="16" height="16" alt=""> [EdgeBar](https://edgebar.xyz/) | Controls Mac volume and brightness from the trackpad edges. | $14 → $9 |  |  | [details](https://bf26-deals.pages.dev/deal/edgebar/) |
 | <img src="https://www.google.com/s2/favicons?domain=x.com&sz=32" width="16" height="16" alt=""> [LaunchMe](https://x.com/sergeynewton) | Mac app launcher and productivity tool. | Discount on the Mac app launcher's Pro lifetime license | `BLACK50` |  | [details](https://bf26-deals.pages.dev/deal/launchme/) |
 | <img src="https://www.google.com/s2/favicons?domain=quietspeech.app&sz=32" width="16" height="16" alt=""> [QuietSpeech](https://quietspeech.app) | macOS dictation app. | Lifetime $29 one-time |  |  | [details](https://bf26-deals.pages.dev/deal/quietspeech/) |
-| <img src="https://www.google.com/s2/favicons?domain=supercmd.sh&sz=32" width="16" height="16" alt=""> [SuperCmd](https://supercmd.sh) | Native Mac launcher that runs Raycast-style extensions, dictation and hotkeys. | $14.99 instead of $39.99 | `WZZ2FBIK` | Dec 8 | [details](https://bf26-deals.pages.dev/deal/supercmd/) |
 
 ## Files, Storage & System
 

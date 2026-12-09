@@ -2,11 +2,11 @@
 
 [All categories](../README.md) · [Browse on the website](https://bf26-deals.pages.dev/c/gaming/) · [Suggest a deal](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/new?template=deal.yml)
 
-**117 live deals**, 13 with promo codes. Biggest discounts first. Last built 2026-12-08.
+**116 live deals**, 13 with promo codes. Biggest discounts first. Last built 2026-12-09.
 
 - [Game Stores & Sales](#game-stores--sales) (18)
 - [Game Subscriptions](#game-subscriptions) (2)
-- [Games & Apps](#games--apps) (97)
+- [Games & Apps](#games--apps) (96)
 
 ## Game Stores & Sales
 
@@ -101,7 +101,6 @@
 | <img src="https://www.google.com/s2/favicons?domain=store.steampowered.com&sz=32" width="16" height="16" alt=""> [Arcadium: Space Odyssey](https://store.steampowered.com/app/2352670/Arcadium__Space_Odyssey/) | Space-themed indie action game for PC. | 45% off |  |  | [details](https://bf26-deals.pages.dev/deal/arcadium/) |
 | <img src="https://www.google.com/s2/favicons?domain=x.com&sz=32" width="16" height="16" alt=""> [Jackbox Games](https://x.com/jackboxgames) | Party game packs. | 45% off Party Packs 8 and 9 on Steam |  |  | [details](https://bf26-deals.pages.dev/deal/jackboxgames/) |
 | <img src="https://www.google.com/s2/favicons?domain=store.steampowered.com&sz=32" width="16" height="16" alt=""> [Unwanted Dungeon](https://store.steampowered.com/app/3733160/Unwanted_Dungeon/) | Indie dungeon game on Steam. | 45% off |  |  | [details](https://bf26-deals.pages.dev/deal/unwanteddungeon/) |
-| <img src="https://www.google.com/s2/favicons?domain=apps.apple.com&sz=32" width="16" height="16" alt=""> [A Hallow Harvest](https://apps.apple.com/app/a-hallow-harvest/id6829938266) | Dark pixel-art metroidvania game for iPhone with 17 bosses. | 40% OFF Full Game one-time in-app purchase ($4.99 → $2.99 USD), first region free, no… |  | Dec 8 | [details](https://bf26-deals.pages.dev/deal/ahallowharvest/) |
 | <img src="https://www.google.com/s2/favicons?domain=store.steampowered.com&sz=32" width="16" height="16" alt=""> [Consonance on Steam](https://store.steampowered.com/app/3750640/Consonance/) | Indie game for PC on Steam. | 40% off |  |  | [details](https://bf26-deals.pages.dev/deal/consonanceonsteam/) |
 | <img src="https://www.google.com/s2/favicons?domain=store.playstation.com&sz=32" width="16" height="16" alt=""> [Halo: Campaign Evolved](https://store.playstation.com/en-us/product/UP6312-PPSA28038_00-0375433414453693) | Remake of the original Halo campaign for PlayStation 5. | 40% off |  |  | [details](https://bf26-deals.pages.dev/deal/halo/) |
 | <img src="https://www.google.com/s2/favicons?domain=x.com&sz=32" width="16" height="16" alt=""> [Sonic Racing: CrossWorlds](https://x.com/RaceCrossWorlds) | Sonic kart racing game. | 40% off Standard Edition on PS5, PS4 and Steam |  |  | [details](https://bf26-deals.pages.dev/deal/sonicracing/) |

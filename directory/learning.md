@@ -2,13 +2,13 @@
 
 [All categories](../README.md) · [Browse on the website](https://bf26-deals.pages.dev/c/learning/) · [Suggest a deal](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/new?template=deal.yml)
 
-**136 live deals**, 53 with promo codes. Biggest discounts first. Last built 2026-12-08.
+**135 live deals**, 53 with promo codes. Biggest discounts first. Last built 2026-12-09.
 
 - [Online Course Platforms](#online-course-platforms) (32)
 - [Programming & Tech](#programming--tech) (32)
 - [Cybersecurity Certs & Training](#cybersecurity-certs--training) (32)
 - [Cloud & DevOps Certs](#cloud--devops-certs) (6)
-- [Languages](#languages) (6)
+- [Languages](#languages) (5)
 - [Books & Ebooks](#books--ebooks) (21)
 - [Communities & Newsletters](#communities--newsletters) (7)
 
@@ -141,7 +141,6 @@
 | <img src="https://www.google.com/s2/favicons?domain=www.memrise.com&sz=32" width="16" height="16" alt=""> [Memrise](https://www.memrise.com/) | Language app with native-speaker videos and spaced repetition. | Up to 70% off Pro, lifetime $329.99 → $99 |  |  | [details](https://bf26-deals.pages.dev/deal/memrise/) |
 | <img src="https://www.google.com/s2/favicons?domain=go.happygerman.com&sz=32" width="16" height="16" alt=""> [Happy German 10-Week Challenge](https://go.happygerman.com/kiEJ) | 10-week German course for A1 to B2. | 50% off | `RADICALLIVING50` |  | [details](https://bf26-deals.pages.dev/deal/happygerman10weekchallenge/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.lingq.com&sz=32" width="16" height="16" alt=""> [LingQ](https://www.lingq.com) | Learn languages from YouTube, Netflix and other content you enjoy. | Up to 50% off Premium language learning |  |  | [details](https://bf26-deals.pages.dev/deal/lingq/) |
-| <img src="https://www.google.com/s2/favicons?domain=www.lingoda.com&sz=32" width="16" height="16" alt=""> [Lingoda](https://www.lingoda.com/) | Live online language classes with certified teachers. | Up to 40% off your first month, new students |  | Dec 8 | [details](https://bf26-deals.pages.dev/deal/lingoda/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.babbel.com&sz=32" width="16" height="16" alt=""> [Babbel](https://www.babbel.com/prices) | Language learning app with short lessons in over a dozen languages. | Up to 33% off lifetime, all languages |  |  | [details](https://bf26-deals.pages.dev/deal/babbel/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.stacksocial.com&sz=32" width="16" height="16" alt=""> [Babbel Language Learning lifetime subscription](https://www.stacksocial.com/sales/babbel-language-learning-lifetime-subscription-all-languages?aid=a-x8krt9c9) | Language learning app with lessons for many languages. | Price: $129.99 | `LEARN` |  | [details](https://bf26-deals.pages.dev/deal/babbellanguagelearninglifetimesubscription/) |
 

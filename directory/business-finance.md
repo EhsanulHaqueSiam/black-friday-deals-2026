@@ -2,11 +2,11 @@
 
 [All categories](../README.md) · [Browse on the website](https://bf26-deals.pages.dev/c/business-finance/) · [Suggest a deal](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/new?template=deal.yml)
 
-**66 live deals**, 18 with promo codes. Biggest discounts first. Last built 2026-12-08.
+**64 live deals**, 17 with promo codes. Biggest discounts first. Last built 2026-12-09.
 
 - [Personal Finance & Investing](#personal-finance--investing) (16)
 - [Accounting & Invoicing](#accounting--invoicing) (9)
-- [Customer Support & Chat](#customer-support--chat) (14)
+- [Customer Support & Chat](#customer-support--chat) (12)
 - [Team & Operations](#team--operations) (13)
 - [Startup & Indie Tools](#startup--indie-tools) (3)
 - [Legal & Documents](#legal--documents) (10)
@@ -51,7 +51,6 @@
 
 | Product | What it is | Offer | Code | Ends | |
 |---|---|---|---|---|---|
-| <img src="https://www.google.com/s2/favicons?domain=www.tidio.com&sz=32" width="16" height="16" alt=""> [Tidio](https://www.tidio.com/black-friday/) | Live chat with the Lyro AI support agent. | AI agent for $1, 99% off AI costs for 2 months |  | Dec 8 | [details](https://bf26-deals.pages.dev/deal/tidio/) |
 | <img src="https://www.google.com/s2/favicons?domain=nirohelp.com&sz=32" width="16" height="16" alt=""> [NiroHelp](https://nirohelp.com/pricing/) | AI order support plugin for WooCommerce stores. | Up to 70% off |  |  | [details](https://bf26-deals.pages.dev/deal/nirohelp/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.cloudtalk.io&sz=32" width="16" height="16" alt=""> [CloudTalk](https://www.cloudtalk.io/black-friday-deal/) | Cloud call center and business phone software. | 50% off your first month | `BLACKFRIDAYDEAL50` | Dec 20 | [details](https://bf26-deals.pages.dev/deal/cloudtalk/) |
 | <img src="https://www.google.com/s2/favicons?domain=knowlith.com&sz=32" width="16" height="16" alt=""> [Knowlith](https://knowlith.com/) | Product support hub with knowledge base, AI widget and roadmap. | 40% off any plan, first year |  | Dec 31 | [details](https://bf26-deals.pages.dev/deal/knowlith/) |
@@ -61,7 +60,6 @@
 | <img src="https://www.google.com/s2/favicons?domain=kindclerk.com&sz=32" width="16" height="16" alt=""> [Kindclerk](https://kindclerk.com/?utm_source=tonybf#pricing) | AI clerk that answers shop customers on WhatsApp, Instagram and Messenger and checks stock. | 30% off your first 3 months, from $14/mo |  | Dec 31 | [details](https://bf26-deals.pages.dev/deal/kindclerk/) |
 | <img src="https://www.google.com/s2/favicons?domain=fidiora.com&sz=32" width="16" height="16" alt=""> [Fidiora](https://fidiora.com/) | AI support agent that answers customer questions, captures leads and hands off to staff. | 25% off per-resolution pricing | `FID25OFF` | Dec 31 | [details](https://bf26-deals.pages.dev/deal/fidiora/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.chatbase.co&sz=32" width="16" height="16" alt=""> [Chatbase](https://www.chatbase.co/pricing) | AI support agents trained on your own docs and product data. | 20% off with yearly billing |  |  | [details](https://bf26-deals.pages.dev/deal/chatbase/) |
-| <img src="https://www.google.com/s2/favicons?domain=www.tidio.com&sz=32" width="16" height="16" alt=""> [Tidio Lyro AI](https://www.tidio.com/black-friday/) | AI chatbot that answers customer support questions. | 4 months free on annual plans | `BF2026` | Dec 8 | [details](https://bf26-deals.pages.dev/deal/tidiolyroai/) |
 | <img src="https://www.google.com/s2/favicons?domain=get.aircall.io&sz=32" width="16" height="16" alt=""> [Aircall](https://get.aircall.io/discount) | Cloud business phone system and call center software with AI voice agents. | Unlimited AI voice agent minutes |  |  | [details](https://bf26-deals.pages.dev/deal/aircall/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.chatwoot.com&sz=32" width="16" height="16" alt=""> [Chatwoot](https://www.chatwoot.com) | Open-source omnichannel customer support inbox. | Free self-hosted |  |  | [details](https://bf26-deals.pages.dev/deal/chatwoot/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.heyy.io&sz=32" width="16" height="16" alt=""> [Heyy](https://www.heyy.io/pricing) | Automates sales and support conversations across messaging channels. | 2 months free with yearly billing |  |  | [details](https://bf26-deals.pages.dev/deal/heyy/) |

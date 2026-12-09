@@ -2,11 +2,11 @@
 
 [All categories](../README.md) · [Browse on the website](https://bf26-deals.pages.dev/c/ai-tools/) · [Suggest a deal](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/new?template=deal.yml)
 
-**92 live deals**, 33 with promo codes. Biggest discounts first. Last built 2026-12-08.
+**91 live deals**, 33 with promo codes. Biggest discounts first. Last built 2026-12-09.
 
 - [Chat & Assistants](#chat--assistants) (12)
 - [Writing & Content](#writing--content) (18)
-- [Image & Video](#image--video) (26)
+- [Image & Video](#image--video) (25)
 - [Voice & Audio](#voice--audio) (13)
 - [Coding & Agents](#coding--agents) (8)
 - [Automation & Workflows](#automation--workflows) (8)
@@ -63,7 +63,6 @@
 | <img src="https://www.google.com/s2/favicons?domain=www.pixara.ai&sz=32" width="16" height="16" alt=""> [Pixara](https://www.pixara.ai/) | Multi-model AI workspace for images, video and voiceovers. | 70% off Pro and Ultimate annual |  |  | [details](https://bf26-deals.pages.dev/deal/pixara/) |
 | <img src="https://www.google.com/s2/favicons?domain=seedeo.ai&sz=32" width="16" height="16" alt=""> [Seedeo](https://seedeo.ai/black-friday) | Generates video, images, music and voice across many AI models on one balance. | 64% off Pro annual, 62% off credits | `bf26_pack99` |  | [details](https://bf26-deals.pages.dev/deal/seedeo/) |
 | <img src="https://www.google.com/s2/favicons?domain=image3d.io&sz=32" width="16" height="16" alt=""> [Image3D](https://image3d.io/christmas-deal/) | AI that turns an image or text into a watertight 3D mesh for printing. | 60% OFF, $79 one-time (reg. $199) for 8,000 permanent non-expiring credits + Ultra… |  | Dec 27 | [details](https://bf26-deals.pages.dev/deal/image3d/) |
-| <img src="https://www.google.com/s2/favicons?domain=molyin.com&sz=32" width="16" height="16" alt=""> [Molyin](https://molyin.com/black-friday?utm_source=github_bfcm) | AI studio for generating video, images and music with top models. | Extra 20% off annual plans (up to 60% off monthly) & never-expire credit packs |  | Dec 8 | [details](https://bf26-deals.pages.dev/deal/molyin/) |
 | <img src="https://www.google.com/s2/favicons?domain=pika.art&sz=32" width="16" height="16" alt=""> [Pika](https://pika.art/pricing?utm_source=dev.express&utm_medium=github&utm_campaign=black-friday-2026) | AI video generation with a web app, API and MCP access. | 60% off |  |  | [details](https://bf26-deals.pages.dev/deal/pika/) |
 | <img src="https://www.google.com/s2/favicons?domain=x.com&sz=32" width="16" height="16" alt=""> [ReelFlow](https://x.com/Reelflow_AI) | AI video studio with 26 video models. | Up to 55% off, plans from $11.70/mo |  |  | [details](https://bf26-deals.pages.dev/deal/reelflow/) |
 | <img src="https://www.google.com/s2/favicons?domain=tagshop.ai&sz=32" width="16" height="16" alt=""> [Tagshop.ai](https://tagshop.ai/) | Generates UGC-style video ads from a product URL with AI. | Up to 51% off yearly plans |  |  | [details](https://bf26-deals.pages.dev/deal/tagshop/) |

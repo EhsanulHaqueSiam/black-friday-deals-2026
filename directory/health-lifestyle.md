@@ -2,12 +2,12 @@
 
 [All categories](../README.md) · [Browse on the website](https://bf26-deals.pages.dev/c/health-lifestyle/) · [Suggest a deal](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/new?template=deal.yml)
 
-**125 live deals**, 28 with promo codes. Biggest discounts first. Last built 2026-12-08.
+**124 live deals**, 27 with promo codes. Biggest discounts first. Last built 2026-12-09.
 
 - [Fitness & Workouts](#fitness--workouts) (17)
 - [Health & Mental Wellbeing](#health--mental-wellbeing) (15)
 - [Food & Nutrition](#food--nutrition) (9)
-- [Travel & Navigation](#travel--navigation) (26)
+- [Travel & Navigation](#travel--navigation) (25)
 - [Family, Kids & Relationships](#family-kids--relationships) (6)
 - [Hobbies & Home](#hobbies--home) (46)
 - [Weather & Misc](#weather--misc) (6)
@@ -80,7 +80,6 @@
 | <img src="https://www.google.com/s2/favicons?domain=apps.apple.com&sz=32" width="16" height="16" alt=""> [OptiSafari](https://apps.apple.com/us/app/optisafari-walking-fog-map/id6827416840) | Offline fog-of-war exploration map with 23,000+ landmarks. | 50% off lifetime |  | Dec 21 | [details](https://bf26-deals.pages.dev/deal/optisafari/) |
 | <img src="https://www.google.com/s2/favicons?domain=tripsy.app&sz=32" width="16" height="16" alt=""> [Tripsy Pro](https://tripsy.app/black-friday) | Trip planner app that organizes itineraries, flights and bookings. | 50% off Tripsy Pro lifetime license. |  |  | [details](https://bf26-deals.pages.dev/deal/tripsypro/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.uniworld.com&sz=32" width="16" height="16" alt=""> [Uniworld Black Friday](https://www.uniworld.com/us/) | Luxury river cruise line. | 50% off the second guest on select 2027 river cruises. |  |  | [details](https://bf26-deals.pages.dev/deal/uniworldblackfriday/) |
-| <img src="https://www.google.com/s2/favicons?domain=www.outrigger.com&sz=32" width="16" height="16" alt=""> [Outrigger Cyber Sale](https://www.outrigger.com/) | Beach resorts in Hawaii, Fiji, the Maldives and more. | Up to 45% off Outrigger resorts in Hawaii, Fiji, Maldives, Mauritius and Thailand with… | `CYBER26` | Dec 8 | [details](https://bf26-deals.pages.dev/deal/outriggercybersale/) |
 | <img src="https://www.google.com/s2/favicons?domain=outboundhotels.com&sz=32" width="16" height="16" alt=""> [Outbound Hotels Black Friday](https://outboundhotels.com/) | Hotels in outdoor and adventure destinations. | Up to 40% off Outbound hotels in outdoor destinations for 2027 stays. |  |  | [details](https://bf26-deals.pages.dev/deal/outboundhotelsblackfriday/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.amazon.com&sz=32" width="16" height="16" alt=""> [Osprey Daylite Expandable Travel Pack](https://www.amazon.com/dp/B00SZq0f5) | Expandable carry-on travel backpack with a laptop sleeve. | 35% off |  |  | [details](https://bf26-deals.pages.dev/deal/ospreydayliteexpandabletravelpack/) |
 | <img src="https://www.google.com/s2/favicons?domain=virginhotels.com&sz=32" width="16" height="16" alt=""> [Virgin Hotels Black Friday](https://virginhotels.com/) | Boutique hotel chain in US and UK cities. | 35% off stays of two nights or more at participating Virgin Hotels. |  |  | [details](https://bf26-deals.pages.dev/deal/virginhotelsblackfriday/) |

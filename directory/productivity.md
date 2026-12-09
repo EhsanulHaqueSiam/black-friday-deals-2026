@@ -2,14 +2,14 @@
 
 [All categories](../README.md) · [Browse on the website](https://bf26-deals.pages.dev/c/productivity/) · [Suggest a deal](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/new?template=deal.yml)
 
-**55 live deals**, 17 with promo codes. Biggest discounts first. Last built 2026-12-08.
+**52 live deals**, 15 with promo codes. Biggest discounts first. Last built 2026-12-09.
 
-- [Notes & Writing](#notes--writing) (13)
+- [Notes & Writing](#notes--writing) (11)
 - [Tasks & Projects](#tasks--projects) (9)
 - [Calendar & Time Tracking](#calendar--time-tracking) (4)
 - [Focus & Habits](#focus--habits) (4)
 - [Reading & Knowledge](#reading--knowledge) (5)
-- [Email & Communication](#email--communication) (7)
+- [Email & Communication](#email--communication) (6)
 - [Documents & PDFs](#documents--pdfs) (10)
 - [More](#more) (3)
 
@@ -21,14 +21,12 @@
 | <img src="https://www.google.com/s2/favicons?domain=circleback.ai&sz=32" width="16" height="16" alt=""> [Circleback](https://circleback.ai/pricing) | AI meeting notes with action items and follow-ups. | 50% off for students |  |  | [details](https://bf26-deals.pages.dev/deal/circleback/) |
 | <img src="https://www.google.com/s2/favicons?domain=x.com&sz=32" width="16" height="16" alt=""> [LifeHQ (Mike Schmitz)](https://x.com/MikeSchmitz) | Done-for-you Obsidian vault and PKM courses. | **Soon.** $197 → $97 for the vault, $497 → $247 for the cohort |  |  | [details](https://bf26-deals.pages.dev/deal/lifehq/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.promies.net&sz=32" width="16" height="16" alt=""> [Mote](https://www.promies.net/promotion/75f90a8c-b1ff-4af9-81ce-73b98fb392a1) | Single-note app that puts a note on the lock screen. | 50% off lifetime, $9.99 → $4.99 |  |  | [details](https://bf26-deals.pages.dev/deal/mote/) |
-| <img src="https://www.google.com/s2/favicons?domain=apps.apple.com&sz=32" width="16" height="16" alt=""> [Oneline](https://apps.apple.com/app/id6758101912) | One-line-a-day diary with yearly rewind and a map of your days. | 50% off yearly and lifetime | `BF2026` `BF2026LIFE` | Dec 8 | [details](https://bf26-deals.pages.dev/deal/oneline/) |
 | <img src="https://www.google.com/s2/favicons?domain=standardnotes.com&sz=32" width="16" height="16" alt=""> [Standard Notes](https://standardnotes.com/) | End-to-end encrypted, open-source notes app. | 50% off annual plans |  |  | [details](https://bf26-deals.pages.dev/deal/standardnotes/) |
 | <img src="https://www.google.com/s2/favicons?domain=apps.apple.com&sz=32" width="16" height="16" alt=""> [Sticky Notes: Notes & Todos](https://apps.apple.com/app/id6754217076) | Sticky notes and checklists on the iPhone and iPad Home Screen. | 50% off lifetime unlock, $39.99 → $19.99 |  | Dec 31 | [details](https://bf26-deals.pages.dev/deal/stickynotes/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.craft.do&sz=32" width="16" height="16" alt=""> [Craft](https://www.craft.do/pricing?ref=Awesome-Black-Friday-Cyber-Monday) | Notes, docs and tasks in one app, with whiteboards, diagrams and databases. | 40% off yearly Plus for life, $8 → $4.80/mo | `BLACKFRIDAY26-A` `BLACKFRIDAY26-M` | Dec 9 | [details](https://bf26-deals.pages.dev/deal/craft/) |
 | <img src="https://www.google.com/s2/favicons?domain=cloisterink.com&sz=32" width="16" height="16" alt=""> [Cloister Ink](https://cloisterink.com/) | Markdown writing app for Mac, iPad and iPhone using plain files in iCloud. | 33% off one-time unlock, $59.99 → $39.99 |  | Mar 9 | [details](https://bf26-deals.pages.dev/deal/cloisterink/) |
 | <img src="https://www.google.com/s2/favicons?domain=thinkdown.app&sz=32" width="16" height="16" alt=""> [Thinkdown](https://thinkdown.app) | AI voice journal and voice notes for iPhone, iPad, Mac, Apple Watch and web. | 33% off first year of Pro, $59.99 → $39.99 |  | Dec 31 | [details](https://bf26-deals.pages.dev/deal/thinkdown/) |
 | <img src="https://www.google.com/s2/favicons?domain=gorby.app&sz=32" width="16" height="16" alt=""> [Gorby](https://gorby.app/offers/black-friday-2026/?utm_source=awesome-bfcm&utm_campaign=black-friday-2026) | Self-editing app that flags long sentences, reading level and words to cut. | 30% OFF the 1-year license ($75 $52.50) and the Lifetime license ($150 $105) with code… | `GORBYBF26` | Dec 15 | [details](https://bf26-deals.pages.dev/deal/gorby/) |
-| <img src="https://www.google.com/s2/favicons?domain=coffeetext.app&sz=32" width="16" height="16" alt=""> [Coffee](https://coffeetext.app/#pricing) | Native Markdown notes app for Mac, iPhone and iPad. | Launch price $24.50 | `14-day` | Dec 8 | [details](https://bf26-deals.pages.dev/deal/coffee/) |
 | <img src="https://www.google.com/s2/favicons?domain=partners.dub.co&sz=32" width="16" height="16" alt=""> [Granola](https://partners.dub.co/granola) | AI meeting notes that work without a bot joining the call. | First paid month free |  |  | [details](https://bf26-deals.pages.dev/deal/granola/) |
 
 ## Tasks & Projects
@@ -77,7 +75,6 @@
 
 | Product | What it is | Offer | Code | Ends | |
 |---|---|---|---|---|---|
-| <img src="https://www.google.com/s2/favicons?domain=leavemealone.com&sz=32" width="16" height="16" alt=""> [Leave Me Alone](https://leavemealone.com/pricing/?utm_source=github_trungdq88&utm_medium=listing&utm_campaign=black_friday_2026) | One-click unsubscribes, sender blocking and newsletter digests. | 83% off Unlimited, $4.92/mo billed yearly |  | Dec 8 | [details](https://bf26-deals.pages.dev/deal/leavemealone/) |
 | <img src="https://www.google.com/s2/favicons?domain=recurrr.com&sz=32" width="16" height="16" alt=""> [Recurrr](https://recurrr.com/pricing?utm_source=tonybf) | Sends recurring emails on a schedule from your Gmail or Outlook. | 58% OFF the yearly plan ($108 → $45/year), kept on every renewal |  | Dec 31 | [details](https://bf26-deals.pages.dev/deal/recurrr/) |
 | <img src="https://www.google.com/s2/favicons?domain=clean.email&sz=32" width="16" height="16" alt=""> [Clean Email](https://clean.email/plans?start=yearly&c=BLACKFRIDAY-2026) | Inbox cleaner that bulk-sorts, unsubscribes and filters email. | 30% off first year, code BLACKFRIDAY-2026 | `BLACKFRIDAY-2026` |  | [details](https://bf26-deals.pages.dev/deal/cleanemail/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.inboxpurge.com&sz=32" width="16" height="16" alt=""> [InboxPurge](https://www.inboxpurge.com/pricing/?utm_source=tonybf) | Gmail cleaner that unsubscribes and bulk-deletes junk email. | 30% OFF all plans with code BF2026 | `BF2026` |  | [details](https://bf26-deals.pages.dev/deal/inboxpurge/) |

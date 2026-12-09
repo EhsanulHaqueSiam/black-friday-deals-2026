@@ -2,12 +2,12 @@
 
 [All categories](../README.md) · [Browse on the website](https://bf26-deals.pages.dev/c/websites-e-commerce/) · [Suggest a deal](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/new?template=deal.yml)
 
-**99 live deals**, 21 with promo codes. Biggest discounts first. Last built 2026-12-08.
+**95 live deals**, 21 with promo codes. Biggest discounts first. Last built 2026-12-09.
 
-- [Website Builders & No-Code](#website-builders--no-code) (21)
-- [WordPress Themes & Plugins](#wordpress-themes--plugins) (58)
+- [Website Builders & No-Code](#website-builders--no-code) (20)
+- [WordPress Themes & Plugins](#wordpress-themes--plugins) (56)
 - [Forms & Surveys](#forms--surveys) (6)
-- [E-commerce & Payments](#e-commerce--payments) (14)
+- [E-commerce & Payments](#e-commerce--payments) (13)
 
 ## Website Builders & No-Code
 
@@ -23,7 +23,6 @@
 | <img src="https://www.google.com/s2/favicons?domain=fluxbuilder.com&sz=32" width="16" height="16" alt=""> [FluxBuilder](https://FluxBuilder.com/lifetime) | Drag and drop AI app builder for Flutter apps. | 50% off all products incl. lifetime |  |  | [details](https://bf26-deals.pages.dev/deal/fluxbuilder/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.joomshaper.com&sz=32" width="16" height="16" alt=""> [JoomShaper](https://www.joomshaper.com/pricing) | SP Page Builder, EasyStore and templates for Joomla. | 50% off page builder, online store and template library |  |  | [details](https://bf26-deals.pages.dev/deal/joomshaper/) |
 | <img src="https://www.google.com/s2/favicons?domain=buff.ly&sz=32" width="16" height="16" alt=""> [Placester](https://buff.ly/tkhlhd8) | Real estate agent websites and marketing. | 50% off the first year of annual plans |  |  | [details](https://bf26-deals.pages.dev/deal/placester/) |
-| <img src="https://www.google.com/s2/favicons?domain=sitely.app&sz=32" width="16" height="16" alt=""> [Sitely 8](https://sitely.app) | Visual and AI website builder for Mac and iPad with MCP support. | 50% off one-time purchase, 30% off subscriptions |  | Dec 8 | [details](https://bf26-deals.pages.dev/deal/sitely8/) |
 | <img src="https://www.google.com/s2/favicons?domain=thunkable.com&sz=32" width="16" height="16" alt=""> [Thunkable](https://thunkable.com/pricing) | No-code builder for iOS and Android apps. | 50% off Thunkable on monthly plans. |  |  | [details](https://bf26-deals.pages.dev/deal/thunkable/) |
 | <img src="https://www.google.com/s2/favicons?domain=webflow.com&sz=32" width="16" height="16" alt=""> [Webflow](https://webflow.com/) | Visual web design and development platform with hosting and CMS. | Up to 50% off annual |  |  | [details](https://bf26-deals.pages.dev/deal/webflow/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.wix.com&sz=32" width="16" height="16" alt=""> [Wix](https://www.wix.com/lp-en/website-builder) | Website builder with hosting and e-commerce. | Up to 50% off select Premium plans |  |  | [details](https://bf26-deals.pages.dev/deal/wix/) |
@@ -55,9 +54,7 @@
 | <img src="https://www.google.com/s2/favicons?domain=themeatelier.net&sz=32" width="16" height="16" alt=""> [ThemeAtelier](https://themeatelier.net/) | Premium WordPress plugins and themes. | 40% off yearly, 60% off lifetime |  | Dec 15 | [details](https://bf26-deals.pages.dev/deal/themeatelier/) |
 | <img src="https://www.google.com/s2/favicons?domain=webappick.com&sz=32" width="16" height="16" alt=""> [WebAppick](https://webappick.com) | WordPress and WooCommerce plugins, including product feed tools. | Up to 60% off |  |  | [details](https://bf26-deals.pages.dev/deal/webappick/) |
 | <img src="https://www.google.com/s2/favicons?domain=cartflows.com&sz=32" width="16" height="16" alt=""> [CartFlows](https://cartflows.com/) | WordPress plugin for sales funnels and WooCommerce checkout pages. | Up to 56% off plans from $79/yr, plus free add-ons |  |  | [details](https://bf26-deals.pages.dev/deal/cartflows/) |
-| <img src="https://www.google.com/s2/favicons?domain=archivemaster.pro&sz=32" width="16" height="16" alt=""> [ArchiveMaster](https://archivemaster.pro/pricing/) | WooCommerce plugin that archives old orders to speed up your store. | Up to 50% off, applied automatically |  | Dec 8 | [details](https://bf26-deals.pages.dev/deal/archivemaster/) |
 | <img src="https://www.google.com/s2/favicons?domain=crocoblock.com&sz=32" width="16" height="16" alt=""> [Crocoblock](https://crocoblock.com/) | JetPlugins suite of dynamic content plugins for Elementor and Gutenberg. | 50% off lifetime at $499.50, up to 40% off bundles | `bfcroco2026` |  | [details](https://bf26-deals.pages.dev/deal/crocoblock/) |
-| <img src="https://www.google.com/s2/favicons?domain=wcordersync.com&sz=32" width="16" height="16" alt=""> [FlexOrder](https://wcordersync.com/pricing/) | Syncs WooCommerce orders with Google Sheets. | Up to 50% off |  | Dec 8 | [details](https://bf26-deals.pages.dev/deal/flexorder/) |
 | <img src="https://www.google.com/s2/favicons?domain=wppool.dev&sz=32" width="16" height="16" alt=""> [FlexTable WordPress plugin](https://wppool.dev/offers/) | WordPress plugin that turns Google Sheets into responsive tables. | Up to 50% off, lifetime from $99 |  |  | [details](https://bf26-deals.pages.dev/deal/flextablewordpressplugin/) |
 | <img src="https://www.google.com/s2/favicons?domain=hiveplugins.com&sz=32" width="16" height="16" alt=""> [HiveCRM](https://hiveplugins.com/hivecrm/discount-offer/) | CRM plugin for WordPress. | Up to 50% off |  | Jan 5 | [details](https://bf26-deals.pages.dev/deal/hivecrm/) |
 | <img src="https://www.google.com/s2/favicons?domain=jwsuperthemes.com&sz=32" width="16" height="16" alt=""> [JWSThemes](https://jwsuperthemes.com/black-friday/) | WordPress themes, Flutter apps and service packages. | 50% off all themes, Flutter apps and services | `BLACKFRIDAY2026` | Dec 12 | [details](https://bf26-deals.pages.dev/deal/jwsthemes/) |
@@ -116,7 +113,6 @@
 | <img src="https://www.google.com/s2/favicons?domain=codexpert.io&sz=32" width="16" height="16" alt=""> [Codexpert and EasyCommerce](https://codexpert.io/coupon/) | WordPress plugins including the EasyCommerce store builder. | Up to 70% off, EasyCommerce Pro from $59.70/yr | `BFCM26` |  | [details](https://bf26-deals.pages.dev/deal/codexpertandeasycommerce/) |
 | <img src="https://www.google.com/s2/favicons?domain=shapedrecover.com&sz=32" width="16" height="16" alt=""> [ShapedRecover](https://shapedrecover.com/) | WooCommerce abandoned cart recovery plugin. | 60% off |  |  | [details](https://bf26-deals.pages.dev/deal/shapedrecover/) |
 | <img src="https://www.google.com/s2/favicons?domain=adtribes.io&sz=32" width="16" height="16" alt=""> [AdTribes](https://adtribes.io) | WooCommerce product feeds for Google Shopping, Meta and TikTok. | 50% off every plan |  |  | [details](https://bf26-deals.pages.dev/deal/adtribes/) |
-| <img src="https://www.google.com/s2/favicons?domain=echorewards.pro&sz=32" width="16" height="16" alt=""> [EchoRewards](https://echorewards.pro/pricing/) | Loyalty points and referral rewards for online stores. | Up to 50% off |  | Dec 8 | [details](https://bf26-deals.pages.dev/deal/echorewards/) |
 | <img src="https://www.google.com/s2/favicons?domain=magefan.com&sz=32" width="16" height="16" alt=""> [Magefan](https://magefan.com/) | Magento 2 extensions. | Up to 50% off extensions and renewals |  |  | [details](https://bf26-deals.pages.dev/deal/magefan/) |
 | <img src="https://www.google.com/s2/favicons?domain=x.com&sz=32" width="16" height="16" alt=""> [Revnous](https://x.com/revnous) | Shopify app to bulk-edit and schedule sale prices. | 50% off any plan |  |  | [details](https://bf26-deals.pages.dev/deal/revnous/) |
 | <img src="https://www.google.com/s2/favicons?domain=apps.shopify.com&sz=32" width="16" height="16" alt=""> [Optinify](https://apps.shopify.com/pop-ups-builder) | Pop-up builder for Shopify stores to capture emails and sales. | 40% off all plans |  | Dec 20 | [details](https://bf26-deals.pages.dev/deal/optinify/) |

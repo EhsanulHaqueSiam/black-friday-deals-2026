@@ -1,17 +1,17 @@
-<p align="center"><a href="https://bf26-deals.pages.dev/"><img src="assets/banner.svg" alt="BF26 deals: 1,749 live Black Friday and Cyber Monday 2026 deals" width="100%"></a></p>
+<p align="center"><a href="https://bf26-deals.pages.dev/"><img src="assets/banner.svg" alt="BF26 deals: 1,730 live Black Friday and Cyber Monday 2026 deals" width="100%"></a></p>
 
 <p align="center">
-<img alt="live deals: 1,749" src="https://img.shields.io/badge/live%20deals-1%2C749-ff6a2b?style=flat-square&labelColor=111">
-<img alt="promo codes: 413" src="https://img.shields.io/badge/promo%20codes-413-fff?style=flat-square&labelColor=111">
+<img alt="live deals: 1,730" src="https://img.shields.io/badge/live%20deals-1%2C730-ff6a2b?style=flat-square&labelColor=111">
+<img alt="promo codes: 407" src="https://img.shields.io/badge/promo%20codes-407-fff?style=flat-square&labelColor=111">
 <img alt="lists merged: 36" src="https://img.shields.io/badge/lists%20merged-36-fff?style=flat-square&labelColor=111">
-<img alt="updated: 2026-12-08" src="https://img.shields.io/badge/updated-2026--12--08-fff?style=flat-square&labelColor=111">
+<img alt="updated: 2026-12-09" src="https://img.shields.io/badge/updated-2026--12--09-fff?style=flat-square&labelColor=111">
 </p>
 
 <h3 align="center"><a href="https://bf26-deals.pages.dev/">Open the website</a> · <a href="#browse-by-category">Browse by category</a> · <a href="https://bf26-deals.pages.dev/submit/">List your deal</a> · <a href="https://bf26-deals.pages.dev/data.json">JSON data</a></h3>
 
 # Black Friday & Cyber Monday 2026 Deals Directory
 
-**1749 live deals**, **413 with promo codes**, from 36 community deal lists on GitHub plus web, X and Reddit research. Duplicates, expired offers and "coming soon" placeholders are removed, and every deal is tagged by category, platform and pricing.
+**1730 live deals**, **407 with promo codes**, from 36 community deal lists on GitHub plus web, X and Reddit research. Duplicates, expired offers and "coming soon" placeholders are removed, and every deal is tagged by category, platform and pricing.
 
 <table><tr>
 <td width="68%"><a href="https://bf26-deals.pages.dev/"><img src="assets/site-desktop.png" alt="The BF26 deals website on desktop"></a></td>
@@ -24,7 +24,7 @@ Search by product or company (typos are forgiven), filter by category, platform 
 
 **How "Popular" works:** deals are ranked by what people actually do on the site: likes (▲), shares, "Get deal" clicks, opens from search and page views, plus how many independent deal lists carry the deal. Counts update live.
 
-Black Friday is **Nov 27, 2026**, Cyber Monday is **Nov 30, 2026**. Last built **2026-12-08**.
+Black Friday is **Nov 27, 2026**, Cyber Monday is **Nov 30, 2026**. Last built **2026-12-09**.
 
 ## For companies: list your deal for free
 
@@ -41,22 +41,22 @@ Black Friday is **Nov 27, 2026**, Cyber Monday is **Nov 30, 2026**. Last built *
 
 | Category | Deals | Subcategories |
 |---|---|---|
-| 🤖 [AI Tools](directory/ai-tools.md) | 92 | Chat & Assistants 12, Writing & Content 18, Image & Video 26, Voice & Audio 13, Coding & Agents 8, Automation & Workflows 8, Research & Learning 4, AI APIs & Credits 2, More 1 |
+| 🤖 [AI Tools](directory/ai-tools.md) | 91 | Chat & Assistants 12, Writing & Content 18, Image & Video 25, Voice & Audio 13, Coding & Agents 8, Automation & Workflows 8, Research & Learning 4, AI APIs & Credits 2, More 1 |
 | 🛠️ [Developer Tools](directory/developer-tools.md) | 52 | Git, CI & DevOps 5, Testing & Debugging 7, Editors & Terminals 4, Mac Dev Utilities 7, Boilerplates & Starter Kits 8, Backend, APIs & Infra 12, Monitoring & Analytics 5, More 4 |
-| 🎨 [Design](directory/design.md) | 54 | UI Kits & Templates 11, Icons, Fonts & Illustrations 3, Design & Prototyping Tools 22, Mockups & Screenshots 1, Stock Photos, Video & Music 16, More 1 |
-| 🎬 [Photo, Video & Audio](directory/photo-video-audio.md) | 91 | Video Editing 13, Screen Recording 8, Photo Editing 16, Music & Audio Production 42, Podcasts & Transcription 12 |
-| ✅ [Productivity](directory/productivity.md) | 55 | Notes & Writing 13, Tasks & Projects 9, Calendar & Time Tracking 4, Focus & Habits 4, Reading & Knowledge 5, Email & Communication 7, Documents & PDFs 10, More 3 |
-| 💻 [Mac & Desktop Utilities](directory/mac-desktop-utilities.md) | 67 | Menu Bar & Dock 13, Windows & Screens 8, Clipboard, Launchers & Keyboard 11, Files, Storage & System 33, Browser Extensions 1, More 1 |
+| 🎨 [Design](directory/design.md) | 52 | UI Kits & Templates 11, Icons, Fonts & Illustrations 3, Design & Prototyping Tools 20, Mockups & Screenshots 1, Stock Photos, Video & Music 16, More 1 |
+| 🎬 [Photo, Video & Audio](directory/photo-video-audio.md) | 89 | Video Editing 12, Screen Recording 8, Photo Editing 16, Music & Audio Production 41, Podcasts & Transcription 12 |
+| ✅ [Productivity](directory/productivity.md) | 52 | Notes & Writing 11, Tasks & Projects 9, Calendar & Time Tracking 4, Focus & Habits 4, Reading & Knowledge 5, Email & Communication 6, Documents & PDFs 10, More 3 |
+| 💻 [Mac & Desktop Utilities](directory/mac-desktop-utilities.md) | 66 | Menu Bar & Dock 13, Windows & Screens 8, Clipboard, Launchers & Keyboard 10, Files, Storage & System 33, Browser Extensions 1, More 1 |
 | 🔒 [Security & Privacy](directory/security-privacy.md) | 51 | VPN 18, Password Managers 4, Antivirus & Security Suites 17, Privacy & Data Removal 7, Secure Email & Storage 5 |
-| ☁️ [Hosting & Cloud](directory/hosting-cloud.md) | 105 | Domains 8, Web & WordPress Hosting 29, VPS & Cloud Servers 59, Databases 1, Cloud Storage & Backup 7, Email Hosting 1 |
-| 🛒 [Websites & E-commerce](directory/websites-e-commerce.md) | 99 | Website Builders & No-Code 21, WordPress Themes & Plugins 58, Forms & Surveys 6, E-commerce & Payments 14 |
+| ☁️ [Hosting & Cloud](directory/hosting-cloud.md) | 104 | Domains 8, Web & WordPress Hosting 29, VPS & Cloud Servers 59, Databases 1, Cloud Storage & Backup 6, Email Hosting 1 |
+| 🛒 [Websites & E-commerce](directory/websites-e-commerce.md) | 95 | Website Builders & No-Code 20, WordPress Themes & Plugins 56, Forms & Surveys 6, E-commerce & Payments 13 |
 | 📈 [Marketing & Sales](directory/marketing-sales.md) | 104 | SEO 32, Email Marketing & Newsletters 12, Social Media 18, Ads, Leads & Outreach 28, CRM & Sales 6, Web Analytics 8 |
-| 💼 [Business & Finance](directory/business-finance.md) | 66 | Personal Finance & Investing 16, Accounting & Invoicing 9, Customer Support & Chat 14, Team & Operations 13, Startup & Indie Tools 3, Legal & Documents 10, More 1 |
-| 🎓 [Learning](directory/learning.md) | 136 | Online Course Platforms 32, Programming & Tech 32, Cybersecurity Certs & Training 32, Cloud & DevOps Certs 6, Languages 6, Books & Ebooks 21, Communities & Newsletters 7 |
+| 💼 [Business & Finance](directory/business-finance.md) | 64 | Personal Finance & Investing 16, Accounting & Invoicing 9, Customer Support & Chat 12, Team & Operations 13, Startup & Indie Tools 3, Legal & Documents 10, More 1 |
+| 🎓 [Learning](directory/learning.md) | 135 | Online Course Platforms 32, Programming & Tech 32, Cybersecurity Certs & Training 32, Cloud & DevOps Certs 6, Languages 5, Books & Ebooks 21, Communities & Newsletters 7 |
 | 🍿 [Entertainment](directory/entertainment.md) | 45 | Streaming Video 18, Music 8, Audiobooks & Reading 5, News & Magazines 14 |
-| 🎮 [Gaming](directory/gaming.md) | 117 | Game Stores & Sales 18, Game Subscriptions 2, Games & Apps 97 |
+| 🎮 [Gaming](directory/gaming.md) | 116 | Game Stores & Sales 18, Game Subscriptions 2, Games & Apps 96 |
 | 🔌 [Hardware & Electronics](directory/hardware-electronics.md) | 472 | Phones, Tablets & Computers 92, Audio 43, Smart Home 59, Accessories & Peripherals 211, Cameras & Drones 21, Retailer Sales 46 |
-| 🌿 [Health & Lifestyle](directory/health-lifestyle.md) | 125 | Fitness & Workouts 17, Health & Mental Wellbeing 15, Food & Nutrition 9, Travel & Navigation 26, Family, Kids & Relationships 6, Hobbies & Home 46, Weather & Misc 6 |
+| 🌿 [Health & Lifestyle](directory/health-lifestyle.md) | 124 | Fitness & Workouts 17, Health & Mental Wellbeing 15, Food & Nutrition 9, Travel & Navigation 25, Family, Kids & Relationships 6, Hobbies & Home 46, Weather & Misc 6 |
 | 📦 [Bundles & Deal Sites](directory/bundles-deal-sites.md) | 2 | Bundles 2 |
 | 🔞 [Adult (18+)](directory/adult-18.md) | 16 | Adult Sites & Subscriptions 7, Adult Games 1, Adult Toys & Wellness 8 |
 
@@ -70,24 +70,10 @@ Black Friday is **Nov 27, 2026**, Cyber Monday is **Nov 30, 2026**. Last built *
 
 ## Ending in the next 3 days
 
-59 deals end by Dec 11. The 40 biggest discounts are below; [see all of them on the website](https://bf26-deals.pages.dev/).
+46 deals end by Dec 12. The 40 biggest discounts are below; [see all of them on the website](https://bf26-deals.pages.dev/).
 
 | Product | What it is | Offer | Code | Ends | |
 |---|---|---|---|---|---|
-| <img src="https://www.google.com/s2/favicons?domain=www.tidio.com&sz=32" width="16" height="16" alt=""> [Tidio](https://www.tidio.com/black-friday/) | Live chat with the Lyro AI support agent. | AI agent for $1, 99% off AI costs for 2 months |  | Dec 8 | [details](https://bf26-deals.pages.dev/deal/tidio/) |
-| <img src="https://www.google.com/s2/favicons?domain=leavemealone.com&sz=32" width="16" height="16" alt=""> [Leave Me Alone](https://leavemealone.com/pricing/?utm_source=github_trungdq88&utm_medium=listing&utm_campaign=black_friday_2026) | One-click unsubscribes, sender blocking and newsletter digests. | 83% off Unlimited, $4.92/mo billed yearly |  | Dec 8 | [details](https://bf26-deals.pages.dev/deal/leavemealone/) |
-| <img src="https://www.google.com/s2/favicons?domain=flowdraw.com&sz=32" width="16" height="16" alt=""> [FlowDraw](https://flowdraw.com/black-friday) | AI diagram and whiteboard tool that turns prompts and documents into diagrams. | Up to 80% OFF lifetime plans, no code needed |  | Dec 8 | [details](https://bf26-deals.pages.dev/deal/flowdraw/) |
-| <img src="https://www.google.com/s2/favicons?domain=molyin.com&sz=32" width="16" height="16" alt=""> [Molyin](https://molyin.com/black-friday?utm_source=github_bfcm) | AI studio for generating video, images and music with top models. | Extra 20% off annual plans (up to 60% off monthly) & never-expire credit packs |  | Dec 8 | [details](https://bf26-deals.pages.dev/deal/molyin/) |
-| <img src="https://www.google.com/s2/favicons?domain=archivemaster.pro&sz=32" width="16" height="16" alt=""> [ArchiveMaster](https://archivemaster.pro/pricing/) | WooCommerce plugin that archives old orders to speed up your store. | Up to 50% off, applied automatically |  | Dec 8 | [details](https://bf26-deals.pages.dev/deal/archivemaster/) |
-| <img src="https://www.google.com/s2/favicons?domain=echorewards.pro&sz=32" width="16" height="16" alt=""> [EchoRewards](https://echorewards.pro/pricing/) | Loyalty points and referral rewards for online stores. | Up to 50% off |  | Dec 8 | [details](https://bf26-deals.pages.dev/deal/echorewards/) |
-| <img src="https://www.google.com/s2/favicons?domain=wcordersync.com&sz=32" width="16" height="16" alt=""> [FlexOrder](https://wcordersync.com/pricing/) | Syncs WooCommerce orders with Google Sheets. | Up to 50% off |  | Dec 8 | [details](https://bf26-deals.pages.dev/deal/flexorder/) |
-| <img src="https://www.google.com/s2/favicons?domain=hyper3d.ai&sz=32" width="16" height="16" alt=""> [Hyper3D Rodin](https://hyper3d.ai/) | AI generator that turns text and images into 3D models. | 50% off the first year of Creator or Business |  | Dec 8 | [details](https://bf26-deals.pages.dev/deal/hyper3drodin/) |
-| <img src="https://www.google.com/s2/favicons?domain=apps.apple.com&sz=32" width="16" height="16" alt=""> [Oneline](https://apps.apple.com/app/id6758101912) | One-line-a-day diary with yearly rewind and a map of your days. | 50% off yearly and lifetime | `BF2026` `BF2026LIFE` | Dec 8 | [details](https://bf26-deals.pages.dev/deal/oneline/) |
-| <img src="https://www.google.com/s2/favicons?domain=sitely.app&sz=32" width="16" height="16" alt=""> [Sitely 8](https://sitely.app) | Visual and AI website builder for Mac and iPad with MCP support. | 50% off one-time purchase, 30% off subscriptions |  | Dec 8 | [details](https://bf26-deals.pages.dev/deal/sitely8/) |
-| <img src="https://www.google.com/s2/favicons?domain=www.outrigger.com&sz=32" width="16" height="16" alt=""> [Outrigger Cyber Sale](https://www.outrigger.com/) | Beach resorts in Hawaii, Fiji, the Maldives and more. | Up to 45% off Outrigger resorts in Hawaii, Fiji, Maldives, Mauritius and Thailand with… | `CYBER26` | Dec 8 | [details](https://bf26-deals.pages.dev/deal/outriggercybersale/) |
-| <img src="https://www.google.com/s2/favicons?domain=apps.apple.com&sz=32" width="16" height="16" alt=""> [A Hallow Harvest](https://apps.apple.com/app/a-hallow-harvest/id6829938266) | Dark pixel-art metroidvania game for iPhone with 17 bosses. | 40% OFF Full Game one-time in-app purchase ($4.99 → $2.99 USD), first region free, no… |  | Dec 8 | [details](https://bf26-deals.pages.dev/deal/ahallowharvest/) |
-| <img src="https://www.google.com/s2/favicons?domain=www.lingoda.com&sz=32" width="16" height="16" alt=""> [Lingoda](https://www.lingoda.com/) | Live online language classes with certified teachers. | Up to 40% off your first month, new students |  | Dec 8 | [details](https://bf26-deals.pages.dev/deal/lingoda/) |
-| <img src="https://www.google.com/s2/favicons?domain=filmora.wondershare.com&sz=32" width="16" height="16" alt=""> [Filmora](https://filmora.wondershare.com/sales-promotion.html) | Desktop and mobile video editor with templates and effects. | Up to 30% off (Ends Dec 8) |  | Dec 8 | [details](https://bf26-deals.pages.dev/deal/filmora/) |
 | <img src="https://www.google.com/s2/favicons?domain=assetstore.unity.com&sz=32" width="16" height="16" alt=""> [Unity Asset Store](https://assetstore.unity.com) | Real-time volumetric fog for Unity URP. | 50% off select game assets, flash offers up to 95% off |  | Dec 9 | [details](https://bf26-deals.pages.dev/deal/unityassetstore/) |
 | <img src="https://www.google.com/s2/favicons?domain=nordvpn.com&sz=32" width="16" height="16" alt=""> [NordVPN](https://nordvpn.com/black-friday/) | VPN service for private browsing across devices. | Up to 78% off 2-year plans plus 3 extra months |  | Dec 9 | [details](https://bf26-deals.pages.dev/deal/nordvpn/) |
 | <img src="https://www.google.com/s2/favicons?domain=store.minisforum.com&sz=32" width="16" height="16" alt=""> [Minis Forum](https://store.minisforum.com/pages/minisforum-black-friday) | Compact mini PCs and NAS boxes for homelabs and workstations. | Examples (US store): MS-A2 $447 ← $559 (20%) | `MSBFCM100` | Dec 9 | [details](https://bf26-deals.pages.dev/deal/minisforum/) |
@@ -95,6 +81,7 @@ Black Friday is **Nov 27, 2026**, Cyber Monday is **Nov 30, 2026**. Last built *
 | <img src="https://www.google.com/s2/favicons?domain=scanify.to&sz=32" width="16" height="16" alt=""> [Scanify](https://scanify.to/pricing?ref=Awesome-Black-Friday-Cyber-Monday) | Scores links, files, QR codes and IPs using 95+ antivirus engines and a sandbox. | 50% off lifetime Pro, $29 → $14.50 | `BLACKFRIDAY` `BFPRO` | Dec 9 | [details](https://bf26-deals.pages.dev/deal/scanify/) |
 | <img src="https://www.google.com/s2/favicons?domain=x.com&sz=32" width="16" height="16" alt=""> [HashPhotos](https://x.com/hashphotosapp) | Photo organizer and editor app. | 48% off Pro Lifetime |  | Dec 9 | [details](https://bf26-deals.pages.dev/deal/hashphotos/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.craft.do&sz=32" width="16" height="16" alt=""> [Craft](https://www.craft.do/pricing?ref=Awesome-Black-Friday-Cyber-Monday) | Notes, docs and tasks in one app, with whiteboards, diagrams and databases. | 40% off yearly Plus for life, $8 → $4.80/mo | `BLACKFRIDAY26-A` `BLACKFRIDAY26-M` | Dec 9 | [details](https://bf26-deals.pages.dev/deal/craft/) |
+| <img src="https://www.google.com/s2/favicons?domain=getspacepal.com&sz=32" width="16" height="16" alt=""> [Spacepal](https://getspacepal.com/pricing/?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | Names, colors and live previews for Mac Spaces, with instant switching and window search. | 20% off Pro, $9.99 → $7.99 one-time | `CYBERWEEK` | Dec 9 | [details](https://bf26-deals.pages.dev/deal/spacepal/) |
 | <img src="https://www.google.com/s2/favicons?domain=mailbluster.com&sz=32" width="16" height="16" alt=""> [MailBluster](https://mailbluster.com) | Email marketing that sends through your own Amazon SES account. | 90% off Pro and Executive, first year |  | Dec 10 | [details](https://bf26-deals.pages.dev/deal/mailbluster/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.acustica-audio.com&sz=32" width="16" height="16" alt=""> [Acustica Audio](https://www.acustica-audio.com/pages/acustica-black-friday-2026) | Analog-emulation audio plugins and synths for DAWs. | Up to 85% off audio plugins and synths |  | Dec 10 | [details](https://bf26-deals.pages.dev/deal/acusticaaudio/) |
 | <img src="https://www.google.com/s2/favicons?domain=deskrest.com&sz=32" width="16" height="16" alt=""> [DeskRest](https://deskrest.com/offers) | Mac break reminder that prompts you to rest your eyes and move. | 80% off lifetime licenses | `BLACKFRIDAY80` | Dec 10 | [details](https://bf26-deals.pages.dev/deal/deskrest/) |
@@ -106,6 +93,14 @@ Black Friday is **Nov 27, 2026**, Cyber Monday is **Nov 30, 2026**. Last built *
 | <img src="https://www.google.com/s2/favicons?domain=devworkspacepro.com&sz=32" width="16" height="16" alt=""> [DevWorkspace Pro](https://devworkspacepro.com/?ref=Awesome-Black-Friday-Cyber-Monday) | Desktop workspace that groups each project's files, terminals, services and logs. | 40% off all plans | `BLACKFRIDAY40OFF` | Dec 10 | [details](https://bf26-deals.pages.dev/deal/devworkspacepro/) |
 | <img src="https://www.google.com/s2/favicons?domain=shorvostudio.com&sz=32" width="16" height="16" alt=""> [Shorvo](https://shorvostudio.com/pricing/?utm_source=awesome-bfcm) | Windows app that turns a script or topic into a YouTube Short with an AI voice. | 40% off Pro lifetime, $129 → $77.40 | `BF40` | Dec 10 | [details](https://bf26-deals.pages.dev/deal/shorvo/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.whmcs.com&sz=32" width="16" height="16" alt=""> [WHMCS](https://www.whmcs.com) | Billing and automation platform for hosting businesses. | Up to 33% off MarketConnect, 30% off add-ons |  | Dec 10 | [details](https://bf26-deals.pages.dev/deal/whmcs/) |
+| <img src="https://www.google.com/s2/favicons?domain=getyoutubetranscript.com&sz=32" width="16" height="16" alt=""> [GetYouTubeTranscript](https://getyoutubetranscript.com/pricing?utm_source=tonybf) | API, MCP server and Chrome extension for YouTube transcripts and channel data. | Lifetime $149, or 30% off first year ($54 → $37.80) | `BF26GYT` | Dec 10 | [details](https://bf26-deals.pages.dev/deal/getyoutubetranscript/) |
+| <img src="https://www.google.com/s2/favicons?domain=onesuite.io&sz=32" width="16" height="16" alt=""> [OneSuite](https://onesuite.io/) | Client portal and operations suite for agencies, with white-label options. | 30% off for 6 months |  | Dec 10 | [details](https://bf26-deals.pages.dev/deal/onesuite/) |
+| <img src="https://www.google.com/s2/favicons?domain=skybootstrap.com&sz=32" width="16" height="16" alt=""> [Skyboot](https://skybootstrap.com/skyboot-ai-markdown/) | WordPress plugins for AI Markdown output and internal notes. | 30% off Pro plans | `BF30` | Dec 10 | [details](https://bf26-deals.pages.dev/deal/skyboot/) |
+| <img src="https://www.google.com/s2/favicons?domain=www.fieldservicely.com&sz=32" width="16" height="16" alt=""> [FieldServicely](https://www.fieldservicely.com/) | Field service software for scheduling, dispatch and invoicing. | 25% off all plans | `CMFSLY26` | Dec 10 | [details](https://bf26-deals.pages.dev/deal/fieldservicely/) |
+| <img src="https://www.google.com/s2/favicons?domain=www.abstractapi.com&sz=32" width="16" height="16" alt=""> [Abstract API](https://www.abstractapi.com/) | Developer APIs for IP geolocation, email validation, VAT lookup and more. | 20% off any plan | `BLACK20` | Dec 10 | [details](https://bf26-deals.pages.dev/deal/abstractapi/) |
+| <img src="https://www.google.com/s2/favicons?domain=ghlexpertly.com&sz=32" width="16" height="16" alt=""> [GHLExpertly](https://ghlexpertly.com/) | Done-for-you GoHighLevel CRM setup projects. | 20% off fixed-price setup projects |  | Dec 10 | [details](https://bf26-deals.pages.dev/deal/ghlexpertly/) |
+| <img src="https://www.google.com/s2/favicons?domain=www.modernsecurity.io&sz=32" width="16" height="16" alt=""> [Modern Security - AI Security Training & Certification](https://www.modernsecurity.io/courses/ai-security-certification) | AI security training and certification on agents, MCP, RAG and prompt injection. | 20% off AI security training and certification | `msec-bf20` | Dec 10 | [details](https://bf26-deals.pages.dev/deal/modernsecurity/) |
+| <img src="https://www.google.com/s2/favicons?domain=rankflo.ai&sz=32" width="16" height="16" alt=""> [Rankflo AI](https://rankflo.ai/pricing) | AI SEO content writer. | 20% off all plans, from $31.20/mo |  | Dec 10 | [details](https://bf26-deals.pages.dev/deal/rankfloai/) |
 | <img src="https://www.google.com/s2/favicons?domain=fractalsounds.ca&sz=32" width="16" height="16" alt=""> [Fractal Sounds](https://fractalsounds.ca/collections/presets) | Synth preset packs. | Up to 70% off presets |  | Dec 11 | [details](https://bf26-deals.pages.dev/deal/fractalsounds/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.rezi.ai&sz=32" width="16" height="16" alt=""> [Rezi](https://www.rezi.ai/pricing?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | AI resume builder that tailors ATS-friendly resumes and cover letters. | 70% off Pro for 3 months, $29 → $8.70/mo | `Blackfriday2026` | Dec 11 | [details](https://bf26-deals.pages.dev/deal/rezi/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.decktopus.com&sz=32" width="16" height="16" alt=""> [Decktopus](https://www.decktopus.com/) | Turns prompts into slide decks and helps format presentations. | 66% off annual AI slide maker, $10 → $3.40/mo |  | Dec 11 | [details](https://bf26-deals.pages.dev/deal/decktopus/) |
@@ -114,6 +109,11 @@ Black Friday is **Nov 27, 2026**, Cyber Monday is **Nov 30, 2026**. Last built *
 | <img src="https://www.google.com/s2/favicons?domain=backlinkcrm.io&sz=32" width="16" height="16" alt=""> [BacklinkCRM](https://backlinkcrm.io/pricing/) | Tracks and manages backlinks and link-building outreach. | 50% off annual plans | `BFCM2026` | Dec 11 | [details](https://bf26-deals.pages.dev/deal/backlinkcrm/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.everand.com&sz=32" width="16" height="16" alt=""> [Everand Black Friday](https://www.everand.com/) | Subscription for ebooks, audiobooks, magazines and podcasts. | One month free, then 50% off the next three months of Plus or Deluxe with code COZY50. | `COZY50` | Dec 11 | [details](https://bf26-deals.pages.dev/deal/everandblackfriday/) |
 | <img src="https://www.google.com/s2/favicons?domain=getauthorbox.com&sz=32" width="16" height="16" alt=""> [GetAuthorBox](https://getauthorbox.com/) | WordPress author bio box plugin. | 40% off all paid plans | `BFCM2026` | Dec 11 | [details](https://bf26-deals.pages.dev/deal/getauthorbox/) |
+| <img src="https://www.google.com/s2/favicons?domain=shiftapp.com&sz=32" width="16" height="16" alt=""> [ShiftApp](https://shiftapp.com/black-friday) | Employee scheduling and shift management for teams on web, iOS and Android. | 88% off the first 8 months of Essential monthly | `BLACKFRIDAY2026` | Dec 12 | [details](https://bf26-deals.pages.dev/deal/shiftapp/) |
+| <img src="https://www.google.com/s2/favicons?domain=1pixelworkout.com&sz=32" width="16" height="16" alt=""> [1 Pixel Workout](https://1pixelworkout.com/?utm_source=Awesome-Black-Friday-Cyber-Monday) | Fitness game where one-minute workouts grow a base on Mars. | 50% off Pro ($3.75/mo or $37.50/yr) |  | Dec 12 | [details](https://bf26-deals.pages.dev/deal/1pixelworkout/) |
+| <img src="https://www.google.com/s2/favicons?domain=jwsuperthemes.com&sz=32" width="16" height="16" alt=""> [JWSThemes](https://jwsuperthemes.com/black-friday/) | WordPress themes, Flutter apps and service packages. | 50% off all themes, Flutter apps and services | `BLACKFRIDAY2026` | Dec 12 | [details](https://bf26-deals.pages.dev/deal/jwsthemes/) |
+| <img src="https://www.google.com/s2/favicons?domain=hackutilities.com&sz=32" width="16" height="16" alt=""> [HackUtilities](https://hackutilities.com) | Desktop workspace for AI coding agents, dev servers and offline dev tools. | 35% off lifetime licenses | `BFCM2026` | Dec 12 | [details](https://bf26-deals.pages.dev/deal/hackutilities/) |
+| <img src="https://www.google.com/s2/favicons?domain=whatpulse.org&sz=32" width="16" height="16" alt=""> [WhatPulse](https://whatpulse.org) | Tracks keystrokes, clicks, app usage and bandwidth with heatmaps and stats. | 35% off annual plan | `BFCM2026` | Dec 12 | [details](https://bf26-deals.pages.dev/deal/whatpulse/) |
 
 ## Sources
 
@@ -157,7 +157,7 @@ Merged from these lists. Thank you to their maintainers and contributors.
 - [OnikurYH/awesome-black-friday-for-creators](https://github.com/OnikurYH/awesome-black-friday-for-creators)
 - Web, X and Reddit research: vendor pages, dated 2026 roundups and posts by the vendors themselves, linked on each deal's page.
 
-15711 rows parsed, 4521 unique deals after merging, 2718 expired and 54 unconfirmed listings removed. Descriptions and headlines are written for this list.
+15711 rows parsed, 4521 unique deals after merging, 2737 expired and 54 unconfirmed listings removed. Descriptions and headlines are written for this list.
 
 ## Rebuild
 

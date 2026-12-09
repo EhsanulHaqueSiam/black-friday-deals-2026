@@ -2,13 +2,13 @@
 
 [All categories](../README.md) · [Browse on the website](https://bf26-deals.pages.dev/c/hosting-cloud/) · [Suggest a deal](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/new?template=deal.yml)
 
-**105 live deals**, 36 with promo codes. Biggest discounts first. Last built 2026-12-08.
+**104 live deals**, 35 with promo codes. Biggest discounts first. Last built 2026-12-09.
 
 - [Domains](#domains) (8)
 - [Web & WordPress Hosting](#web--wordpress-hosting) (29)
 - [VPS & Cloud Servers](#vps--cloud-servers) (59)
 - [Databases](#databases) (1)
-- [Cloud Storage & Backup](#cloud-storage--backup) (7)
+- [Cloud Storage & Backup](#cloud-storage--backup) (6)
 - [Email Hosting](#email-hosting) (1)
 
 ## Domains
@@ -134,7 +134,6 @@
 |---|---|---|---|---|---|
 | <img src="https://www.google.com/s2/favicons?domain=cloudbasedbackup.com&sz=32" width="16" height="16" alt=""> [Cloud Based Backup (managed Nextcloud)](https://cloudbasedbackup.com/en/pricing) | Managed Nextcloud hosting for files and backups. | 33% off first year on yearly plans |  |  | [details](https://bf26-deals.pages.dev/deal/cloudbasedbackup/) |
 | <img src="https://www.google.com/s2/favicons?domain=kopialens.com&sz=32" width="16" height="16" alt=""> [KopiaLens](https://kopialens.com/pricing?utm_source=trungdq88&utm_campaign=bf2026) | Open-source backup app that shows what each folder costs across snapshots. | 30% OFF Pro with code BLACKFRIDAY2026 (the Buy buttons fill it in): Lifetime $50 $35… | `BLACKFRIDAY2026` | Jan 1 | [details](https://bf26-deals.pages.dev/deal/kopialens/) |
-| <img src="https://www.google.com/s2/favicons?domain=notionbackups.com&sz=32" width="16" height="16" alt=""> [Notion Backups](https://notionbackups.com) | Automatic backup and restore for Notion workspaces, plus Sheets sync. | 26% off annual plans | `BLACKFRIDAY2026` | Dec 8 | [details](https://bf26-deals.pages.dev/deal/notionbackups/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.hetzner.com&sz=32" width="16" height="16" alt=""> [Hetzner Storage Box](https://www.hetzner.com/storage/storage-box/) | Online storage space for backups and files. | 5TB backup storage for €13.41/mo |  |  | [details](https://bf26-deals.pages.dev/deal/hetznerstoragebox/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.stacksocial.com&sz=32" width="16" height="16" alt=""> [Koofr 1TB lifetime cloud storage](https://www.stacksocial.com/sales/koofr-cloud-storage-plans-lifetime-subscription-1tb?aid=a-x8krt9c9) | European cloud storage service that also connects your other clouds. | Code KOOFR | `KOOFR` |  | [details](https://bf26-deals.pages.dev/deal/koofr1tblifetimecloudstorage/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.newsdemon.com&sz=32" width="16" height="16" alt=""> [NewsDemon](https://www.newsdemon.com/black-friday-2026/) | Unlimited Usenet access with long retention. | $0.50/mo for 2 months, or 15 months $25.05 |  |  | [details](https://bf26-deals.pages.dev/deal/newsdemon/) |

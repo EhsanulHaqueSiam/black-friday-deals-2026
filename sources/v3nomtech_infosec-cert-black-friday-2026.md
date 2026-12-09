@@ -20,12 +20,21 @@
 > Prices, codes and dates change without notice. **Always confirm on the vendor's checkout page before you pay.** Spot something wrong or a new deal? [Open an issue](../../issues/new/choose) or send a PR.
 
 <!-- DEALS:START -->
-**15 live** · **0 upcoming** · **14 not announced yet** · 22 expired — _statuses auto-refreshed Dec 08, 2026_
+**16 live** · **0 upcoming** · **14 not announced yet** · 21 expired — _statuses auto-refreshed Dec 09, 2026_
+
+## ⭐ Featured deals
+
+> Hand-picked by the maintainer: the best value right now.
+
+| Vendor | Deal | Code | Ends | Status |
+|---|---|---|---|---|
+| <a href="https://genaisecuritylab.com/pricing"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/logos/genai-security-lab-dark.png"><img src="assets/logos/genai-security-lab.png" alt="GenAI Security Lab" width="140"></picture></a><br>**[GenAI Security Lab](https://genaisecuritylab.com/pricing)**<br><sub>GSCP, GSCE</sub> | Cert launch prices: GSCP $249 → $199, GSCE $499 → $399 · Yearly plan $348 → $228 (34% off) · 4-Month Pass $116 → $99<br><sub>⭐ Yearly members get a further 25% off certs (GSCP $149.25, GSCE $299.25); students get 40% off.</sub> | _auto_ | Dec 31, 2026 | 📌 ✅ Live |
 
 ### ⏰ Ending next
 
 - **[White Knight Labs](https://training.whiteknightlabs.com/)** · 50% off — code `WKLBLACKFRIDAY26` · ends Dec 18, 2026
 - **[AppSec.training](https://appsec.training)** · 50% off — code `blackfriday` · ends Dec 31, 2026
+- **[GenAI Security Lab](https://genaisecuritylab.com/pricing)** · Cert launch prices: GSCP $249 → $199, GSCE $499 → $399 · Yearly plan $348 → $228 (34% off) · 4-Month Pass $116 → $99 · ends Dec 31, 2026
 - **[OffSec](https://www.offsec.com/products/learn-one/)** · $550 off (20%) — $2,749 → $2,199/year · ends Jan 04, 2027
 - **[Modern Security](https://www.modernsecurity.io/courses/ai-security-certification)** · 20% off — code `msec-bf20` · ends Jan 04, 2027
 
@@ -57,6 +66,7 @@
 |---|---|---|---|---|---|---|
 | ✅ Live | **[AppSecEngineer](https://www.appsecengineer.com/individuals/pricing)** | Hands-on AI security labs (securing AI agents & LLM apps) plus AppSec, cloud security, Kubernetes and threat modeling training<br><sub>ℹ️ Banner on appsecengineer.com. End date not published (community lists say Nov 30).</sub> | 40% off Pro Plus annual plans and Bootcamps (Pro Plus $499 → ~$299/year) | `LEVELUP40` | — | ✔️ vendor |
 | ✅ Live | **[CyberWarFare Labs](https://cyberwarfare.live/cwl-cyber-infinity)** | CWL Cyber Infinity — yearly access (incl. CRTA & AI-RTA) or monthly access<br><sub>CRTA, AI-RTA</sub><br><sub>ℹ️ INFINITY49 = yearly, INFINITY5 = monthly. End date not published.</sub> | Yearly $99 → $49 · Monthly $9 → $5 | `INFINITY49 / INFINITY5` | — | ✔️ vendor |
+| ✅ Live | **[GenAI Security Lab](https://genaisecuritylab.com/pricing)** | 200+ hands-on AI security labs against deliberately vulnerable LLM, RAG, agent and MCP apps + GSCP/GSCE certifications<br><sub>GSCP, GSCE</sub><br><sub>ℹ️ No code needed. Launch prices end Dec 31; plan prices are standing.</sub> | Cert launch prices: GSCP $249 → $199, GSCE $499 → $399 · Yearly plan $348 → $228 (34% off) · 4-Month Pass $116 → $99 | _auto_ | Dec 31, 2026 | ✔️ vendor |
 | ✅ Live | **[LabEx](https://labex.io/pricing)** | LabEx Pro (Linux, cybersecurity, DevOps hands-on labs)<br><sub>ℹ️ 2026BF30 = 1-year plan, 2026BF50 = 2-year plan. End date not published (community lists say Dec 7).</sub> | Pro 1 yr $99 → $69.90 (30% off) · Pro 2 yr $199 → $99.90 (50% off) | `2026BF30 / 2026BF50` | — | ✔️ vendor |
 
 ## 👀 Watchlist — not announced yet
@@ -89,7 +99,6 @@ These vendors usually run a Black Friday promo but haven't announced 2026 terms.
 | [ByteBlind](https://training.byteblind.com/products/courses/android-app-hacking) | Android app pentesting course — 55 lessons, vulnerable APKs, lifetime access | 40% off — $149 → $89.40 | Nov 30, 2026 |
 | [CloudBreach](https://cloudbreach.io/blackfriday) | Advanced offensive Azure & AWS Security Trainings and Certifications | 30% off | Dec 07, 2026 |
 | [CYBRIXEN](https://cybrixen.com) | All CYBRIXEN cybersecurity certifications | 70% off | Nov 27, 2026 |
-| [GenAI Security Lab](https://genaisecuritylab.com/pricing) | 200+ hands-on AI security labs against deliberately vulnerable LLM, RAG, agent and MCP apps | Get 40% OFF the 4-Month Pass and the first year of the Yearly Plan, plus receive one FREE GSCP certification attempt (worth $199) with your Yearly Plan. | Dec 07, 2026 |
 | [GIAC](https://www.giac.org/#specials) | Applied Knowledge certifications, certification attempt extensions, practice exams and demo questions | 30% off | Dec 01, 2026 |
 | [Hexordia](https://learn.hexordia.com/s/store) | Hexordia classes (on-demand and virtual live) and class vouchers | 35% off | Dec 07, 2026 |
 | [Invictus Incident Response](https://www.invictus-ir.com/academy/plans) | Invictus Academy cloud incident response training, Standard (labs) and Advanced (labs plus a course) plans | 20% off your first invoice | Dec 07, 2026 |
