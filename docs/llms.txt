@@ -1,18 +1,18 @@
 # BF26 deals: Black Friday & Cyber Monday 2026 deals directory
 
-> 1714 live Black Friday and Cyber Monday 2026 deals (407 with promo codes) on software, AI tools, VPNs, hosting, domains, courses, games and hardware. Merged from 28 community deal lists plus web, X and Reddit research, deduplicated, tagged and updated daily. Built 2026-12-09.
+> 1707 live Black Friday and Cyber Monday 2026 deals (403 with promo codes) on software, AI tools, VPNs, hosting, domains, courses, games and hardware. Merged from 28 community deal lists plus web, X and Reddit research, deduplicated, tagged and updated daily. Built 2026-12-10.
 
 Black Friday 2026 is Friday, November 27. Cyber Monday is Monday, November 30. Prices and codes come from vendors and deal lists; check at checkout.
 
-Updated December 9, 2026. How deals are sourced, checked and ranked: https://bf26-deals.pages.dev/about/
+Updated December 10, 2026. How deals are sourced, checked and ranked: https://bf26-deals.pages.dev/about/
 
 ## Best deal by type (guides with comparison tables)
-- [Best VPN Black Friday Deals 2026](https://bf26-deals.pages.dev/best/vpn/): Proton VPN: 70% off VPN Plus 1-year, $2.99/mo; 18 deals
+- [Best VPN Black Friday Deals 2026](https://bf26-deals.pages.dev/best/vpn/): Proton VPN: 70% off VPN Plus 1-year, $2.99/mo; 17 deals
 - [Best Web Hosting Black Friday Deals 2026](https://bf26-deals.pages.dev/best/web-hosting/): Hostinger: Up to 85% off hosting, from $2.24/mo (code BLACKFRIDAYREDDIT), ends Dec 14; 29 deals
 - [Best AI Tools Black Friday Deals 2026](https://bf26-deals.pages.dev/best/ai-tools/): TypingMind: 60% off lifetime Premium (code BLACKFRIDAY2026), ends Dec 15; 91 deals
-- [Best Mac Apps Black Friday Deals 2026](https://bf26-deals.pages.dev/best/mac-apps/): ScreenSage Pro: Up to 53% off, lifetime $449 → $209.90 (code BFS2026L), ends Dec 15; 104 deals
+- [Best Mac Apps Black Friday Deals 2026](https://bf26-deals.pages.dev/best/mac-apps/): ScreenSage Pro: Up to 53% off, lifetime $449 → $209.90 (code BFS2026L), ends Dec 15; 102 deals
 - [Best Online Courses Black Friday Deals 2026](https://bf26-deals.pages.dev/best/online-courses/): Babbel: Up to 33% off lifetime, all languages; 135 deals
-- [Best Password Managers Black Friday Deals 2026](https://bf26-deals.pages.dev/best/password-managers/): NordPass: Up to 50% off plus 3 extra months (code BF20OFF), ends Dec 9; 4 deals
+- [Best Password Managers Black Friday Deals 2026](https://bf26-deals.pages.dev/best/password-managers/): RoboForm: 64% off annual; 3 deals
 - [Best Developer Tools Black Friday Deals 2026](https://bf26-deals.pages.dev/best/developer-tools/): Tower: 50% off new licenses (code BF2026); 52 deals
 - [Best Domains Black Friday Deals 2026](https://bf26-deals.pages.dev/best/domains/): Porkbun: Black Friday Bun-anza: new .com registrations for $7 while supplies last, no per-person…; 8 deals
 

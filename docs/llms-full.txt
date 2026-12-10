@@ -1,4 +1,4 @@
-# BF26 deals: every live Black Friday 2026 deal (1714), built 2026-12-09
+# BF26 deals: every live Black Friday 2026 deal (1707), built 2026-12-10
 # Format: Name | Category > Subcategory | Offer | Codes | Ends | Deal page | Vendor URL
 TypingMind | AI Tools > Chat & Assistants | 60% off lifetime Premium | BLACKFRIDAY2026 | 2026-12-15 | https://bf26-deals.pages.dev/deal/typingmind/ | https://www.typingmind.com/?utm_source=mrsbf
 ScreenSage Pro | Photo, Video & Audio > Screen Recording | Up to 53% off, lifetime $449 → $209.90 | BFS2026L BFS2026P | 2026-12-15 | https://bf26-deals.pages.dev/deal/screensagepro/ | https://screensage.pro/bf2026?ref=tonybf2026
@@ -6,10 +6,7 @@ DevUtils | Developer Tools > Mac Dev Utilities | 60% off all plans | BLACKFRIDAY
 GetYouTubeTranscript | Developer Tools > Backend, APIs & Infra | Lifetime $149, or 30% off first year ($54 → $37.80) | BF26GYT | 2026-12-10 | https://bf26-deals.pages.dev/deal/getyoutubetranscript/ | https://getyoutubetranscript.com/pricing?utm_source=tonybf
 CleanClip | Mac & Desktop Utilities > Clipboard, Launchers & Keyboard | 30% off one-time, from $19.99 → $13.99 | BF2026 | 2026-12-15 | https://bf26-deals.pages.dev/deal/cleanclip/ | https://pricing.cleanclip.cc/src?ref=tonybf2026
 BacklinkGenie | Marketing & Sales > SEO | 30% off monthly or 50% off yearly plans, for life | BFCM30 BFCM50 | 2026-12-31 | https://bf26-deals.pages.dev/deal/backlinkgenie/ | https://backlinkgenie.com/black-friday/?utm_source=bf26-deals&utm_medium=deal&utm_campaign=bfcm2026
-Scanify | Security & Privacy > Antivirus & Security Suites | 50% off lifetime Pro, $29 → $14.50 | BLACKFRIDAY BFPRO | 2026-12-09 | https://bf26-deals.pages.dev/deal/scanify/ | https://scanify.to/pricing?ref=Awesome-Black-Friday-Cyber-Monday
 Wovo | AI Tools > Automation & Workflows | 50% off yearly, Pro $144 → $72/yr | - | 2026-12-15 | https://bf26-deals.pages.dev/deal/wovo/ | https://wovo.one/?ref=mrs2026#pricing
-Craft | Productivity > Notes & Writing | 40% off yearly Plus for life, $8 → $4.80/mo | BLACKFRIDAY26-A BLACKFRIDAY26-M | 2026-12-09 | https://bf26-deals.pages.dev/deal/craft/ | https://www.craft.do/pricing?ref=Awesome-Black-Friday-Cyber-Monday
-Spacepal | Mac & Desktop Utilities > Windows & Screens | 20% off Pro, $9.99 → $7.99 one-time | CYBERWEEK | 2026-12-09 | https://bf26-deals.pages.dev/deal/spacepal/ | https://getspacepal.com/pricing/?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026
 Inkfree | Business & Finance > Legal & Documents | 70% off first year on annual plans | - | 2026-12-14 | https://bf26-deals.pages.dev/deal/inkfree/ | https://inkfree.app/signature-savings-sale/?utm_source=github&utm_medium=deals&utm_campaign=bf2026
 Vantagepoint | Learning > Cybersecurity Certs & Training | 70% off hacking labs and certifications | - | 2026-12-15 | https://bf26-deals.pages.dev/deal/vantagepoint/ | https://vantagepoint.enciphers.com/
 BatchMark | Photo, Video & Audio > Photo Editing | 50% off lifetime, $79.99 → $39.99 | - | 2027-01-01 | https://bf26-deals.pages.dev/deal/batchmark/ | https://batchmark.dispatchcat.com/holiday-sale/
@@ -17,25 +14,24 @@ DuoTyping | AI Tools > Writing & Content | 50% off first Pro payment, yearly $89
 Tower | Developer Tools > Git, CI & DevOps | 50% off new licenses | BF2026 | - | https://bf26-deals.pages.dev/deal/tower/ | https://www.git-tower.com/
 ShiftApp | Business & Finance > Team & Operations | 88% off the first 8 months of Essential monthly | BLACKFRIDAY2026 | 2026-12-12 | https://bf26-deals.pages.dev/deal/shiftapp/ | https://shiftapp.com/black-friday
 Hostinger | Hosting & Cloud > Web & WordPress Hosting | Up to 85% off hosting, from $2.24/mo | BLACKFRIDAYREDDIT | 2026-12-14 | https://bf26-deals.pages.dev/deal/hostinger/ | https://www.hostinger.com/
+DevWorkspace Pro | Developer Tools > Mac Dev Utilities | 40% off all plans | BLACKFRIDAY40OFF | 2026-12-10 | https://bf26-deals.pages.dev/deal/devworkspacepro/ | https://devworkspacepro.com/?ref=Awesome-Black-Friday-Cyber-Monday
 Whizi | AI Tools > Chat & Assistants | 30% off the first year of any annual plan | - | 2026-12-24 | https://bf26-deals.pages.dev/deal/whizi/ | https://whizi.io/pricing/?utm_source=bf26-deals&utm_medium=deal-list&utm_campaign=bf2026
 DeskRest | Health & Lifestyle > Health & Mental Wellbeing | 80% off lifetime licenses | BLACKFRIDAY80 | 2026-12-10 | https://bf26-deals.pages.dev/deal/deskrest/ | https://deskrest.com/offers
 Mailzzy | Marketing & Sales > Email Marketing & Newsletters | 70% off the first year on annual plans | - | 2026-12-14 | https://bf26-deals.pages.dev/deal/mailzzy/ | https://mailzzy.com/emails-savings-sale/?utm_source=github&utm_medium=deals&utm_campaign=bf2026
 MindPal | AI Tools > Automation & Workflows | 60% off first year, Pro $39 → $16/mo | BLACKFRIDAY2026 | 2026-12-11 | https://bf26-deals.pages.dev/deal/mindpal/ | https://mindpal.io/pricing?utm_source=github-trungdq88&utm_campaign=bf2026
 Nutrify - AI Calorie Tracker | Health & Lifestyle > Food & Nutrition | 60% off first year, $49.99 → $19.99 | - | 2026-12-30 | https://bf26-deals.pages.dev/deal/nutrify/ | https://nutrifytracker.com/api/go?store=auto&campaign=holiday_sale&source=awesome_bfcm&medium=deal_list
 AI Teleprompter | Photo, Video & Audio > Video Editing | 50% OFF Annual first year and Lifetime, November 20, 2026 – January 1, 2027 | - | 2027-01-01 | https://bf26-deals.pages.dev/deal/aiteleprompter/ | https://aiteleprompterapp.com
-DevWorkspace Pro | Developer Tools > Mac Dev Utilities | 40% off all plans | BLACKFRIDAY40OFF | 2026-12-10 | https://bf26-deals.pages.dev/deal/devworkspacepro/ | https://devworkspacepro.com/?ref=Awesome-Black-Friday-Cyber-Monday
 Nomu - Intermittent Fasting | Health & Lifestyle > Food & Nutrition | 57% off first year, $29.99 → $12.99 | - | 2026-12-30 | https://bf26-deals.pages.dev/deal/nomu/ | https://www.tappect.com/get/nomu
 Outlier | AI Tools > Chat & Assistants | One-time purchase $39 → $16.99 | HOLIDAY | 2026-12-31 | https://bf26-deals.pages.dev/deal/outlier/ | https://outlier.host/pricing/?utm_source=github&utm_medium=deal-list&utm_campaign=holiday-2026
 AtAt | AI Tools > Chat & Assistants | 34% off first year, $59 → $39; lifetime $89 | - | 2026-12-15 | https://bf26-deals.pages.dev/deal/atat/ | https://atatapp.com/black-friday?ref=bf-mrs
-NordVPN | Security & Privacy > VPN | Up to 78% off 2-year plans plus 3 extra months | - | 2026-12-09 | https://bf26-deals.pages.dev/deal/nordvpn/ | https://nordvpn.com/black-friday/
+Aba Search and Replace | Developer Tools > Editors & Terminals | 50% off lifetime license, $30 → $15 | Sale2026 | 2026-12-31 | https://bf26-deals.pages.dev/deal/abasearchandreplace/ | https://www.abareplace.com
 AppSec.training | Learning > Cybersecurity Certs & Training | 50% off | BLACKFRIDAY | - | https://bf26-deals.pages.dev/deal/appsectraining/ | https://appsec.training
 Clappia | Websites & E-commerce > Website Builders & No-Code | 50% off annual plans for new customers | BLACKFRD | 2026-12-31 | https://bf26-deals.pages.dev/deal/clappia/ | https://www.clappia.com/black-friday-offer?utm_source=github-tonybf&utm_medium=deal-listing&utm_campaign=bf26
 ShipAhead | Developer Tools > Boilerplates & Starter Kits | 50% off | - | 2026-12-31 | https://bf26-deals.pages.dev/deal/shipahead/ | https://shipahe.ad
 Proton VPN | Security & Privacy > VPN | 70% off VPN Plus 1-year, $2.99/mo | - | - | https://bf26-deals.pages.dev/deal/protonvpn/ | https://protonvpn.com/black-friday
-Aba Search and Replace | Developer Tools > Editors & Terminals | 50% off lifetime license, $30 → $15 | Sale2026 | 2026-12-31 | https://bf26-deals.pages.dev/deal/abasearchandreplace/ | https://www.abareplace.com
+ProWebLook | Developer Tools > Backend, APIs & Infra | 30% OFF all one-time credit packs & subscriptions with code BFCM2026 (WhatsApp 500… | BFCM2026 | 2026-12-16 | https://bf26-deals.pages.dev/deal/proweblook/ | https://proweblook.com/black-friday?utm_source=awesome-bfcm&utm_medium=deal-list&utm_campaign=bf2026
 HackUtilities | AI Tools > Coding & Agents | 35% off lifetime licenses | BFCM2026 | 2026-12-12 | https://bf26-deals.pages.dev/deal/hackutilities/ | https://hackutilities.com
 AppSecD | Developer Tools > Testing & Debugging | 30% off all paid plans, from $14/mo | - | 2026-12-31 | https://bf26-deals.pages.dev/deal/appsecd/ | https://dedsecops.com/pricing?src=bfcm2026
-ProWebLook | Developer Tools > Backend, APIs & Infra | 30% OFF all one-time credit packs & subscriptions with code BFCM2026 (WhatsApp 500… | BFCM2026 | 2026-12-16 | https://bf26-deals.pages.dev/deal/proweblook/ | https://proweblook.com/black-friday?utm_source=awesome-bfcm&utm_medium=deal-list&utm_campaign=bf2026
 Check Engine SEO | Marketing & Sales > SEO | $39 → $19.99 once | HOLIDAY | 2026-12-31 | https://bf26-deals.pages.dev/deal/checkengineseo/ | https://checkengineseo.com/pricing/?utm_source=github&utm_medium=deal-list&utm_campaign=holiday-2026
 Crisp | Photo, Video & Audio > Video Editing | One-time purchase $29 → $9.99 | HOLIDAY | 2026-12-31 | https://bf26-deals.pages.dev/deal/crisp/ | https://crispvideo.app/pricing/?utm_source=github&utm_medium=deal-list&utm_campaign=holiday-2026
 Sequenzy | Marketing & Sales > Email Marketing & Newsletters | 30% off annual plans | BLACKFRIDAY | - | https://bf26-deals.pages.dev/deal/sequenzy/ | https://sequenzy.com/black-friday?utm_source=awesome-bfcm
@@ -68,14 +64,13 @@ Halopen | AI Tools > Voice & Audio | 30% off first payment, lifetime $199 → $1
 SMBAct | Mac & Desktop Utilities > Windows & Screens | 30% OFF every license with code BF2026 (applied automatically through the link): 1 PC… | BF2026 | 2026-12-31 | https://bf26-deals.pages.dev/deal/smbact/ | https://smblob.com/products/smbact/?promo=BF2026&utm_source=trungdq88-blackfriday
 Pirsch Analytics | Marketing & Sales > Web Analytics | 20% off first payment | BLACKFRIDAY26 | 2026-12-31 | https://bf26-deals.pages.dev/deal/pirschanalytics/ | https://pirsch.io/?ref=Awesome-Black-Friday-Cyber-Monday
 Tangrid | Mac & Desktop Utilities > Windows & Screens | 20% off lifetime, $22.99 → $18.39 | BLACK5D | 2026-12-31 | https://bf26-deals.pages.dev/deal/tangrid/ | https://tangrid.app/pricing?code=BLACK5D&utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026
-Surfshark | Security & Privacy > VPN | Up to 87% off plus 3 months free, ~$2.49/mo | - | - | https://bf26-deals.pages.dev/deal/surfshark/ | https://surfshark.com/
 AlertOnDown | Developer Tools > Monitoring & Analytics | 30% OFF all recurring plans for 12 months with code BFCM2026 (Starter $66 $46.20/yr,… | BFCM2026 | 2026-12-16 | https://bf26-deals.pages.dev/deal/alertondown/ | https://alertondown.com/black-friday
+Surfshark | Security & Privacy > VPN | Up to 87% off plus 3 months free, ~$2.49/mo | - | - | https://bf26-deals.pages.dev/deal/surfshark/ | https://surfshark.com/
 CapCut | Photo, Video & Audio > Video Editing | 90% off first year of Pro | - | - | https://bf26-deals.pages.dev/deal/capcut/ | https://www.capcut.com/tools/capcut-black-friday-sale
 FortuneTellerOnline | Health & Lifestyle > Weather & Misc | 90% off all plans plus 10x bonus credits | - | 2026-12-31 | https://bf26-deals.pages.dev/deal/fortunetelleronline/ | https://www.fortunetelleronline.app/#pricing
 ZeroDirs | Developer Tools > Boilerplates & Starter Kits | 73% off, $179 → $49 | - | 2026-12-20 | https://bf26-deals.pages.dev/deal/zerodirs/ | https://zerodirs.com/#pricing
 Apper - AI App & Website Builder | AI Tools > Coding & Agents | 50% OFF Team and Company plans for one year, automatically applied, no code needed | - | 2026-12-31 | https://bf26-deals.pages.dev/deal/apper/ | https://apper.io/black-friday
 LandinTools | Marketing & Sales > Ads, Leads & Outreach | 50% off a year of Featured listing, $49 → $24.50 | BF2026 | 2026-12-31 | https://bf26-deals.pages.dev/deal/landintools/ | https://tools.landin.page/advertise?ref=Awesome-Black-Friday-Cyber-Monday-deals&utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026
-NordPass | Security & Privacy > Password Managers | Up to 50% off plus 3 extra months | BF20OFF | 2026-12-09 | https://bf26-deals.pages.dev/deal/nordpass/ | https://nordpass.com/black-friday/
 Replay | Photo, Video & Audio > Podcasts & Transcription | 50% off one-time purchase, $10 → $5 | REPLAYBF50 | 2026-12-31 | https://bf26-deals.pages.dev/deal/replay/ | https://tryreplay.online/?utm_source=trungdq88&utm_medium=deals&utm_campaign=bf2026
 SnapApp | Photo, Video & Audio > Screen Recording | 50% off Pro, lifetime $89 → $44.50 | SNAPAPPBF26 | 2027-02-07 | https://bf26-deals.pages.dev/deal/snapapp/ | https://snapapp.im/pricing?utm_source=awesome-black-friday&utm_medium=deal-list&utm_campaign=black-friday-2026
 Standard Notes | Productivity > Notes & Writing | 50% off annual plans | - | - | https://bf26-deals.pages.dev/deal/standardnotes/ | https://standardnotes.com/
@@ -137,9 +132,9 @@ Dropshare | Mac & Desktop Utilities > Files, Storage & System | $39 → $29 | bl
 IPVanish | Security & Privacy > VPN | From $2.19/mo on the 2-year plan | - | - | https://bf26-deals.pages.dev/deal/ipvanish/ | https://www.ipvanish.com/
 Semrush | Marketing & Sales > SEO | 14-day free trial | - | - | https://bf26-deals.pages.dev/deal/semrush/ | https://www.semrush.com/
 Smooth Recorder | Photo, Video & Audio > Screen Recording | Lifetime $19 one-time | - | - | https://bf26-deals.pages.dev/deal/smoothrecorder/ | https://www.smoothrecorder.com/
-SuperDev Pro | Developer Tools > Testing & Debugging | 60% off lifetime, $79 → $31.60 | - | - | https://bf26-deals.pages.dev/deal/superdevpro/ | https://superdevpro.com
 Mopup | Developer Tools | 50% OFF lifetime: $19.99 $9.99 one-time for every Mac you own, code HOLIDAY2026 applied… | HOLIDAY2026 | 2026-12-31 | https://bf26-deals.pages.dev/deal/mopup/ | https://mopup.online/?ref=blackfriday-awesome
 Abstract API | Developer Tools > Backend, APIs & Infra | 20% off any plan | BLACK20 | 2026-12-10 | https://bf26-deals.pages.dev/deal/abstractapi/ | https://www.abstractapi.com/
+SuperDev Pro | Developer Tools > Testing & Debugging | 60% off lifetime, $79 → $31.60 | - | - | https://bf26-deals.pages.dev/deal/superdevpro/ | https://superdevpro.com
 FlexiSpot | Hardware & Electronics > Accessories & Peripherals | $499 → about $300 | - | - | https://bf26-deals.pages.dev/deal/flexispot/ | https://www.flexispot.com/
 HostGator | Hosting & Cloud > Web & WordPress Hosting | Up to 84% off plus free domain | - | - | https://bf26-deals.pages.dev/deal/hostgator/ | https://www.hostgator.com/
 AdGuard VPN | Security & Privacy > VPN | 83% off 2-year plan | - | - | https://bf26-deals.pages.dev/deal/adguardvpn/ | https://adguard-vpn.com/
@@ -159,7 +154,6 @@ Dictiq | AI Tools > Voice & Audio | 50% off one-time purchase | NY50 | 2027-01-1
 HubSpot | Marketing & Sales > CRM & Sales | Up to 50% off annual plans | - | - | https://bf26-deals.pages.dev/deal/hubspot/ | https://www.hubspot.com/
 LeaseRail | Business & Finance > Legal & Documents | 50% off one-time purchase | - | 2027-01-10 | https://bf26-deals.pages.dev/deal/leaserail/ | https://apps.apple.com/app/id6807973930?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026
 Malwarebytes | Security & Privacy > Antivirus & Security Suites | Up to 50% off Premium and Ultimate plans | - | - | https://bf26-deals.pages.dev/deal/malwarebytes/ | https://www.malwarebytes.com/
-Minis Forum | Hardware & Electronics > Phones, Tablets & Computers | Examples (US store): MS-A2 $447 ← $559 (20%) | MSBFCM100 | 2026-12-09 | https://bf26-deals.pages.dev/deal/minisforum/ | https://store.minisforum.com/pages/minisforum-black-friday
 Nano Banana | AI Tools > Image & Video | 50% off first month or first year | - | - | https://bf26-deals.pages.dev/deal/nanobanana/ | https://nanobanana.org/black-friday
 Packt Publishing | Learning > Books & Ebooks | 50% off eBooks | CIPHERS50 | - | https://bf26-deals.pages.dev/deal/packtpublishing/ | https://www.packtpub.com/
 Proton | Security & Privacy > Secure Email & Storage | 50% off 1-year Mail Plus and Unlimited | BF2026NEW | - | https://bf26-deals.pages.dev/deal/proton/ | https://proton.me
@@ -190,12 +184,13 @@ Deeper Connect Air | Hardware & Electronics > Smart Home | $100 off, $374 → $2
 FlyWP | Hosting & Cloud > Web & WordPress Hosting | Lifetime from $249 | - | - | https://bf26-deals.pages.dev/deal/flywp/ | https://flywp.com/black-friday-deals/
 Shopify | Websites & E-commerce > E-commerce & Payments | $1/month for first 3 months | - | - | https://bf26-deals.pages.dev/deal/shopify/ | https://www.shopify.com/
 EzClean | Developer Tools > Mac Dev Utilities | 80% OFF Premium yearly: $14.99 $2.99 with offer code BLACKFRIDAY2026 (redeem on the Mac… | BLACKFRIDAY2026 | 2026-12-31 | https://bf26-deals.pages.dev/deal/ezclean/ | https://apps.apple.com/us/app/ezclean-your-disk-cleaner/id6581486175?mt=12
-Microsoft 365 | Productivity > Documents & PDFs | 30% off the first year of Personal or Premium | - | - | https://bf26-deals.pages.dev/deal/microsoft365/ | https://www.microsoft.com/en-us/microsoft-365/buy/compare-all-microsoft-365-products
-ChatPlayground AI | AI Tools > Chat & Assistants | Lifetime $619 → $63, about 90% off | DEAL20 | - | https://bf26-deals.pages.dev/deal/chatplaygroundai/ | https://www.stacksocial.com/sales/chatplayground-ai-unlimited-plan-lifetime-subscriptions?aid=a-jlklv1a4
 React PDF | Developer Tools > Backend, APIs & Infra | 50% off dev and org licenses | BFCM2026 | - | https://bf26-deals.pages.dev/deal/reactpdf/ | https://react-pdf.org/
-Super Monitoring | Developer Tools > Monitoring & Analytics | 50% off one time for new customers | SUPERBLACK26 | 2026-12-15 | https://bf26-deals.pages.dev/deal/supermonitoring/ | https://www.supermonitoring.com/
 MakerKit | Developer Tools > Boilerplates & Starter Kits | 35% off Supabase, Drizzle and Prisma kits | BLACKFRIDAY2026 | - | https://bf26-deals.pages.dev/deal/makerkit/ | https://makerkit.dev/pricing
+Microsoft 365 | Productivity > Documents & PDFs | 30% off the first year of Personal or Premium | - | - | https://bf26-deals.pages.dev/deal/microsoft365/ | https://www.microsoft.com/en-us/microsoft-365/buy/compare-all-microsoft-365-products
 TranscriptYT | Developer Tools | 20% OFF all plans (first 3 months) and all one-time credit packs with code BF2026:… | BF2026 | 2027-01-05 | https://bf26-deals.pages.dev/deal/transcriptyt/ | https://transcript-yt.com/pricing
+ChatPlayground AI | AI Tools > Chat & Assistants | Lifetime $619 → $63, about 90% off | DEAL20 | - | https://bf26-deals.pages.dev/deal/chatplaygroundai/ | https://www.stacksocial.com/sales/chatplayground-ai-unlimited-plan-lifetime-subscriptions?aid=a-jlklv1a4
+SaaSecure | Developer Tools > Testing & Debugging | 50% off lifetime license | QO388JR0COPL | 2026-12-17 | https://bf26-deals.pages.dev/deal/saasecure/ | https://saasecure.dev/#black-friday
+Super Monitoring | Developer Tools > Monitoring & Analytics | 50% off one time for new customers | SUPERBLACK26 | 2026-12-15 | https://bf26-deals.pages.dev/deal/supermonitoring/ | https://www.supermonitoring.com/
 Plex | Entertainment > Streaming Video | Discount with code at checkout | FANFRIDAY40 | - | https://bf26-deals.pages.dev/deal/plex/ | https://www.plex.tv
 Vultr | Hosting & Cloud > VPS & Cloud Servers | $300 credit for 30 days, new customers | - | - | https://bf26-deals.pages.dev/deal/vultr/ | https://www.vultr.com/?ref=9934693-9J
 Plugin Boutique | Photo, Video & Audio > Music & Audio Production | Up to 95% off select plugins | - | - | https://bf26-deals.pages.dev/deal/pluginboutique/ | https://www.pluginboutique.com/
@@ -231,7 +226,6 @@ Long Distance: Your Couple App | Health & Lifestyle > Family, Kids & Relationshi
 Manychat | Marketing & Sales > Ads, Leads & Outreach | 50% off first 2 months of Pro | - | - | https://bf26-deals.pages.dev/deal/manychat/ | https://manychat.com/
 Moosend | Marketing & Sales > Email Marketing & Newsletters | 50% off the Pro plan | BFCM50 | - | https://bf26-deals.pages.dev/deal/moosend/ | https://moosend.com/
 Native Instruments Komplete | Photo, Video & Audio > Music & Audio Production | 50% off plugins, bundles and upgrades | - | - | https://bf26-deals.pages.dev/deal/nativeinstrumentskomplete/ | https://www.native-instruments.com/
-SaaSecure | Developer Tools > Testing & Debugging | 50% off lifetime license | QO388JR0COPL | 2026-12-17 | https://bf26-deals.pages.dev/deal/saasecure/ | https://saasecure.dev/#black-friday
 SEOAnt | Marketing & Sales > SEO | 50% off all plans | - | - | https://bf26-deals.pages.dev/deal/seoant/ | https://seoant.com/
 Therabody (Theragun) | Health & Lifestyle > Fitness & Workouts | Up to 50% off sitewide | - | - | https://bf26-deals.pages.dev/deal/therabody/ | https://www.therabody.com/
 Vue PDF Viewer | Mac & Desktop Utilities | 50% off | BFCM2026 | - | https://bf26-deals.pages.dev/deal/vuepdfviewer/ | https://www.vue-pdf-viewer.dev/pricing?utm_source=dev.express&utm_medium=github&utm_campaign=black-friday-2026
@@ -272,14 +266,15 @@ Jasper | AI Tools > Writing & Content | Up to $1,000 off annual plans | - | - | 
 Luckynote | Productivity > Reading & Knowledge | First year Plus $59.99 → $39.99, Pro $119.99 → $89.99 | - | - | https://bf26-deals.pages.dev/deal/luckynote/ | https://luckynote.io/pricing
 Powers4GA | Marketing & Sales > Web Analytics | Lifetime $39 for the first 4, then $49 | - | 2026-12-31 | https://bf26-deals.pages.dev/deal/powers4ga/ | https://powers4ga.com/?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026#pricing
 LingQ | Learning > Languages | Up to 50% off Premium language learning | - | - | https://bf26-deals.pages.dev/deal/lingq/ | https://www.lingq.com
+Spacewise | Developer Tools > Mac Dev Utilities | 25% off lifetime, $7.99 → $5.99 | BLACKFRI25 | 2027-01-07 | https://bf26-deals.pages.dev/deal/spacewise/ | https://spacewisemac.in/
+CheckView | Developer Tools > Testing & Debugging | Price: $19 | BF26LIFE | - | https://bf26-deals.pages.dev/deal/checkview/ | https://checkview.io/black-friday/?utm_source=dev.express&utm_medium=github&utm_campaign=black-friday-2026
 Hetzner Storage Box | Hosting & Cloud > Cloud Storage & Backup | 5TB backup storage for €13.41/mo | - | - | https://bf26-deals.pages.dev/deal/hetznerstoragebox/ | https://www.hetzner.com/storage/storage-box/
 Pika | AI Tools > Image & Video | 60% off | - | - | https://bf26-deals.pages.dev/deal/pika/ | https://pika.art/pricing?utm_source=dev.express&utm_medium=github&utm_campaign=black-friday-2026
 101 Blockchains | Learning > Programming & Tech | 50% off blockchain courses | - | - | https://bf26-deals.pages.dev/deal/101blockchains/ | http://shrsl.com/349rm
+Nuntly | Developer Tools > Backend, APIs & Infra | 40% off the first 12 monthly payments with code BLACKFRIDAY26 | BLACKFRIDAY26 | 2026-12-31 | https://bf26-deals.pages.dev/deal/nuntly/ | https://nuntly.com/black-friday?utm_source=dev.express&utm_medium=github&utm_campaign=black-friday-2026
 Satir thermal cameras | Hardware & Electronics > Cameras & Drones | 35% off T256 and S1 thermal cameras | - | - | https://bf26-deals.pages.dev/deal/satirthermalcameras/ | https://satir.com/article/black-friday-thermal-camera-sale
-Spacewise | Developer Tools > Mac Dev Utilities | 25% off lifetime, $7.99 → $5.99 | BLACKFRI25 | 2027-01-07 | https://bf26-deals.pages.dev/deal/spacewise/ | https://spacewisemac.in/
 APEX HostMate | Hosting & Cloud > Databases | Up to 37.5% OFF the first term for new orders (AHM-256M, Germany): 6 months $62 $55.47… | YEAREND15 YEAREND30 YEAREND50 | 2026-12-31 | https://bf26-deals.pages.dev/deal/apexhostmate/ | https://apexhostmate.com/deals/year-end-sale?utm_source=awesome-bfcm&utm_medium=deal-list&utm_campaign=bf2026
 Bug Bounty Reports Explained | Learning > Communities & Newsletters | Bug bounty newsletter, $128/yr | - | - | https://bf26-deals.pages.dev/deal/bugbountyreportsexplained/ | https://members.bugbountyexplained.com/premium/
-CheckView | Developer Tools > Testing & Debugging | Price: $19 | BF26LIFE | - | https://bf26-deals.pages.dev/deal/checkview/ | https://checkview.io/black-friday/?utm_source=dev.express&utm_medium=github&utm_campaign=black-friday-2026
 Linode (Akamai) | Hosting & Cloud > VPS & Cloud Servers | $100 free credit for 60 days | - | - | https://bf26-deals.pages.dev/deal/linode/ | https://www.linode.com/
 Security Blue Team | Learning > Cybersecurity Certs & Training | BTL1 course £414 → £359 | - | - | https://bf26-deals.pages.dev/deal/securityblueteam/ | https://www.securityblue.team/black-friday-2024
 WrapPixel | Design > UI Kits & Templates | 95% off All Access, 50% off admin templates | BFCM | - | https://bf26-deals.pages.dev/deal/wrappixel/ | https://www.wrappixel.com
@@ -330,7 +325,6 @@ Lusha | Marketing & Sales > Ads, Leads & Outreach | 35% off annual, up to 40% of
 macOS App Development: The SwiftUI Way | Learning > Books & Ebooks | 40% off | BLACKFRIDAY26 | - | https://bf26-deals.pages.dev/deal/macosappdevelopment/ | https://gracehuang.gumroad.com/l/macos-app-dev-swiftui/BLACKFRIDAY26
 Microsoft Press Store | Learning > Books & Ebooks | 40% off Windows books | BOOKSGIVING | - | https://bf26-deals.pages.dev/deal/microsoftpressstore/ | https://www.microsoftpressstore.com/promotions/happy-booksgiving-buy-1-save-40-or-buy-2-save-55-on-142354
 Nail A Coding Interview: Six-Step Mental Framework | Learning > Books & Ebooks | 40% off | BLACKFRIDAY26 | - | https://bf26-deals.pages.dev/deal/nailacodinginterview/ | https://gracehuang.gumroad.com/l/coding-interview/BLACKFRIDAY26
-Nuntly | Developer Tools > Backend, APIs & Infra | 40% off the first 12 monthly payments with code BLACKFRIDAY26 | BLACKFRIDAY26 | 2026-12-31 | https://bf26-deals.pages.dev/deal/nuntly/ | https://nuntly.com/black-friday?utm_source=dev.express&utm_medium=github&utm_campaign=black-friday-2026
 OpenArt AI | AI Tools > Image & Video | Up to 40% off first year on annual plans | - | - | https://bf26-deals.pages.dev/deal/openartai/ | https://openartai.pxf.io/c/6191520/3106413/38572?utm_source=impact&utm_medium=affiliate&utm_content=link
 Reply.io | Marketing & Sales > Ads, Leads & Outreach | 40% off, plus 25% off AI SDR annual plans | BF26REPLY BF26JASON | - | https://bf26-deals.pages.dev/deal/reply/ | https://reply.io/
 needlz | Business & Finance > Team & Operations | 34% OFF Founder offer (€19/mo or €190/yr instead of €29/mo or €290/yr, locked while… | - | 2026-12-31 | https://bf26-deals.pages.dev/deal/needlz/ | https://needlz.app/en/pricing
@@ -400,11 +394,12 @@ Surfshark One | Security & Privacy > VPN | $2.49/mo (2 years + 3 months, $67.23)
 Toolnotch | Mac & Desktop Utilities > Menu Bar & Dock | Lifetime $9.99 → $4.99 | BOLTAIBF | 2026-12-15 | https://bf26-deals.pages.dev/deal/toolnotch/ | https://toolnotch.app/pricing
 TryHackMe Advent of Cyber 2026 | Learning > Cybersecurity Certs & Training | Free daily beginner security challenges | - | 2026-12-24 | https://bf26-deals.pages.dev/deal/tryhackmeadventofcyber2026/ | https://tryhackme.com/adventofcyber26
 ZTM Academy | Learning > Online Course Platforms | 66% off | 441520_zytgk2dn | - | https://bf26-deals.pages.dev/deal/ztmacademy/ | https://academy.zerotomastery.io/a/aff_n13k1nmc/external?affcode=441520_zytgk2dn
-Garmin | Hardware & Electronics > Accessories & Peripherals | Up to $360 off watches, 20% off bike gear | - | - | https://bf26-deals.pages.dev/deal/garmin/ | https://www.garmin.com/en-US/
 Foyer | Developer Tools > Mac Dev Utilities | $6 → $3 for a lifetime license for up to 3 Macs | BLACKFRIDAY | - | https://bf26-deals.pages.dev/deal/foyer/ | https://foyer.pinweb.io/
-Kling AI | AI Tools > Image & Video | 50% off the first year of annual plans | - | - | https://bf26-deals.pages.dev/deal/klingai/ | https://kling.ai/app/membership/membership-plan
 DMGKit | Developer Tools > Mac Dev Utilities | 40% off the one-time license | DMGKIT40BF | - | https://bf26-deals.pages.dev/deal/dmgkit/ | https://dmgkit.app
+Garmin | Hardware & Electronics > Accessories & Peripherals | Up to $360 off watches, 20% off bike gear | - | - | https://bf26-deals.pages.dev/deal/garmin/ | https://www.garmin.com/en-US/
 Ofox | Developer Tools | 15% OFF eligible rates on 29 GPT models and Gemini text input/output | gpt-api-december-2026 | 2026-12-31 | https://bf26-deals.pages.dev/deal/ofox/ | https://ofox.ai/promo/gpt-api-december-2026?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026
+Kling AI | AI Tools > Image & Video | 50% off the first year of annual plans | - | - | https://bf26-deals.pages.dev/deal/klingai/ | https://kling.ai/app/membership/membership-plan
+Sendtern | Developer Tools | 30% OFF your first month or first year on any paid plan (Hobby $3 → $2.10/mo, Team $10… | GITHUB30 | 2027-01-31 | https://bf26-deals.pages.dev/deal/sendtern/ | https://sendtern.com/pricing?promo=GITHUB30&utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026
 Skynet Technologies USA | Developer Tools > Testing & Debugging | 20% | GRAB20 | - | https://bf26-deals.pages.dev/deal/skynettechnologiesusa/ | https://www.skynettechnologies.com/all-in-one-accessibility?utm_source=gostudio-curated-deals&utm_medium=github&utm_campaign=bfcm2026
 A Tiny Sticker Tale | Gaming > Games & Apps | 100% off | - | - | https://bf26-deals.pages.dev/deal/atinystickertale/ | https://store.epicgames.com/p/a-tiny-sticker-tale-ios-3aad92
 Bread & Fred | Gaming > Games & Apps | 100% off | - | - | https://bf26-deals.pages.dev/deal/breadfred/ | https://store.epicgames.com/p/bread-and-fred-1db362
@@ -502,6 +497,7 @@ JBL Tour One M3 headphones | Hardware & Electronics > Audio | 67% off | - | - | 
 Masters of the Universe Chronicles 2026 Movie Battle Cat Figure | Health & Lifestyle > Hobbies & Home | 67% off | - | - | https://bf26-deals.pages.dev/deal/mastersoftheuniversechronicles2026moviebattlecatfigure/ | https://www.amazon.com/dp/B0FK12X8KT
 Tapewind iOS app | Entertainment > Music | 67% off | - | - | https://bf26-deals.pages.dev/deal/tapewindiosapp/ | https://apps.apple.com/app/id6819736826
 Decktopus | AI Tools > Writing & Content | 66% off annual AI slide maker, $10 → $3.40/mo | - | 2026-12-11 | https://bf26-deals.pages.dev/deal/decktopus/ | https://www.decktopus.com/
+Tidy Mac | Productivity | 66% OFF one-time licence for 2 Macs ($29 → $9.99) | SANTA | 2026-12-31 | https://bf26-deals.pages.dev/deal/tidymac/ | https://tidymac.space/pricing/?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=xmas2026
 Dango Products | Health & Lifestyle > Hobbies & Home | Up to 65% off select gear | - | - | https://bf26-deals.pages.dev/deal/dangoproducts/ | https://www.dangoproducts.com/collections/2026-black-friday-deals
 FLAKE The Legend of Snowblind | Gaming > Games & Apps | 65% off | - | - | https://bf26-deals.pages.dev/deal/flakethelegendofsnowblind/ | https://store.steampowered.com/app/2754120/FLAKE_The_Legend_of_Snowblind/
 Ringke | Hardware & Electronics > Accessories & Peripherals | Up to 65% off plus BOGO deals | - | - | https://bf26-deals.pages.dev/deal/ringke/ | https://www.ringkestore.com/collections/black-friday-2026
@@ -748,7 +744,6 @@ push& | Developer Tools > Git, CI & DevOps | 30% off ($99 → $69.30 Pro, $199 �
 QIDI | Hardware & Electronics > Accessories & Peripherals | Up to 30% off | 30FOR700 50FOR1000 | - | https://bf26-deals.pages.dev/deal/qidi/ | https://us.qidi3d.com/pages/black-friday-sale
 Radar | Productivity > Tasks & Projects | 30% off Radar with code BF26, until Dec 15. | BF26 | 2026-12-15 | https://bf26-deals.pages.dev/deal/radar/ | https://getradar.co/
 Roborock Saros Robot Vacuum Cleaner with Mop | Hardware & Electronics > Smart Home | 30% off | - | - | https://bf26-deals.pages.dev/deal/roborocksarosrobotvacuumcleanerwithmop/ | https://www.amazon.co.uk/dp/B0H4FBMZMF
-Sendtern | Developer Tools | 30% OFF your first month or first year on any paid plan (Hobby $3 → $2.10/mo, Team $10… | GITHUB30 | 2027-01-31 | https://bf26-deals.pages.dev/deal/sendtern/ | https://sendtern.com/pricing?promo=GITHUB30&utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026
 Shroomwood | Gaming > Games & Apps | 30% off | - | - | https://bf26-deals.pages.dev/deal/shroomwood/ | https://store.steampowered.com/app/3504020/
 Suno | AI Tools > Voice & Audio | Extra 30% off annual plans | - | - | https://bf26-deals.pages.dev/deal/suno/ | https://suno.com/pricing
 The Container Store Black Friday | Health & Lifestyle > Hobbies & Home | What you get: 30% off everything. | - | - | https://bf26-deals.pages.dev/deal/thecontainerstoreblackfriday/ | https://www.containerstore.com/
@@ -1278,17 +1273,16 @@ Zalman CUBIX-G Micro-ATX PC Case with 3x 120mm FRGB Fans | Hardware & Electronic
 Zalman Pylon mATX mini tower case | Hardware & Electronics > Accessories & Peripherals | Price: $29.99 | - | - | https://bf26-deals.pages.dev/deal/zalmanpylonmatxminitowercase/ | https://www.newegg.com/zalman-micro-atx-mini-tower-abs-aluminum-steel-cases-computer-cases-atx-form-black/p/2AM-0022-000U5?item=9SIABW9MAE0047
 ZgoCloud | Hosting & Cloud > VPS & Cloud Servers | VPS from $12.90/year | - | - | https://bf26-deals.pages.dev/deal/zgocloud/ | https://zgocloud.com/
 Zotac NVIDIA GeForce RTX 5070 SOLID Overclocked 12GB | Hardware & Electronics > Accessories & Peripherals | Price: $819.99 | - | - | https://bf26-deals.pages.dev/deal/zotacnvidiageforcertx5070solidoverclocked12gb/ | https://www.microcenter.com/product/692548/zotac-nvidia-geforce-rtx-5070-solid-overclocked-triple-fan-12gb-gddr7-pcie-50-graphics-card
-JoggAI | AI Tools > Image & Video | Up to 2x credits at the same price | - | - | https://bf26-deals.pages.dev/deal/joggai/ | https://x.com/Jogg_ai
 Aepto | Developer Tools > Monitoring & Analytics | 60% off annual monitoring plans, including renewals | BF2026 | - | https://bf26-deals.pages.dev/deal/aepto/ | https://www.aepto.com
-LifeHQ (Mike Schmitz) | Productivity > Notes & Writing | $197 → $97 for the vault, $497 → $247 for the cohort | - | - | https://bf26-deals.pages.dev/deal/lifehq/ | https://x.com/MikeSchmitz
 VibeMass | Developer Tools > Testing & Debugging | 50% off Launch Scan, $4.50 one-time | BLACKFRIDAYL | - | https://bf26-deals.pages.dev/deal/vibemass/ | https://www.vibemass.com
-FluentCart | Websites & E-commerce > E-commerce & Payments | 30% off every annual plan | - | - | https://bf26-deals.pages.dev/deal/fluentcart/ | https://fluentcart.com
 GetMCP | Developer Tools > Backend, APIs & Infra | Lifetime license from $79, plus 20% off | BFCM26LIFETIME | - | https://bf26-deals.pages.dev/deal/getmcp/ | https://getmcp.com/black-friday-2026/
+JoggAI | AI Tools > Image & Video | Up to 2x credits at the same price | - | - | https://bf26-deals.pages.dev/deal/joggai/ | https://x.com/Jogg_ai
+LifeHQ (Mike Schmitz) | Productivity > Notes & Writing | $197 → $97 for the vault, $497 → $247 for the cohort | - | - | https://bf26-deals.pages.dev/deal/lifehq/ | https://x.com/MikeSchmitz
+FluentCart | Websites & E-commerce > E-commerce & Payments | 30% off every annual plan | - | - | https://bf26-deals.pages.dev/deal/fluentcart/ | https://fluentcart.com
 Verci | Entertainment > Music | $12.99 → $9.99 | - | - | https://bf26-deals.pages.dev/deal/verci/ | https://www.verci.xyz/
 Pulse Audio | Photo, Video & Audio > Music & Audio Production | Up to 96% off | - | - | https://bf26-deals.pages.dev/deal/pulseaudio/ | https://pulse.audio/
 EA app | Gaming > Game Stores & Sales | Up to 95% off PC games, $1 for the first subscription month | - | - | https://bf26-deals.pages.dev/deal/eaapp/ | https://www.ea.com/sales/black-friday-sale-2026
 Gamesplanet | Gaming > Game Stores & Sales | Up to 95% off PC games, with new offers weekly | - | - | https://bf26-deals.pages.dev/deal/gamesplanet/ | https://us.gamesplanet.com/games/offers/blackfriday
-Unity Asset Store | Design > Stock Photos, Video & Music | 50% off select game assets, flash offers up to 95% off | - | 2026-12-09 | https://bf26-deals.pages.dev/deal/unityassetstore/ | https://assetstore.unity.com
 FastestVPN | Security & Privacy > VPN | Lifetime VPN $35 once, 93% off | - | - | https://bf26-deals.pages.dev/deal/fastestvpn/ | https://fastestvpn.com/
 EVA Instruments | Photo, Video & Audio > Music & Audio Production | Plugins from $9, libraries up to 90% off | - | - | https://bf26-deals.pages.dev/deal/evainstruments/ | https://evainstruments.com/product/
 PrivadoVPN | Security & Privacy > VPN | 90% off, $1.11/mo on 2 years plus 3 months free | - | - | https://bf26-deals.pages.dev/deal/privadovpn/ | https://privadovpn.com/
@@ -1470,7 +1464,6 @@ ZoomCharts JS | Developer Tools > Backend, APIs & Infra | 50% off your first bil
 Aiarty Image Enhancer | Photo, Video & Audio > Photo Editing | Up to 49% off a lifetime image enhancer license | BF26-EXTRA | - | https://bf26-deals.pages.dev/deal/aiartyimageenhancer/ | https://www.aiarty.com/ai-image-enhancer/buy.htm
 Nothing | Hardware & Electronics > Audio | Up to 49% off, Headphone (a) $199 → $109 | - | - | https://bf26-deals.pages.dev/deal/nothing/ | https://nothing.tech/
 Ridge | Hardware & Electronics > Accessories & Peripherals | Up to 49% off | - | - | https://bf26-deals.pages.dev/deal/ridge/ | https://ridge.com
-HashPhotos | Photo, Video & Audio > Photo Editing | 48% off Pro Lifetime | - | 2026-12-09 | https://bf26-deals.pages.dev/deal/hashphotos/ | https://x.com/hashphotosapp
 Cheddar Flow | Business & Finance > Personal Finance & Investing | 45% off all options flow plans | - | - | https://bf26-deals.pages.dev/deal/cheddarflow/ | https://cheddarflow.co/x
 Jackbox Games | Gaming > Games & Apps | 45% off Party Packs 8 and 9 on Steam | - | - | https://bf26-deals.pages.dev/deal/jackboxgames/ | https://x.com/jackboxgames
 tl;dv | Photo, Video & Audio > Podcasts & Transcription | Extra 45% off the Business annual plan | BLACKFRIDAY45 | - | https://bf26-deals.pages.dev/deal/tldv/ | https://tldv.io/pricing/

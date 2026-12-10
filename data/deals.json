@@ -7319,45 +7319,6 @@
     "description": "Cybersecurity training courses and live classes."
   },
   {
-    "name": "Craft",
-    "url": "https://www.craft.do/pricing?ref=Awesome-Black-Friday-Cyber-Monday",
-    "deal": "40% OFF yearly Plus ($8 → $4.80/mo, US price; local prices vary) and Family with code BLACKFRIDAY26-A, 20% OFF monthly with code BLACKFRIDAY26-M. The discount stays on every renewal. Nov 16 - Dec 9, 2026. Free plan stays free.",
-    "codes": [
-      "BLACKFRIDAY26-A",
-      "BLACKFRIDAY26-M"
-    ],
-    "ends": "2026-12-09",
-    "discount": 40,
-    "sources": [
-      "trungdq88/Awesome-Black-Friday-Cyber-Monday",
-      "mRs-/Black-Friday-Deals",
-      "danmindru/rare-big-deal",
-      "twf-nikhila/Awesome-Black-Friday-Cyber-Monday-deals",
-      "Pimjo/black-friday-deals",
-      "dqhieu/black-friday-deals",
-      "Shashankt255/black-friday-deals-2026",
-      "KevinKaul/black-friday-deals-2026",
-      "thuongtin/awesome-bfcm-2026",
-      "thoughtcook/verified-black-friday",
-      "longseespace/mac-black-friday",
-      "refinism-B/Awesome-Black-Friday-2026-zh",
-      "meSingh/awesome-black-friday-dev-deals",
-      "nick-choudhary/dealsdrop",
-      "gostudio-ai/curated-black-friday-cyber-monday-deals"
-    ],
-    "id": "craft",
-    "category": "Productivity",
-    "subcategory": "Notes & Writing",
-    "platforms": [
-      "mac",
-      "ios",
-      "web"
-    ],
-    "pricing": "subscription",
-    "description": "Notes, docs and tasks in one app, with whiteboards, diagrams and databases.",
-    "headline": "40% off yearly Plus for life, $8 → $4.80/mo"
-  },
-  {
     "name": "Crafttor",
     "url": "https://crafttor.com/pricing",
     "deal": "Capture Motion Pro 25% (BLACKFRIDAY25), Image to Figma lifetime 30% and PSD to Figma Pro 30% (BLACKFRIDAY30), Audio for Motion lifetime 40% (BLACKFRIDAY40)",
@@ -13509,26 +13470,6 @@
     "description": "10-week German course for A1 to B2."
   },
   {
-    "name": "HashPhotos",
-    "url": "https://x.com/hashphotosapp",
-    "deal": "Pro Lifetime 48% off, ends Dec 9",
-    "codes": [],
-    "ends": "2026-12-09",
-    "discount": 48,
-    "sources": [
-      "https://x.com/hashphotosapp/status/2124505990167253486"
-    ],
-    "headline": "48% off Pro Lifetime",
-    "id": "hashphotos",
-    "category": "Photo, Video & Audio",
-    "subcategory": "Photo Editing",
-    "platforms": [
-      "ios"
-    ],
-    "pricing": "one-time",
-    "description": "Photo organizer and editor app."
-  },
-  {
     "name": "Heavy Rain",
     "url": "https://etail.market/heavy-rain-3",
     "deal": "92% off · Price: 1.64 EUR · Heavy Rain game key, 92% off.",
@@ -19373,31 +19314,6 @@
     "headline": "30% off"
   },
   {
-    "name": "Minis Forum",
-    "url": "https://store.minisforum.com/pages/minisforum-black-friday",
-    "deal": "Examples (US store): MS-A2 $447 ← $559 (20%); AI X1 Pro-470 $727 ← $909; M1 Pro-125H barebone $349 ← $459; N5 Pro AI NAS barebone $849 ← $1,129. 50% off selected expansion accessories with an eligible system; extra 3% off orders over $2,500 · MSBFCM100 (extra 3%, $2,500+); rest auto · 30 Nov 2026 (PST) (about 1 Dec 09:00 CET)",
-    "codes": [
-      "MSBFCM100"
-    ],
-    "ends": "2026-12-09",
-    "discount": 50,
-    "sources": [
-      "Shashankt255/black-friday-deals-2026",
-      "thuongtin/awesome-bfcm-2026",
-      "ps-lo/InfoSec-and-Tech-Black-Friday",
-      "Dutchosintguy/osint-black-friday-2026"
-    ],
-    "id": "minisforum",
-    "category": "Hardware & Electronics",
-    "subcategory": "Phones, Tablets & Computers",
-    "platforms": [
-      "physical"
-    ],
-    "pricing": "physical",
-    "description": "Compact mini PCs and NAS boxes for homelabs and workstations.",
-    "headline": "Examples (US store): MS-A2 $447 ← $559 (20%)"
-  },
-  {
     "name": "Mint Mobile",
     "url": "https://www.mintmobile.com/",
     "deal": "$15/month for all plans, all durations · Price: $15/month · Black Friday sale live as of Nov 4, 2026, per Reddit user report. Mobile plan deal.",
@@ -21074,71 +20990,6 @@
     ],
     "pricing": "subscription",
     "description": "Weight loss program and app built on habit coaching."
-  },
-  {
-    "name": "NordPass",
-    "url": "https://nordpass.com/black-friday/",
-    "deal": "Annual Personal: up to about 50% off plus 3 extra months (vendor FAQ). Business plans with 30 seats or fewer: 20% off. Personal Premium: $37.53 for the first 27 months ($1.39/mo, VAT excluded). Business: 5–30 new seats, new business customers only, initial term only. · Personal: auto · Business: BF20OFF · Ends: 9 Dec 2026",
-    "codes": [
-      "BF20OFF"
-    ],
-    "ends": "2026-12-09",
-    "discount": 50,
-    "sources": [
-      "bergside/awesome-black-friday",
-      "Shashankt255/black-friday-deals-2026",
-      "KevinKaul/black-friday-deals-2026",
-      "thuongtin/awesome-bfcm-2026",
-      "labex-labs/black-friday-cyber-monday-deals",
-      "thoughtcook/verified-black-friday",
-      "Dutchosintguy/osint-black-friday-2026"
-    ],
-    "id": "nordpass",
-    "category": "Security & Privacy",
-    "subcategory": "Password Managers",
-    "platforms": [
-      "mac",
-      "windows",
-      "linux",
-      "ios",
-      "android",
-      "browser-extension"
-    ],
-    "pricing": "subscription",
-    "description": "Password and passkey manager with autofill.",
-    "headline": "Up to 50% off plus 3 extra months"
-  },
-  {
-    "name": "NordVPN",
-    "url": "https://nordvpn.com/black-friday/",
-    "deal": "Black Friday: up to 78% off + 3 extra months Two-year plans, paid upfront. Savings vary by plan and region; renewals cost more. Extra months apply to eligible purchases kept beyond 30 days. Ends Dec 9, 2026 at 9 a.m. CET (UTC+1)..",
-    "codes": [],
-    "ends": "2026-12-09",
-    "discount": 78,
-    "sources": [
-      "bergside/awesome-black-friday",
-      "Shashankt255/black-friday-deals-2026",
-      "KevinKaul/black-friday-deals-2026",
-      "thuongtin/awesome-bfcm-2026",
-      "labex-labs/black-friday-cyber-monday-deals",
-      "thoughtcook/verified-black-friday",
-      "Dutchosintguy/osint-black-friday-2026",
-      "nick-choudhary/dealsdrop"
-    ],
-    "id": "nordvpn",
-    "category": "Security & Privacy",
-    "subcategory": "VPN",
-    "platforms": [
-      "mac",
-      "windows",
-      "linux",
-      "ios",
-      "android",
-      "browser-extension"
-    ],
-    "pricing": "subscription",
-    "description": "VPN service for private browsing across devices.",
-    "headline": "Up to 78% off 2-year plans plus 3 extra months"
   },
   {
     "name": "Norton 360",
@@ -26620,43 +26471,6 @@
     "headline": "65% off annual plans"
   },
   {
-    "name": "Scanify",
-    "url": "https://scanify.to/pricing?ref=Awesome-Black-Friday-Cyber-Monday",
-    "deal": "50% OFF Lifetime Pro with code BLACKFRIDAY: $29 $14.50, one payment, nothing renews. Or 50% OFF Pro monthly for 3 months with code BFPRO: $20 $10/mo, then $20/mo (Nov 10 - Dec 9, 2026)",
-    "codes": [
-      "BLACKFRIDAY",
-      "BFPRO"
-    ],
-    "ends": "2026-12-09",
-    "discount": 50,
-    "sources": [
-      "trungdq88/Awesome-Black-Friday-Cyber-Monday",
-      "mRs-/Black-Friday-Deals",
-      "danmindru/rare-big-deal",
-      "twf-nikhila/Awesome-Black-Friday-Cyber-Monday-deals",
-      "Pimjo/black-friday-deals",
-      "dqhieu/black-friday-deals",
-      "Shashankt255/black-friday-deals-2026",
-      "KevinKaul/black-friday-deals-2026",
-      "thuongtin/awesome-bfcm-2026",
-      "ps-lo/InfoSec-and-Tech-Black-Friday",
-      "imrishit98/Black-Friday-and-Cyber-Monday-Deals",
-      "refinism-B/Awesome-Black-Friday-2026-zh",
-      "Dutchosintguy/osint-black-friday-2026",
-      "nick-choudhary/dealsdrop",
-      "gostudio-ai/curated-black-friday-cyber-monday-deals"
-    ],
-    "id": "scanify",
-    "category": "Security & Privacy",
-    "subcategory": "Antivirus & Security Suites",
-    "platforms": [
-      "web"
-    ],
-    "pricing": "one-time",
-    "description": "Scores links, files, QR codes and IPs using 95+ antivirus engines and a sandbox.",
-    "headline": "50% off lifetime Pro, $29 → $14.50"
-  },
-  {
     "name": "ScanIQ AI Document Scanner for iOS",
     "url": "https://apps.apple.com/us/app/scaniq-ai-document-scanner/id6773859032",
     "deal": "70% off · Price: $5.99 (was $19.99) · AI document scanner for iOS: scan, OCR, edit and sign PDFs with 30+ tools. Posted in r/AppHookup Nov 13, 2026.",
@@ -29038,42 +28852,6 @@
     "pricing": "physical",
     "description": "Noise cancelling wireless earbuds from Anker Soundcore.",
     "headline": "24% off"
-  },
-  {
-    "name": "Spacepal",
-    "url": "https://getspacepal.com/pricing/?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026",
-    "deal": "20% OFF Pro one-time ($9.99 → $7.99) · Cyber Week code CYBERWEEK (auto-applied) · 🟢 Dec 3, 2026 - Dec 9, 2026",
-    "codes": [
-      "CYBERWEEK"
-    ],
-    "ends": "2026-12-09",
-    "discount": 20,
-    "sources": [
-      "trungdq88/Awesome-Black-Friday-Cyber-Monday",
-      "mRs-/Black-Friday-Deals",
-      "danmindru/rare-big-deal",
-      "twf-nikhila/Awesome-Black-Friday-Cyber-Monday-deals",
-      "Pimjo/black-friday-deals",
-      "dqhieu/black-friday-deals",
-      "Shashankt255/black-friday-deals-2026",
-      "thuongtin/awesome-bfcm-2026",
-      "labex-labs/black-friday-cyber-monday-deals",
-      "longseespace/mac-black-friday",
-      "tubeagentkit/awesome-black-friday-ai-deals",
-      "refinism-B/Awesome-Black-Friday-2026-zh",
-      "s1ntoneli/Awesome-Black-Friday-Cyber-Monday-for-Mac-Apps",
-      "nick-choudhary/dealsdrop",
-      "gostudio-ai/curated-black-friday-cyber-monday-deals"
-    ],
-    "id": "spacepal",
-    "category": "Mac & Desktop Utilities",
-    "subcategory": "Windows & Screens",
-    "platforms": [
-      "mac"
-    ],
-    "pricing": "one-time",
-    "description": "Names, colors and live previews for Mac Spaces, with instant switching and window search.",
-    "headline": "20% off Pro, $9.99 → $7.99 one-time"
   },
   {
     "name": "Spacewise",
@@ -31677,6 +31455,23 @@
     "headline": "69% off one-time license"
   },
   {
+    "name": "Tidy Mac",
+    "url": "https://tidymac.space/pricing/?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=xmas2026",
+    "deal": "66% OFF one-time licence for 2 Macs ($29 → $9.99) · code SANTA (auto-applied) · first 20 buyers · 🟢 Dec 9, 2026 - Dec 31, 2026",
+    "codes": [
+      "SANTA"
+    ],
+    "ends": "2026-12-31",
+    "discount": 66,
+    "sources": [
+      "twf-nikhila/Awesome-Black-Friday-Cyber-Monday-deals"
+    ],
+    "id": "tidymac",
+    "category": "Productivity",
+    "platforms": [],
+    "headline": "66% OFF one-time licence for 2 Macs ($29 → $9.99)"
+  },
+  {
     "name": "Tilde",
     "url": "https://tildeformac.com",
     "deal": "30% off lifetime license, $20.99 for 2 Macs with code BLACKFRIDAY30",
@@ -32655,29 +32450,6 @@
     "pricing": "one-time",
     "description": "Narrative underwater adventure game.",
     "headline": "92% off"
-  },
-  {
-    "name": "Unity Asset Store",
-    "url": "https://assetstore.unity.com",
-    "deal": "50% off on the Unity Asset Store until Dec 9",
-    "codes": [],
-    "ends": "2026-12-09",
-    "discount": 95,
-    "sources": [
-      "https://www.cgchannel.com/2026/11/black-friday-cyber-week-and-new-year-2026-deals-for-cg-artists/",
-      "https://x.com/kronnect/status/2122623995069468981",
-      "https://x.com/MalberShark/status/2122698362629525993",
-      "https://x.com/polyperfectteam/status/2122372247889326492"
-    ],
-    "headline": "50% off select game assets, flash offers up to 95% off",
-    "id": "unityassetstore",
-    "category": "Design",
-    "subcategory": "Stock Photos, Video & Music",
-    "platforms": [
-      "web"
-    ],
-    "pricing": "one-time",
-    "description": "Real-time volumetric fog for Unity URP."
   },
   {
     "name": "Universal Audio",

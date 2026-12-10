@@ -2,13 +2,13 @@
 
 [All categories](../README.md) · [Browse on the website](https://bf26-deals.pages.dev/c/design/) · [Suggest a deal](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/new?template=deal.yml)
 
-**52 live deals**, 20 with promo codes. Biggest discounts first. Last built 2026-12-09.
+**51 live deals**, 20 with promo codes. Biggest discounts first. Last built 2026-12-10.
 
 - [UI Kits & Templates](#ui-kits--templates) (11)
 - [Icons, Fonts & Illustrations](#icons-fonts--illustrations) (3)
 - [Design & Prototyping Tools](#design--prototyping-tools) (20)
 - [Mockups & Screenshots](#mockups--screenshots) (1)
-- [Stock Photos, Video & Music](#stock-photos-video--music) (16)
+- [Stock Photos, Video & Music](#stock-photos-video--music) (15)
 - [More](#more) (1)
 
 ## UI Kits & Templates
@@ -70,7 +70,6 @@
 
 | Product | What it is | Offer | Code | Ends | |
 |---|---|---|---|---|---|
-| <img src="https://www.google.com/s2/favicons?domain=assetstore.unity.com&sz=32" width="16" height="16" alt=""> [Unity Asset Store](https://assetstore.unity.com) | Real-time volumetric fog for Unity URP. | 50% off select game assets, flash offers up to 95% off |  | Dec 9 | [details](https://bf26-deals.pages.dev/deal/unityassetstore/) |
 | <img src="https://www.google.com/s2/favicons?domain=itch.io&sz=32" width="16" height="16" alt=""> [Mirabilis 2D assets](https://itch.io/s/222657/black-friday-exclusive-70-deal-) | 2D game art assets. | 70% off all items on itch.io |  |  | [details](https://bf26-deals.pages.dev/deal/mirabilis2dassets/) |
 | <img src="https://www.google.com/s2/favicons?domain=bigshadex.itch.io&sz=32" width="16" height="16" alt=""> [PulseLite Complete: 408 Game UI Sounds](https://bigshadex.itch.io/pulselite-complete) | 408 game UI sound effects in WAV and OGG with a Godot script. | 60% off: US$13.99 → $5.60, one-time purchase |  | Dec 13 | [details](https://bf26-deals.pages.dev/deal/pulselitecomplete/) |
 | <img src="https://www.google.com/s2/favicons?domain=assetstore.unity.com&sz=32" width="16" height="16" alt=""> [Human Mega Animations Pack](https://assetstore.unity.com/packages/3d/animations/mega-animations-pack-162341) | Unity humanoid animation pack. | 50% off on the Unity Asset Store |  |  | [details](https://bf26-deals.pages.dev/deal/humanmegaanimationspack/) |

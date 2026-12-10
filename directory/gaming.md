@@ -2,7 +2,7 @@
 
 [All categories](../README.md) · [Browse on the website](https://bf26-deals.pages.dev/c/gaming/) · [Suggest a deal](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/new?template=deal.yml)
 
-**116 live deals**, 13 with promo codes. Biggest discounts first. Last built 2026-12-09.
+**116 live deals**, 13 with promo codes. Biggest discounts first. Last built 2026-12-10.
 
 - [Game Stores & Sales](#game-stores--sales) (18)
 - [Game Subscriptions](#game-subscriptions) (2)

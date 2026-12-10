@@ -2,9 +2,9 @@
 
 [All categories](../README.md) · [Browse on the website](https://bf26-deals.pages.dev/c/hardware-electronics/) · [Suggest a deal](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/new?template=deal.yml)
 
-**472 live deals**, 37 with promo codes. Biggest discounts first. Last built 2026-12-09.
+**471 live deals**, 36 with promo codes. Biggest discounts first. Last built 2026-12-10.
 
-- [Phones, Tablets & Computers](#phones-tablets--computers) (92)
+- [Phones, Tablets & Computers](#phones-tablets--computers) (91)
 - [Audio](#audio) (43)
 - [Smart Home](#smart-home) (59)
 - [Accessories & Peripherals](#accessories--peripherals) (211)
@@ -16,7 +16,6 @@
 | Product | What it is | Offer | Code | Ends | |
 |---|---|---|---|---|---|
 | <img src="https://www.google.com/s2/favicons?domain=www.bestbuy.com&sz=32" width="16" height="16" alt=""> [HP OmniBook X 16" 2K 120Hz OLED Touchscreen Laptop](https://www.bestbuy.com/product/hp-omnibook-x-16-2k-oled-touchscreen-laptop-intel-core-ultra-x7-2026-32gb-memory-1tb-storage-copilot-pc-meteor-silver/JJGW34X2K5/sku/6665780) | 16-inch 2K 120Hz OLED touchscreen laptop from HP. | 52% off |  |  | [details](https://bf26-deals.pages.dev/deal/hpomnibookx162k120hzoledtouchscreenlaptop/) |
-| <img src="https://www.google.com/s2/favicons?domain=store.minisforum.com&sz=32" width="16" height="16" alt=""> [Minis Forum](https://store.minisforum.com/pages/minisforum-black-friday) | Compact mini PCs and NAS boxes for homelabs and workstations. | Examples (US store): MS-A2 $447 ← $559 (20%) | `MSBFCM100` | Dec 9 | [details](https://bf26-deals.pages.dev/deal/minisforum/) |
 | <img src="https://www.google.com/s2/favicons?domain=x.com&sz=32" width="16" height="16" alt=""> [RadioShack](https://x.com/radioshack) | Electronics retailer. | Up to 40% off gaming, smart home, audio and more |  |  | [details](https://bf26-deals.pages.dev/deal/radioshack/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.amazon.com&sz=32" width="16" height="16" alt=""> [Microsoft Surface Laptop](https://www.amazon.com/dp/B0F569KLP8) | Snapdragon X Elite laptop from Microsoft. | 34% off |  |  | [details](https://bf26-deals.pages.dev/deal/microsoftsurfacelaptop/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.amazon.com&sz=32" width="16" height="16" alt=""> [HP OmniBook 3 14-inch OLED AI Laptop](https://www.amazon.com/dp/B0H3H37M57) | 14-inch OLED Snapdragon X laptop with 8GB of RAM. | 33% off |  |  | [details](https://bf26-deals.pages.dev/deal/hpomnibook314incholedailaptop/) |

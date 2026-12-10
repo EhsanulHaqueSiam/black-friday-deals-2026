@@ -2,10 +2,10 @@
 
 [All categories](../README.md) · [Browse on the website](https://bf26-deals.pages.dev/c/mac-desktop-utilities/) · [Suggest a deal](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/new?template=deal.yml)
 
-**66 live deals**, 32 with promo codes. Biggest discounts first. Last built 2026-12-09.
+**65 live deals**, 31 with promo codes. Biggest discounts first. Last built 2026-12-10.
 
 - [Menu Bar & Dock](#menu-bar--dock) (13)
-- [Windows & Screens](#windows--screens) (8)
+- [Windows & Screens](#windows--screens) (7)
 - [Clipboard, Launchers & Keyboard](#clipboard-launchers--keyboard) (10)
 - [Files, Storage & System](#files-storage--system) (33)
 - [Browser Extensions](#browser-extensions) (1)
@@ -39,7 +39,6 @@
 | <img src="https://www.google.com/s2/favicons?domain=displaybuddy.app&sz=32" width="16" height="16" alt=""> [DisplayBuddy](https://displaybuddy.app/pricing) | Controls external monitor brightness and settings from your Mac. | 33% off | `BLACKFRIDAY26` | Dec 15 | [details](https://bf26-deals.pages.dev/deal/displaybuddy/) |
 | <img src="https://www.google.com/s2/favicons?domain=smblob.com&sz=32" width="16" height="16" alt=""> [SMBAct](https://smblob.com/products/smbact/?promo=BF2026&utm_source=trungdq88-blackfriday) | Window manager and app switcher with layouts, snapping and shortcuts. | 30% OFF every license with code BF2026 (applied automatically through the link): 1 PC… | `BF2026` | Dec 31 | [details](https://bf26-deals.pages.dev/deal/smbact/) |
 | <img src="https://www.google.com/s2/favicons?domain=desktopmodeiphone.com&sz=32" width="16" height="16" alt=""> [XeOS: External Display Desktop](https://desktopmodeiphone.com/) | Turns an iPhone into a desktop computer on an external display. | 25% off the lifetime deal | `XEOSREDDIT` |  | [details](https://bf26-deals.pages.dev/deal/xeos/) |
-| <img src="https://www.google.com/s2/favicons?domain=getspacepal.com&sz=32" width="16" height="16" alt=""> [Spacepal](https://getspacepal.com/pricing/?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | Names, colors and live previews for Mac Spaces, with instant switching and window search. | 20% off Pro, $9.99 → $7.99 one-time | `CYBERWEEK` | Dec 9 | [details](https://bf26-deals.pages.dev/deal/spacepal/) |
 | <img src="https://www.google.com/s2/favicons?domain=tangrid.app&sz=32" width="16" height="16" alt=""> [Tangrid](https://tangrid.app/pricing?code=BLACK5D&utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | macOS window manager that auto-tiles windows into tabbed groups. | 20% off lifetime, $22.99 → $18.39 | `BLACK5D` | Dec 31 | [details](https://bf26-deals.pages.dev/deal/tangrid/) |
 
 ## Clipboard, Launchers & Keyboard

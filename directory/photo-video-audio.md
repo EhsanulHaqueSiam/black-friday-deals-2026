@@ -2,11 +2,11 @@
 
 [All categories](../README.md) · [Browse on the website](https://bf26-deals.pages.dev/c/photo-video-audio/) · [Suggest a deal](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/new?template=deal.yml)
 
-**89 live deals**, 21 with promo codes. Biggest discounts first. Last built 2026-12-09.
+**88 live deals**, 21 with promo codes. Biggest discounts first. Last built 2026-12-10.
 
 - [Video Editing](#video-editing) (12)
 - [Screen Recording](#screen-recording) (8)
-- [Photo Editing](#photo-editing) (16)
+- [Photo Editing](#photo-editing) (15)
 - [Music & Audio Production](#music--audio-production) (41)
 - [Podcasts & Transcription](#podcasts--transcription) (12)
 
@@ -49,7 +49,6 @@
 | <img src="https://www.google.com/s2/favicons?domain=batchmark.dispatchcat.com&sz=32" width="16" height="16" alt=""> [BatchMark](https://batchmark.dispatchcat.com/holiday-sale/) | Batch watermarks, frames and photo stories for up to 100 photos at once, on device. | 50% off lifetime, $79.99 → $39.99 |  | Jan 1 | [details](https://bf26-deals.pages.dev/deal/batchmark/) |
 | <img src="https://www.google.com/s2/favicons?domain=apps.apple.com&sz=32" width="16" height="16" alt=""> [HEIC to JPG – Pics2PDF](https://apps.apple.com/app/id6748744676) | Image converter that turns HEIC and other images into JPG, PNG or PDF. | 50% OFF Lifetime unlock, $9.99 → $4.99 |  |  | [details](https://bf26-deals.pages.dev/deal/heictojpg/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.aiarty.com&sz=32" width="16" height="16" alt=""> [Aiarty Image Enhancer](https://www.aiarty.com/ai-image-enhancer/buy.htm) | Offline AI photo upscaler and detail restorer for desktop. | Up to 49% off a lifetime image enhancer license | `BF26-EXTRA` |  | [details](https://bf26-deals.pages.dev/deal/aiartyimageenhancer/) |
-| <img src="https://www.google.com/s2/favicons?domain=x.com&sz=32" width="16" height="16" alt=""> [HashPhotos](https://x.com/hashphotosapp) | Photo organizer and editor app. | 48% off Pro Lifetime |  | Dec 9 | [details](https://bf26-deals.pages.dev/deal/hashphotos/) |
 | <img src="https://www.google.com/s2/favicons?domain=realmacsoftware.com&sz=32" width="16" height="16" alt=""> [Squash 3](https://realmacsoftware.com/store) | Image compression and resizing app for Mac. | What you get: 40% off Squash 3. |  |  | [details](https://bf26-deals.pages.dev/deal/squash3/) |
 | <img src="https://www.google.com/s2/favicons?domain=specialalbum.com&sz=32" width="16" height="16" alt=""> [Special Album](https://specialalbum.com/?utm_source=gostudio-curated-deals&utm_medium=github&utm_campaign=bfcm2026) | Personalised digital photo albums for special occasions. | 25% off all plans | `BLACKFRIDAY25` |  | [details](https://bf26-deals.pages.dev/deal/specialalbum/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.adobe.com&sz=32" width="16" height="16" alt=""> [Adobe Lightroom](https://www.adobe.com/products/photoshop-lightroom.html) | Photo editing and organizing app for photographers. | $119.88 → $64.99 for 1 TB photo editing, 12 months |  |  | [details](https://bf26-deals.pages.dev/deal/adobelightroom/) |

@@ -2,16 +2,16 @@
 
 [All categories](../README.md) · [Browse on the website](https://bf26-deals.pages.dev/c/productivity/) · [Suggest a deal](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/new?template=deal.yml)
 
-**52 live deals**, 15 with promo codes. Biggest discounts first. Last built 2026-12-09.
+**52 live deals**, 15 with promo codes. Biggest discounts first. Last built 2026-12-10.
 
-- [Notes & Writing](#notes--writing) (11)
+- [Notes & Writing](#notes--writing) (10)
 - [Tasks & Projects](#tasks--projects) (9)
 - [Calendar & Time Tracking](#calendar--time-tracking) (4)
 - [Focus & Habits](#focus--habits) (4)
 - [Reading & Knowledge](#reading--knowledge) (5)
 - [Email & Communication](#email--communication) (6)
 - [Documents & PDFs](#documents--pdfs) (10)
-- [More](#more) (3)
+- [More](#more) (4)
 
 ## Notes & Writing
 
@@ -23,7 +23,6 @@
 | <img src="https://www.google.com/s2/favicons?domain=www.promies.net&sz=32" width="16" height="16" alt=""> [Mote](https://www.promies.net/promotion/75f90a8c-b1ff-4af9-81ce-73b98fb392a1) | Single-note app that puts a note on the lock screen. | 50% off lifetime, $9.99 → $4.99 |  |  | [details](https://bf26-deals.pages.dev/deal/mote/) |
 | <img src="https://www.google.com/s2/favicons?domain=standardnotes.com&sz=32" width="16" height="16" alt=""> [Standard Notes](https://standardnotes.com/) | End-to-end encrypted, open-source notes app. | 50% off annual plans |  |  | [details](https://bf26-deals.pages.dev/deal/standardnotes/) |
 | <img src="https://www.google.com/s2/favicons?domain=apps.apple.com&sz=32" width="16" height="16" alt=""> [Sticky Notes: Notes & Todos](https://apps.apple.com/app/id6754217076) | Sticky notes and checklists on the iPhone and iPad Home Screen. | 50% off lifetime unlock, $39.99 → $19.99 |  | Dec 31 | [details](https://bf26-deals.pages.dev/deal/stickynotes/) |
-| <img src="https://www.google.com/s2/favicons?domain=www.craft.do&sz=32" width="16" height="16" alt=""> [Craft](https://www.craft.do/pricing?ref=Awesome-Black-Friday-Cyber-Monday) | Notes, docs and tasks in one app, with whiteboards, diagrams and databases. | 40% off yearly Plus for life, $8 → $4.80/mo | `BLACKFRIDAY26-A` `BLACKFRIDAY26-M` | Dec 9 | [details](https://bf26-deals.pages.dev/deal/craft/) |
 | <img src="https://www.google.com/s2/favicons?domain=cloisterink.com&sz=32" width="16" height="16" alt=""> [Cloister Ink](https://cloisterink.com/) | Markdown writing app for Mac, iPad and iPhone using plain files in iCloud. | 33% off one-time unlock, $59.99 → $39.99 |  | Mar 9 | [details](https://bf26-deals.pages.dev/deal/cloisterink/) |
 | <img src="https://www.google.com/s2/favicons?domain=thinkdown.app&sz=32" width="16" height="16" alt=""> [Thinkdown](https://thinkdown.app) | AI voice journal and voice notes for iPhone, iPad, Mac, Apple Watch and web. | 33% off first year of Pro, $59.99 → $39.99 |  | Dec 31 | [details](https://bf26-deals.pages.dev/deal/thinkdown/) |
 | <img src="https://www.google.com/s2/favicons?domain=gorby.app&sz=32" width="16" height="16" alt=""> [Gorby](https://gorby.app/offers/black-friday-2026/?utm_source=awesome-bfcm&utm_campaign=black-friday-2026) | Self-editing app that flags long sentences, reading level and words to cut. | 30% OFF the 1-year license ($75 $52.50) and the Lifetime license ($150 $105) with code… | `GORBYBF26` | Dec 15 | [details](https://bf26-deals.pages.dev/deal/gorby/) |
@@ -101,6 +100,7 @@
 
 | Product | What it is | Offer | Code | Ends | |
 |---|---|---|---|---|---|
+| <img src="https://www.google.com/s2/favicons?domain=tidymac.space&sz=32" width="16" height="16" alt=""> [Tidy Mac](https://tidymac.space/pricing/?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=xmas2026) |  | 66% OFF one-time licence for 2 Macs ($29 → $9.99) | `SANTA` | Dec 31 | [details](https://bf26-deals.pages.dev/deal/tidymac/) |
 | <img src="https://www.google.com/s2/favicons?domain=tailkits.com&sz=32" width="16" height="16" alt=""> [Tailkits UI](https://tailkits.com/ui/?utm_source=dev.express&utm_medium=github&utm_campaign=black-friday-2026) |  | 60% off | `BLACKFRIDAY2026` |  | [details](https://bf26-deals.pages.dev/deal/tailkitsui/) |
 | <img src="https://www.google.com/s2/favicons?domain=clipverb.app&sz=32" width="16" height="16" alt=""> [Clipverb](https://clipverb.app/?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) |  | 50% OFF one-time licence key from clipverb.app | `NY50` | Jan 10 | [details](https://bf26-deals.pages.dev/deal/clipverb/) |
 | <img src="https://www.google.com/s2/favicons?domain=mightybench.com&sz=32" width="16" height="16" alt=""> [MightyBench](https://mightybench.com) |  | 25% OFF every plan with code HOLIDAY25, applied automatically at checkout: 1 Mac $19… | `HOLIDAY25` | Dec 31 | [details](https://bf26-deals.pages.dev/deal/mightybench/) |
