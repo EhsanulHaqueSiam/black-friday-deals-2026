@@ -2,10 +2,10 @@
 
 [All categories](../README.md) · [Browse on the website](https://bf26-deals.pages.dev/c/health-lifestyle/) · [Suggest a deal](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/new?template=deal.yml)
 
-**124 live deals**, 27 with promo codes. Biggest discounts first. Last built 2026-12-10.
+**123 live deals**, 26 with promo codes. Biggest discounts first. Last built 2026-12-11.
 
 - [Fitness & Workouts](#fitness--workouts) (17)
-- [Health & Mental Wellbeing](#health--mental-wellbeing) (15)
+- [Health & Mental Wellbeing](#health--mental-wellbeing) (14)
 - [Food & Nutrition](#food--nutrition) (9)
 - [Travel & Navigation](#travel--navigation) (25)
 - [Family, Kids & Relationships](#family-kids--relationships) (6)
@@ -40,7 +40,6 @@
 |---|---|---|---|---|---|
 | <img src="https://www.google.com/s2/favicons?domain=snapsana.com&sz=32" width="16" height="16" alt=""> [SnapSana Blood Pressure Log](https://snapsana.com/lifetime.html) | Blood pressure log that reads values from a photo of the monitor. | 100% off Pro Lifetime |  | Dec 31 | [details](https://bf26-deals.pages.dev/deal/snapsanabloodpressurelog/) |
 | <img src="https://www.google.com/s2/favicons?domain=apps.apple.com&sz=32" width="16" height="16" alt=""> [Daylivia](https://apps.apple.com/app/id6794620176) | Private habit, mood and journal app for spotting patterns over time. | 80% off Lifetime Premium |  | Dec 14 | [details](https://bf26-deals.pages.dev/deal/daylivia/) |
-| <img src="https://www.google.com/s2/favicons?domain=deskrest.com&sz=32" width="16" height="16" alt=""> [DeskRest](https://deskrest.com/offers) | Mac break reminder that prompts you to rest your eyes and move. | 80% off lifetime licenses | `BLACKFRIDAY80` | Dec 10 | [details](https://bf26-deals.pages.dev/deal/deskrest/) |
 | <img src="https://www.google.com/s2/favicons?domain=trypound.app&sz=32" width="16" height="16" alt=""> [Pound](https://trypound.app) | iPhone app that helps you pace your drinking. | 80% off |  |  | [details](https://bf26-deals.pages.dev/deal/pound/) |
 | <img src="https://www.google.com/s2/favicons?domain=learn.detoxdudes.com&sz=32" width="16" height="16" alt=""> [Fast Track Modern Purification Masterclass](https://learn.detoxdudes.com/2026-bf-optin) | Four-month online detox and wellness program. | 75% off |  |  | [details](https://bf26-deals.pages.dev/deal/fasttrackmodernpurificationmasterclass/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.escapethematrix.app&sz=32" width="16" height="16" alt=""> [Body Vitals](https://www.escapethematrix.app/products/body-vitals/) | Health and HRV readiness dashboard for iPhone and Apple Watch. | 60% OFF Lifetime (one-time purchase): $99.99 $39.99 USD with code OFF60 (redeem) | `OFF60` | Apr 29 | [details](https://bf26-deals.pages.dev/deal/bodyvitals/) |

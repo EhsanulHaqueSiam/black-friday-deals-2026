@@ -2,14 +2,14 @@
 
 [All categories](../README.md) · [Browse on the website](https://bf26-deals.pages.dev/c/developer-tools/) · [Suggest a deal](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/new?template=deal.yml)
 
-**52 live deals**, 28 with promo codes. Biggest discounts first. Last built 2026-12-10.
+**49 live deals**, 25 with promo codes. Biggest discounts first. Last built 2026-12-11.
 
 - [Git, CI & DevOps](#git-ci--devops) (5)
 - [Testing & Debugging](#testing--debugging) (7)
 - [Editors & Terminals](#editors--terminals) (4)
-- [Mac Dev Utilities](#mac-dev-utilities) (7)
+- [Mac Dev Utilities](#mac-dev-utilities) (6)
 - [Boilerplates & Starter Kits](#boilerplates--starter-kits) (8)
-- [Backend, APIs & Infra](#backend-apis--infra) (12)
+- [Backend, APIs & Infra](#backend-apis--infra) (10)
 - [Monitoring & Analytics](#monitoring--analytics) (5)
 - [More](#more) (4)
 
@@ -51,7 +51,6 @@
 | <img src="https://www.google.com/s2/favicons?domain=apps.apple.com&sz=32" width="16" height="16" alt=""> [EzClean](https://apps.apple.com/us/app/ezclean-your-disk-cleaner/id6581486175?mt=12) | Mac disk cleaner that clears the caches developer tools rebuild. | 80% OFF Premium yearly: $14.99 $2.99 with offer code BLACKFRIDAY2026 (redeem on the Mac… | `BLACKFRIDAY2026` | Dec 31 | [details](https://bf26-deals.pages.dev/deal/ezclean/) |
 | <img src="https://www.google.com/s2/favicons?domain=devutils.com&sz=32" width="16" height="16" alt=""> [DevUtils](https://devutils.com/?utm_source=mrsbf) | Offline toolbox of developer utilities for Mac, such as formatters, converters and decoders. | 60% off all plans | `BLACKFRIDAY2026` | Dec 30 | [details](https://bf26-deals.pages.dev/deal/devutils/) |
 | <img src="https://www.google.com/s2/favicons?domain=foyer.pinweb.io&sz=32" width="16" height="16" alt=""> [Foyer](https://foyer.pinweb.io/) | Menu bar app that keeps local dev servers and Ollama models running. | $6 → $3 for a lifetime license for up to 3 Macs | `BLACKFRIDAY` |  | [details](https://bf26-deals.pages.dev/deal/foyer/) |
-| <img src="https://www.google.com/s2/favicons?domain=devworkspacepro.com&sz=32" width="16" height="16" alt=""> [DevWorkspace Pro](https://devworkspacepro.com/?ref=Awesome-Black-Friday-Cyber-Monday) | Desktop workspace that groups each project's files, terminals, services and logs. | 40% off all plans | `BLACKFRIDAY40OFF` | Dec 10 | [details](https://bf26-deals.pages.dev/deal/devworkspacepro/) |
 | <img src="https://www.google.com/s2/favicons?domain=dmgkit.app&sz=32" width="16" height="16" alt=""> [DMGKit](https://dmgkit.app) | Builds, signs and notarizes custom DMG and PKG installers for Mac apps. | 40% off the one-time license | `DMGKIT40BF` |  | [details](https://bf26-deals.pages.dev/deal/dmgkit/) |
 | <img src="https://www.google.com/s2/favicons?domain=spacewisemac.in&sz=32" width="16" height="16" alt=""> [Spacewise](https://spacewisemac.in/) | Cleans developer caches and build files to free disk space. | 25% off lifetime, $7.99 → $5.99 | `BLACKFRI25` | Jan 7 | [details](https://bf26-deals.pages.dev/deal/spacewise/) |
 | <img src="https://www.google.com/s2/favicons?domain=latentmac.com&sz=32" width="16" height="16" alt=""> [Latent](https://latentmac.com) | Mac disk cleaner that understands leftovers from coding agents, Xcode and Docker. | $9.99 instead of $12.99 |  |  | [details](https://bf26-deals.pages.dev/deal/latent/) |
@@ -77,10 +76,8 @@
 | <img src="https://www.google.com/s2/favicons?domain=react-pdf.org&sz=32" width="16" height="16" alt=""> [React PDF](https://react-pdf.org/) | React component library for generating PDF documents. | 50% off dev and org licenses | `BFCM2026` |  | [details](https://bf26-deals.pages.dev/deal/reactpdf/) |
 | <img src="https://www.google.com/s2/favicons?domain=x.com&sz=32" width="16" height="16" alt=""> [ZoomCharts JS](https://x.com/ZoomChartsJS) | Interactive JavaScript charting library. | 50% off your first billing period |  |  | [details](https://bf26-deals.pages.dev/deal/zoomchartsjs/) |
 | <img src="https://www.google.com/s2/favicons?domain=nuntly.com&sz=32" width="16" height="16" alt=""> [Nuntly](https://nuntly.com/black-friday?utm_source=dev.express&utm_medium=github&utm_campaign=black-friday-2026) | Transactional email API for developers with EU hosting. | 40% off the first 12 monthly payments with code BLACKFRIDAY26 | `BLACKFRIDAY26` | Dec 31 | [details](https://bf26-deals.pages.dev/deal/nuntly/) |
-| <img src="https://www.google.com/s2/favicons?domain=getyoutubetranscript.com&sz=32" width="16" height="16" alt=""> [GetYouTubeTranscript](https://getyoutubetranscript.com/pricing?utm_source=tonybf) | API, MCP server and Chrome extension for YouTube transcripts and channel data. | Lifetime $149, or 30% off first year ($54 → $37.80) | `BF26GYT` | Dec 10 | [details](https://bf26-deals.pages.dev/deal/getyoutubetranscript/) |
 | <img src="https://www.google.com/s2/favicons?domain=proweblook.com&sz=32" width="16" height="16" alt=""> [ProWebLook](https://proweblook.com/black-friday?utm_source=awesome-bfcm&utm_medium=deal-list&utm_campaign=bf2026) | APIs for phone, email and WhatsApp number validation and lookups. | 30% OFF all one-time credit packs & subscriptions with code BFCM2026 (WhatsApp 500… | `BFCM2026` | Dec 16 | [details](https://bf26-deals.pages.dev/deal/proweblook/) |
 | <img src="https://www.google.com/s2/favicons?domain=trueproxies.com&sz=32" width="16" height="16" alt=""> [TrueProxies](https://trueproxies.com/) | Proxy service with plans and prepaid traffic packs. | 25% off plans of $100 or more and up to 30% off traffic packs. |  |  | [details](https://bf26-deals.pages.dev/deal/trueproxies/) |
-| <img src="https://www.google.com/s2/favicons?domain=www.abstractapi.com&sz=32" width="16" height="16" alt=""> [Abstract API](https://www.abstractapi.com/) | Developer APIs for IP geolocation, email validation, VAT lookup and more. | 20% off any plan | `BLACK20` | Dec 10 | [details](https://bf26-deals.pages.dev/deal/abstractapi/) |
 | <img src="https://www.google.com/s2/favicons?domain=getmcp.com&sz=32" width="16" height="16" alt=""> [GetMCP](https://getmcp.com/black-friday-2026/) | WordPress plugin that connects a site to AI agents through MCP. | Lifetime license from $79, plus 20% off | `BFCM26LIFETIME` |  | [details](https://bf26-deals.pages.dev/deal/getmcp/) |
 | <img src="https://www.google.com/s2/favicons?domain=mojoauth.com&sz=32" width="16" height="16" alt=""> [MojoAuth](https://mojoauth.com/blog/black-friday-deals) | Passwordless login API with passkeys, magic links, OTP and social login. | 20% off paid plans | `BF2026` | Dec 15 | [details](https://bf26-deals.pages.dev/deal/mojoauth/) |
 | <img src="https://www.google.com/s2/favicons?domain=ssojet.com&sz=32" width="16" height="16" alt=""> [SSOJet](https://ssojet.com/blog/black-friday-deals) | Adds SAML, OIDC and SCIM single sign-on to B2B apps. | 20% off | `BF2026` | Dec 15 | [details](https://bf26-deals.pages.dev/deal/ssojet/) |

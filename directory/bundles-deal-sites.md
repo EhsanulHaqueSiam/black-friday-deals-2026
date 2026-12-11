@@ -2,13 +2,12 @@
 
 [All categories](../README.md) · [Browse on the website](https://bf26-deals.pages.dev/c/bundles-deal-sites/) · [Suggest a deal](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/new?template=deal.yml)
 
-**2 live deals**, 1 with promo codes. Biggest discounts first. Last built 2026-12-10.
+**1 live deals**, 0 with promo codes. Biggest discounts first. Last built 2026-12-11.
 
-- [Bundles](#bundles) (2)
+- [Bundles](#bundles) (1)
 
 ## Bundles
 
 | Product | What it is | Offer | Code | Ends | |
 |---|---|---|---|---|---|
 | <img src="https://www.google.com/s2/favicons?domain=bundlehunt.com&sz=32" width="16" height="16" alt=""> [BundleHunt Black Friday Bundle 2026](https://bundlehunt.com) | Bundle of 44 Mac apps sold together. | 44 Mac apps for $216.79, was $2,358 |  |  | [details](https://bf26-deals.pages.dev/deal/bundlehuntblackfridaybundle2026/) |
-| <img src="https://www.google.com/s2/favicons?domain=unclutterapp.com&sz=32" width="16" height="16" alt=""> [Once Upon Your Mac, 12 Mac Apps Bundle](https://unclutterapp.com/bundle/?coupon=UN-BLACKFRIDAY-2026&s=git) | Collection of 12 indie Mac apps for productivity and file management. | 75% off the complete bundle ($239 → $59.99), or 50% off individual apps. | `UN-BLACKFRIDAY-2026` | Dec 10 | [details](https://bf26-deals.pages.dev/deal/onceuponyourmac12macappsbundle/) |

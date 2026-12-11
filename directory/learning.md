@@ -2,14 +2,14 @@
 
 [All categories](../README.md) · [Browse on the website](https://bf26-deals.pages.dev/c/learning/) · [Suggest a deal](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/new?template=deal.yml)
 
-**135 live deals**, 53 with promo codes. Biggest discounts first. Last built 2026-12-10.
+**132 live deals**, 50 with promo codes. Biggest discounts first. Last built 2026-12-11.
 
 - [Online Course Platforms](#online-course-platforms) (32)
 - [Programming & Tech](#programming--tech) (32)
-- [Cybersecurity Certs & Training](#cybersecurity-certs--training) (32)
+- [Cybersecurity Certs & Training](#cybersecurity-certs--training) (30)
 - [Cloud & DevOps Certs](#cloud--devops-certs) (6)
 - [Languages](#languages) (5)
-- [Books & Ebooks](#books--ebooks) (21)
+- [Books & Ebooks](#books--ebooks) (20)
 - [Communities & Newsletters](#communities--newsletters) (7)
 
 ## Online Course Platforms
@@ -93,7 +93,6 @@
 | <img src="https://www.google.com/s2/favicons?domain=blackweek.sekurak.pl&sz=32" width="16" height="16" alt=""> [Sekurak](https://blackweek.sekurak.pl/) | Polish security courses and training. | 20% to 80% off courses and training |  |  | [details](https://bf26-deals.pages.dev/deal/sekurak/) |
 | <img src="https://www.google.com/s2/favicons?domain=vantagepoint.enciphers.com&sz=32" width="16" height="16" alt=""> [Vantagepoint](https://vantagepoint.enciphers.com/) | Pentesting labs and certifications for web, mobile, cloud and red teaming. | 70% off hacking labs and certifications |  | Dec 15 | [details](https://bf26-deals.pages.dev/deal/vantagepoint/) |
 | <img src="https://www.google.com/s2/favicons?domain=letsdefend.io&sz=32" width="16" height="16" alt=""> [LetsDefend](https://letsdefend.io/) | Blue team training platform with SOC analyst labs. | 55% off annual VIP, 444.99 PLN → 200.25 PLN | `BLCKFRDY55` |  | [details](https://bf26-deals.pages.dev/deal/letsdefend/) |
-| <img src="https://www.google.com/s2/favicons?domain=7asecurity.com&sz=32" width="16" height="16" alt=""> [7ASecurity](https://7asecurity.com/) | Self-paced mobile, web and cloud application security courses. | 50% off self-paced courses | `BFCM50` | Dec 10 | [details](https://bf26-deals.pages.dev/deal/7asecurity/) |
 | <img src="https://www.google.com/s2/favicons?domain=appsec.training&sz=32" width="16" height="16" alt=""> [AppSec.training](https://appsec.training) | Online training in application security, DevSecOps and secure development. | 50% off | `BLACKFRIDAY` |  | [details](https://bf26-deals.pages.dev/deal/appsectraining/) |
 | <img src="https://www.google.com/s2/favicons?domain=truecyber.world&sz=32" width="16" height="16" alt=""> [TrueCyber Red Team training](https://truecyber.world/training/red-synopsis.me) | Red team training course with lifetime access. | 50% off lifetime red team training with the next update |  |  | [details](https://bf26-deals.pages.dev/deal/truecyberredteamtraining/) |
 | <img src="https://www.google.com/s2/favicons?domain=training.whiteknightlabs.com&sz=32" width="16" height="16" alt=""> [White Knight Labs](https://training.whiteknightlabs.com/) | Offensive security certification courses and academy passes. | 50% off certification courses and Academy passes | `WKLBLACKFRIDAY26` | Dec 18 | [details](https://bf26-deals.pages.dev/deal/whiteknightlabs/) |
@@ -103,7 +102,6 @@
 | <img src="https://www.google.com/s2/favicons?domain=training.hacktricks.xyz&sz=32" width="16" height="16" alt=""> [Hacktricks](https://training.hacktricks.xyz/courses) | Cloud security hacking courses. | 35% off cloud security courses |  |  | [details](https://bf26-deals.pages.dev/deal/hacktricks/) |
 | <img src="https://www.google.com/s2/favicons?domain=hzed.flashback.sh&sz=32" width="16" height="16" alt=""> [Hunting Zero-Days in Embedded Devices](https://hzed.flashback.sh/) | Course on finding vulnerabilities in embedded devices. | 25% off, access extended to 60 and 120 days | `flash25` |  | [details](https://bf26-deals.pages.dev/deal/huntingzerodaysinembeddeddevices/) |
 | <img src="https://www.google.com/s2/favicons?domain=courses.securing.pl&sz=32" width="16" height="16" alt=""> [iOS Application Security Engineer](https://courses.securing.pl/courses/iase) | Course on iOS and Apple device application security. | 20% off course, €1,400 → €1,120 | `black20` |  | [details](https://bf26-deals.pages.dev/deal/iosapplicationsecurityengineer/) |
-| <img src="https://www.google.com/s2/favicons?domain=www.modernsecurity.io&sz=32" width="16" height="16" alt=""> [Modern Security - AI Security Training & Certification](https://www.modernsecurity.io/courses/ai-security-certification) | AI security training and certification on agents, MCP, RAG and prompt injection. | 20% off AI security training and certification | `msec-bf20` | Dec 10 | [details](https://bf26-deals.pages.dev/deal/modernsecurity/) |
 | <img src="https://www.google.com/s2/favicons?domain=modernsecurity.ai&sz=32" width="16" height="16" alt=""> [Modern Security AI Cert](https://modernsecurity.ai/) | AI security certification course. | 20% off AI security cert |  |  | [details](https://bf26-deals.pages.dev/deal/modernsecurityaicert/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.offsec.com&sz=32" width="16" height="16" alt=""> [OffSec](https://www.offsec.com/products/learn-one/) | Penetration testing courses, labs and certifications such as OSCP+. | 20% off Learn One, $2,749 → $2,199/yr |  | Jan 4 | [details](https://bf26-deals.pages.dev/deal/offsec/) |
 | <img src="https://www.google.com/s2/favicons?domain=institute.sektor7.net&sz=32" width="16" height="16" alt=""> [SEKTOR7](https://institute.sektor7.net/) | Red team and malware development courses. | 20% off red team courses | `BF24` |  | [details](https://bf26-deals.pages.dev/deal/sektor7/) |
@@ -148,7 +146,6 @@
 
 | Product | What it is | Offer | Code | Ends | |
 |---|---|---|---|---|---|
-| <img src="https://www.google.com/s2/favicons?domain=leanpub.com&sz=32" width="16" height="16" alt=""> [Exploring Java Libraries: A Developer's Guide (Volume 1)](https://leanpub.com/java-libraries-guide-1/c/BLACKFRIDAY50) | Ebook guide to 250 Java libraries for core systems, NIO and concurrency. | 50% off the ebook ($19.99 → $10.00) | `BLACKFRIDAY50` | Dec 10 | [details](https://bf26-deals.pages.dev/deal/exploringjavalibraries/) |
 | <img src="https://www.google.com/s2/favicons?domain=getyourfirstclient.freelancerpath.com&sz=32" width="16" height="16" alt=""> [Get Your First Client](https://getyourfirstclient.freelancerpath.com/?ref=Awesome-Black-Friday-Cyber-Monday-deals&utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | Guide and Notion templates for landing your first freelance client. | 50% off, $49.99 → $24.99 | `BLACK` | Dec 31 | [details](https://bf26-deals.pages.dev/deal/getyourfirstclient/) |
 | <img src="https://www.google.com/s2/favicons?domain=helion.pl&sz=32" width="16" height="16" alt=""> [Helion](https://helion.pl/promocja/2za1/35) | Polish publisher of tech books and ebooks. | 2 for 1 on books or 50% off ebooks | `2za1` |  | [details](https://bf26-deals.pages.dev/deal/helion/) |
 | <img src="https://www.google.com/s2/favicons?domain=javinpaul.gumroad.com&sz=32" width="16" height="16" alt=""> [Java Interview Bundle](https://javinpaul.gumroad.com/l/sowpfg) | Bundle of Java interview prep guides. | 50% off |  |  | [details](https://bf26-deals.pages.dev/deal/javainterviewbundle/) |

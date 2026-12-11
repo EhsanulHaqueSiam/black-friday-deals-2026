@@ -2,7 +2,7 @@
 
 [All categories](../README.md) · [Browse on the website](https://bf26-deals.pages.dev/c/design/) · [Suggest a deal](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/new?template=deal.yml)
 
-**51 live deals**, 20 with promo codes. Biggest discounts first. Last built 2026-12-10.
+**51 live deals**, 20 with promo codes. Biggest discounts first. Last built 2026-12-11.
 
 - [UI Kits & Templates](#ui-kits--templates) (11)
 - [Icons, Fonts & Illustrations](#icons-fonts--illustrations) (3)

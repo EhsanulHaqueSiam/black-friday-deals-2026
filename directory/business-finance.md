@@ -2,12 +2,12 @@
 
 [All categories](../README.md) · [Browse on the website](https://bf26-deals.pages.dev/c/business-finance/) · [Suggest a deal](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/new?template=deal.yml)
 
-**64 live deals**, 17 with promo codes. Biggest discounts first. Last built 2026-12-10.
+**62 live deals**, 16 with promo codes. Biggest discounts first. Last built 2026-12-11.
 
 - [Personal Finance & Investing](#personal-finance--investing) (16)
 - [Accounting & Invoicing](#accounting--invoicing) (9)
 - [Customer Support & Chat](#customer-support--chat) (12)
-- [Team & Operations](#team--operations) (13)
+- [Team & Operations](#team--operations) (11)
 - [Startup & Indie Tools](#startup--indie-tools) (3)
 - [Legal & Documents](#legal--documents) (10)
 - [More](#more) (1)
@@ -76,8 +76,6 @@
 | <img src="https://www.google.com/s2/favicons?domain=www.livewebinar.com&sz=32" width="16" height="16" alt=""> [LiveWebinar](https://www.livewebinar.com/pricing) | Browser-based webinar and video meeting platform. | 50% off monthly plans, 30% off yearly | `BF2026M` `BF2026Y` |  | [details](https://bf26-deals.pages.dev/deal/livewebinar/) |
 | <img src="https://www.google.com/s2/favicons?domain=app.gettenacity.com&sz=32" width="16" height="16" alt=""> [Tenacity](https://app.gettenacity.com/create-account?promocode=GOODBYE) | All-in-one business platform for solo founders. | 50% off your first year | `GOODBYE` |  | [details](https://bf26-deals.pages.dev/deal/tenacity/) |
 | <img src="https://www.google.com/s2/favicons?domain=needlz.app&sz=32" width="16" height="16" alt=""> [needlz](https://needlz.app/en/pricing) | Studio management iPhone app for independent tattoo artists. | 34% OFF Founder offer (€19/mo or €190/yr instead of €29/mo or €290/yr, locked while… |  | Dec 31 | [details](https://bf26-deals.pages.dev/deal/needlz/) |
-| <img src="https://www.google.com/s2/favicons?domain=onesuite.io&sz=32" width="16" height="16" alt=""> [OneSuite](https://onesuite.io/) | Client portal and operations suite for agencies, with white-label options. | 30% off for 6 months |  | Dec 10 | [details](https://bf26-deals.pages.dev/deal/onesuite/) |
-| <img src="https://www.google.com/s2/favicons?domain=www.fieldservicely.com&sz=32" width="16" height="16" alt=""> [FieldServicely](https://www.fieldservicely.com/) | Field service software for scheduling, dispatch and invoicing. | 25% off all plans | `CMFSLY26` | Dec 10 | [details](https://bf26-deals.pages.dev/deal/fieldservicely/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.coupler.io&sz=32" width="16" height="16" alt=""> [Coupler.io](https://www.coupler.io/) | Pulls data from business apps into spreadsheets, BI tools and dashboards. | 20% off all plans |  |  | [details](https://bf26-deals.pages.dev/deal/coupler/) |
 | <img src="https://www.google.com/s2/favicons?domain=baserow.io&sz=32" width="16" height="16" alt=""> [Baserow](https://baserow.io) | Open-source no-code database, an alternative to Airtable. | Free self-hosted |  |  | [details](https://bf26-deals.pages.dev/deal/baserow/) |
 | <img src="https://www.google.com/s2/favicons?domain=wingassistant.com&sz=32" width="16" height="16" alt=""> [Wing Assistant](https://wingassistant.com) | Dedicated virtual assistants for businesses. | $1,200 off a full-time virtual assistant |  |  | [details](https://bf26-deals.pages.dev/deal/wingassistant/) |

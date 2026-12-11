@@ -2,10 +2,10 @@
 
 [All categories](../README.md) · [Browse on the website](https://bf26-deals.pages.dev/c/websites-e-commerce/) · [Suggest a deal](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/new?template=deal.yml)
 
-**95 live deals**, 21 with promo codes. Biggest discounts first. Last built 2026-12-10.
+**94 live deals**, 20 with promo codes. Biggest discounts first. Last built 2026-12-11.
 
 - [Website Builders & No-Code](#website-builders--no-code) (20)
-- [WordPress Themes & Plugins](#wordpress-themes--plugins) (56)
+- [WordPress Themes & Plugins](#wordpress-themes--plugins) (55)
 - [Forms & Surveys](#forms--surveys) (6)
 - [E-commerce & Payments](#e-commerce--payments) (13)
 
@@ -83,7 +83,6 @@
 | <img src="https://www.google.com/s2/favicons?domain=flyingpress.com&sz=32" width="16" height="16" alt=""> [FlyingPress](https://flyingpress.com/) | WordPress caching and speed optimization plugin. | 30% off all plans |  |  | [details](https://bf26-deals.pages.dev/deal/flyingpress/) |
 | <img src="https://www.google.com/s2/favicons?domain=listora.org&sz=32" width="16" height="16" alt=""> [Listora](https://listora.org/) | Monetizable business directory plugin for WordPress. | 30% off |  |  | [details](https://bf26-deals.pages.dev/deal/listora/) |
 | <img src="https://www.google.com/s2/favicons?domain=permalinkmanager.pro&sz=32" width="16" height="16" alt=""> [Permalink Manager Pro](https://permalinkmanager.pro/pricing/) | Custom permalink and URL structure plugin for WordPress. | 30% off all plans |  |  | [details](https://bf26-deals.pages.dev/deal/permalinkmanagerpro/) |
-| <img src="https://www.google.com/s2/favicons?domain=skybootstrap.com&sz=32" width="16" height="16" alt=""> [Skyboot](https://skybootstrap.com/skyboot-ai-markdown/) | WordPress plugins for AI Markdown output and internal notes. | 30% off Pro plans | `BF30` | Dec 10 | [details](https://bf26-deals.pages.dev/deal/skyboot/) |
 | <img src="https://www.google.com/s2/favicons?domain=x.com&sz=32" width="16" height="16" alt=""> [ThemeXriver](https://x.com/themexriver_) | Premium WordPress themes. | 30% off all themes and All Access |  |  | [details](https://bf26-deals.pages.dev/deal/themexriver/) |
 | <img src="https://www.google.com/s2/favicons?domain=translatepress.com&sz=32" width="16" height="16" alt=""> [TranslatePress](https://translatepress.com/) | WordPress plugin for translating a site from the front end. | 30% off all plans | `BF2026` |  | [details](https://bf26-deals.pages.dev/deal/translatepress/) |
 | <img src="https://www.google.com/s2/favicons?domain=generatepress.com&sz=32" width="16" height="16" alt=""> [GeneratePress](https://generatepress.com/) | Lightweight WordPress theme with premium modules. | Up to 25% off |  |  | [details](https://bf26-deals.pages.dev/deal/generatepress/) |

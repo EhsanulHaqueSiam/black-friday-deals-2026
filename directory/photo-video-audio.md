@@ -2,13 +2,13 @@
 
 [All categories](../README.md) · [Browse on the website](https://bf26-deals.pages.dev/c/photo-video-audio/) · [Suggest a deal](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/new?template=deal.yml)
 
-**88 live deals**, 21 with promo codes. Biggest discounts first. Last built 2026-12-10.
+**86 live deals**, 20 with promo codes. Biggest discounts first. Last built 2026-12-11.
 
 - [Video Editing](#video-editing) (12)
 - [Screen Recording](#screen-recording) (8)
 - [Photo Editing](#photo-editing) (15)
-- [Music & Audio Production](#music--audio-production) (41)
-- [Podcasts & Transcription](#podcasts--transcription) (12)
+- [Music & Audio Production](#music--audio-production) (40)
+- [Podcasts & Transcription](#podcasts--transcription) (11)
 
 ## Video Editing
 
@@ -67,7 +67,6 @@
 | <img src="https://www.google.com/s2/favicons?domain=pulse.audio&sz=32" width="16" height="16" alt=""> [Pulse Audio](https://pulse.audio/) | Online store for sample packs and plugins from many developers. | Up to 96% off |  |  | [details](https://bf26-deals.pages.dev/deal/pulseaudio/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.pluginboutique.com&sz=32" width="16" height="16" alt=""> [Plugin Boutique](https://www.pluginboutique.com/) | Marketplace for audio plugins and music production software. | Up to 95% off select plugins |  |  | [details](https://bf26-deals.pages.dev/deal/pluginboutique/) |
 | <img src="https://www.google.com/s2/favicons?domain=evainstruments.com&sz=32" width="16" height="16" alt=""> [EVA Instruments](https://evainstruments.com/product/) | Mixing plugins and Kontakt libraries. | Plugins from $9, libraries up to 90% off |  |  | [details](https://bf26-deals.pages.dev/deal/evainstruments/) |
-| <img src="https://www.google.com/s2/favicons?domain=www.acustica-audio.com&sz=32" width="16" height="16" alt=""> [Acustica Audio](https://www.acustica-audio.com/pages/acustica-black-friday-2026) | Analog-emulation audio plugins and synths for DAWs. | Up to 85% off audio plugins and synths |  | Dec 10 | [details](https://bf26-deals.pages.dev/deal/acusticaaudio/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.ikmultimedia.com&sz=32" width="16" height="16" alt=""> [IK Multimedia](https://www.ikmultimedia.com/) | Guitar amp and instrument software like AmpliTube and MODO Bass. | $199.99 → $29.99 for amp modeling, bass plugin $29.99 |  |  | [details](https://bf26-deals.pages.dev/deal/ikmultimedia/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.meldaproduction.com&sz=32" width="16" height="16" alt=""> [MeldaProduction MTurboReverb](https://www.meldaproduction.com/MTurboReverb) | Reverb plugin with 100 reverb types in one. | 85% off the reverb plugin |  |  | [details](https://bf26-deals.pages.dev/deal/meldaproductionmturboreverb/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.overloud.com&sz=32" width="16" height="16" alt=""> [Overloud](https://www.overloud.com/categories) | Guitar amp simulation and effects plugins. | Up to 80% off |  |  | [details](https://bf26-deals.pages.dev/deal/overloud/) |
@@ -112,7 +111,6 @@
 |---|---|---|---|---|---|
 | <img src="https://www.google.com/s2/favicons?domain=x.com&sz=32" width="16" height="16" alt=""> [Graham Spiers podcasts](https://x.com/GrahamSpiers) | Scottish football podcasts. | 83% off, a year for 3.89 GBP |  |  | [details](https://bf26-deals.pages.dev/deal/grahamspierspodcasts/) |
 | <img src="https://www.google.com/s2/favicons?domain=videotranscriber.ai&sz=32" width="16" height="16" alt=""> [VideoTranscriber.ai](https://videotranscriber.ai/) | Transcripts, subtitles and summaries in 200+ languages. | 60% off annual plans |  |  | [details](https://bf26-deals.pages.dev/deal/videotranscriber/) |
-| <img src="https://www.google.com/s2/favicons?domain=meetmic.app&sz=32" width="16" height="16" alt=""> [MeetMic](https://meetmic.app/buy) | On-device meeting recording, transcription, dictation and AI summaries for Mac. | 55% off lifetime licenses | `BF26` | Dec 10 | [details](https://bf26-deals.pages.dev/deal/meetmic/) |
 | <img src="https://www.google.com/s2/favicons?domain=otter.ai&sz=32" width="16" height="16" alt=""> [Otter.ai](https://otter.ai/pricing) | AI meeting notes app that records, transcribes and summarizes conversations. | 50% off Pro or Business annual plans | `BANBF26PROA50OFF` `BANBF26BIZA50OFF` |  | [details](https://bf26-deals.pages.dev/deal/otter/) |
 | <img src="https://www.google.com/s2/favicons?domain=x.com&sz=32" width="16" height="16" alt=""> [PodcastorAI](https://x.com/podcastor_ai) | AI podcast generator with AI hosts. | 50% off the first year of annual plans |  |  | [details](https://bf26-deals.pages.dev/deal/podcastorai/) |
 | <img src="https://www.google.com/s2/favicons?domain=tryreplay.online&sz=32" width="16" height="16" alt=""> [Replay](https://tryreplay.online/?utm_source=trungdq88&utm_medium=deals&utm_campaign=bf2026) | Records Zoom, Meet, Teams and other calls on your Mac with no bot joining. | 50% off one-time purchase, $10 → $5 | `REPLAYBF50` | Dec 31 | [details](https://bf26-deals.pages.dev/deal/replay/) |

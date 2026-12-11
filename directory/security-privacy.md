@@ -2,7 +2,7 @@
 
 [All categories](../README.md) · [Browse on the website](https://bf26-deals.pages.dev/c/security-privacy/) · [Suggest a deal](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/new?template=deal.yml)
 
-**48 live deals**, 8 with promo codes. Biggest discounts first. Last built 2026-12-10.
+**48 live deals**, 8 with promo codes. Biggest discounts first. Last built 2026-12-11.
 
 - [VPN](#vpn) (17)
 - [Password Managers](#password-managers) (3)

@@ -2,11 +2,11 @@
 
 [All categories](../README.md) · [Browse on the website](https://bf26-deals.pages.dev/c/ai-tools/) · [Suggest a deal](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/new?template=deal.yml)
 
-**91 live deals**, 33 with promo codes. Biggest discounts first. Last built 2026-12-10.
+**89 live deals**, 32 with promo codes. Biggest discounts first. Last built 2026-12-11.
 
 - [Chat & Assistants](#chat--assistants) (12)
-- [Writing & Content](#writing--content) (18)
-- [Image & Video](#image--video) (25)
+- [Writing & Content](#writing--content) (17)
+- [Image & Video](#image--video) (24)
 - [Voice & Audio](#voice--audio) (13)
 - [Coding & Agents](#coding--agents) (8)
 - [Automation & Workflows](#automation--workflows) (8)
@@ -48,7 +48,6 @@
 | <img src="https://www.google.com/s2/favicons?domain=seowriting.ai&sz=32" width="16" height="16" alt=""> [SEO Writing](https://seowriting.ai?fp_ref=javin38) | AI writer for SEO articles. | 25% off yearly plus an extra 40% off | `BLACKFRIDAY40` |  | [details](https://bf26-deals.pages.dev/deal/seowriting/) |
 | <img src="https://www.google.com/s2/favicons?domain=partners.dub.co&sz=32" width="16" height="16" alt=""> [Clico](https://partners.dub.co/clico) | AI tool for writing, research, images and video. | 20% off your first purchase | `BERGSIDE20OFF` |  | [details](https://bf26-deals.pages.dev/deal/clico/) |
 | <img src="https://www.google.com/s2/favicons?domain=getgenie.ai&sz=32" width="16" height="16" alt=""> [GetGenie AI](https://getgenie.ai/deals/) | WordPress AI writing assistant for SEO content. | 20% off annual packages |  |  | [details](https://bf26-deals.pages.dev/deal/getgenieai/) |
-| <img src="https://www.google.com/s2/favicons?domain=rankflo.ai&sz=32" width="16" height="16" alt=""> [Rankflo AI](https://rankflo.ai/pricing) | AI SEO content writer. | 20% off all plans, from $31.20/mo |  | Dec 10 | [details](https://bf26-deals.pages.dev/deal/rankfloai/) |
 | <img src="https://www.google.com/s2/favicons?domain=depost.ai&sz=32" width="16" height="16" alt=""> [Depost AI](https://depost.ai/blog/depost-ai-black-friday) | AI tool that writes and schedules social media posts. | Lifetime for $399 |  |  | [details](https://bf26-deals.pages.dev/deal/depostai/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.jasper.ai&sz=32" width="16" height="16" alt=""> [Jasper](https://www.jasper.ai/) | AI copywriting and marketing content platform. | Up to $1,000 off annual plans |  |  | [details](https://bf26-deals.pages.dev/deal/jasper/) |
 | <img src="https://www.google.com/s2/favicons?domain=orwellix.com&sz=32" width="16" height="16" alt=""> [Orwellix](https://orwellix.com/lifetime-deal?utm_source=awesome-bfcm&utm_medium=deal-directory&utm_campaign=lifetime-deal-2026) | Browser AI writing editor where an agent edits your document and you review each change. | Lifetime plan $249 one-time (vs $468/yr) |  | Dec 31 | [details](https://bf26-deals.pages.dev/deal/orwellix/) |
@@ -77,7 +76,6 @@
 | <img src="https://www.google.com/s2/favicons?domain=getimg.ai&sz=32" width="16" height="16" alt=""> [getimg.ai](https://getimg.ai/pricing?utm_source=dev.express&utm_medium=github&utm_campaign=black-friday-2026) | AI image and video generator with an API for developers. | 40% off your first payment |  |  | [details](https://bf26-deals.pages.dev/deal/getimg/) |
 | <img src="https://www.google.com/s2/favicons?domain=openartai.pxf.io&sz=32" width="16" height="16" alt=""> [OpenArt AI](https://openartai.pxf.io/c/6191520/3106413/38572?utm_source=impact&utm_medium=affiliate&utm_content=link) | AI image and video generation with many models. | Up to 40% off first year on annual plans |  |  | [details](https://bf26-deals.pages.dev/deal/openartai/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.recraft.ai&sz=32" width="16" height="16" alt=""> [Recraft](https://www.recraft.ai) | AI image and vector generation tool for designers. | 40% off new annual design plans, from $6/mo |  |  | [details](https://bf26-deals.pages.dev/deal/recraft/) |
-| <img src="https://www.google.com/s2/favicons?domain=shorvostudio.com&sz=32" width="16" height="16" alt=""> [Shorvo](https://shorvostudio.com/pricing/?utm_source=awesome-bfcm) | Windows app that turns a script or topic into a YouTube Short with an AI voice. | 40% off Pro lifetime, $129 → $77.40 | `BF40` | Dec 10 | [details](https://bf26-deals.pages.dev/deal/shorvo/) |
 | <img src="https://www.google.com/s2/favicons?domain=nanopocket.ai&sz=32" width="16" height="16" alt=""> [NanoPocket](https://nanopocket.ai/black-friday) | Desktop apps for AI face swap in photos and video. | Up to 30% off, $69.90 → $49.90 |  | Dec 24 | [details](https://bf26-deals.pages.dev/deal/nanopocket/) |
 | <img src="https://www.google.com/s2/favicons?domain=suapp.ai&sz=32" width="16" height="16" alt=""> [SUAPP AI](http://suapp.ai) | AI that turns CAD drawings and sketches into 3D renders. | 30% off annual Pro and Max, buy 2 get 1 free |  |  | [details](https://bf26-deals.pages.dev/deal/suappai/) |
 | <img src="https://www.google.com/s2/favicons?domain=x.com&sz=32" width="16" height="16" alt=""> [Shhots AI](https://x.com/shhotsAI) | AI UGC and cinematic ad generator. | 20% off | `BF20` |  | [details](https://bf26-deals.pages.dev/deal/shhotsai/) |

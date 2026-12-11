@@ -2,13 +2,13 @@
 
 [All categories](../README.md) · [Browse on the website](https://bf26-deals.pages.dev/c/marketing-sales/) · [Suggest a deal](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/new?template=deal.yml)
 
-**104 live deals**, 34 with promo codes. Biggest discounts first. Last built 2026-12-10.
+**101 live deals**, 33 with promo codes. Biggest discounts first. Last built 2026-12-11.
 
 - [SEO](#seo) (32)
-- [Email Marketing & Newsletters](#email-marketing--newsletters) (12)
-- [Social Media](#social-media) (18)
+- [Email Marketing & Newsletters](#email-marketing--newsletters) (11)
+- [Social Media](#social-media) (17)
 - [Ads, Leads & Outreach](#ads-leads--outreach) (28)
-- [CRM & Sales](#crm--sales) (6)
+- [CRM & Sales](#crm--sales) (5)
 - [Web Analytics](#web-analytics) (8)
 
 ## SEO
@@ -52,7 +52,6 @@
 
 | Product | What it is | Offer | Code | Ends | |
 |---|---|---|---|---|---|
-| <img src="https://www.google.com/s2/favicons?domain=mailbluster.com&sz=32" width="16" height="16" alt=""> [MailBluster](https://mailbluster.com) | Email marketing that sends through your own Amazon SES account. | 90% off Pro and Executive, first year |  | Dec 10 | [details](https://bf26-deals.pages.dev/deal/mailbluster/) |
 | <img src="https://www.google.com/s2/favicons?domain=mailzzy.com&sz=32" width="16" height="16" alt=""> [Mailzzy](https://mailzzy.com/emails-savings-sale/?utm_source=github&utm_medium=deals&utm_campaign=bf2026) | Email marketing for small businesses with templates, AI drafts and automations. | 70% off the first year on annual plans |  | Dec 14 | [details](https://bf26-deals.pages.dev/deal/mailzzy/) |
 | <img src="https://www.google.com/s2/favicons?domain=maillayer.com&sz=32" width="16" height="16" alt=""> [Maillayer](https://maillayer.com) | Self-hosted email marketing app that sends through SES, SendGrid or Mailgun. | 60% off lifetime, $149 → $59.60 |  |  | [details](https://bf26-deals.pages.dev/deal/maillayer/) |
 | <img src="https://www.google.com/s2/favicons?domain=moosend.com&sz=32" width="16" height="16" alt=""> [Moosend](https://moosend.com/) | Email marketing and automation platform. | 50% off the Pro plan | `BFCM50` |  | [details](https://bf26-deals.pages.dev/deal/moosend/) |
@@ -75,7 +74,6 @@
 | <img src="https://www.google.com/s2/favicons?domain=owlkonnect.com&sz=32" width="16" height="16" alt=""> [OwlKonnect](http://owlkonnect.com) | Social media planner and scheduler for up to 10 accounts. | 50% off year one of any annual plan, from $3.75/mo |  |  | [details](https://bf26-deals.pages.dev/deal/owlkonnect/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.socialchamp.com&sz=32" width="16" height="16" alt=""> [Social Champ](https://www.socialchamp.com/offers/) | Social media scheduling and analytics. | 50% off yearly or 40% off first 3 months | `BFCM26` | Dec 31 | [details](https://bf26-deals.pages.dev/deal/socialchamp/) |
 | <img src="https://www.google.com/s2/favicons?domain=x.com&sz=32" width="16" height="16" alt=""> [SuprPost](https://x.com/aniketmohite_14) | Social media scheduler for Instagram, LinkedIn, X, YouTube and more. | 50% off your first 12 months |  |  | [details](https://bf26-deals.pages.dev/deal/suprpost/) |
-| <img src="https://www.google.com/s2/favicons?domain=tlinky.com&sz=32" width="16" height="16" alt=""> [TLinky](https://tlinky.com/pricing/) | URL shortener, QR codes and link-in-bio pages. | 50% off | `BF50` | Dec 10 | [details](https://bf26-deals.pages.dev/deal/tlinky/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.atom11.co&sz=32" width="16" height="16" alt=""> [Atom11](https://www.atom11.co/offer-bfcm) | AI assistant for planning, writing and scheduling social media posts. | 30% off first month on Pro and Enterprise |  | Dec 31 | [details](https://bf26-deals.pages.dev/deal/atom11/) |
 | <img src="https://www.google.com/s2/favicons?domain=social9.com&sz=32" width="16" height="16" alt=""> [Social9](https://social9.com/blog/black-friday-deals) | AI social media scheduler that drafts and publishes posts across 11 networks. | 30% off paid plans | `BF2026` | Dec 15 | [details](https://bf26-deals.pages.dev/deal/social9/) |
 | <img src="https://www.google.com/s2/favicons?domain=taplio.com&sz=32" width="16" height="16" alt=""> [Taplio](https://taplio.com) | LinkedIn tool for writing, scheduling and analyzing posts. | 30% off all plans | `BF30` |  | [details](https://bf26-deals.pages.dev/deal/taplio/) |
@@ -130,7 +128,6 @@
 | <img src="https://www.google.com/s2/favicons?domain=www.pipedrive.com&sz=32" width="16" height="16" alt=""> [Pipedrive](https://www.pipedrive.com/) | Sales CRM built around a visual deal pipeline. | 35% off annual |  |  | [details](https://bf26-deals.pages.dev/deal/pipedrive/) |
 | <img src="https://www.google.com/s2/favicons?domain=wallsy.live&sz=32" width="16" height="16" alt=""> [Wallsy](https://wallsy.live/) | Collects and approves customer testimonials for publication on a website. | 30% off Pro for collecting and publishing testimonials |  |  | [details](https://bf26-deals.pages.dev/deal/wallsy/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.zoho.com&sz=32" width="16" height="16" alt=""> [Zoho CRM](https://www.zoho.com/) | CRM for small and mid-size businesses. | Up to 25% off annual |  |  | [details](https://bf26-deals.pages.dev/deal/zohocrm/) |
-| <img src="https://www.google.com/s2/favicons?domain=ghlexpertly.com&sz=32" width="16" height="16" alt=""> [GHLExpertly](https://ghlexpertly.com/) | Done-for-you GoHighLevel CRM setup projects. | 20% off fixed-price setup projects |  | Dec 10 | [details](https://bf26-deals.pages.dev/deal/ghlexpertly/) |
 
 ## Web Analytics
 

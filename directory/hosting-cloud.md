@@ -2,11 +2,11 @@
 
 [All categories](../README.md) · [Browse on the website](https://bf26-deals.pages.dev/c/hosting-cloud/) · [Suggest a deal](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/new?template=deal.yml)
 
-**104 live deals**, 35 with promo codes. Biggest discounts first. Last built 2026-12-10.
+**102 live deals**, 35 with promo codes. Biggest discounts first. Last built 2026-12-11.
 
 - [Domains](#domains) (8)
-- [Web & WordPress Hosting](#web--wordpress-hosting) (29)
-- [VPS & Cloud Servers](#vps--cloud-servers) (59)
+- [Web & WordPress Hosting](#web--wordpress-hosting) (28)
+- [VPS & Cloud Servers](#vps--cloud-servers) (58)
 - [Databases](#databases) (1)
 - [Cloud Storage & Backup](#cloud-storage--backup) (6)
 - [Email Hosting](#email-hosting) (1)
@@ -49,7 +49,6 @@
 | <img src="https://www.google.com/s2/favicons?domain=lowendtalk.com&sz=32" width="16" height="16" alt=""> [SmokyHosts](https://lowendtalk.com/discussion/comment/4980552/#Comment_4980552) | cPanel shared web hosting. | 50% off with code bf50offcpanel | `bf50offcpanel` |  | [details](https://bf26-deals.pages.dev/deal/smokyhosts/) |
 | <img src="https://www.google.com/s2/favicons?domain=whmcsglobalservices.com&sz=32" width="16" height="16" alt=""> [WHMCS Global Services](https://whmcsglobalservices.com) | WHMCS modules, themes and order forms for hosting companies. | 50% off all modules, themes and order forms |  |  | [details](https://bf26-deals.pages.dev/deal/whmcsglobalservices/) |
 | <img src="https://www.google.com/s2/favicons?domain=wpmudev.com&sz=32" width="16" height="16" alt=""> [WPMU DEV](https://wpmudev.com/black-friday/) | WordPress hosting and plugins for agencies. | 50% off the Agency plan, kept on renewals, for Black Friday. |  |  | [details](https://bf26-deals.pages.dev/deal/wpmudev/) |
-| <img src="https://www.google.com/s2/favicons?domain=www.whmcs.com&sz=32" width="16" height="16" alt=""> [WHMCS](https://www.whmcs.com) | Billing and automation platform for hosting businesses. | Up to 33% off MarketConnect, 30% off add-ons |  | Dec 10 | [details](https://bf26-deals.pages.dev/deal/whmcs/) |
 | <img src="https://www.google.com/s2/favicons?domain=x.com&sz=32" width="16" height="16" alt=""> [HostNet India](https://x.com/Im_hostnetindia) | VPS, dedicated and web hosting in India. | 25% off yearly VPS, dedicated and web hosting | `BLACKFRIDAY25` |  | [details](https://bf26-deals.pages.dev/deal/hostnetindia/) |
 | <img src="https://www.google.com/s2/favicons?domain=x.com&sz=32" width="16" height="16" alt=""> [The Kinsmen](https://x.com/TheKinsmenNG) | Business email, hosting and VPS proxies in Nigeria. | 10% off email, hosting and VPS proxy | `BLKFRD26` |  | [details](https://bf26-deals.pages.dev/deal/thekinsmen/) |
 | <img src="https://www.google.com/s2/favicons?domain=flywp.com&sz=32" width="16" height="16" alt=""> [FlyWP](https://flywp.com/black-friday-deals/) | WordPress server management on DigitalOcean, Vultr and AWS. | Lifetime from $249 |  |  | [details](https://bf26-deals.pages.dev/deal/flywp/) |
@@ -109,7 +108,6 @@
 | <img src="https://www.google.com/s2/favicons?domain=www.ovhcloud.com&sz=32" width="16" height="16" alt=""> [OVH](https://www.ovhcloud.com/pl/black-friday/) | VPS and dedicated servers from OVHcloud. | Various VPS and dedicated server promos |  |  | [details](https://bf26-deals.pages.dev/deal/ovh/) |
 | <img src="https://www.google.com/s2/favicons?domain=lowendtalk.com&sz=32" width="16" height="16" alt=""> [Paradise Hosting](https://lowendtalk.com/discussion/comment/4983748/#Comment_4983748) | Dedicated servers in New York. | Price: $66.59+/first month | `BF26DEDI` |  | [details](https://bf26-deals.pages.dev/deal/paradisehosting/) |
 | <img src="https://www.google.com/s2/favicons?domain=lowendtalk.com&sz=32" width="16" height="16" alt=""> [PomeloHost](https://lowendtalk.com/discussion/comment/4982487/#Comment_4982487) | VPS hosting with AMD EPYC servers in Florida. | Price: $15/3 months |  |  | [details](https://bf26-deals.pages.dev/deal/pomelohost/) |
-| <img src="https://www.google.com/s2/favicons?domain=purevoltage.com&sz=32" width="16" height="16" alt=""> [PureVoltage](https://purevoltage.com/black-friday-sale/vps/?utm_source=dev.express&utm_medium=github&utm_campaign=black-friday-2026) | VPS and dedicated server hosting. | 16 GB VPS for $75 a year instead of $120 |  | Dec 10 | [details](https://bf26-deals.pages.dev/deal/purevoltage/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.racknerd.com&sz=32" width="16" height="16" alt=""> [RackNerd](https://www.racknerd.com/) | Budget VPS hosting with locked renewal prices. | VPS from $10.18/year |  |  | [details](https://bf26-deals.pages.dev/deal/racknerd/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.raksmart.com&sz=32" width="16" height="16" alt=""> [RakSmart Black Friday 2026](https://www.raksmart.com/activity/index/page/activitypage_25.html) | VPS and bare-metal servers in Asia and the US. | VPS from $2.99/mo, dedicated from $29.90/mo |  |  | [details](https://bf26-deals.pages.dev/deal/raksmartblackfriday2026/) |
 | <img src="https://www.google.com/s2/favicons?domain=lowendtalk.com&sz=32" width="16" height="16" alt=""> [RAVNIX](https://lowendtalk.com/discussion/comment/4979156/#Comment_4979156) | Budget VPS hosting in Georgia, US. | Price: $7/year |  |  | [details](https://bf26-deals.pages.dev/deal/ravnix/) |

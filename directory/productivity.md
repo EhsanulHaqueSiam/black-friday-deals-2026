@@ -2,16 +2,16 @@
 
 [All categories](../README.md) · [Browse on the website](https://bf26-deals.pages.dev/c/productivity/) · [Suggest a deal](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/new?template=deal.yml)
 
-**52 live deals**, 15 with promo codes. Biggest discounts first. Last built 2026-12-10.
+**52 live deals**, 14 with promo codes. Biggest discounts first. Last built 2026-12-11.
 
 - [Notes & Writing](#notes--writing) (10)
 - [Tasks & Projects](#tasks--projects) (9)
-- [Calendar & Time Tracking](#calendar--time-tracking) (4)
+- [Calendar & Time Tracking](#calendar--time-tracking) (3)
 - [Focus & Habits](#focus--habits) (4)
 - [Reading & Knowledge](#reading--knowledge) (5)
 - [Email & Communication](#email--communication) (6)
 - [Documents & PDFs](#documents--pdfs) (10)
-- [More](#more) (4)
+- [More](#more) (5)
 
 ## Notes & Writing
 
@@ -49,7 +49,6 @@
 | <img src="https://www.google.com/s2/favicons?domain=accuratescheduler.com&sz=32" width="16" height="16" alt=""> [Accurate Scheduler](https://accuratescheduler.com/pricing/) | Online appointment booking with staff calendars and payments for service businesses. | 50% off monthly and yearly plans, from $1.50/mo | `FSBFCM2026` |  | [details](https://bf26-deals.pages.dev/deal/accuratescheduler/) |
 | <img src="https://www.google.com/s2/favicons?domain=whatpulse.org&sz=32" width="16" height="16" alt=""> [WhatPulse](https://whatpulse.org) | Tracks keystrokes, clicks, app usage and bandwidth with heatmaps and stats. | 35% off annual plan | `BFCM2026` | Dec 12 | [details](https://bf26-deals.pages.dev/deal/whatpulse/) |
 | <img src="https://www.google.com/s2/favicons?domain=partners.dub.co&sz=32" width="16" height="16" alt=""> [Cal.com](https://partners.dub.co/cal) | Open-source scheduling platform with booking links and workflows. | 20% off for 12 months |  |  | [details](https://bf26-deals.pages.dev/deal/cal/) |
-| <img src="https://www.google.com/s2/favicons?domain=apploye.com&sz=32" width="16" height="16" alt=""> [Apploye](https://apploye.com/) | Employee time tracking with screenshots and timesheets. | 15% off all plans | `apploye-15` | Dec 10 | [details](https://bf26-deals.pages.dev/deal/apploye/) |
 
 ## Focus & Habits
 
@@ -103,4 +102,5 @@
 | <img src="https://www.google.com/s2/favicons?domain=tidymac.space&sz=32" width="16" height="16" alt=""> [Tidy Mac](https://tidymac.space/pricing/?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=xmas2026) |  | 66% OFF one-time licence for 2 Macs ($29 → $9.99) | `SANTA` | Dec 31 | [details](https://bf26-deals.pages.dev/deal/tidymac/) |
 | <img src="https://www.google.com/s2/favicons?domain=tailkits.com&sz=32" width="16" height="16" alt=""> [Tailkits UI](https://tailkits.com/ui/?utm_source=dev.express&utm_medium=github&utm_campaign=black-friday-2026) |  | 60% off | `BLACKFRIDAY2026` |  | [details](https://bf26-deals.pages.dev/deal/tailkitsui/) |
 | <img src="https://www.google.com/s2/favicons?domain=clipverb.app&sz=32" width="16" height="16" alt=""> [Clipverb](https://clipverb.app/?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) |  | 50% OFF one-time licence key from clipverb.app | `NY50` | Jan 10 | [details](https://bf26-deals.pages.dev/deal/clipverb/) |
+| <img src="https://www.google.com/s2/favicons?domain=mattermail.app&sz=32" width="16" height="16" alt=""> [Matter Mail](https://mattermail.app/?ref=bf-deals-twf&utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) |  | 33% OFF Pro yearly ($29.99 → $19.99) |  | Jan 3 | [details](https://bf26-deals.pages.dev/deal/mattermail/) |
 | <img src="https://www.google.com/s2/favicons?domain=mightybench.com&sz=32" width="16" height="16" alt=""> [MightyBench](https://mightybench.com) |  | 25% OFF every plan with code HOLIDAY25, applied automatically at checkout: 1 Mac $19… | `HOLIDAY25` | Dec 31 | [details](https://bf26-deals.pages.dev/deal/mightybench/) |
