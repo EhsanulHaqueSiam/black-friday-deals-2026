@@ -2,7 +2,7 @@
 
 [All categories](../README.md) · [Browse on the website](https://bf26-deals.pages.dev/c/business-finance/) · [Suggest a deal](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/new?template=deal.yml)
 
-**62 live deals**, 16 with promo codes. Biggest discounts first. Last built 2026-12-11.
+**62 live deals**, 16 with promo codes. Biggest discounts first. Last built 2026-12-12.
 
 - [Personal Finance & Investing](#personal-finance--investing) (16)
 - [Accounting & Invoicing](#accounting--invoicing) (9)

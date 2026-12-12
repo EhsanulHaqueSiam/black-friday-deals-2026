@@ -2,17 +2,17 @@
 
 [All categories](../README.md) · [Browse on the website](https://bf26-deals.pages.dev/c/ai-tools/) · [Suggest a deal](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/new?template=deal.yml)
 
-**89 live deals**, 32 with promo codes. Biggest discounts first. Last built 2026-12-11.
+**87 live deals**, 31 with promo codes. Biggest discounts first. Last built 2026-12-12.
 
 - [Chat & Assistants](#chat--assistants) (12)
-- [Writing & Content](#writing--content) (17)
+- [Writing & Content](#writing--content) (15)
 - [Image & Video](#image--video) (24)
 - [Voice & Audio](#voice--audio) (13)
 - [Coding & Agents](#coding--agents) (8)
-- [Automation & Workflows](#automation--workflows) (8)
+- [Automation & Workflows](#automation--workflows) (7)
 - [Research & Learning](#research--learning) (4)
 - [AI APIs & Credits](#ai-apis--credits) (2)
-- [More](#more) (1)
+- [More](#more) (2)
 
 ## Chat & Assistants
 
@@ -36,8 +36,6 @@
 | Product | What it is | Offer | Code | Ends | |
 |---|---|---|---|---|---|
 | <img src="https://www.google.com/s2/favicons?domain=supacv.com&sz=32" width="16" height="16" alt=""> [SupaCV](https://supacv.com/pricing?interval=month&utm_source=github_bf_list&utm_medium=referral&utm_campaign=bf2026) | Resume checker with a score, AI rewrites and tailoring to job postings. | 80% OFF your first payment on every plan, applied at checkout (no code needed): Pro… |  | Dec 31 | [details](https://bf26-deals.pages.dev/deal/supacv/) |
-| <img src="https://www.google.com/s2/favicons?domain=www.rezi.ai&sz=32" width="16" height="16" alt=""> [Rezi](https://www.rezi.ai/pricing?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | AI resume builder that tailors ATS-friendly resumes and cover letters. | 70% off Pro for 3 months, $29 → $8.70/mo | `Blackfriday2026` | Dec 11 | [details](https://bf26-deals.pages.dev/deal/rezi/) |
-| <img src="https://www.google.com/s2/favicons?domain=www.decktopus.com&sz=32" width="16" height="16" alt=""> [Decktopus](https://www.decktopus.com/) | Turns prompts into slide decks and helps format presentations. | 66% off annual AI slide maker, $10 → $3.40/mo |  | Dec 11 | [details](https://bf26-deals.pages.dev/deal/decktopus/) |
 | <img src="https://www.google.com/s2/favicons?domain=freshjobs.tech&sz=32" width="16" height="16" alt=""> [FreshJobs](https://freshjobs.tech/#black-friday) | Job listings aggregator with ATS score checks and resume generation. | 60% off for 2 months | `MS86L5ZK5VSU` | Dec 17 | [details](https://bf26-deals.pages.dev/deal/freshjobs/) |
 | <img src="https://www.google.com/s2/favicons?domain=gixo.ai&sz=32" width="16" height="16" alt=""> [Gixo Lumen](https://gixo.ai/products/presentations#plans) | AI tool that turns notes and documents into editable presentations. | 60% OFF Lite, $5 → $2/month in the US after a 14-day no-card trial for eligible new users |  | Dec 14 | [details](https://bf26-deals.pages.dev/deal/gixolumen/) |
 | <img src="https://www.google.com/s2/favicons?domain=gixo.ai&sz=32" width="16" height="16" alt=""> [Gixo Quill](https://gixo.ai/products/content#plans) | AI writer for source-grounded articles, guides and reports. | 60% OFF Lite, $5 → $2/month in the US after a 14-day no-card trial for eligible new users |  | Dec 14 | [details](https://bf26-deals.pages.dev/deal/gixoquill/) |
@@ -117,7 +115,6 @@
 
 | Product | What it is | Offer | Code | Ends | |
 |---|---|---|---|---|---|
-| <img src="https://www.google.com/s2/favicons?domain=mindpal.io&sz=32" width="16" height="16" alt=""> [MindPal](https://mindpal.io/pricing?utm_source=github-trungdq88&utm_campaign=bf2026) | Build AI agents and multi-agent workflows grounded in your own knowledge. | 60% off first year, Pro $39 → $16/mo | `BLACKFRIDAY2026` | Dec 11 | [details](https://bf26-deals.pages.dev/deal/mindpal/) |
 | <img src="https://www.google.com/s2/favicons?domain=ottokit.com&sz=32" width="16" height="16" alt=""> [OttoKit](https://ottokit.com/) | No-code automation connecting 1,200+ apps, including WordPress. | 57% off lifetime |  |  | [details](https://bf26-deals.pages.dev/deal/ottokit/) |
 | <img src="https://www.google.com/s2/favicons?domain=wovo.one&sz=32" width="16" height="16" alt=""> [Wovo](https://wovo.one/?ref=mrs2026#pricing) | MCP server that lets an AI agent act across all your computers. | 50% off yearly, Pro $144 → $72/yr |  | Dec 15 | [details](https://bf26-deals.pages.dev/deal/wovo/) |
 | <img src="https://www.google.com/s2/favicons?domain=manus.im&sz=32" width="16" height="16" alt=""> [Manus](https://manus.im) | General AI agent for research, websites and decks. | 33% off Max |  |  | [details](https://bf26-deals.pages.dev/deal/manus/) |
@@ -147,3 +144,4 @@
 | Product | What it is | Offer | Code | Ends | |
 |---|---|---|---|---|---|
 | <img src="https://www.google.com/s2/favicons?domain=daylanes.app&sz=32" width="16" height="16" alt=""> [Daylanes](https://daylanes.app/?utm_source=dev.express&utm_medium=github&utm_campaign=black-friday-2026) |  | 50% off | `BLACKFRIDAY` |  | [details](https://bf26-deals.pages.dev/deal/daylanes/) |
+| <img src="https://www.google.com/s2/favicons?domain=www.taskade.com&sz=32" width="16" height="16" alt=""> [Taskade Genesis](https://www.taskade.com/pricing) |  | 30% OFF the first payment for new subscribers with code CYBER at checkout | `CYBER` | Dec 31 | [details](https://bf26-deals.pages.dev/deal/taskadegenesis/) |

@@ -2,7 +2,7 @@
 
 [All categories](../README.md) · [Browse on the website](https://bf26-deals.pages.dev/c/productivity/) · [Suggest a deal](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/new?template=deal.yml)
 
-**52 live deals**, 14 with promo codes. Biggest discounts first. Last built 2026-12-11.
+**52 live deals**, 14 with promo codes. Biggest discounts first. Last built 2026-12-12.
 
 - [Notes & Writing](#notes--writing) (10)
 - [Tasks & Projects](#tasks--projects) (9)
@@ -37,7 +37,7 @@
 | <img src="https://www.google.com/s2/favicons?domain=apps.apple.com&sz=32" width="16" height="16" alt=""> [Podium Presenter](https://apps.apple.com/app/id6758131024) | Cue a speaker from a Mac to an iPad on the lectern; viewer app is free. | 40% off the one-time unlock |  |  | [details](https://bf26-deals.pages.dev/deal/podiumpresenter/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.onethreadapp.com&sz=32" width="16" height="16" alt=""> [Onethread](https://www.onethreadapp.com/pricing/) | Project management for teams. | 30% off annual plans |  | Dec 31 | [details](https://bf26-deals.pages.dev/deal/onethread/) |
 | <img src="https://www.google.com/s2/favicons?domain=getradar.co&sz=32" width="16" height="16" alt=""> [Radar](https://getradar.co/) | Productivity utility for Mac. | 30% off Radar with code BF26, until Dec 15. | `BF26` | Dec 15 | [details](https://bf26-deals.pages.dev/deal/radar/) |
-| <img src="https://www.google.com/s2/favicons?domain=www.taskade.com&sz=32" width="16" height="16" alt=""> [Taskade Genesis](https://www.taskade.com/pricing) | One-prompt app builder with hosted apps, tasks, Taskade EVE agents, and automations. | 30% off first invoice on yearly plans | `CYBER` | Dec 31 | [details](https://bf26-deals.pages.dev/deal/taskadegenesis/) |
+| <img src="https://www.google.com/s2/favicons?domain=www.taskade.com&sz=32" width="16" height="16" alt=""> [Taskade](https://www.taskade.com/pricing) | One-prompt app builder with hosted apps, tasks, Taskade EVE agents, and automations. | 30% off first invoice on yearly plans | `CYBER` | Dec 31 | [details](https://bf26-deals.pages.dev/deal/taskade/) |
 | <img src="https://www.google.com/s2/favicons?domain=plane.so&sz=32" width="16" height="16" alt=""> [Plane](https://plane.so) | Open-source project management tool, an alternative to Jira. | Free, open core |  |  | [details](https://bf26-deals.pages.dev/deal/plane/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.proofhub.com&sz=32" width="16" height="16" alt=""> [ProofHub](https://www.proofhub.com/) | Project management and team collaboration platform. | Ultimate Control $135 → $89/mo for 6 months | `HOLIDAY26` |  | [details](https://bf26-deals.pages.dev/deal/proofhub/) |
 | <img src="https://www.google.com/s2/favicons?domain=apps.apple.com&sz=32" width="16" height="16" alt=""> [Tasks](https://apps.apple.com/app/apple-store/id1502903102?mt=8) | To-do list and task planner for iPhone, iPad and Mac. | Lifetime for $29.99 |  |  | [details](https://bf26-deals.pages.dev/deal/tasks/) |

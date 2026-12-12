@@ -2,10 +2,10 @@
 
 [All categories](../README.md) · [Browse on the website](https://bf26-deals.pages.dev/c/websites-e-commerce/) · [Suggest a deal](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/new?template=deal.yml)
 
-**94 live deals**, 20 with promo codes. Biggest discounts first. Last built 2026-12-11.
+**93 live deals**, 19 with promo codes. Biggest discounts first. Last built 2026-12-12.
 
 - [Website Builders & No-Code](#website-builders--no-code) (20)
-- [WordPress Themes & Plugins](#wordpress-themes--plugins) (55)
+- [WordPress Themes & Plugins](#wordpress-themes--plugins) (54)
 - [Forms & Surveys](#forms--surveys) (6)
 - [E-commerce & Payments](#e-commerce--payments) (13)
 
@@ -70,7 +70,6 @@
 | <img src="https://www.google.com/s2/favicons?domain=wppool.dev&sz=32" width="16" height="16" alt=""> [WPPOOL](https://wppool.dev) | WordPress plugins for dark mode, Sheets sync and WooCommerce. | Up to 50% off all products incl. lifetime |  |  | [details](https://bf26-deals.pages.dev/deal/wppool/) |
 | <img src="https://www.google.com/s2/favicons?domain=fluentbooking.com&sz=32" width="16" height="16" alt=""> [FluentBooking Pro](https://fluentbooking.com/discount-deal/) | WordPress appointment booking and scheduling plugin. | Up to 40% off, from $47/yr |  |  | [details](https://bf26-deals.pages.dev/deal/fluentbookingpro/) |
 | <img src="https://www.google.com/s2/favicons?domain=wpgeodirectory.com&sz=32" width="16" height="16" alt=""> [GeoDirectory](https://wpgeodirectory.com/black-friday/) | Directory and listings plugin for WordPress. | 40% off everything |  |  | [details](https://bf26-deals.pages.dev/deal/geodirectory/) |
-| <img src="https://www.google.com/s2/favicons?domain=getauthorbox.com&sz=32" width="16" height="16" alt=""> [GetAuthorBox](https://getauthorbox.com/) | WordPress author bio box plugin. | 40% off all paid plans | `BFCM2026` | Dec 11 | [details](https://bf26-deals.pages.dev/deal/getauthorbox/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.kadencewp.com&sz=32" width="16" height="16" alt=""> [Kadence WP](https://www.kadencewp.com/) | Lightweight WordPress theme and block plugins. | Up to 40% off |  |  | [details](https://bf26-deals.pages.dev/deal/kadencewp/) |
 | <img src="https://www.google.com/s2/favicons?domain=nitropack.io&sz=32" width="16" height="16" alt=""> [NitroPack](https://nitropack.io/) | Website speed optimization with caching, image optimization and a CDN. | Up to 40% off annual plans |  |  | [details](https://bf26-deals.pages.dev/deal/nitropack/) |
 | <img src="https://www.google.com/s2/favicons?domain=premiumaddons.com&sz=32" width="16" height="16" alt=""> [Premium Addons Pro](https://premiumaddons.com) | Elementor add-on with 90+ widgets and 600+ templates. | Up to 40% off |  |  | [details](https://bf26-deals.pages.dev/deal/premiumaddonspro/) |

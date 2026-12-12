@@ -2,7 +2,7 @@
 
 [All categories](../README.md) · [Browse on the website](https://bf26-deals.pages.dev/c/health-lifestyle/) · [Suggest a deal](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/new?template=deal.yml)
 
-**123 live deals**, 26 with promo codes. Biggest discounts first. Last built 2026-12-11.
+**123 live deals**, 26 with promo codes. Biggest discounts first. Last built 2026-12-12.
 
 - [Fitness & Workouts](#fitness--workouts) (17)
 - [Health & Mental Wellbeing](#health--mental-wellbeing) (14)

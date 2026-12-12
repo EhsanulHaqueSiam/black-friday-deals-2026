@@ -2,13 +2,13 @@
 
 [All categories](../README.md) · [Browse on the website](https://bf26-deals.pages.dev/c/photo-video-audio/) · [Suggest a deal](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/new?template=deal.yml)
 
-**86 live deals**, 20 with promo codes. Biggest discounts first. Last built 2026-12-11.
+**84 live deals**, 20 with promo codes. Biggest discounts first. Last built 2026-12-12.
 
 - [Video Editing](#video-editing) (12)
 - [Screen Recording](#screen-recording) (8)
 - [Photo Editing](#photo-editing) (15)
-- [Music & Audio Production](#music--audio-production) (40)
-- [Podcasts & Transcription](#podcasts--transcription) (11)
+- [Music & Audio Production](#music--audio-production) (39)
+- [Podcasts & Transcription](#podcasts--transcription) (10)
 
 ## Video Editing
 
@@ -73,7 +73,6 @@
 | <img src="https://www.google.com/s2/favicons?domain=www.uaudio.com&sz=32" width="16" height="16" alt=""> [Universal Audio](https://www.uaudio.com/) | UAD Native plugins emulating classic studio hardware. | Up to 80% off native audio plugins, with picks from $39 |  |  | [details](https://bf26-deals.pages.dev/deal/universalaudio/) |
 | <img src="https://www.google.com/s2/favicons?domain=shop.celemony.com&sz=32" width="16" height="16" alt=""> [Celemony Melodyne](https://shop.celemony.com/cgi-bin/WebObjects/CelemonyShop) | Melodyne pitch and time correction software. | Essential edition $25, 74% off |  |  | [details](https://bf26-deals.pages.dev/deal/celemonymelodyne/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.antarestech.com&sz=32" width="16" height="16" alt=""> [Antares Auto-Tune](https://www.antarestech.com/) | Vocal pitch correction and tuning software. | 70% off annual pitch correction subscriptions |  |  | [details](https://bf26-deals.pages.dev/deal/antaresautotune/) |
-| <img src="https://www.google.com/s2/favicons?domain=fractalsounds.ca&sz=32" width="16" height="16" alt=""> [Fractal Sounds](https://fractalsounds.ca/collections/presets) | Synth preset packs. | Up to 70% off presets |  | Dec 11 | [details](https://bf26-deals.pages.dev/deal/fractalsounds/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.pspaudioware.com&sz=32" width="16" height="16" alt=""> [PSP Audioware](https://www.pspaudioware.com/) | Mixing and mastering plugins. | Up to 67% off |  |  | [details](https://bf26-deals.pages.dev/deal/pspaudioware/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.admiralquality.com&sz=32" width="16" height="16" alt=""> [Admiral Quality](https://www.admiralquality.com/black-friday-year-end-60-off-sale-2026/) | VST and AU synth plugins for music production. | 60% off all paid VST and AU plugins |  | Dec 31 | [details](https://bf26-deals.pages.dev/deal/admiralquality/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.audfree.com&sz=32" width="16" height="16" alt=""> [AudFree](https://www.audfree.com/promotion/) | Music and video converter tools. | Up to 60% off music and video tools |  |  | [details](https://bf26-deals.pages.dev/deal/audfree/) |
@@ -117,6 +116,5 @@
 | <img src="https://www.google.com/s2/favicons?domain=whittle.fm&sz=32" width="16" height="16" alt=""> [Whittle.fm](https://whittle.fm) | Plays only the podcast segments about a topic you search, ads skipped. | 50% off the first year | `REDDIT` | Jan 11 | [details](https://bf26-deals.pages.dev/deal/whittlefm/) |
 | <img src="https://www.google.com/s2/favicons?domain=tldv.io&sz=32" width="16" height="16" alt=""> [tl;dv](https://tldv.io/pricing/) | AI meeting recorder that transcribes and summarizes video calls. | Extra 45% off the Business annual plan | `BLACKFRIDAY45` |  | [details](https://bf26-deals.pages.dev/deal/tldv/) |
 | <img src="https://www.google.com/s2/favicons?domain=meetgeek.ai&sz=32" width="16" height="16" alt=""> [MeetGeek](https://meetgeek.ai/pricing?utm_source=dev.express&utm_medium=github&utm_campaign=black-friday-2026) | AI meeting recorder that transcribes calls and writes summaries. | 30% off Pro and Business for 12 months with code BLACKFRIDAY2026 | `BLACKFRIDAY2026` |  | [details](https://bf26-deals.pages.dev/deal/meetgeek/) |
-| <img src="https://www.google.com/s2/favicons?domain=www.captivate.fm&sz=32" width="16" height="16" alt=""> [Captivate](https://www.captivate.fm/podcast-industry-news/black-friday-podcast-deals) | Podcast hosting with analytics and monetization. | 15 months for the price of 12 on annual plans (Ends Dec 11) |  | Dec 11 | [details](https://bf26-deals.pages.dev/deal/captivate/) |
 | <img src="https://www.google.com/s2/favicons?domain=x.com&sz=32" width="16" height="16" alt=""> [Filmspotting](https://x.com/filmspotting) | Film review podcast with member perks. | $49/yr for a Family+ film podcast membership |  |  | [details](https://bf26-deals.pages.dev/deal/filmspotting/) |
 | <img src="https://www.google.com/s2/favicons?domain=rss.com&sz=32" width="16" height="16" alt=""> [RSS.com](https://RSS.com) | Podcast hosting platform. | 3 free months of podcast hosting on any paid plan | `BLKFR` |  | [details](https://bf26-deals.pages.dev/deal/rss/) |
