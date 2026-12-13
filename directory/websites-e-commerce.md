@@ -2,12 +2,13 @@
 
 [All categories](../README.md) · [Browse on the website](https://bf26-deals.pages.dev/c/websites-e-commerce/) · [Suggest a deal](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/new?template=deal.yml)
 
-**93 live deals**, 19 with promo codes. Biggest discounts first. Last built 2026-12-12.
+**93 live deals**, 19 with promo codes. Biggest discounts first. Last built 2026-12-13.
 
 - [Website Builders & No-Code](#website-builders--no-code) (20)
-- [WordPress Themes & Plugins](#wordpress-themes--plugins) (54)
+- [WordPress Themes & Plugins](#wordpress-themes--plugins) (53)
 - [Forms & Surveys](#forms--surveys) (6)
 - [E-commerce & Payments](#e-commerce--payments) (13)
+- [More](#more) (1)
 
 ## Website Builders & No-Code
 
@@ -57,7 +58,6 @@
 | <img src="https://www.google.com/s2/favicons?domain=crocoblock.com&sz=32" width="16" height="16" alt=""> [Crocoblock](https://crocoblock.com/) | JetPlugins suite of dynamic content plugins for Elementor and Gutenberg. | 50% off lifetime at $499.50, up to 40% off bundles | `bfcroco2026` |  | [details](https://bf26-deals.pages.dev/deal/crocoblock/) |
 | <img src="https://www.google.com/s2/favicons?domain=wppool.dev&sz=32" width="16" height="16" alt=""> [FlexTable WordPress plugin](https://wppool.dev/offers/) | WordPress plugin that turns Google Sheets into responsive tables. | Up to 50% off, lifetime from $99 |  |  | [details](https://bf26-deals.pages.dev/deal/flextablewordpressplugin/) |
 | <img src="https://www.google.com/s2/favicons?domain=hiveplugins.com&sz=32" width="16" height="16" alt=""> [HiveCRM](https://hiveplugins.com/hivecrm/discount-offer/) | CRM plugin for WordPress. | Up to 50% off |  | Jan 5 | [details](https://bf26-deals.pages.dev/deal/hivecrm/) |
-| <img src="https://www.google.com/s2/favicons?domain=jwsuperthemes.com&sz=32" width="16" height="16" alt=""> [JWSThemes](https://jwsuperthemes.com/black-friday/) | WordPress themes, Flutter apps and service packages. | 50% off all themes, Flutter apps and services | `BLACKFRIDAY2026` | Dec 12 | [details](https://bf26-deals.pages.dev/deal/jwsthemes/) |
 | <img src="https://www.google.com/s2/favicons?domain=kirki.com&sz=32" width="16" height="16" alt=""> [Kirki](https://kirki.com/pricing/) | Visual website builder for WordPress. | 50% off all Pro plans |  |  | [details](https://bf26-deals.pages.dev/deal/kirki/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.krishastore.io&sz=32" width="16" height="16" alt=""> [KrishaStore](https://www.krishastore.io/black-friday-sale/) | WordPress and WooCommerce admin plugins. | 50% off all paid plugins |  |  | [details](https://bf26-deals.pages.dev/deal/krishastore/) |
 | <img src="https://www.google.com/s2/favicons?domain=wprigel.com&sz=32" width="16" height="16" alt=""> [Krom](https://wprigel.com/coupons/) | WordPress automation with an MCP server. | Pro up to 50% off |  |  | [details](https://bf26-deals.pages.dev/deal/krom/) |
@@ -121,3 +121,9 @@
 | <img src="https://www.google.com/s2/favicons?domain=get.alidrop.co&sz=32" width="16" height="16" alt=""> [AliDropship](https://get.alidrop.co/coupon) | WordPress plugins for building automated dropshipping stores. | Up to 25% off select plugins | `EXPRESS25` |  | [details](https://bf26-deals.pages.dev/deal/alidropship/) |
 | <img src="https://www.google.com/s2/favicons?domain=pointscard.app&sz=32" width="16" height="16" alt=""> [PointsCard](https://pointscard.app) | Digital loyalty cards, rewards and bookings for small businesses. | $6.99 → $4.99/mo starting price for loyalty card plans |  |  | [details](https://bf26-deals.pages.dev/deal/pointscard/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.shopify.com&sz=32" width="16" height="16" alt=""> [Shopify](https://www.shopify.com/) | Platform for building and running an online store. | $1/month for first 3 months |  |  | [details](https://bf26-deals.pages.dev/deal/shopify/) |
+
+## More
+
+| Product | What it is | Offer | Code | Ends | |
+|---|---|---|---|---|---|
+| <img src="https://www.google.com/s2/favicons?domain=dj-extensions.com&sz=32" width="16" height="16" alt=""> [DJ-Accessibility Pro for WordPress](https://dj-extensions.com/yootheme/dj-accessibility?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) |  | **Soon.** 60% OFF all DJ-Extensions products | `XMAS2026` | Jan 6 | [details](https://bf26-deals.pages.dev/deal/djaccessibilityproforwordpress/) |

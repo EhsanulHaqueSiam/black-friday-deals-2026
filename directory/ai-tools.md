@@ -2,13 +2,13 @@
 
 [All categories](../README.md) · [Browse on the website](https://bf26-deals.pages.dev/c/ai-tools/) · [Suggest a deal](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/new?template=deal.yml)
 
-**87 live deals**, 31 with promo codes. Biggest discounts first. Last built 2026-12-12.
+**86 live deals**, 30 with promo codes. Biggest discounts first. Last built 2026-12-13.
 
 - [Chat & Assistants](#chat--assistants) (12)
 - [Writing & Content](#writing--content) (15)
 - [Image & Video](#image--video) (24)
 - [Voice & Audio](#voice--audio) (13)
-- [Coding & Agents](#coding--agents) (8)
+- [Coding & Agents](#coding--agents) (7)
 - [Automation & Workflows](#automation--workflows) (7)
 - [Research & Learning](#research--learning) (4)
 - [AI APIs & Credits](#ai-apis--credits) (2)
@@ -104,7 +104,6 @@
 |---|---|---|---|---|---|
 | <img src="https://www.google.com/s2/favicons?domain=apper.io&sz=32" width="16" height="16" alt=""> [Apper - AI App & Website Builder](https://apper.io/black-friday) | AI builder for apps and websites, driven from ChatGPT or Claude. | 50% OFF Team and Company plans for one year, automatically applied, no code needed |  | Dec 31 | [details](https://bf26-deals.pages.dev/deal/apper/) |
 | <img src="https://www.google.com/s2/favicons?domain=get.emergent.sh&sz=32" width="16" height="16" alt=""> [Emergent Labs](https://get.emergent.sh/promo-code) | AI agent platform that builds apps and automations from prompts. | 50% off all plans (Standard $100/yr, Pro $1,000/yr, Team $1,500/yr) with code… | `BLACKFRIDAY50` |  | [details](https://bf26-deals.pages.dev/deal/emergentlabs/) |
-| <img src="https://www.google.com/s2/favicons?domain=hackutilities.com&sz=32" width="16" height="16" alt=""> [HackUtilities](https://hackutilities.com) | Desktop workspace for AI coding agents, dev servers and offline dev tools. | 35% off lifetime licenses | `BFCM2026` | Dec 12 | [details](https://bf26-deals.pages.dev/deal/hackutilities/) |
 | <img src="https://www.google.com/s2/favicons?domain=bitrig.com&sz=32" width="16" height="16" alt=""> [Bitrig](https://bitrig.com/pricing) | Build iPhone apps by chatting with AI, right on your phone. | 33% off the monthly rate with a $120 first year |  |  | [details](https://bf26-deals.pages.dev/deal/bitrig/) |
 | <img src="https://www.google.com/s2/favicons?domain=base44.com&sz=32" width="16" height="16" alt=""> [Base44](https://base44.com/pricing?utm_source=dev.express&utm_medium=github&utm_campaign=black-friday-2026) | AI app builder that generates full web apps with backend and hosting. | 30% off with code BASE30 | `BASE30` |  | [details](https://bf26-deals.pages.dev/deal/base44/) |
 | <img src="https://www.google.com/s2/favicons?domain=x.com&sz=32" width="16" height="16" alt=""> [Enter](https://x.com/EnterProAI) | AI app and website builder. | 30% off plus up to 18,000 bonus credits |  |  | [details](https://bf26-deals.pages.dev/deal/enter/) |

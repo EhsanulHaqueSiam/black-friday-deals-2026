@@ -19,28 +19,6 @@
     "headline": "50% off"
   },
   {
-    "name": "1 Pixel Workout",
-    "url": "https://1pixelworkout.com/?utm_source=Awesome-Black-Friday-Cyber-Monday",
-    "deal": "50% off Pro ($3.75/mo or $37.50/yr). No code needed. Valid until Dec 12 2026.",
-    "codes": [],
-    "ends": "2026-12-12",
-    "discount": 50,
-    "sources": [
-      "trungdq88/Awesome-Black-Friday-Cyber-Monday",
-      "danmindru/rare-big-deal",
-      "refinism-B/Awesome-Black-Friday-2026-zh"
-    ],
-    "id": "1pixelworkout",
-    "category": "Health & Lifestyle",
-    "subcategory": "Fitness & Workouts",
-    "platforms": [
-      "ios"
-    ],
-    "pricing": "subscription",
-    "description": "Fitness game where one-minute workouts grow a base on Mars.",
-    "headline": "50% off Pro ($3.75/mo or $37.50/yr)"
-  },
-  {
     "name": "1000xRESIST",
     "url": "https://store.steampowered.com/app/1675830/1000xRESIST/",
     "deal": "50% off · Price: $9.99 · Notes: Steam Autumn Sale price.",
@@ -8475,6 +8453,24 @@
     "headline": "40% off"
   },
   {
+    "name": "DJ-Accessibility Pro for WordPress",
+    "url": "https://dj-extensions.com/yootheme/dj-accessibility?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026",
+    "deal": "60% OFF all DJ-Extensions products · code XMAS2026 · Dec 21, 2026 - Jan 6, 2027",
+    "codes": [
+      "XMAS2026"
+    ],
+    "ends": "2027-01-06",
+    "discount": 60,
+    "upcoming": true,
+    "sources": [
+      "twf-nikhila/Awesome-Black-Friday-Cyber-Monday-deals"
+    ],
+    "id": "djaccessibilityproforwordpress",
+    "category": "Websites & E-commerce",
+    "platforms": [],
+    "headline": "60% OFF all DJ-Extensions products"
+  },
+  {
     "name": "DJI Neo 2 Fly More Combo: $304 with code USBF70 on AliExpress",
     "url": "https://s.click.aliexpress.com/e/_c4FvksDn",
     "deal": "Code USBF70 · Price: $304 · Free shipping from US; alt code BFDEAL65; Lucky Tech Store via AliExpress",
@@ -12794,39 +12790,6 @@
     "headline": "35% off cloud security courses"
   },
   {
-    "name": "HackUtilities",
-    "url": "https://hackutilities.com",
-    "deal": "35% off lifetime licenses · BFCM2026 · one-time purchase · Nov 26 – Dec 12",
-    "codes": [
-      "BFCM2026"
-    ],
-    "ends": "2026-12-12",
-    "discount": 35,
-    "sources": [
-      "mRs-/Black-Friday-Deals",
-      "danmindru/rare-big-deal",
-      "dqhieu/black-friday-deals",
-      "Shashankt255/black-friday-deals-2026",
-      "KevinKaul/black-friday-deals-2026",
-      "thuongtin/awesome-bfcm-2026",
-      "labex-labs/black-friday-cyber-monday-deals",
-      "s1ntoneli/Awesome-Black-Friday-Cyber-Monday-for-Mac-Apps",
-      "nick-choudhary/dealsdrop",
-      "hehachris/awesome-black-friday-for-vibe-coders"
-    ],
-    "id": "hackutilities",
-    "category": "AI Tools",
-    "subcategory": "Coding & Agents",
-    "platforms": [
-      "mac",
-      "windows",
-      "linux"
-    ],
-    "pricing": "one-time",
-    "description": "Desktop workspace for AI coding agents, dev servers and offline dev tools.",
-    "headline": "35% off lifetime licenses"
-  },
-  {
     "name": "Halo: Campaign Evolved",
     "url": "https://store.playstation.com/en-us/product/UP6312-PPSA28038_00-0375433414453693",
     "deal": "40% off · Price: $29.99 · Notes: Via r/GameDeals.",
@@ -15562,28 +15525,6 @@
     ],
     "pricing": "subscription",
     "description": "Filmmaking software like Gorilla production scheduling."
-  },
-  {
-    "name": "JWSThemes",
-    "url": "https://jwsuperthemes.com/black-friday/",
-    "deal": "50% off every theme, Flutter app and service with code BLACKFRIDAY2026, Nov 19 - Dec 12",
-    "codes": [
-      "BLACKFRIDAY2026"
-    ],
-    "ends": "2026-12-12",
-    "discount": 50,
-    "sources": [
-      "https://x.com/JwsthemesTeam/status/2123069559490142593"
-    ],
-    "headline": "50% off all themes, Flutter apps and services",
-    "id": "jwsthemes",
-    "category": "Websites & E-commerce",
-    "subcategory": "WordPress Themes & Plugins",
-    "platforms": [
-      "wordpress"
-    ],
-    "pricing": "one-time",
-    "description": "WordPress themes, Flutter apps and service packages."
   },
   {
     "name": "JYM app (Jim Stoppani)",
@@ -26745,43 +26686,6 @@
     "description": "AI UGC and cinematic ad generator."
   },
   {
-    "name": "ShiftApp",
-    "url": "https://shiftapp.com/black-friday",
-    "deal": "88% off the first 8 months on new Essential monthly orders, then regular monthly pricing. Code BLACKFRIDAY2026 is applied automatically. Ends Dec 12, 2026.",
-    "codes": [
-      "BLACKFRIDAY2026"
-    ],
-    "ends": "2026-12-12",
-    "discount": 88,
-    "sources": [
-      "trungdq88/Awesome-Black-Friday-Cyber-Monday",
-      "mRs-/Black-Friday-Deals",
-      "danmindru/rare-big-deal",
-      "twf-nikhila/Awesome-Black-Friday-Cyber-Monday-deals",
-      "Pimjo/black-friday-deals",
-      "dqhieu/black-friday-deals",
-      "Shashankt255/black-friday-deals-2026",
-      "thuongtin/awesome-bfcm-2026",
-      "longseespace/mac-black-friday",
-      "tushargugnani/awesome-black-friday-for-developers",
-      "refinism-B/Awesome-Black-Friday-2026-zh",
-      "nick-choudhary/dealsdrop",
-      "gostudio-ai/curated-black-friday-cyber-monday-deals",
-      "https://shiftapp.com/black-friday"
-    ],
-    "headline": "88% off the first 8 months of Essential monthly",
-    "id": "shiftapp",
-    "category": "Business & Finance",
-    "subcategory": "Team & Operations",
-    "platforms": [
-      "web",
-      "ios",
-      "android"
-    ],
-    "pricing": "subscription",
-    "description": "Employee scheduling and shift management for teams on web, iOS and Android."
-  },
-  {
     "name": "ShipAhead",
     "url": "https://shipahe.ad",
     "deal": "50% off · Automatically applied; no code needed · Nov 1 – Dec 31",
@@ -27345,27 +27249,6 @@
     "pricing": "one-time",
     "description": "Sleep tracker with home screen widgets for iPhone and iPad.",
     "headline": "50% off lifetime, $24.99 → $12.99"
-  },
-  {
-    "name": "SmartBox: Find your stuff",
-    "url": "https://apps.apple.com/us/app/id6751839278",
-    "deal": "$149.99 to $69.99 with App Store offer code BLACKDAYS, through Dec 12.",
-    "codes": [
-      "BLACKDAYS"
-    ],
-    "ends": "2026-12-12",
-    "sources": [
-      "https://www.reddit.com/r/iosapps/comments/1xyw380/comment/19stkm89w786b/"
-    ],
-    "headline": "$69.99 instead of $149.99",
-    "id": "smartbox",
-    "category": "Health & Lifestyle",
-    "subcategory": "Hobbies & Home",
-    "platforms": [
-      "ios"
-    ],
-    "pricing": "one-time",
-    "description": "Home and storage box organizer with QR codes, NFC tags and photo search."
   },
   {
     "name": "SmartHost",
@@ -32943,37 +32826,6 @@
     "pricing": "subscription",
     "description": "Visual web design and development platform with hosting and CMS.",
     "headline": "Up to 50% off annual"
-  },
-  {
-    "name": "WhatPulse",
-    "url": "https://whatpulse.org",
-    "deal": "35% off annual plan · BFCM2026 · annual plan only · Nov 26 – Dec 12",
-    "codes": [
-      "BFCM2026"
-    ],
-    "ends": "2026-12-12",
-    "discount": 35,
-    "sources": [
-      "mRs-/Black-Friday-Deals",
-      "danmindru/rare-big-deal",
-      "dqhieu/black-friday-deals",
-      "Shashankt255/black-friday-deals-2026",
-      "thuongtin/awesome-bfcm-2026",
-      "labex-labs/black-friday-cyber-monday-deals",
-      "s1ntoneli/Awesome-Black-Friday-Cyber-Monday-for-Mac-Apps",
-      "nick-choudhary/dealsdrop"
-    ],
-    "id": "whatpulse",
-    "category": "Productivity",
-    "subcategory": "Calendar & Time Tracking",
-    "platforms": [
-      "mac",
-      "windows",
-      "linux"
-    ],
-    "pricing": "subscription",
-    "description": "Tracks keystrokes, clicks, app usage and bandwidth with heatmaps and stats.",
-    "headline": "35% off annual plan"
   },
   {
     "name": "White Knight Labs",

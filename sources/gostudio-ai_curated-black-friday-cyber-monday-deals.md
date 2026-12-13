@@ -6,7 +6,7 @@
 
 Hand-checked Black Friday, Cyber Monday & holiday deals on SaaS, AI tools, Mac apps, developer tools, design assets and courses
 
-<!-- stats:start -->🔥 <b>802 deals listed</b> · Updated Dec 12, 2026<!-- stats:end -->
+<!-- stats:start -->🔥 <b>802 deals listed</b> · Updated Dec 13, 2026<!-- stats:end -->
 
 🔎 **[Browse & filter every deal on deals.gostudio.ai](https://deals.gostudio.ai/black-friday-deals)** · ✍️ **[Submit your deal](https://deals.gostudio.ai/submit)**
 
@@ -515,7 +515,7 @@ _Notes, tasks, time tracking, focus & blocking, journaling, email_
 
 _Invoicing, expenses, customer feedback & support, e-signature, team admin_
 
-- **[ShiftApp](https://shiftapp.com/black-friday?utm_source=gostudio-curated-deals&utm_medium=github&utm_campaign=bfcm2026)**: 💸 **88% OFF** for 8 months · code `BLACKFRIDAY2026` · 🗓 🟢 Nov 23, 2026 - Dec 12, 2026<br>Employee scheduling software: plan shifts, handle time-off requests and keep staff informed on their phones · [Details on GoStudio Deals](https://deals.gostudio.ai/deals/shiftapp)
+- **[ShiftApp](https://shiftapp.com/black-friday?utm_source=gostudio-curated-deals&utm_medium=github&utm_campaign=bfcm2026)**: 💸 **88% OFF** for 8 months · code `BLACKFRIDAY2026` · 🗓 ~~Nov 23, 2026 - Dec 12, 2026~~<br>Employee scheduling software: plan shifts, handle time-off requests and keep staff informed on their phones · [Details on GoStudio Deals](https://deals.gostudio.ai/deals/shiftapp)
 - **[OpenStays](https://openstays.org/?utm_source=gostudio-curated-deals&utm_medium=github&utm_campaign=bfcm2026)**: 💸 **Rs 2,900/yr (was Rs 10,000)** · Open the pricing page and choose a yearly plan · 🗓 ~~Nov 11, 2026 - Nov 30, 2026~~<br>WhatsApp AI that takes direct bookings for hotels, homestays and resorts · [Details on GoStudio Deals](https://deals.gostudio.ai/deals/openstays)
 - **[SubManager](https://submanager.app?utm_source=gostudio-curated-deals&utm_medium=github&utm_campaign=bfcm2026)**: 💸 ♾️ **50% OFF** SubManager+ Lifetime · 🗓 ~~Nov 27, 2026 - Nov 30, 2026~~<br>Track subscriptions across iOS, macOS and visionOS and never miss a renewal. · [Details on GoStudio Deals](https://deals.gostudio.ai/deals/submanager)
 - **[Kira-AI](https://getkira.com/black-friday?promo=BF-DIRECTORY&utm_source=gostudio-curated-deals&utm_medium=github&utm_campaign=bfcm2026)**: 💸 **50% OFF** for 12 months, Starter $149 → $74/mo, Professional $349 → $174/mo · code `BF-DIRECTORY` · 🗓 ~~Nov 9, 2026 - Dec 2, 2026~~<br>Voice-interviews every applicant and hands you the evidence, quoted with timestamps · [Details on GoStudio Deals](https://deals.gostudio.ai/deals/kira-ai)

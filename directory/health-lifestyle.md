@@ -2,14 +2,14 @@
 
 [All categories](../README.md) · [Browse on the website](https://bf26-deals.pages.dev/c/health-lifestyle/) · [Suggest a deal](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/new?template=deal.yml)
 
-**123 live deals**, 26 with promo codes. Biggest discounts first. Last built 2026-12-12.
+**121 live deals**, 25 with promo codes. Biggest discounts first. Last built 2026-12-13.
 
-- [Fitness & Workouts](#fitness--workouts) (17)
+- [Fitness & Workouts](#fitness--workouts) (16)
 - [Health & Mental Wellbeing](#health--mental-wellbeing) (14)
 - [Food & Nutrition](#food--nutrition) (9)
 - [Travel & Navigation](#travel--navigation) (25)
 - [Family, Kids & Relationships](#family-kids--relationships) (6)
-- [Hobbies & Home](#hobbies--home) (46)
+- [Hobbies & Home](#hobbies--home) (45)
 - [Weather & Misc](#weather--misc) (6)
 
 ## Fitness & Workouts
@@ -19,7 +19,6 @@
 | <img src="https://www.google.com/s2/favicons?domain=www.myprotein.com&sz=32" width="16" height="16" alt=""> [Myprotein](https://www.myprotein.com/) | Protein powders, creatine and sports supplements. | Up to 70% off |  |  | [details](https://bf26-deals.pages.dev/deal/myprotein/) |
 | <img src="https://www.google.com/s2/favicons?domain=x.com&sz=32" width="16" height="16" alt=""> [JOROTO](https://x.com/jorotofit) | Home gym equipment: rowers, bikes, treadmills. | Up to 60% off home gym equipment plus gifts |  |  | [details](https://bf26-deals.pages.dev/deal/joroto/) |
 | <img src="https://www.google.com/s2/favicons?domain=apps.apple.com&sz=32" width="16" height="16" alt=""> [Terry: Pedometer Step Counter](https://apps.apple.com/app/id6818785615) | Step counter with a llama companion whose shape follows your activity. | 60% off first year, $29.99 → $11.99 | `TERRYBF` | Dec 31 | [details](https://bf26-deals.pages.dev/deal/terry/) |
-| <img src="https://www.google.com/s2/favicons?domain=1pixelworkout.com&sz=32" width="16" height="16" alt=""> [1 Pixel Workout](https://1pixelworkout.com/?utm_source=Awesome-Black-Friday-Cyber-Monday) | Fitness game where one-minute workouts grow a base on Mars. | 50% off Pro ($3.75/mo or $37.50/yr) |  | Dec 12 | [details](https://bf26-deals.pages.dev/deal/1pixelworkout/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.jimstoppani.com&sz=32" width="16" height="16" alt=""> [JYM app (Jim Stoppani)](https://www.jimstoppani.com/lp/bfcm) | Workout, nutrition and progress tracking app. | 50% off the fitness app for life for new members |  |  | [details](https://bf26-deals.pages.dev/deal/jymapp/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.therabody.com&sz=32" width="16" height="16" alt=""> [Therabody (Theragun)](https://www.therabody.com/) | Percussive massage guns and recovery devices. | Up to 50% off sitewide |  |  | [details](https://bf26-deals.pages.dev/deal/therabody/) |
 | <img src="https://www.google.com/s2/favicons?domain=x.com&sz=32" width="16" height="16" alt=""> [V1 Golf](https://x.com/v1sports) | Golf swing analysis app with ball trace and skeletal tracking. | 40% off a full year of V1sion |  |  | [details](https://bf26-deals.pages.dev/deal/v1golf/) |
@@ -155,7 +154,6 @@
 | <img src="https://www.google.com/s2/favicons?domain=growspotapp.com&sz=32" width="16" height="16" alt=""> [GrowSpot: Plant Care & Light](https://growspotapp.com/lifetime/?from=lifetime-mrs) | Plant care app that checks whether a plant will thrive in a spot. | Lifetime Plus free with a code until Dec 21, while codes last |  | Dec 21 | [details](https://bf26-deals.pages.dev/deal/growspot/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.lowes.com&sz=32" width="16" height="16" alt=""> [Kreg Pocket-Hole Jig K4](https://www.lowes.com/pd/Kreg-Pocket-Hole-Jig-K4/5016940195) | Pocket-hole jig for woodworking joinery. | Price: $49.98 |  |  | [details](https://bf26-deals.pages.dev/deal/kregpocketholejigk4/) |
 | <img src="https://www.google.com/s2/favicons?domain=sellout.woot.com&sz=32" width="16" height="16" alt=""> [Olympia Tools Foldable Push Cart Dolly 600 Lb](https://sellout.woot.com/offers/olympia-tools-foldable-push-cart-dolly-3) | Foldable push cart dolly rated for 600 lb. | Price: $19.99 |  |  | [details](https://bf26-deals.pages.dev/deal/olympiatoolsfoldablepushcartdolly600lb/) |
-| <img src="https://www.google.com/s2/favicons?domain=apps.apple.com&sz=32" width="16" height="16" alt=""> [SmartBox: Find your stuff](https://apps.apple.com/us/app/id6751839278) | Home and storage box organizer with QR codes, NFC tags and photo search. | $69.99 instead of $149.99 | `BLACKDAYS` | Dec 12 | [details](https://bf26-deals.pages.dev/deal/smartbox/) |
 | <img src="https://www.google.com/s2/favicons?domain=smrtmugg.com&sz=32" width="16" height="16" alt=""> [SmrtMugg](https://smrtmugg.com) | Self-heating smart mug. | Go $79.99 → $49.99, 2 for $79.99 |  |  | [details](https://bf26-deals.pages.dev/deal/smrtmugg/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.tempurpedic.com&sz=32" width="16" height="16" alt=""> [Tempur-Pedic Black Friday](https://www.tempurpedic.com/) | Memory foam mattresses and adjustable bed bases. | Save up to $500 on Tempur-Pedic adjustable mattress sets. |  |  | [details](https://bf26-deals.pages.dev/deal/tempurpedicblackfriday/) |
 

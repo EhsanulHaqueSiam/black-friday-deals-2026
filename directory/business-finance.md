@@ -2,12 +2,12 @@
 
 [All categories](../README.md) · [Browse on the website](https://bf26-deals.pages.dev/c/business-finance/) · [Suggest a deal](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/new?template=deal.yml)
 
-**62 live deals**, 16 with promo codes. Biggest discounts first. Last built 2026-12-12.
+**61 live deals**, 15 with promo codes. Biggest discounts first. Last built 2026-12-13.
 
 - [Personal Finance & Investing](#personal-finance--investing) (16)
 - [Accounting & Invoicing](#accounting--invoicing) (9)
 - [Customer Support & Chat](#customer-support--chat) (12)
-- [Team & Operations](#team--operations) (11)
+- [Team & Operations](#team--operations) (10)
 - [Startup & Indie Tools](#startup--indie-tools) (3)
 - [Legal & Documents](#legal--documents) (10)
 - [More](#more) (1)
@@ -68,7 +68,6 @@
 
 | Product | What it is | Offer | Code | Ends | |
 |---|---|---|---|---|---|
-| <img src="https://www.google.com/s2/favicons?domain=shiftapp.com&sz=32" width="16" height="16" alt=""> [ShiftApp](https://shiftapp.com/black-friday) | Employee scheduling and shift management for teams on web, iOS and Android. | 88% off the first 8 months of Essential monthly | `BLACKFRIDAY2026` | Dec 12 | [details](https://bf26-deals.pages.dev/deal/shiftapp/) |
 | <img src="https://www.google.com/s2/favicons?domain=belvak.com&sz=32" width="16" height="16" alt=""> [Belvak](https://belvak.com/pricing) | All-in-one app for service companies: projects, clients, time, invoices and payroll. | 80% off first payment, $15 → $3 first month | `WEL202680` | Jan 31 | [details](https://bf26-deals.pages.dev/deal/belvak/) |
 | <img src="https://www.google.com/s2/favicons?domain=olqan.com&sz=32" width="16" height="16" alt=""> [Olqan](https://olqan.com/november-offer/) | Business management software for small teams. | Up to 74% off 12-month plans, 5 users $720 → $249 |  |  | [details](https://bf26-deals.pages.dev/deal/olqan/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.agencyhandy.com&sz=32" width="16" height="16" alt=""> [Agency Handy](https://www.agencyhandy.com/) | Client portal and project management for service agencies. | 70% off annual plans | `YEARLY70` | Dec 31 | [details](https://bf26-deals.pages.dev/deal/agencyhandy/) |

@@ -2,11 +2,11 @@
 
 [All categories](../README.md) · [Browse on the website](https://bf26-deals.pages.dev/c/productivity/) · [Suggest a deal](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/new?template=deal.yml)
 
-**52 live deals**, 14 with promo codes. Biggest discounts first. Last built 2026-12-12.
+**51 live deals**, 13 with promo codes. Biggest discounts first. Last built 2026-12-13.
 
 - [Notes & Writing](#notes--writing) (10)
 - [Tasks & Projects](#tasks--projects) (9)
-- [Calendar & Time Tracking](#calendar--time-tracking) (3)
+- [Calendar & Time Tracking](#calendar--time-tracking) (2)
 - [Focus & Habits](#focus--habits) (4)
 - [Reading & Knowledge](#reading--knowledge) (5)
 - [Email & Communication](#email--communication) (6)
@@ -47,7 +47,6 @@
 | Product | What it is | Offer | Code | Ends | |
 |---|---|---|---|---|---|
 | <img src="https://www.google.com/s2/favicons?domain=accuratescheduler.com&sz=32" width="16" height="16" alt=""> [Accurate Scheduler](https://accuratescheduler.com/pricing/) | Online appointment booking with staff calendars and payments for service businesses. | 50% off monthly and yearly plans, from $1.50/mo | `FSBFCM2026` |  | [details](https://bf26-deals.pages.dev/deal/accuratescheduler/) |
-| <img src="https://www.google.com/s2/favicons?domain=whatpulse.org&sz=32" width="16" height="16" alt=""> [WhatPulse](https://whatpulse.org) | Tracks keystrokes, clicks, app usage and bandwidth with heatmaps and stats. | 35% off annual plan | `BFCM2026` | Dec 12 | [details](https://bf26-deals.pages.dev/deal/whatpulse/) |
 | <img src="https://www.google.com/s2/favicons?domain=partners.dub.co&sz=32" width="16" height="16" alt=""> [Cal.com](https://partners.dub.co/cal) | Open-source scheduling platform with booking links and workflows. | 20% off for 12 months |  |  | [details](https://bf26-deals.pages.dev/deal/cal/) |
 
 ## Focus & Habits
