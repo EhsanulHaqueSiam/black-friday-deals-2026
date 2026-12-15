@@ -1,16 +1,16 @@
 # BF26 deals: Black Friday & Cyber Monday 2026 deals directory
 
-> 1672 live Black Friday and Cyber Monday 2026 deals (379 with promo codes) on software, AI tools, VPNs, hosting, domains, courses, games and hardware. Merged from 28 community deal lists plus web, X and Reddit research, deduplicated, tagged and updated daily. Built 2026-12-13.
+> 1662 live Black Friday and Cyber Monday 2026 deals (380 with promo codes) on software, AI tools, VPNs, hosting, domains, courses, games and hardware. Merged from 28 community deal lists plus web, X and Reddit research, deduplicated, tagged and updated daily. Built 2026-12-15.
 
 Black Friday 2026 is Friday, November 27. Cyber Monday is Monday, November 30. Prices and codes come from vendors and deal lists; check at checkout.
 
-Updated December 13, 2026. How deals are sourced, checked and ranked: https://bf26-deals.pages.dev/about/
+Updated December 15, 2026. How deals are sourced, checked and ranked: https://bf26-deals.pages.dev/about/
 
 ## Best deal by type (guides with comparison tables)
 - [Best VPN Black Friday Deals 2026](https://bf26-deals.pages.dev/best/vpn/): Proton VPN: 70% off VPN Plus 1-year, $2.99/mo; 17 deals
-- [Best Web Hosting Black Friday Deals 2026](https://bf26-deals.pages.dev/best/web-hosting/): Hostinger: Up to 85% off hosting, from $2.24/mo (code BLACKFRIDAYREDDIT), ends Dec 14; 28 deals
-- [Best AI Tools Black Friday Deals 2026](https://bf26-deals.pages.dev/best/ai-tools/): TypingMind: 60% off lifetime Premium (code BLACKFRIDAY2026), ends Dec 15; 86 deals
-- [Best Mac Apps Black Friday Deals 2026](https://bf26-deals.pages.dev/best/mac-apps/): ScreenSage Pro: Up to 53% off, lifetime $449 → $209.90 (code BFS2026L), ends Dec 15; 98 deals
+- [Best Web Hosting Black Friday Deals 2026](https://bf26-deals.pages.dev/best/web-hosting/): ChemiCloud: Up to 88% off hosting, from $1.49/mo; 26 deals
+- [Best AI Tools Black Friday Deals 2026](https://bf26-deals.pages.dev/best/ai-tools/): TypingMind: 60% off lifetime Premium (code BLACKFRIDAY2026), ends Dec 15; 83 deals
+- [Best Mac Apps Black Friday Deals 2026](https://bf26-deals.pages.dev/best/mac-apps/): ScreenSage Pro: Up to 53% off, lifetime $449 → $209.90 (code BFS2026L), ends Dec 15; 97 deals
 - [Best Online Courses Black Friday Deals 2026](https://bf26-deals.pages.dev/best/online-courses/): Babbel: Up to 33% off lifetime, all languages; 132 deals
 - [Best Password Managers Black Friday Deals 2026](https://bf26-deals.pages.dev/best/password-managers/): RoboForm: 64% off annual; 3 deals
 - [Best Developer Tools Black Friday Deals 2026](https://bf26-deals.pages.dev/best/developer-tools/): Tower: 50% off new licenses (code BF2026); 49 deals
@@ -24,10 +24,10 @@ Updated December 13, 2026. How deals are sourced, checked and ranked: https://bf
 - [Productivity](https://bf26-deals.pages.dev/c/productivity/): Microsoft 365: 30% off the first year of Personal or Premium
 - [Mac & Desktop Utilities](https://bf26-deals.pages.dev/c/mac-desktop-utilities/): CleanClip: 30% off one-time, from $19.99 → $13.99 (code BF2026), ends Dec 15
 - [Security & Privacy](https://bf26-deals.pages.dev/c/security-privacy/): Proton VPN: 70% off VPN Plus 1-year, $2.99/mo
-- [Hosting & Cloud](https://bf26-deals.pages.dev/c/hosting-cloud/): Hostinger: Up to 85% off hosting, from $2.24/mo (code BLACKFRIDAYREDDIT), ends Dec 14
+- [Hosting & Cloud](https://bf26-deals.pages.dev/c/hosting-cloud/): KopiaLens: 30% OFF Pro with code BLACKFRIDAY2026 (the Buy buttons fill it in): Lifetime $50 $35… (code BLACKFRIDAY2026), ends Jan 1
 - [Websites & E-commerce](https://bf26-deals.pages.dev/c/websites-e-commerce/): Clappia: 50% off annual plans for new customers (code BLACKFRD), ends Dec 31
 - [Marketing & Sales](https://bf26-deals.pages.dev/c/marketing-sales/): BacklinkGenie: 30% off monthly or 50% off yearly plans, for life (code BFCM30), ends Dec 31
-- [Business & Finance](https://bf26-deals.pages.dev/c/business-finance/): Inkfree: 70% off first year on annual plans, ends Dec 14
+- [Business & Finance](https://bf26-deals.pages.dev/c/business-finance/): Kindclerk: 30% off your first 3 months, from $14/mo, ends Dec 31
 - [Learning](https://bf26-deals.pages.dev/c/learning/): Babbel: Up to 33% off lifetime, all languages
 - [Entertainment](https://bf26-deals.pages.dev/c/entertainment/): Lumière - Media & Music Player: 20% off Plus lifetime, $59.99 → $47.99
 - [Gaming](https://bf26-deals.pages.dev/c/gaming/): GOG Black Friday Sale: Up to 75% off

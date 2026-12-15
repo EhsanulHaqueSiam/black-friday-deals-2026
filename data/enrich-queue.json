@@ -24,6 +24,22 @@
   "deal": "60% OFF all DJ-Extensions products · code XMAS2026 · Dec 21, 2026 - Jan 6, 2027"
  },
  {
+  "id": "lailens",
+  "name": "LaiLens",
+  "url": "https://apps.apple.com/us/app/dual-camera-multicam-lailens/id6791878094?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026",
+  "section": "🎬 Video, Audio & Podcasting > ",
+  "about": "iPhone dual-camera app that records your reaction and the scene in front of you at the same time",
+  "deal": "95% OFF Lifetime Pro ($59.99 → $2.99) · code LAILENSPRO (tap Redeem Code on the in-app paywall) · 🟢 Dec 14, 2026 - Dec 31, 2026"
+ },
+ {
+  "id": "loupekit",
+  "name": "LoupeKit",
+  "url": "https://loupekit.com/pricing/?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=lifetime-launch",
+  "section": "🧑‍💻 Developer Tools > ",
+  "about": "Browser extension that reads a page's tech stack, design tokens and box model, and scores how much looks AI generated",
+  "deal": "€49.99 lifetime launch price, then €74.99 · no code needed · 🟢 Oct 22, 2026 - Dec 24, 2026"
+ },
+ {
   "id": "mattermail",
   "name": "Matter Mail",
   "url": "https://mattermail.app/?ref=bf-deals-twf&utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026",
@@ -64,6 +80,14 @@
   "deal": "30% OFF your first month or first year on any paid plan (Hobby $3 → $2.10/mo, Team $10 → $7/mo) · code GITHUB30 · 🟢 Dec 8, 2026 - Jan 31, 2027"
  },
  {
+  "id": "squatpulse",
+  "name": "SquatPulse",
+  "url": "https://apps.apple.com/us/app/squatpulse-squat-counter/id6805304192?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026",
+  "section": "📱 Lifestyle, Health & Travel > ",
+  "about": "iPhone squat counter that counts reps automatically with the phone in your pocket or on camera",
+  "deal": "80% OFF Lifetime Pro ($9.99 → $1.99) · code GOODREVIEW (redeem via the gift button on the in-app paywall) · 🟢 Dec 14, 2026 - Dec 31, 2026"
+ },
+ {
   "id": "tailkitsui",
   "name": "Tailkits UI",
   "url": "https://tailkits.com/ui/?utm_source=dev.express&utm_medium=github&utm_campaign=black-friday-2026",
@@ -94,6 +118,14 @@
   "section": "👨‍💻 Developer Tools > 💻 Tools & Services",
   "about": "YouTube transcripts for people, apps and AI agents: a free transcript tool, a bulk downloader for whole channels and playlists, a transcript API, and an MCP server for Claude, ChatGPT and Cursor. 150+ languages, with AI transcription for videos without captions.",
   "deal": "20% OFF all plans (first 3 months) and all one-time credit packs with code BF2026: Starter $9 $7.20/mo (4,000 transcripts), 5,000-credit pack $19 $15.20, 20,000-credit pack $45 $36. Until Jan 5, 2027"
+ },
+ {
+  "id": "tritake",
+  "name": "TriTake",
+  "url": "https://apps.apple.com/us/app/tritake-vlog-teleprompter/id6837666594?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026",
+  "section": "🎬 Video, Audio & Podcasting > ",
+  "about": "iPhone vlog camera that records vertical, wide and square video in one take, with a teleprompter",
+  "deal": "93% OFF Lifetime Pro ($39.99 → $2.99) · code TRITAKEPROLIFETIME (tap Redeem Code on the in-app paywall) · 🟢 Dec 14, 2026 - Dec 31, 2026"
  },
  {
   "id": "truckersheetworks",

@@ -2,16 +2,16 @@
 
 [All categories](../README.md) · [Browse on the website](https://bf26-deals.pages.dev/c/developer-tools/) · [Suggest a deal](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/new?template=deal.yml)
 
-**49 live deals**, 25 with promo codes. Biggest discounts first. Last built 2026-12-13.
+**49 live deals**, 25 with promo codes. Biggest discounts first. Last built 2026-12-15.
 
-- [Git, CI & DevOps](#git-ci--devops) (5)
+- [Git, CI & DevOps](#git-ci--devops) (4)
 - [Testing & Debugging](#testing--debugging) (7)
 - [Editors & Terminals](#editors--terminals) (4)
 - [Mac Dev Utilities](#mac-dev-utilities) (6)
 - [Boilerplates & Starter Kits](#boilerplates--starter-kits) (8)
 - [Backend, APIs & Infra](#backend-apis--infra) (10)
 - [Monitoring & Analytics](#monitoring--analytics) (5)
-- [More](#more) (4)
+- [More](#more) (5)
 
 ## Git, CI & DevOps
 
@@ -19,7 +19,6 @@
 |---|---|---|---|---|---|
 | <img src="https://www.google.com/s2/favicons?domain=bifrost.nativephp.com&sz=32" width="16" height="16" alt=""> [Bifrost (NativePHP)](https://bifrost.nativephp.com/newsletter) | Builds, signs and uploads iOS apps from the cloud, no Mac needed. | Up to 50% off cloud builds for iOS apps |  |  | [details](https://bf26-deals.pages.dev/deal/bifrost/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.git-tower.com&sz=32" width="16" height="16" alt=""> [Tower](https://www.git-tower.com/) | Git client for Mac and Windows. | 50% off new licenses | `BF2026` |  | [details](https://bf26-deals.pages.dev/deal/tower/) |
-| <img src="https://www.google.com/s2/favicons?domain=agentig.app&sz=32" width="16" height="16" alt=""> [agentig](https://agentig.app/#pricing) | Native Git client with a built-in terminal for coding agents. | 30% off the first year of the annual plan ($79.99 → $55.99) |  | Dec 14 | [details](https://bf26-deals.pages.dev/deal/agentig/) |
 | <img src="https://www.google.com/s2/favicons?domain=pushand.com&sz=32" width="16" height="16" alt=""> [push&](https://pushand.com/pricing?utm_source=mariuslandwehr&utm_medium=listing&utm_campaign=bw2026) | Menu bar app that tracks unpushed commits across repos and worktrees. | 30% off ($99 → $69.30 Pro, $199 → $139.30 Unlimited) |  | Dec 22 | [details](https://bf26-deals.pages.dev/deal/push/) |
 | <img src="https://www.google.com/s2/favicons?domain=serverdog.app&sz=32" width="16" height="16" alt=""> [ServerDog](https://serverdog.app) | Mac app that provisions VPS servers, deploys PHP and Node sites, and monitors them. | Lifetime $199 → $149, Standard $99 → $69 |  |  | [details](https://bf26-deals.pages.dev/deal/serverdog/) |
 
@@ -101,3 +100,4 @@
 | <img src="https://www.google.com/s2/favicons?domain=sendtern.com&sz=32" width="16" height="16" alt=""> [Sendtern](https://sendtern.com/pricing?promo=GITHUB30&utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) |  | 30% OFF your first month or first year on any paid plan (Hobby $3 → $2.10/mo, Team $10… | `GITHUB30` | Jan 31 | [details](https://bf26-deals.pages.dev/deal/sendtern/) |
 | <img src="https://www.google.com/s2/favicons?domain=transcript-yt.com&sz=32" width="16" height="16" alt=""> [TranscriptYT](https://transcript-yt.com/pricing) |  | 20% OFF all plans (first 3 months) and all one-time credit packs with code BF2026:… | `BF2026` | Jan 5 | [details](https://bf26-deals.pages.dev/deal/transcriptyt/) |
 | <img src="https://www.google.com/s2/favicons?domain=ofox.ai&sz=32" width="16" height="16" alt=""> [Ofox](https://ofox.ai/promo/gpt-api-december-2026?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) |  | 15% OFF eligible rates on 29 GPT models and Gemini text input/output | `gpt-api-december-2026` | Dec 31 | [details](https://bf26-deals.pages.dev/deal/ofox/) |
+| <img src="https://www.google.com/s2/favicons?domain=loupekit.com&sz=32" width="16" height="16" alt=""> [LoupeKit](https://loupekit.com/pricing/?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=lifetime-launch) |  | €49.99 lifetime launch price, then €74.99 |  | Dec 24 | [details](https://bf26-deals.pages.dev/deal/loupekit/) |

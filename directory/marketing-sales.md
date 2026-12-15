@@ -2,10 +2,10 @@
 
 [All categories](../README.md) · [Browse on the website](https://bf26-deals.pages.dev/c/marketing-sales/) · [Suggest a deal](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/new?template=deal.yml)
 
-**97 live deals**, 30 with promo codes. Biggest discounts first. Last built 2026-12-13.
+**96 live deals**, 30 with promo codes. Biggest discounts first. Last built 2026-12-15.
 
 - [SEO](#seo) (30)
-- [Email Marketing & Newsletters](#email-marketing--newsletters) (11)
+- [Email Marketing & Newsletters](#email-marketing--newsletters) (10)
 - [Social Media](#social-media) (16)
 - [Ads, Leads & Outreach](#ads-leads--outreach) (27)
 - [CRM & Sales](#crm--sales) (5)
@@ -50,7 +50,6 @@
 
 | Product | What it is | Offer | Code | Ends | |
 |---|---|---|---|---|---|
-| <img src="https://www.google.com/s2/favicons?domain=mailzzy.com&sz=32" width="16" height="16" alt=""> [Mailzzy](https://mailzzy.com/emails-savings-sale/?utm_source=github&utm_medium=deals&utm_campaign=bf2026) | Email marketing for small businesses with templates, AI drafts and automations. | 70% off the first year on annual plans |  | Dec 14 | [details](https://bf26-deals.pages.dev/deal/mailzzy/) |
 | <img src="https://www.google.com/s2/favicons?domain=maillayer.com&sz=32" width="16" height="16" alt=""> [Maillayer](https://maillayer.com) | Self-hosted email marketing app that sends through SES, SendGrid or Mailgun. | 60% off lifetime, $149 → $59.60 |  |  | [details](https://bf26-deals.pages.dev/deal/maillayer/) |
 | <img src="https://www.google.com/s2/favicons?domain=moosend.com&sz=32" width="16" height="16" alt=""> [Moosend](https://moosend.com/) | Email marketing and automation platform. | 50% off the Pro plan | `BFCM50` |  | [details](https://bf26-deals.pages.dev/deal/moosend/) |
 | <img src="https://www.google.com/s2/favicons?domain=try.activecampaign.com&sz=32" width="16" height="16" alt=""> [ActiveCampaign](https://try.activecampaign.com/prices) | Email marketing automation with a built-in CRM. | 40% off for new subscribers |  |  | [details](https://bf26-deals.pages.dev/deal/activecampaign/) |

@@ -2,13 +2,14 @@
 
 [All categories](../README.md) · [Browse on the website](https://bf26-deals.pages.dev/c/photo-video-audio/) · [Suggest a deal](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/new?template=deal.yml)
 
-**84 live deals**, 20 with promo codes. Biggest discounts first. Last built 2026-12-13.
+**86 live deals**, 22 with promo codes. Biggest discounts first. Last built 2026-12-15.
 
 - [Video Editing](#video-editing) (12)
 - [Screen Recording](#screen-recording) (8)
 - [Photo Editing](#photo-editing) (15)
 - [Music & Audio Production](#music--audio-production) (39)
 - [Podcasts & Transcription](#podcasts--transcription) (10)
+- [More](#more) (2)
 
 ## Video Editing
 
@@ -118,3 +119,10 @@
 | <img src="https://www.google.com/s2/favicons?domain=meetgeek.ai&sz=32" width="16" height="16" alt=""> [MeetGeek](https://meetgeek.ai/pricing?utm_source=dev.express&utm_medium=github&utm_campaign=black-friday-2026) | AI meeting recorder that transcribes calls and writes summaries. | 30% off Pro and Business for 12 months with code BLACKFRIDAY2026 | `BLACKFRIDAY2026` |  | [details](https://bf26-deals.pages.dev/deal/meetgeek/) |
 | <img src="https://www.google.com/s2/favicons?domain=x.com&sz=32" width="16" height="16" alt=""> [Filmspotting](https://x.com/filmspotting) | Film review podcast with member perks. | $49/yr for a Family+ film podcast membership |  |  | [details](https://bf26-deals.pages.dev/deal/filmspotting/) |
 | <img src="https://www.google.com/s2/favicons?domain=rss.com&sz=32" width="16" height="16" alt=""> [RSS.com](https://RSS.com) | Podcast hosting platform. | 3 free months of podcast hosting on any paid plan | `BLKFR` |  | [details](https://bf26-deals.pages.dev/deal/rss/) |
+
+## More
+
+| Product | What it is | Offer | Code | Ends | |
+|---|---|---|---|---|---|
+| <img src="https://www.google.com/s2/favicons?domain=apps.apple.com&sz=32" width="16" height="16" alt=""> [LaiLens](https://apps.apple.com/us/app/dual-camera-multicam-lailens/id6791878094?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) |  | 95% OFF Lifetime Pro ($59.99 → $2.99) | `LAILENSPRO` | Dec 31 | [details](https://bf26-deals.pages.dev/deal/lailens/) |
+| <img src="https://www.google.com/s2/favicons?domain=apps.apple.com&sz=32" width="16" height="16" alt=""> [TriTake](https://apps.apple.com/us/app/tritake-vlog-teleprompter/id6837666594?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) |  | 93% OFF Lifetime Pro ($39.99 → $2.99) | `TRITAKEPROLIFETIME` | Dec 31 | [details](https://bf26-deals.pages.dev/deal/tritake/) |

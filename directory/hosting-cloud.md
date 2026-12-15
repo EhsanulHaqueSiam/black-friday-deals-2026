@@ -2,11 +2,11 @@
 
 [All categories](../README.md) · [Browse on the website](https://bf26-deals.pages.dev/c/hosting-cloud/) · [Suggest a deal](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/new?template=deal.yml)
 
-**102 live deals**, 35 with promo codes. Biggest discounts first. Last built 2026-12-13.
+**99 live deals**, 34 with promo codes. Biggest discounts first. Last built 2026-12-15.
 
 - [Domains](#domains) (8)
-- [Web & WordPress Hosting](#web--wordpress-hosting) (28)
-- [VPS & Cloud Servers](#vps--cloud-servers) (58)
+- [Web & WordPress Hosting](#web--wordpress-hosting) (26)
+- [VPS & Cloud Servers](#vps--cloud-servers) (57)
 - [Databases](#databases) (1)
 - [Cloud Storage & Backup](#cloud-storage--backup) (6)
 - [Email Hosting](#email-hosting) (1)
@@ -32,11 +32,9 @@
 | <img src="https://www.google.com/s2/favicons?domain=verpex.com&sz=32" width="16" height="16" alt=""> [Verpex](https://verpex.com/) | Shared, cloud and WordPress hosting. | Up to 90% off your first hosting order | `MOVEME` |  | [details](https://bf26-deals.pages.dev/deal/verpex/) |
 | <img src="https://www.google.com/s2/favicons?domain=wpxhosting.com&sz=32" width="16" height="16" alt=""> [WPX Hosting](https://wpxhosting.com/) | Managed WordPress hosting. | Up to 90% off |  |  | [details](https://bf26-deals.pages.dev/deal/wpxhosting/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.a2hosting.com&sz=32" width="16" height="16" alt=""> [A2 Hosting (hosting.com)](https://www.a2hosting.com/black-friday/) | Shared, WordPress and VPS web hosting provider. | Up to 89% off A2 Hosting (hosting.com). |  |  | [details](https://bf26-deals.pages.dev/deal/a2hosting/) |
-| <img src="https://www.google.com/s2/favicons?domain=hosting.com&sz=32" width="16" height="16" alt=""> [Hosting.com](https://hosting.com/black-friday/) | Web hosting, WordPress hosting and servers. | Up to 89% off first 12 months of hosting |  | Dec 14 | [details](https://bf26-deals.pages.dev/deal/hosting/) |
 | <img src="https://www.google.com/s2/favicons?domain=chemicloud.com&sz=32" width="16" height="16" alt=""> [ChemiCloud](https://chemicloud.com/) | WordPress and web hosting with free site migration. | Up to 88% off hosting, from $1.49/mo |  |  | [details](https://bf26-deals.pages.dev/deal/chemicloud/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.siteground.com&sz=32" width="16" height="16" alt=""> [SiteGround](https://www.siteground.com/) | Shared and WordPress hosting with free SSL and CDN. | Up to 88% off, from $1.99/mo |  |  | [details](https://bf26-deals.pages.dev/deal/siteground/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.greengeeks.com&sz=32" width="16" height="16" alt=""> [GreenGeeks](https://www.greengeeks.com/) | Eco-friendly shared and WordPress web hosting. | Up to 86% off hosting, from $1.95/mo |  |  | [details](https://bf26-deals.pages.dev/deal/greengeeks/) |
-| <img src="https://www.google.com/s2/favicons?domain=www.hostinger.com&sz=32" width="16" height="16" alt=""> [Hostinger](https://www.hostinger.com/) | Shared, WordPress and cloud web hosting. | Up to 85% off hosting, from $2.24/mo | `BLACKFRIDAYREDDIT` | Dec 14 | [details](https://bf26-deals.pages.dev/deal/hostinger/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.hostinger.in&sz=32" width="16" height="16" alt=""> [Hostinger India Black Friday](https://www.hostinger.in/black-friday) | Web, WordPress and VPS hosting for India. | Up to 85% off web, WordPress and VPS hosting plans in the Black Friday sale. |  |  | [details](https://bf26-deals.pages.dev/deal/hostingerindiablackfriday/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.hostgator.com&sz=32" width="16" height="16" alt=""> [HostGator](https://www.hostgator.com/) | Shared and WordPress web hosting. | Up to 84% off plus free domain |  |  | [details](https://bf26-deals.pages.dev/deal/hostgator/) |
 | <img src="https://www.google.com/s2/favicons?domain=santohost.com&sz=32" width="16" height="16" alt=""> [SantoHost](https://santohost.com/black-friday/) | WordPress and web hosting provider. | 80% off hosting |  |  | [details](https://bf26-deals.pages.dev/deal/santohost/) |
@@ -95,7 +93,6 @@
 | <img src="https://www.google.com/s2/favicons?domain=lowendtalk.com&sz=32" width="16" height="16" alt=""> [GreenCloudVPS](https://lowendtalk.com/discussion/comment/4982302/#Comment_4982302) | KVM VPS hosting on AMD EPYC with NVMe storage. | Price: $3.20/year | `FATFRIDAY2026` |  | [details](https://bf26-deals.pages.dev/deal/greencloudvps/) |
 | <img src="https://www.google.com/s2/favicons?domain=lowendtalk.com&sz=32" width="16" height="16" alt=""> [HandyHost](https://lowendtalk.com/discussion/comment/4982998/#Comment_4982998) | KVM VPS hosting with NVMe storage and unmetered bandwidth. | Price: $50/year | `BF2026-VPS2-K7Q4` |  | [details](https://bf26-deals.pages.dev/deal/handyhost/) |
 | <img src="https://www.google.com/s2/favicons?domain=lowendtalk.com&sz=32" width="16" height="16" alt=""> [HostGnome](https://lowendtalk.com/discussion/comment/4977321/#Comment_4977321) | AMD EPYC VPS hosting in the UK. | Price: $29.99/year | `LETBF-99281` |  | [details](https://bf26-deals.pages.dev/deal/hostgnome/) |
-| <img src="https://www.google.com/s2/favicons?domain=www.hostinger.com&sz=32" width="16" height="16" alt=""> [Hostinger KVM 1 VPS](https://www.hostinger.com/black-friday) | Entry KVM VPS with 1 core, 4GB RAM and 50GB NVMe. | VPS $6.49/mo on 24-month plan |  | Dec 14 | [details](https://bf26-deals.pages.dev/deal/hostingerkvm1vps/) |
 | <img src="https://www.google.com/s2/favicons?domain=lowendtalk.com&sz=32" width="16" height="16" alt=""> [HostSailor](https://lowendtalk.com/discussion/comment/4978641/#Comment_4978641) | KVM storage VPS hosting in the Netherlands. | Code BFCM70 | `BFCM70` |  | [details](https://bf26-deals.pages.dev/deal/hostsailor/) |
 | <img src="https://www.google.com/s2/favicons?domain=my.hostus.us&sz=32" width="16" height="16" alt=""> [HostUS NVMe KVM VPS from $18/year](https://my.hostus.us/store/2026-black-friday-end-of-year-specials) | NVMe KVM VPS hosting billed yearly. | NVMe KVM VPS from $18/year |  |  | [details](https://bf26-deals.pages.dev/deal/hostusnvmekvmvpsfrom18year/) |
 | <img src="https://www.google.com/s2/favicons?domain=lowendtalk.com&sz=32" width="16" height="16" alt=""> [HostWild](https://lowendtalk.com/discussion/comment/4979406/#Comment_4979406) | KVM VPS hosting in Frankfurt. | Price: $4.99/month | `DEBF50` |  | [details](https://bf26-deals.pages.dev/deal/hostwild/) |

@@ -2,10 +2,10 @@
 
 [All categories](../README.md) · [Browse on the website](https://bf26-deals.pages.dev/c/ai-tools/) · [Suggest a deal](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/new?template=deal.yml)
 
-**86 live deals**, 30 with promo codes. Biggest discounts first. Last built 2026-12-13.
+**83 live deals**, 29 with promo codes. Biggest discounts first. Last built 2026-12-15.
 
 - [Chat & Assistants](#chat--assistants) (12)
-- [Writing & Content](#writing--content) (15)
+- [Writing & Content](#writing--content) (12)
 - [Image & Video](#image--video) (24)
 - [Voice & Audio](#voice--audio) (13)
 - [Coding & Agents](#coding--agents) (7)
@@ -37,9 +37,6 @@
 |---|---|---|---|---|---|
 | <img src="https://www.google.com/s2/favicons?domain=supacv.com&sz=32" width="16" height="16" alt=""> [SupaCV](https://supacv.com/pricing?interval=month&utm_source=github_bf_list&utm_medium=referral&utm_campaign=bf2026) | Resume checker with a score, AI rewrites and tailoring to job postings. | 80% OFF your first payment on every plan, applied at checkout (no code needed): Pro… |  | Dec 31 | [details](https://bf26-deals.pages.dev/deal/supacv/) |
 | <img src="https://www.google.com/s2/favicons?domain=freshjobs.tech&sz=32" width="16" height="16" alt=""> [FreshJobs](https://freshjobs.tech/#black-friday) | Job listings aggregator with ATS score checks and resume generation. | 60% off for 2 months | `MS86L5ZK5VSU` | Dec 17 | [details](https://bf26-deals.pages.dev/deal/freshjobs/) |
-| <img src="https://www.google.com/s2/favicons?domain=gixo.ai&sz=32" width="16" height="16" alt=""> [Gixo Lumen](https://gixo.ai/products/presentations#plans) | AI tool that turns notes and documents into editable presentations. | 60% OFF Lite, $5 → $2/month in the US after a 14-day no-card trial for eligible new users |  | Dec 14 | [details](https://bf26-deals.pages.dev/deal/gixolumen/) |
-| <img src="https://www.google.com/s2/favicons?domain=gixo.ai&sz=32" width="16" height="16" alt=""> [Gixo Quill](https://gixo.ai/products/content#plans) | AI writer for source-grounded articles, guides and reports. | 60% OFF Lite, $5 → $2/month in the US after a 14-day no-card trial for eligible new users |  | Dec 14 | [details](https://bf26-deals.pages.dev/deal/gixoquill/) |
-| <img src="https://www.google.com/s2/favicons?domain=duotyping.com&sz=32" width="16" height="16" alt=""> [DuoTyping](https://duotyping.com/pricing?utm_source=tonybf) | Checks grammar, spelling and tone as you type in any app and suggests the next words. | 50% off first Pro payment, yearly $89.90 → $44.95 | `BFCM2026` | Dec 13 | [details](https://bf26-deals.pages.dev/deal/duotyping/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.grammarly.com&sz=32" width="16" height="16" alt=""> [Grammarly](https://www.grammarly.com/plans) | AI writing assistant that checks grammar, clarity and tone. | 50% off Pro for one subscription period |  |  | [details](https://bf26-deals.pages.dev/deal/grammarly/) |
 | <img src="https://www.google.com/s2/favicons?domain=logicballs.com&sz=32" width="16" height="16" alt=""> [LogicBalls](https://logicballs.com/blog/black-friday-deals) | AI workspace with thousands of writing, SEO and content tools. | 50% off | `BF2026` | Dec 15 | [details](https://bf26-deals.pages.dev/deal/logicballs/) |
 | <img src="https://www.google.com/s2/favicons?domain=prowritingaid.com&sz=32" width="16" height="16" alt=""> [ProWritingAid](https://prowritingaid.com/) | Grammar checker and style editor for writers, with AI story tools. | 50% off Premium yearly and lifetime plans |  |  | [details](https://bf26-deals.pages.dev/deal/prowritingaid/) |

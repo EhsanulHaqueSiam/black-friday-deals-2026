@@ -2,15 +2,16 @@
 
 [All categories](../README.md) · [Browse on the website](https://bf26-deals.pages.dev/c/health-lifestyle/) · [Suggest a deal](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/new?template=deal.yml)
 
-**121 live deals**, 25 with promo codes. Biggest discounts first. Last built 2026-12-13.
+**121 live deals**, 26 with promo codes. Biggest discounts first. Last built 2026-12-15.
 
 - [Fitness & Workouts](#fitness--workouts) (16)
-- [Health & Mental Wellbeing](#health--mental-wellbeing) (14)
+- [Health & Mental Wellbeing](#health--mental-wellbeing) (13)
 - [Food & Nutrition](#food--nutrition) (9)
 - [Travel & Navigation](#travel--navigation) (25)
 - [Family, Kids & Relationships](#family-kids--relationships) (6)
 - [Hobbies & Home](#hobbies--home) (45)
 - [Weather & Misc](#weather--misc) (6)
+- [More](#more) (1)
 
 ## Fitness & Workouts
 
@@ -38,7 +39,6 @@
 | Product | What it is | Offer | Code | Ends | |
 |---|---|---|---|---|---|
 | <img src="https://www.google.com/s2/favicons?domain=snapsana.com&sz=32" width="16" height="16" alt=""> [SnapSana Blood Pressure Log](https://snapsana.com/lifetime.html) | Blood pressure log that reads values from a photo of the monitor. | 100% off Pro Lifetime |  | Dec 31 | [details](https://bf26-deals.pages.dev/deal/snapsanabloodpressurelog/) |
-| <img src="https://www.google.com/s2/favicons?domain=apps.apple.com&sz=32" width="16" height="16" alt=""> [Daylivia](https://apps.apple.com/app/id6794620176) | Private habit, mood and journal app for spotting patterns over time. | 80% off Lifetime Premium |  | Dec 14 | [details](https://bf26-deals.pages.dev/deal/daylivia/) |
 | <img src="https://www.google.com/s2/favicons?domain=trypound.app&sz=32" width="16" height="16" alt=""> [Pound](https://trypound.app) | iPhone app that helps you pace your drinking. | 80% off |  |  | [details](https://bf26-deals.pages.dev/deal/pound/) |
 | <img src="https://www.google.com/s2/favicons?domain=learn.detoxdudes.com&sz=32" width="16" height="16" alt=""> [Fast Track Modern Purification Masterclass](https://learn.detoxdudes.com/2026-bf-optin) | Four-month online detox and wellness program. | 75% off |  |  | [details](https://bf26-deals.pages.dev/deal/fasttrackmodernpurificationmasterclass/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.escapethematrix.app&sz=32" width="16" height="16" alt=""> [Body Vitals](https://www.escapethematrix.app/products/body-vitals/) | Health and HRV readiness dashboard for iPhone and Apple Watch. | 60% OFF Lifetime (one-time purchase): $99.99 $39.99 USD with code OFF60 (redeem) | `OFF60` | Apr 29 | [details](https://bf26-deals.pages.dev/deal/bodyvitals/) |
@@ -167,3 +167,9 @@
 | <img src="https://www.google.com/s2/favicons?domain=www.ups.com&sz=32" width="16" height="16" alt=""> [UPS My Choice Premium Membership](https://www.ups.com/us/en/track/ups-my-choice) | UPS package tracking membership with delivery alerts and rerouting. | 50% off | `HOLIDAY50` |  | [details](https://bf26-deals.pages.dev/deal/upsmychoicepremiummembership/) |
 | <img src="https://www.google.com/s2/favicons?domain=apps.apple.com&sz=32" width="16" height="16" alt=""> [Convo1 iOS app: Full Unlock $1.99](https://apps.apple.com/us/app/convo1/id6801723067) | iPhone app sold with a one-time full unlock. | Free codes for full unlock, normally $1.99 |  |  | [details](https://bf26-deals.pages.dev/deal/convo1iosapp/) |
 | <img src="https://www.google.com/s2/favicons?domain=lucadevelops.com&sz=32" width="16" height="16" alt=""> [PassCollect](https://lucadevelops.com) | Lightweight wallet for loyalty cards. | Lifetime half price, first year $0.99 |  |  | [details](https://bf26-deals.pages.dev/deal/passcollect/) |
+
+## More
+
+| Product | What it is | Offer | Code | Ends | |
+|---|---|---|---|---|---|
+| <img src="https://www.google.com/s2/favicons?domain=apps.apple.com&sz=32" width="16" height="16" alt=""> [SquatPulse](https://apps.apple.com/us/app/squatpulse-squat-counter/id6805304192?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) |  | 80% OFF Lifetime Pro ($9.99 → $1.99) | `GOODREVIEW` | Dec 31 | [details](https://bf26-deals.pages.dev/deal/squatpulse/) |

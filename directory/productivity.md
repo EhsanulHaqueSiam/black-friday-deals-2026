@@ -2,7 +2,7 @@
 
 [All categories](../README.md) · [Browse on the website](https://bf26-deals.pages.dev/c/productivity/) · [Suggest a deal](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/new?template=deal.yml)
 
-**51 live deals**, 13 with promo codes. Biggest discounts first. Last built 2026-12-13.
+**51 live deals**, 13 with promo codes. Biggest discounts first. Last built 2026-12-15.
 
 - [Notes & Writing](#notes--writing) (10)
 - [Tasks & Projects](#tasks--projects) (9)

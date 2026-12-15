@@ -2,11 +2,11 @@
 
 [All categories](../README.md) · [Browse on the website](https://bf26-deals.pages.dev/c/security-privacy/) · [Suggest a deal](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/new?template=deal.yml)
 
-**48 live deals**, 8 with promo codes. Biggest discounts first. Last built 2026-12-13.
+**47 live deals**, 8 with promo codes. Biggest discounts first. Last built 2026-12-15.
 
 - [VPN](#vpn) (17)
 - [Password Managers](#password-managers) (3)
-- [Antivirus & Security Suites](#antivirus--security-suites) (16)
+- [Antivirus & Security Suites](#antivirus--security-suites) (15)
 - [Privacy & Data Removal](#privacy--data-removal) (7)
 - [Secure Email & Storage](#secure-email--storage) (5)
 
@@ -53,7 +53,6 @@
 | <img src="https://www.google.com/s2/favicons?domain=www.avast.com&sz=32" width="16" height="16" alt=""> [Avast](https://www.avast.com/) | Antivirus and security suite for computers and phones. | 60% off first year, from $31.20 |  |  | [details](https://bf26-deals.pages.dev/deal/avast/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.avg.com&sz=32" width="16" height="16" alt=""> [AVG](https://www.avg.com/) | Antivirus and internet security software. | 60% off Internet Security and Ultimate, from $31.20/yr |  |  | [details](https://bf26-deals.pages.dev/deal/avg/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.eset.com&sz=32" width="16" height="16" alt=""> [ESET](https://www.eset.com/us/home/) | Antivirus and internet security for home devices. | 50% off home security plans |  |  | [details](https://bf26-deals.pages.dev/deal/eset/) |
-| <img src="https://www.google.com/s2/favicons?domain=exposuredrift.com&sz=32" width="16" height="16" alt=""> [ExposureDrift](https://exposuredrift.com?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | Attack surface monitoring with JS secret scanning and external API inventory. | 50% off the first year for early users |  | Dec 14 | [details](https://bf26-deals.pages.dev/deal/exposuredrift/) |
 | <img src="https://www.google.com/s2/favicons?domain=offer.intego.com&sz=32" width="16" height="16" alt=""> [Intego ONE Mac security suite](https://offer.intego.com/MacGMPBBF_g2biyw6xv) | Mac antivirus, firewall and privacy suite. | About 50% off, €66 for 2 years |  |  | [details](https://bf26-deals.pages.dev/deal/integoonemacsecuritysuite/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.malwarebytes.com&sz=32" width="16" height="16" alt=""> [Malwarebytes](https://www.malwarebytes.com/) | Anti-malware and device protection. | Up to 50% off Premium and Ultimate plans |  |  | [details](https://bf26-deals.pages.dev/deal/malwarebytes/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.vulnsy.com&sz=32" width="16" height="16" alt=""> [Vulnsy](https://www.vulnsy.com/) | Vulnerability scanning and security testing platform. | 50% off Pro for 6 months | `BLACKFRIDAY` | Dec 31 | [details](https://bf26-deals.pages.dev/deal/vulnsy/) |
