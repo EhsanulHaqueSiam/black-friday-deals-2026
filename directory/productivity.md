@@ -2,10 +2,10 @@
 
 [All categories](../README.md) · [Browse on the website](https://bf26-deals.pages.dev/c/productivity/) · [Suggest a deal](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/new?template=deal.yml)
 
-**51 live deals**, 13 with promo codes. Biggest discounts first. Last built 2026-12-15.
+**49 live deals**, 11 with promo codes. Biggest discounts first. Last built 2026-12-16.
 
-- [Notes & Writing](#notes--writing) (10)
-- [Tasks & Projects](#tasks--projects) (9)
+- [Notes & Writing](#notes--writing) (9)
+- [Tasks & Projects](#tasks--projects) (8)
 - [Calendar & Time Tracking](#calendar--time-tracking) (2)
 - [Focus & Habits](#focus--habits) (4)
 - [Reading & Knowledge](#reading--knowledge) (5)
@@ -25,7 +25,6 @@
 | <img src="https://www.google.com/s2/favicons?domain=apps.apple.com&sz=32" width="16" height="16" alt=""> [Sticky Notes: Notes & Todos](https://apps.apple.com/app/id6754217076) | Sticky notes and checklists on the iPhone and iPad Home Screen. | 50% off lifetime unlock, $39.99 → $19.99 |  | Dec 31 | [details](https://bf26-deals.pages.dev/deal/stickynotes/) |
 | <img src="https://www.google.com/s2/favicons?domain=cloisterink.com&sz=32" width="16" height="16" alt=""> [Cloister Ink](https://cloisterink.com/) | Markdown writing app for Mac, iPad and iPhone using plain files in iCloud. | 33% off one-time unlock, $59.99 → $39.99 |  | Mar 9 | [details](https://bf26-deals.pages.dev/deal/cloisterink/) |
 | <img src="https://www.google.com/s2/favicons?domain=thinkdown.app&sz=32" width="16" height="16" alt=""> [Thinkdown](https://thinkdown.app) | AI voice journal and voice notes for iPhone, iPad, Mac, Apple Watch and web. | 33% off first year of Pro, $59.99 → $39.99 |  | Dec 31 | [details](https://bf26-deals.pages.dev/deal/thinkdown/) |
-| <img src="https://www.google.com/s2/favicons?domain=gorby.app&sz=32" width="16" height="16" alt=""> [Gorby](https://gorby.app/offers/black-friday-2026/?utm_source=awesome-bfcm&utm_campaign=black-friday-2026) | Self-editing app that flags long sentences, reading level and words to cut. | 30% OFF the 1-year license ($75 $52.50) and the Lifetime license ($150 $105) with code… | `GORBYBF26` | Dec 15 | [details](https://bf26-deals.pages.dev/deal/gorby/) |
 | <img src="https://www.google.com/s2/favicons?domain=partners.dub.co&sz=32" width="16" height="16" alt=""> [Granola](https://partners.dub.co/granola) | AI meeting notes that work without a bot joining the call. | First paid month free |  |  | [details](https://bf26-deals.pages.dev/deal/granola/) |
 
 ## Tasks & Projects
@@ -36,7 +35,6 @@
 | <img src="https://www.google.com/s2/favicons?domain=taskip.net&sz=32" width="16" height="16" alt=""> [Taskip](https://taskip.net/) | Project management with client portal, invoicing and CRM for agencies. | 70% off annual, $39 → $11.70/mo |  |  | [details](https://bf26-deals.pages.dev/deal/taskip/) |
 | <img src="https://www.google.com/s2/favicons?domain=apps.apple.com&sz=32" width="16" height="16" alt=""> [Podium Presenter](https://apps.apple.com/app/id6758131024) | Cue a speaker from a Mac to an iPad on the lectern; viewer app is free. | 40% off the one-time unlock |  |  | [details](https://bf26-deals.pages.dev/deal/podiumpresenter/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.onethreadapp.com&sz=32" width="16" height="16" alt=""> [Onethread](https://www.onethreadapp.com/pricing/) | Project management for teams. | 30% off annual plans |  | Dec 31 | [details](https://bf26-deals.pages.dev/deal/onethread/) |
-| <img src="https://www.google.com/s2/favicons?domain=getradar.co&sz=32" width="16" height="16" alt=""> [Radar](https://getradar.co/) | Productivity utility for Mac. | 30% off Radar with code BF26, until Dec 15. | `BF26` | Dec 15 | [details](https://bf26-deals.pages.dev/deal/radar/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.taskade.com&sz=32" width="16" height="16" alt=""> [Taskade](https://www.taskade.com/pricing) | One-prompt app builder with hosted apps, tasks, Taskade EVE agents, and automations. | 30% off first invoice on yearly plans | `CYBER` | Dec 31 | [details](https://bf26-deals.pages.dev/deal/taskade/) |
 | <img src="https://www.google.com/s2/favicons?domain=plane.so&sz=32" width="16" height="16" alt=""> [Plane](https://plane.so) | Open-source project management tool, an alternative to Jira. | Free, open core |  |  | [details](https://bf26-deals.pages.dev/deal/plane/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.proofhub.com&sz=32" width="16" height="16" alt=""> [ProofHub](https://www.proofhub.com/) | Project management and team collaboration platform. | Ultimate Control $135 → $89/mo for 6 months | `HOLIDAY26` |  | [details](https://bf26-deals.pages.dev/deal/proofhub/) |

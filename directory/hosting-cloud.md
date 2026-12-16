@@ -2,11 +2,11 @@
 
 [All categories](../README.md) · [Browse on the website](https://bf26-deals.pages.dev/c/hosting-cloud/) · [Suggest a deal](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/new?template=deal.yml)
 
-**99 live deals**, 34 with promo codes. Biggest discounts first. Last built 2026-12-15.
+**98 live deals**, 33 with promo codes. Biggest discounts first. Last built 2026-12-16.
 
 - [Domains](#domains) (8)
 - [Web & WordPress Hosting](#web--wordpress-hosting) (26)
-- [VPS & Cloud Servers](#vps--cloud-servers) (57)
+- [VPS & Cloud Servers](#vps--cloud-servers) (56)
 - [Databases](#databases) (1)
 - [Cloud Storage & Backup](#cloud-storage--backup) (6)
 - [Email Hosting](#email-hosting) (1)
@@ -110,7 +110,6 @@
 | <img src="https://www.google.com/s2/favicons?domain=lowendtalk.com&sz=32" width="16" height="16" alt=""> [RAVNIX](https://lowendtalk.com/discussion/comment/4979156/#Comment_4979156) | Budget VPS hosting in Georgia, US. | Price: $7/year |  |  | [details](https://bf26-deals.pages.dev/deal/ravnix/) |
 | <img src="https://www.google.com/s2/favicons?domain=lowendtalk.com&sz=32" width="16" height="16" alt=""> [ServersCamp](https://lowendtalk.com/discussion/comment/4981479/#Comment_4981479) | Cloud VPS hosting paid from prepaid credit. | 50% bonus credit | `BF26-3-3LW6` |  | [details](https://bf26-deals.pages.dev/deal/serverscamp/) |
 | <img src="https://www.google.com/s2/favicons?domain=my.servitro.com&sz=32" width="16" height="16" alt=""> [Servitro](https://my.servitro.com/store/virtual-servers/usd1-server) | Budget VPS hosting with servers in Frankfurt. | $12/year |  |  | [details](https://bf26-deals.pages.dev/deal/servitro/) |
-| <img src="https://www.google.com/s2/favicons?domain=lowendtalk.com&sz=32" width="16" height="16" alt=""> [SmartHost](https://lowendtalk.com/discussion/224205) | Budget VPS hosting. | Code BF2026-LLRF | `BF2026-LLRF` | Dec 15 | [details](https://bf26-deals.pages.dev/deal/smarthost/) |
 | <img src="https://www.google.com/s2/favicons?domain=softshellweb.com&sz=32" width="16" height="16" alt=""> [SoftShellWeb](https://softshellweb.com/client/store/eu-kvm-nvme-vps/kvm-nvme-1gb) | KVM NVMe VPS hosting in Europe. | Code AMS-U93AJ0YRDB | `AMS-U93AJ0YRDB` |  | [details](https://bf26-deals.pages.dev/deal/softshellweb/) |
 | <img src="https://www.google.com/s2/favicons?domain=lowendtalk.com&sz=32" width="16" height="16" alt=""> [SpartanHost](https://lowendtalk.com/discussion/comment/4983323/#Comment_4983323) | VPS hosting on AMD Ryzen servers. | Price: $48/year | `bf2026flash-A2E152FGRB` |  | [details](https://bf26-deals.pages.dev/deal/spartanhost/) |
 | <img src="https://www.google.com/s2/favicons?domain=lowendtalk.com&sz=32" width="16" height="16" alt=""> [TNAHosting](https://lowendtalk.com/discussion/comment/4983826/#Comment_4983826) | Storage VPS hosting with large disks. | Price: $69/year | `BF26FLASH8TB` |  | [details](https://bf26-deals.pages.dev/deal/tnahosting/) |

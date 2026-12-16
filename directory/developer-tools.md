@@ -2,15 +2,15 @@
 
 [All categories](../README.md) · [Browse on the website](https://bf26-deals.pages.dev/c/developer-tools/) · [Suggest a deal](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/new?template=deal.yml)
 
-**49 live deals**, 25 with promo codes. Biggest discounts first. Last built 2026-12-15.
+**46 live deals**, 22 with promo codes. Biggest discounts first. Last built 2026-12-16.
 
 - [Git, CI & DevOps](#git-ci--devops) (4)
 - [Testing & Debugging](#testing--debugging) (7)
 - [Editors & Terminals](#editors--terminals) (4)
 - [Mac Dev Utilities](#mac-dev-utilities) (6)
 - [Boilerplates & Starter Kits](#boilerplates--starter-kits) (8)
-- [Backend, APIs & Infra](#backend-apis--infra) (10)
-- [Monitoring & Analytics](#monitoring--analytics) (5)
+- [Backend, APIs & Infra](#backend-apis--infra) (8)
+- [Monitoring & Analytics](#monitoring--analytics) (4)
 - [More](#more) (5)
 
 ## Git, CI & DevOps
@@ -78,8 +78,6 @@
 | <img src="https://www.google.com/s2/favicons?domain=proweblook.com&sz=32" width="16" height="16" alt=""> [ProWebLook](https://proweblook.com/black-friday?utm_source=awesome-bfcm&utm_medium=deal-list&utm_campaign=bf2026) | APIs for phone, email and WhatsApp number validation and lookups. | 30% OFF all one-time credit packs & subscriptions with code BFCM2026 (WhatsApp 500… | `BFCM2026` | Dec 16 | [details](https://bf26-deals.pages.dev/deal/proweblook/) |
 | <img src="https://www.google.com/s2/favicons?domain=trueproxies.com&sz=32" width="16" height="16" alt=""> [TrueProxies](https://trueproxies.com/) | Proxy service with plans and prepaid traffic packs. | 25% off plans of $100 or more and up to 30% off traffic packs. |  |  | [details](https://bf26-deals.pages.dev/deal/trueproxies/) |
 | <img src="https://www.google.com/s2/favicons?domain=getmcp.com&sz=32" width="16" height="16" alt=""> [GetMCP](https://getmcp.com/black-friday-2026/) | WordPress plugin that connects a site to AI agents through MCP. | Lifetime license from $79, plus 20% off | `BFCM26LIFETIME` |  | [details](https://bf26-deals.pages.dev/deal/getmcp/) |
-| <img src="https://www.google.com/s2/favicons?domain=mojoauth.com&sz=32" width="16" height="16" alt=""> [MojoAuth](https://mojoauth.com/blog/black-friday-deals) | Passwordless login API with passkeys, magic links, OTP and social login. | 20% off paid plans | `BF2026` | Dec 15 | [details](https://bf26-deals.pages.dev/deal/mojoauth/) |
-| <img src="https://www.google.com/s2/favicons?domain=ssojet.com&sz=32" width="16" height="16" alt=""> [SSOJet](https://ssojet.com/blog/black-friday-deals) | Adds SAML, OIDC and SCIM single sign-on to B2B apps. | 20% off | `BF2026` | Dec 15 | [details](https://bf26-deals.pages.dev/deal/ssojet/) |
 | <img src="https://www.google.com/s2/favicons?domain=partners.dub.co&sz=32" width="16" height="16" alt=""> [Firecrawl](https://partners.dub.co/firecrawl) | API that crawls websites and returns clean data for AI apps. | 10% off your first purchase |  |  | [details](https://bf26-deals.pages.dev/deal/firecrawl/) |
 
 ## Monitoring & Analytics
@@ -87,7 +85,6 @@
 | Product | What it is | Offer | Code | Ends | |
 |---|---|---|---|---|---|
 | <img src="https://www.google.com/s2/favicons?domain=www.aepto.com&sz=32" width="16" height="16" alt=""> [Aepto](https://www.aepto.com) | Monitors uptime, DNS, SSL certificates and domain renewals. | 60% off annual monitoring plans, including renewals | `BF2026` |  | [details](https://bf26-deals.pages.dev/deal/aepto/) |
-| <img src="https://www.google.com/s2/favicons?domain=www.supermonitoring.com&sz=32" width="16" height="16" alt=""> [Super Monitoring](https://www.supermonitoring.com/) | Website uptime and performance monitoring. | **Soon.** 50% off one time for new customers | `SUPERBLACK26` | Dec 15 | [details](https://bf26-deals.pages.dev/deal/supermonitoring/) |
 | <img src="https://www.google.com/s2/favicons?domain=testomato.com&sz=32" width="16" height="16" alt=""> [Testomato](https://testomato.com/black-friday/) | Uptime and website monitoring with content checks and status pages. | 50% off all plans for a year |  |  | [details](https://bf26-deals.pages.dev/deal/testomato/) |
 | <img src="https://www.google.com/s2/favicons?domain=alertondown.com&sz=32" width="16" height="16" alt=""> [AlertOnDown](https://alertondown.com/black-friday) | Uptime monitoring with status pages and SSL alerts. | 30% OFF all recurring plans for 12 months with code BFCM2026 (Starter $66 $46.20/yr,… | `BFCM2026` | Dec 16 | [details](https://bf26-deals.pages.dev/deal/alertondown/) |
 | <img src="https://www.google.com/s2/favicons?domain=pagethen.com&sz=32" width="16" height="16" alt=""> [PageThen](https://pagethen.com/#pricing) | Captures web pages on a schedule and shows visual changes over time. | $79 lifetime deal, one-time payment with 5GB cloud storage, no code needed |  |  | [details](https://bf26-deals.pages.dev/deal/pagethen/) |
@@ -96,8 +93,8 @@
 
 | Product | What it is | Offer | Code | Ends | |
 |---|---|---|---|---|---|
+| <img src="https://www.google.com/s2/favicons?domain=loupekit.com&sz=32" width="16" height="16" alt=""> [LoupeKit](https://loupekit.com/pricing/?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=lifetime-launch) |  | 60% OFF lifetime licence (€49.99 → €19.99) |  | Jan 5 | [details](https://bf26-deals.pages.dev/deal/loupekit/) |
 | <img src="https://www.google.com/s2/favicons?domain=mopup.online&sz=32" width="16" height="16" alt=""> [Mopup](https://mopup.online/?ref=blackfriday-awesome) |  | 50% OFF lifetime: $19.99 $9.99 one-time for every Mac you own, code HOLIDAY2026 applied… | `HOLIDAY2026` | Dec 31 | [details](https://bf26-deals.pages.dev/deal/mopup/) |
 | <img src="https://www.google.com/s2/favicons?domain=sendtern.com&sz=32" width="16" height="16" alt=""> [Sendtern](https://sendtern.com/pricing?promo=GITHUB30&utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) |  | 30% OFF your first month or first year on any paid plan (Hobby $3 → $2.10/mo, Team $10… | `GITHUB30` | Jan 31 | [details](https://bf26-deals.pages.dev/deal/sendtern/) |
 | <img src="https://www.google.com/s2/favicons?domain=transcript-yt.com&sz=32" width="16" height="16" alt=""> [TranscriptYT](https://transcript-yt.com/pricing) |  | 20% OFF all plans (first 3 months) and all one-time credit packs with code BF2026:… | `BF2026` | Jan 5 | [details](https://bf26-deals.pages.dev/deal/transcriptyt/) |
 | <img src="https://www.google.com/s2/favicons?domain=ofox.ai&sz=32" width="16" height="16" alt=""> [Ofox](https://ofox.ai/promo/gpt-api-december-2026?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) |  | 15% OFF eligible rates on 29 GPT models and Gemini text input/output | `gpt-api-december-2026` | Dec 31 | [details](https://bf26-deals.pages.dev/deal/ofox/) |
-| <img src="https://www.google.com/s2/favicons?domain=loupekit.com&sz=32" width="16" height="16" alt=""> [LoupeKit](https://loupekit.com/pricing/?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=lifetime-launch) |  | €49.99 lifetime launch price, then €74.99 |  | Dec 24 | [details](https://bf26-deals.pages.dev/deal/loupekit/) |

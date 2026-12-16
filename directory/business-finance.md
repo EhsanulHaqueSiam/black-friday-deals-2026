@@ -2,11 +2,11 @@
 
 [All categories](../README.md) · [Browse on the website](https://bf26-deals.pages.dev/c/business-finance/) · [Suggest a deal](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/new?template=deal.yml)
 
-**58 live deals**, 15 with promo codes. Biggest discounts first. Last built 2026-12-15.
+**57 live deals**, 14 with promo codes. Biggest discounts first. Last built 2026-12-16.
 
 - [Personal Finance & Investing](#personal-finance--investing) (16)
 - [Accounting & Invoicing](#accounting--invoicing) (8)
-- [Customer Support & Chat](#customer-support--chat) (12)
+- [Customer Support & Chat](#customer-support--chat) (11)
 - [Team & Operations](#team--operations) (10)
 - [Startup & Indie Tools](#startup--indie-tools) (3)
 - [Legal & Documents](#legal--documents) (8)
@@ -53,7 +53,6 @@
 | <img src="https://www.google.com/s2/favicons?domain=nirohelp.com&sz=32" width="16" height="16" alt=""> [NiroHelp](https://nirohelp.com/pricing/) | AI order support plugin for WooCommerce stores. | Up to 70% off |  |  | [details](https://bf26-deals.pages.dev/deal/nirohelp/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.cloudtalk.io&sz=32" width="16" height="16" alt=""> [CloudTalk](https://www.cloudtalk.io/black-friday-deal/) | Cloud call center and business phone software. | 50% off your first month | `BLACKFRIDAYDEAL50` | Dec 20 | [details](https://bf26-deals.pages.dev/deal/cloudtalk/) |
 | <img src="https://www.google.com/s2/favicons?domain=knowlith.com&sz=32" width="16" height="16" alt=""> [Knowlith](https://knowlith.com/) | Product support hub with knowledge base, AI widget and roadmap. | 40% off any plan, first year |  | Dec 31 | [details](https://bf26-deals.pages.dev/deal/knowlith/) |
-| <img src="https://www.google.com/s2/favicons?domain=www.liveagent.com&sz=32" width="16" height="16" alt=""> [LiveAgent](https://www.liveagent.com/pricing/) | Help desk with live chat, email, phone and social inbox plus AI agents. | 40% OFF the first year of annual billing with code BLACKFRIDAY40Y (Team $29… | `BLACKFRIDAY40Y` `BLACKFRIDAY33M` | Dec 15 | [details](https://bf26-deals.pages.dev/deal/liveagent/) |
 | <img src="https://www.google.com/s2/favicons?domain=x.com&sz=32" width="16" height="16" alt=""> [Resolver Pro](https://x.com/resolverchatbot) | WordPress support chatbot plugin. | 33% off annual and lifetime licenses |  |  | [details](https://bf26-deals.pages.dev/deal/resolverpro/) |
 | <img src="https://www.google.com/s2/favicons?domain=ainisa.com&sz=32" width="16" height="16" alt=""> [Ainisa](https://ainisa.com/pricing) | AI agent that answers customer chats on WhatsApp and Instagram. | 30% off the first month of AI customer chat | `BF30` |  | [details](https://bf26-deals.pages.dev/deal/ainisa/) |
 | <img src="https://www.google.com/s2/favicons?domain=kindclerk.com&sz=32" width="16" height="16" alt=""> [Kindclerk](https://kindclerk.com/?utm_source=tonybf#pricing) | AI clerk that answers shop customers on WhatsApp, Instagram and Messenger and checks stock. | 30% off your first 3 months, from $14/mo |  | Dec 31 | [details](https://bf26-deals.pages.dev/deal/kindclerk/) |

@@ -2,10 +2,10 @@
 
 [All categories](../README.md) · [Browse on the website](https://bf26-deals.pages.dev/c/websites-e-commerce/) · [Suggest a deal](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/new?template=deal.yml)
 
-**93 live deals**, 19 with promo codes. Biggest discounts first. Last built 2026-12-15.
+**91 live deals**, 19 with promo codes. Biggest discounts first. Last built 2026-12-16.
 
 - [Website Builders & No-Code](#website-builders--no-code) (20)
-- [WordPress Themes & Plugins](#wordpress-themes--plugins) (53)
+- [WordPress Themes & Plugins](#wordpress-themes--plugins) (51)
 - [Forms & Surveys](#forms--surveys) (6)
 - [E-commerce & Payments](#e-commerce--payments) (13)
 - [More](#more) (1)
@@ -41,7 +41,6 @@
 |---|---|---|---|---|---|
 | <img src="https://www.google.com/s2/favicons?domain=www.wpxpo.com&sz=32" width="16" height="16" alt=""> [WPXPO](https://www.wpxpo.com/offer/) | WordPress and WooCommerce plugins such as PostX and WowStore. | 10 plugins for the price of 3, lifetime from $399 |  |  | [details](https://bf26-deals.pages.dev/deal/wpxpo/) |
 | <img src="https://www.google.com/s2/favicons?domain=divigear.com&sz=32" width="16" height="16" alt=""> [DiviGear](https://divigear.com/) | Plugins and layouts for the Divi WordPress theme. | Up to 85% off everything |  |  | [details](https://bf26-deals.pages.dev/deal/divigear/) |
-| <img src="https://www.google.com/s2/favicons?domain=themedev.net&sz=32" width="16" height="16" alt=""> [ThemeDev](https://themedev.net/coupon/) | WordPress plugins including media offload and CRM tools. | Up to 85% off plugins and bundles |  | Dec 15 | [details](https://bf26-deals.pages.dev/deal/themedev/) |
 | <img src="https://www.google.com/s2/favicons?domain=themewinter.com&sz=32" width="16" height="16" alt=""> [ThemeWinter](https://themewinter.com/deals/) | WordPress plugins for events, restaurants and product options. | Up to 85% off plugins |  | Dec 27 | [details](https://bf26-deals.pages.dev/deal/themewinter/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.bitapps.pro&sz=32" width="16" height="16" alt=""> [Bit Apps](https://www.bitapps.pro/) | Suite of WordPress plugins for forms, automation, file management and more. | Up to 74% off |  |  | [details](https://bf26-deals.pages.dev/deal/bitapps/) |
 | <img src="https://www.google.com/s2/favicons?domain=wpamelia.com&sz=32" width="16" height="16" alt=""> [Amelia](https://wpamelia.com/pricing/) | Appointment and event booking plugin for WordPress. | Up to 70% off plans |  |  | [details](https://bf26-deals.pages.dev/deal/amelia/) |
@@ -52,7 +51,6 @@
 | <img src="https://www.google.com/s2/favicons?domain=templately.com&sz=32" width="16" height="16" alt=""> [Templately](https://templately.com) | 6,500+ WordPress templates with AI editor and cloud workspace. | PRO up to 64% off |  |  | [details](https://bf26-deals.pages.dev/deal/templately/) |
 | <img src="https://www.google.com/s2/favicons?domain=subscriptionplugin.pro&sz=32" width="16" height="16" alt=""> [ArraySubs](https://subscriptionplugin.pro/) | WooCommerce subscriptions and memberships plugin with pause and skip. | 60% off all packages |  |  | [details](https://bf26-deals.pages.dev/deal/arraysubs/) |
 | <img src="https://www.google.com/s2/favicons?domain=x.com&sz=32" width="16" height="16" alt=""> [Next3 Offload](https://x.com/Next3Offload) | WordPress plugin to offload media to cloud storage and a CDN. | Up to 60% off |  |  | [details](https://bf26-deals.pages.dev/deal/next3offload/) |
-| <img src="https://www.google.com/s2/favicons?domain=themeatelier.net&sz=32" width="16" height="16" alt=""> [ThemeAtelier](https://themeatelier.net/) | Premium WordPress plugins and themes. | 40% off yearly, 60% off lifetime |  | Dec 15 | [details](https://bf26-deals.pages.dev/deal/themeatelier/) |
 | <img src="https://www.google.com/s2/favicons?domain=webappick.com&sz=32" width="16" height="16" alt=""> [WebAppick](https://webappick.com) | WordPress and WooCommerce plugins, including product feed tools. | Up to 60% off |  |  | [details](https://bf26-deals.pages.dev/deal/webappick/) |
 | <img src="https://www.google.com/s2/favicons?domain=cartflows.com&sz=32" width="16" height="16" alt=""> [CartFlows](https://cartflows.com/) | WordPress plugin for sales funnels and WooCommerce checkout pages. | Up to 56% off plans from $79/yr, plus free add-ons |  |  | [details](https://bf26-deals.pages.dev/deal/cartflows/) |
 | <img src="https://www.google.com/s2/favicons?domain=crocoblock.com&sz=32" width="16" height="16" alt=""> [Crocoblock](https://crocoblock.com/) | JetPlugins suite of dynamic content plugins for Elementor and Gutenberg. | 50% off lifetime at $499.50, up to 40% off bundles | `bfcroco2026` |  | [details](https://bf26-deals.pages.dev/deal/crocoblock/) |

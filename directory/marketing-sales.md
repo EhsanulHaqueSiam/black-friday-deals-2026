@@ -2,12 +2,12 @@
 
 [All categories](../README.md) · [Browse on the website](https://bf26-deals.pages.dev/c/marketing-sales/) · [Suggest a deal](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/new?template=deal.yml)
 
-**96 live deals**, 30 with promo codes. Biggest discounts first. Last built 2026-12-15.
+**92 live deals**, 26 with promo codes. Biggest discounts first. Last built 2026-12-16.
 
-- [SEO](#seo) (30)
+- [SEO](#seo) (29)
 - [Email Marketing & Newsletters](#email-marketing--newsletters) (10)
-- [Social Media](#social-media) (16)
-- [Ads, Leads & Outreach](#ads-leads--outreach) (27)
+- [Social Media](#social-media) (15)
+- [Ads, Leads & Outreach](#ads-leads--outreach) (25)
 - [CRM & Sales](#crm--sales) (5)
 - [Web Analytics](#web-analytics) (8)
 
@@ -35,7 +35,6 @@
 | <img src="https://www.google.com/s2/favicons?domain=promptwatch.com&sz=32" width="16" height="16" alt=""> [Promptwatch](https://promptwatch.com/black-friday) | Tracks brand visibility in AI search answers. | 30% off first annual plan, $1,140 → $798 |  |  | [details](https://bf26-deals.pages.dev/deal/promptwatch/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.aipeekaboo.com&sz=32" width="16" height="16" alt=""> [AI Peekaboo](https://www.aipeekaboo.com/) | Tracks how often your brand shows up in AI search answers. | 25% off for 12 months | `BLACKFRIDAY` |  | [details](https://bf26-deals.pages.dev/deal/aipeekaboo/) |
 | <img src="https://www.google.com/s2/favicons?domain=x.com&sz=32" width="16" height="16" alt=""> [Click Intelligence](https://x.com/Click_Intel) | SEO, link building and digital PR services. | 20% off sitewide, applied at checkout |  |  | [details](https://bf26-deals.pages.dev/deal/clickintelligence/) |
-| <img src="https://www.google.com/s2/favicons?domain=gracker.ai&sz=32" width="16" height="16" alt=""> [GrackerAI](https://gracker.ai/blog/black-friday-deals) | Tracks and improves how AI search engines cite B2B and security brands. | 20% off | `BF2026` | Dec 15 | [details](https://bf26-deals.pages.dev/deal/grackerai/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.ranked.ai&sz=32" width="16" height="16" alt=""> [Ranked AI](https://www.ranked.ai/pricing) | SEO software with content and AI workflows. | 20% off with yearly billing |  |  | [details](https://bf26-deals.pages.dev/deal/rankedai/) |
 | <img src="https://www.google.com/s2/favicons?domain=ahrefs.com&sz=32" width="16" height="16" alt=""> [Ahrefs Webmaster Tools](https://ahrefs.com/awt) | Free site audit and backlink checker for verified site owners. | Free tier |  |  | [details](https://bf26-deals.pages.dev/deal/ahrefswebmastertools/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.buzzybeacon.com&sz=32" width="16" height="16" alt=""> [BuzzyBeacon](https://www.buzzybeacon.com/?utm_source=gostudio-curated-deals&utm_medium=github&utm_campaign=bfcm2026) | Plans and publishes SEO content for your website on a schedule. | 30 days free | `FREE30SEO` |  | [details](https://bf26-deals.pages.dev/deal/buzzybeacon/) |
@@ -72,7 +71,6 @@
 | <img src="https://www.google.com/s2/favicons?domain=www.socialchamp.com&sz=32" width="16" height="16" alt=""> [Social Champ](https://www.socialchamp.com/offers/) | Social media scheduling and analytics. | 50% off yearly or 40% off first 3 months | `BFCM26` | Dec 31 | [details](https://bf26-deals.pages.dev/deal/socialchamp/) |
 | <img src="https://www.google.com/s2/favicons?domain=x.com&sz=32" width="16" height="16" alt=""> [SuprPost](https://x.com/aniketmohite_14) | Social media scheduler for Instagram, LinkedIn, X, YouTube and more. | 50% off your first 12 months |  |  | [details](https://bf26-deals.pages.dev/deal/suprpost/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.atom11.co&sz=32" width="16" height="16" alt=""> [Atom11](https://www.atom11.co/offer-bfcm) | AI assistant for planning, writing and scheduling social media posts. | 30% off first month on Pro and Enterprise |  | Dec 31 | [details](https://bf26-deals.pages.dev/deal/atom11/) |
-| <img src="https://www.google.com/s2/favicons?domain=social9.com&sz=32" width="16" height="16" alt=""> [Social9](https://social9.com/blog/black-friday-deals) | AI social media scheduler that drafts and publishes posts across 11 networks. | 30% off paid plans | `BF2026` | Dec 15 | [details](https://bf26-deals.pages.dev/deal/social9/) |
 | <img src="https://www.google.com/s2/favicons?domain=taplio.com&sz=32" width="16" height="16" alt=""> [Taplio](https://taplio.com) | LinkedIn tool for writing, scheduling and analyzing posts. | 30% off all plans | `BF30` |  | [details](https://bf26-deals.pages.dev/deal/taplio/) |
 | <img src="https://www.google.com/s2/favicons?domain=join.vistasocial.com&sz=32" width="16" height="16" alt=""> [Vista Social](https://join.vistasocial.com/discount) | Social media management and scheduling. | 20% off annual billing |  |  | [details](https://bf26-deals.pages.dev/deal/vistasocial/) |
 | <img src="https://www.google.com/s2/favicons?domain=partners.dub.co&sz=32" width="16" height="16" alt=""> [intellijend](https://partners.dub.co/intellijend) | Music marketing and Spotify growth tools for artists. | 10% off for new users |  |  | [details](https://bf26-deals.pages.dev/deal/intellijend/) |
@@ -86,11 +84,9 @@
 
 | Product | What it is | Offer | Code | Ends | |
 |---|---|---|---|---|---|
-| <img src="https://www.google.com/s2/favicons?domain=www.postaffiliatepro.com&sz=32" width="16" height="16" alt=""> [Post Affiliate Pro](https://www.postaffiliatepro.com/black-friday/) | Affiliate program tracking and management software. | 75% off yearly, 50% off monthly, first 6 months | `BFPAP-50M` `BFPAP-75Y` | Dec 15 | [details](https://bf26-deals.pages.dev/deal/postaffiliatepro/) |
 | <img src="https://www.google.com/s2/favicons?domain=optinmonster.com&sz=32" width="16" height="16" alt=""> [OptinMonster](https://optinmonster.com/) | Popups and opt-in forms for growing email lists and conversions. | Up to 60% off plus 4 bonuses, from $9/mo |  |  | [details](https://bf26-deals.pages.dev/deal/optinmonster/) |
 | <img src="https://www.google.com/s2/favicons?domain=aiforest.app&sz=32" width="16" height="16" alt=""> [AIForest](https://aiforest.app/) | Directory of AI products that sells listing placements. | 50% off |  |  | [details](https://bf26-deals.pages.dev/deal/aiforest/) |
 | <img src="https://www.google.com/s2/favicons?domain=bearconnect.io&sz=32" width="16" height="16" alt=""> [BearConnect](https://bearconnect.io/pricing/) | LinkedIn outreach automation for lead generation. | 50% off for 6 months | `50OFFBC` |  | [details](https://bf26-deals.pages.dev/deal/bearconnect/) |
-| <img src="https://www.google.com/s2/favicons?domain=feedboss.ai&sz=32" width="16" height="16" alt=""> [FeedBoss](https://feedboss.ai/) | AI optimization of product feeds for Google Shopping and ad channels. | 50% off all plans | `BFCM2026` | Dec 15 | [details](https://bf26-deals.pages.dev/deal/feedboss/) |
 | <img src="https://www.google.com/s2/favicons?domain=firstpromoter.com&sz=32" width="16" height="16" alt=""> [FirstPromoter](https://firstpromoter.com/?fpr=9riekb) | Affiliate and referral program software for SaaS. | 50% off for 6 months |  |  | [details](https://bf26-deals.pages.dev/deal/firstpromoter/) |
 | <img src="https://www.google.com/s2/favicons?domain=getprospect.com&sz=32" width="16" height="16" alt=""> [GetProspect](https://getprospect.com/pricing) | B2B email finder and lead database. | 50% off first year of annual plans, from $49/mo |  |  | [details](https://bf26-deals.pages.dev/deal/getprospect/) |
 | <img src="https://www.google.com/s2/favicons?domain=tools.landin.page&sz=32" width="16" height="16" alt=""> [LandinTools](https://tools.landin.page/advertise?ref=Awesome-Black-Friday-Cyber-Monday-deals&utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | Directory of 1,000+ AI and SaaS tools with paid featured listings. | 50% off a year of Featured listing, $49 → $24.50 | `BF2026` | Dec 31 | [details](https://bf26-deals.pages.dev/deal/landintools/) |

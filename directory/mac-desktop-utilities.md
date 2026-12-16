@@ -2,12 +2,12 @@
 
 [All categories](../README.md) · [Browse on the website](https://bf26-deals.pages.dev/c/mac-desktop-utilities/) · [Suggest a deal](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/new?template=deal.yml)
 
-**65 live deals**, 31 with promo codes. Biggest discounts first. Last built 2026-12-15.
+**60 live deals**, 26 with promo codes. Biggest discounts first. Last built 2026-12-16.
 
-- [Menu Bar & Dock](#menu-bar--dock) (13)
-- [Windows & Screens](#windows--screens) (7)
-- [Clipboard, Launchers & Keyboard](#clipboard-launchers--keyboard) (10)
-- [Files, Storage & System](#files-storage--system) (33)
+- [Menu Bar & Dock](#menu-bar--dock) (12)
+- [Windows & Screens](#windows--screens) (6)
+- [Clipboard, Launchers & Keyboard](#clipboard-launchers--keyboard) (8)
+- [Files, Storage & System](#files-storage--system) (32)
 - [Browser Extensions](#browser-extensions) (1)
 - [More](#more) (1)
 
@@ -27,7 +27,6 @@
 | <img src="https://www.google.com/s2/favicons?domain=dockx.app&sz=32" width="16" height="16" alt=""> [DockX](https://dockx.app/) | Displays live information in the macOS Dock and menu bar. | 25% off the Mac Dock and menu bar app | `BF2026` |  | [details](https://bf26-deals.pages.dev/deal/dockx/) |
 | <img src="https://www.google.com/s2/favicons?domain=x.com&sz=32" width="16" height="16" alt=""> [DockSpark](https://x.com/z_tfer) | Switch browser profiles from the Mac Dock. | $1.99 → $0.99 one-time |  |  | [details](https://bf26-deals.pages.dev/deal/dockspark/) |
 | <img src="https://www.google.com/s2/favicons?domain=soundbarmac.com&sz=32" width="16" height="16" alt=""> [SoundBar for Mac](https://soundbarmac.com/) | Mac menu bar audio app. | $6.99 lifetime |  |  | [details](https://bf26-deals.pages.dev/deal/soundbarformac/) |
-| <img src="https://www.google.com/s2/favicons?domain=toolnotch.app&sz=32" width="16" height="16" alt=""> [Toolnotch](https://toolnotch.app/pricing) | Turns the MacBook notch into a live island of tools. | Lifetime $9.99 → $4.99 | `BOLTAIBF` | Dec 15 | [details](https://bf26-deals.pages.dev/deal/toolnotch/) |
 
 ## Windows & Screens
 
@@ -36,7 +35,6 @@
 | <img src="https://www.google.com/s2/favicons?domain=www.apptorium.com&sz=32" width="16" height="16" alt=""> [Apptorium Black Friday 2026](https://www.apptorium.com/black-friday-2026) | Mac utilities including SideNotes, Workspaces and Cursor Teleporter. | Up to 50% off |  |  | [details](https://bf26-deals.pages.dev/deal/apptoriumblackfriday2026/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.trylasso.online&sz=32" width="16" height="16" alt=""> [Lasso](https://www.trylasso.online/?utm_source=trungdq88&utm_medium=deals&utm_campaign=bf2026) | Draw arrows, circles and highlights over any app on your Mac screen. | 50% off one-time purchase, $9.99 → $4.99 | `LASSOBF50` | Dec 31 | [details](https://bf26-deals.pages.dev/deal/lasso/) |
 | <img src="https://www.google.com/s2/favicons?domain=getrotara.app&sz=32" width="16" height="16" alt=""> [Rotara](https://getrotara.app/?ref=bfcm) | Per-project workspaces for Mac, switched with a pie menu. | About 35% off | `14-day` | Dec 31 | [details](https://bf26-deals.pages.dev/deal/rotara/) |
-| <img src="https://www.google.com/s2/favicons?domain=displaybuddy.app&sz=32" width="16" height="16" alt=""> [DisplayBuddy](https://displaybuddy.app/pricing) | Controls external monitor brightness and settings from your Mac. | 33% off | `BLACKFRIDAY26` | Dec 15 | [details](https://bf26-deals.pages.dev/deal/displaybuddy/) |
 | <img src="https://www.google.com/s2/favicons?domain=smblob.com&sz=32" width="16" height="16" alt=""> [SMBAct](https://smblob.com/products/smbact/?promo=BF2026&utm_source=trungdq88-blackfriday) | Window manager and app switcher with layouts, snapping and shortcuts. | 30% OFF every license with code BF2026 (applied automatically through the link): 1 PC… | `BF2026` | Dec 31 | [details](https://bf26-deals.pages.dev/deal/smbact/) |
 | <img src="https://www.google.com/s2/favicons?domain=desktopmodeiphone.com&sz=32" width="16" height="16" alt=""> [XeOS: External Display Desktop](https://desktopmodeiphone.com/) | Turns an iPhone into a desktop computer on an external display. | 25% off the lifetime deal | `XEOSREDDIT` |  | [details](https://bf26-deals.pages.dev/deal/xeos/) |
 | <img src="https://www.google.com/s2/favicons?domain=tangrid.app&sz=32" width="16" height="16" alt=""> [Tangrid](https://tangrid.app/pricing?code=BLACK5D&utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | macOS window manager that auto-tiles windows into tabbed groups. | 20% off lifetime, $22.99 → $18.39 | `BLACK5D` | Dec 31 | [details](https://bf26-deals.pages.dev/deal/tangrid/) |
@@ -46,12 +44,10 @@
 | Product | What it is | Offer | Code | Ends | |
 |---|---|---|---|---|---|
 | <img src="https://www.google.com/s2/favicons?domain=textsniper.app&sz=32" width="16" height="16" alt=""> [TextSniper](https://textsniper.app/) | Grab text from anywhere on your Mac screen with OCR, plus QR scanning and read-aloud. | 70% off | `BFCM26` |  | [details](https://bf26-deals.pages.dev/deal/textsniper/) |
-| <img src="https://www.google.com/s2/favicons?domain=clipbook.app&sz=32" width="16" height="16" alt=""> [ClipBook](https://clipbook.app/) | Open source keyboard-first clipboard manager with tags, paste stacks and text transforms. | 50% off, now $7.49 | `BLACK26` | Dec 15 | [details](https://bf26-deals.pages.dev/deal/clipbook/) |
 | <img src="https://www.google.com/s2/favicons?domain=copyshelf.app&sz=32" width="16" height="16" alt=""> [CopyShelf](https://copyshelf.app/download/?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | Windows clipboard manager that sorts text, images, links and files into four tabs. | 50% off one-time purchase | `NY50` | Jan 10 | [details](https://bf26-deals.pages.dev/deal/copyshelf/) |
 | <img src="https://www.google.com/s2/favicons?domain=ergonis.com&sz=32" width="16" height="16" alt=""> [KeyCue](https://ergonis.com/en/keycue/) | Shows all keyboard shortcuts available in the current Mac app. | 50% off KeyCue first year with code BLACK. | `BLACK` |  | [details](https://bf26-deals.pages.dev/deal/keycue/) |
 | <img src="https://www.google.com/s2/favicons?domain=macbase.app&sz=32" width="16" height="16" alt=""> [ZenVoice](https://macbase.app/apps/zenvoice) | Mac dictation app that cleans filler words and punctuation in any app. | 40% off Mac dictation software, one-time payment | `BLACKFRIDAY` |  | [details](https://bf26-deals.pages.dev/deal/zenvoice/) |
 | <img src="https://www.google.com/s2/favicons?domain=clipy.online&sz=32" width="16" height="16" alt=""> [Clipy](https://clipy.online/pricing?code=CLIPYBF26) | Clipboard manager app with yearly plans. | 32% off Clipy first year with code CLIPYBF26, until Jan 2. | `CLIPYBF26` | Jan 2 | [details](https://bf26-deals.pages.dev/deal/clipy/) |
-| <img src="https://www.google.com/s2/favicons?domain=pricing.cleanclip.cc&sz=32" width="16" height="16" alt=""> [CleanClip](https://pricing.cleanclip.cc/src?ref=tonybf2026) | Mac clipboard manager with searchable history, lists and quick paste shortcuts. | 30% off one-time, from $19.99 → $13.99 | `BF2026` | Dec 15 | [details](https://bf26-deals.pages.dev/deal/cleanclip/) |
 | <img src="https://www.google.com/s2/favicons?domain=edgebar.xyz&sz=32" width="16" height="16" alt=""> [EdgeBar](https://edgebar.xyz/) | Controls Mac volume and brightness from the trackpad edges. | $14 → $9 |  |  | [details](https://bf26-deals.pages.dev/deal/edgebar/) |
 | <img src="https://www.google.com/s2/favicons?domain=x.com&sz=32" width="16" height="16" alt=""> [LaunchMe](https://x.com/sergeynewton) | Mac app launcher and productivity tool. | Discount on the Mac app launcher's Pro lifetime license | `BLACK50` |  | [details](https://bf26-deals.pages.dev/deal/launchme/) |
 | <img src="https://www.google.com/s2/favicons?domain=quietspeech.app&sz=32" width="16" height="16" alt=""> [QuietSpeech](https://quietspeech.app) | macOS dictation app. | Lifetime $29 one-time |  |  | [details](https://bf26-deals.pages.dev/deal/quietspeech/) |
@@ -73,7 +69,6 @@
 | <img src="https://www.google.com/s2/favicons?domain=nameshot.app&sz=32" width="16" height="16" alt=""> [Nameshot](https://nameshot.app) | Renames Mac screenshots automatically with on-device intelligence. | 50% off, now $4.99 |  |  | [details](https://bf26-deals.pages.dev/deal/nameshot/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.parallels.com&sz=32" width="16" height="16" alt=""> [Parallels Desktop](https://www.parallels.com/) | Virtual machine app for running Windows and Linux on a Mac. | Up to 50% off first year, Standard and Pro |  |  | [details](https://bf26-deals.pages.dev/deal/parallelsdesktop/) |
 | <img src="https://www.google.com/s2/favicons?domain=sortbook.app&sz=32" width="16" height="16" alt=""> [Sortbook](https://sortbook.app/download/?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | Windows file organizer that sorts incoming files by type, month or year. | 50% off one-time purchase | `NY50` | Jan 10 | [details](https://bf26-deals.pages.dev/deal/sortbook/) |
-| <img src="https://www.google.com/s2/favicons?domain=zmina.app&sz=32" width="16" height="16" alt=""> [Zmina](https://zmina.app/) | Utility app for Mac. | 40% off Zmina lifetime license with code BF2026, until Dec 15. | `BF2026` | Dec 15 | [details](https://bf26-deals.pages.dev/deal/zmina/) |
 | <img src="https://www.google.com/s2/favicons?domain=macpaw.com&sz=32" width="16" height="16" alt=""> [CleanMyMac](https://macpaw.com/cleanmymac) | Mac cleanup and maintenance app for freeing space, malware checks and speed-ups. | 30% off first year, from €2.33/mo |  |  | [details](https://bf26-deals.pages.dev/deal/cleanmymac/) |
 | <img src="https://www.google.com/s2/favicons?domain=software.charliemonroe.net&sz=32" width="16" height="16" alt=""> [Downie 4](https://software.charliemonroe.net/blackfriday) | Mac video downloader for YouTube and many other sites. | What you get: 30% off Downie 4. |  |  | [details](https://bf26-deals.pages.dev/deal/downie4/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.epubor.com&sz=32" width="16" height="16" alt=""> [Epubor](https://www.epubor.com/promotion/black-friday.html) | Converters for ebooks and audiobooks on Mac and Windows. | 30% off, Ultimate lifetime $109.99 → $76.99 |  |  | [details](https://bf26-deals.pages.dev/deal/epubor/) |

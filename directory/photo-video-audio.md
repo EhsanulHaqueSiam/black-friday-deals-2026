@@ -2,10 +2,10 @@
 
 [All categories](../README.md) · [Browse on the website](https://bf26-deals.pages.dev/c/photo-video-audio/) · [Suggest a deal](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/new?template=deal.yml)
 
-**86 live deals**, 22 with promo codes. Biggest discounts first. Last built 2026-12-15.
+**84 live deals**, 20 with promo codes. Biggest discounts first. Last built 2026-12-16.
 
-- [Video Editing](#video-editing) (12)
-- [Screen Recording](#screen-recording) (8)
+- [Video Editing](#video-editing) (11)
+- [Screen Recording](#screen-recording) (7)
 - [Photo Editing](#photo-editing) (15)
 - [Music & Audio Production](#music--audio-production) (39)
 - [Podcasts & Transcription](#podcasts--transcription) (10)
@@ -26,13 +26,11 @@
 | <img src="https://www.google.com/s2/favicons?domain=www.aivideoeditor.app&sz=32" width="16" height="16" alt=""> [AVE AI Video Editor](https://www.aivideoeditor.app/pro/?utm_source=mac-ios-black-friday&utm_medium=referral&utm_campaign=ave_eoy_2026) | Mac video editor for screen demos with transcript-based editing and an AI assistant. | 30% off Pro lifetime, $99 → $69.30 |  | Dec 24 | [details](https://bf26-deals.pages.dev/deal/aveaivideoeditor/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.cutbay.ai&sz=32" width="16" height="16" alt=""> [CutBay](https://www.cutbay.ai/) | AI video editor for cutting and repurposing video clips. | 30% off all plans | `CUTBAY30` | Dec 31 | [details](https://bf26-deals.pages.dev/deal/cutbay/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.doza.ai&sz=32" width="16" height="16" alt=""> [Doza Assist](https://www.doza.ai) | AI story editing assistant and multicam auto editing for Final Cut Pro. | 30% off Assist and Cuts, 30% off Studio year one |  |  | [details](https://bf26-deals.pages.dev/deal/dozaassist/) |
-| <img src="https://www.google.com/s2/favicons?domain=fast-video-frame-grabber.codystools.online&sz=32" width="16" height="16" alt=""> [Fast Video Frame Grabber](https://fast-video-frame-grabber.codystools.online/?utm_source=github&utm_medium=listing&utm_campaign=blackfriday&utm_content=awesome-black-friday) | Steps through videos frame by frame and saves exact frames as full-resolution images. | 30% off, $19 → $13.30 one-time | `BLACKFRIDAY30` | Dec 15 | [details](https://bf26-deals.pages.dev/deal/fastvideoframegrabber/) |
 
 ## Screen Recording
 
 | Product | What it is | Offer | Code | Ends | |
 |---|---|---|---|---|---|
-| <img src="https://www.google.com/s2/favicons?domain=screensage.pro&sz=32" width="16" height="16" alt=""> [ScreenSage Pro](https://screensage.pro/bf2026?ref=tonybf2026) | Mac screen recorder and editor for demos, with auto cursor zoom and camera layouts. | Up to 53% off, lifetime $449 → $209.90 | `BFS2026L` `BFS2026P` | Dec 15 | [details](https://bf26-deals.pages.dev/deal/screensagepro/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.tryframeos.com&sz=32" width="16" height="16" alt=""> [FrameOS](https://www.tryframeos.com/?utm_source=dev.express&utm_medium=github&utm_campaign=black-friday-2026) | Mac app that records a phone screen with your camera and edits a demo video. | 50% off | `BLACKFRIDAY26` |  | [details](https://bf26-deals.pages.dev/deal/frameos/) |
 | <img src="https://www.google.com/s2/favicons?domain=snapapp.im&sz=32" width="16" height="16" alt=""> [SnapApp](https://snapapp.im/pricing?utm_source=awesome-black-friday&utm_medium=deal-list&utm_campaign=black-friday-2026) | Mac snipping tool with markup, blur, redaction and text recognition. | 50% off Pro, lifetime $89 → $44.50 | `SNAPAPPBF26` | Feb 7 | [details](https://bf26-deals.pages.dev/deal/snapapp/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.shotomatic.com&sz=32" width="16" height="16" alt=""> [Shotomatic](https://www.shotomatic.com/pricing?discount_code=BF2026&utm_source=tonybf) | Automates repeated screenshots and keypresses on Mac, exporting images, PDF or video. | 40% off lifetime licenses, from $23.40 | `BF2026` | Dec 31 | [details](https://bf26-deals.pages.dev/deal/shotomatic/) |

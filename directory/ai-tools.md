@@ -2,14 +2,14 @@
 
 [All categories](../README.md) · [Browse on the website](https://bf26-deals.pages.dev/c/ai-tools/) · [Suggest a deal](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/new?template=deal.yml)
 
-**83 live deals**, 29 with promo codes. Biggest discounts first. Last built 2026-12-15.
+**77 live deals**, 25 with promo codes. Biggest discounts first. Last built 2026-12-16.
 
-- [Chat & Assistants](#chat--assistants) (12)
-- [Writing & Content](#writing--content) (12)
+- [Chat & Assistants](#chat--assistants) (9)
+- [Writing & Content](#writing--content) (11)
 - [Image & Video](#image--video) (24)
-- [Voice & Audio](#voice--audio) (13)
+- [Voice & Audio](#voice--audio) (12)
 - [Coding & Agents](#coding--agents) (7)
-- [Automation & Workflows](#automation--workflows) (7)
+- [Automation & Workflows](#automation--workflows) (6)
 - [Research & Learning](#research--learning) (4)
 - [AI APIs & Credits](#ai-apis--credits) (2)
 - [More](#more) (2)
@@ -22,10 +22,7 @@
 | <img src="https://www.google.com/s2/favicons?domain=1min.ai&sz=32" width="16" height="16" alt=""> [1minAI](https://1min.ai/) | Web platform with GPT, Gemini and other leading AI models in one place. | 86% off Advanced Business lifetime |  |  | [details](https://bf26-deals.pages.dev/deal/1minai/) |
 | <img src="https://www.google.com/s2/favicons?domain=nexos.ai&sz=32" width="16" height="16" alt=""> [nexos.ai](https://nexos.ai/) | Business AI workspace with access to many models under team controls. | 75% off annual plan |  |  | [details](https://bf26-deals.pages.dev/deal/nexos/) |
 | <img src="https://www.google.com/s2/favicons?domain=sintra.ai&sz=32" width="16" height="16" alt=""> [Sintra AI](https://sintra.ai/) | AI assistants for small business tasks like marketing and support. | 70% off 12-month plan |  |  | [details](https://bf26-deals.pages.dev/deal/sintraai/) |
-| <img src="https://www.google.com/s2/favicons?domain=radiantly.space&sz=32" width="16" height="16" alt=""> [Radiantly](https://radiantly.space/pricing) | Turns an expert's knowledge into a branded AI agent for clients. | 60% off first year, Pro $228 → $91.20 | `BF60` | Dec 15 | [details](https://bf26-deals.pages.dev/deal/radiantly/) |
-| <img src="https://www.google.com/s2/favicons?domain=www.typingmind.com&sz=32" width="16" height="16" alt=""> [TypingMind](https://www.typingmind.com/?utm_source=mrsbf) | Chat interface for ChatGPT, Gemini and other models using your own API keys. | 60% off lifetime Premium | `BLACKFRIDAY2026` | Dec 15 | [details](https://bf26-deals.pages.dev/deal/typingmind/) |
 | <img src="https://www.google.com/s2/favicons?domain=outlier.host&sz=32" width="16" height="16" alt=""> [Outlier](https://outlier.host/pricing/?utm_source=github&utm_medium=deal-list&utm_campaign=holiday-2026) | Private local AI assistant for Apple silicon Macs. | One-time purchase $39 → $16.99 | `HOLIDAY` | Dec 31 | [details](https://bf26-deals.pages.dev/deal/outlier/) |
-| <img src="https://www.google.com/s2/favicons?domain=atatapp.com&sz=32" width="16" height="16" alt=""> [AtAt](https://atatapp.com/black-friday?ref=bf-mrs) | Mac assistant that calls AI models from any text field with an @ shortcut. | 34% off first year, $59 → $39; lifetime $89 |  | Dec 15 | [details](https://bf26-deals.pages.dev/deal/atat/) |
 | <img src="https://www.google.com/s2/favicons?domain=whizi.io&sz=32" width="16" height="16" alt=""> [Whizi](https://whizi.io/pricing/?utm_source=bf26-deals&utm_medium=deal-list&utm_campaign=bf2026) | One subscription for ChatGPT, Claude, Gemini and other models, plus image, video and music. | 30% off the first year of any annual plan |  | Dec 24 | [details](https://bf26-deals.pages.dev/deal/whizi/) |
 | <img src="https://www.google.com/s2/favicons?domain=unlimitedai.tools&sz=32" width="16" height="16" alt=""> [UnlimitedAI](https://unlimitedai.tools/) | AI chat platform with access to multiple models. | 25% off UnlimitedAI on annual plans with code BLACKFRIDAY26. | `BLACKFRIDAY26` |  | [details](https://bf26-deals.pages.dev/deal/unlimitedai/) |
 | <img src="https://www.google.com/s2/favicons?domain=carry.md&sz=32" width="16" height="16" alt=""> [Carry](https://carry.md/#pricing) | Browser extension that saves ChatGPT, Claude and Gemini chats as Markdown files. | Lifetime license $79 → $59 | `BLACKFRIDAY20` |  | [details](https://bf26-deals.pages.dev/deal/carry/) |
@@ -38,7 +35,6 @@
 | <img src="https://www.google.com/s2/favicons?domain=supacv.com&sz=32" width="16" height="16" alt=""> [SupaCV](https://supacv.com/pricing?interval=month&utm_source=github_bf_list&utm_medium=referral&utm_campaign=bf2026) | Resume checker with a score, AI rewrites and tailoring to job postings. | 80% OFF your first payment on every plan, applied at checkout (no code needed): Pro… |  | Dec 31 | [details](https://bf26-deals.pages.dev/deal/supacv/) |
 | <img src="https://www.google.com/s2/favicons?domain=freshjobs.tech&sz=32" width="16" height="16" alt=""> [FreshJobs](https://freshjobs.tech/#black-friday) | Job listings aggregator with ATS score checks and resume generation. | 60% off for 2 months | `MS86L5ZK5VSU` | Dec 17 | [details](https://bf26-deals.pages.dev/deal/freshjobs/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.grammarly.com&sz=32" width="16" height="16" alt=""> [Grammarly](https://www.grammarly.com/plans) | AI writing assistant that checks grammar, clarity and tone. | 50% off Pro for one subscription period |  |  | [details](https://bf26-deals.pages.dev/deal/grammarly/) |
-| <img src="https://www.google.com/s2/favicons?domain=logicballs.com&sz=32" width="16" height="16" alt=""> [LogicBalls](https://logicballs.com/blog/black-friday-deals) | AI workspace with thousands of writing, SEO and content tools. | 50% off | `BF2026` | Dec 15 | [details](https://bf26-deals.pages.dev/deal/logicballs/) |
 | <img src="https://www.google.com/s2/favicons?domain=prowritingaid.com&sz=32" width="16" height="16" alt=""> [ProWritingAid](https://prowritingaid.com/) | Grammar checker and style editor for writers, with AI story tools. | 50% off Premium yearly and lifetime plans |  |  | [details](https://bf26-deals.pages.dev/deal/prowritingaid/) |
 | <img src="https://www.google.com/s2/favicons?domain=seowriting.ai&sz=32" width="16" height="16" alt=""> [SEO Writing](https://seowriting.ai?fp_ref=javin38) | AI writer for SEO articles. | 25% off yearly plus an extra 40% off | `BLACKFRIDAY40` |  | [details](https://bf26-deals.pages.dev/deal/seowriting/) |
 | <img src="https://www.google.com/s2/favicons?domain=partners.dub.co&sz=32" width="16" height="16" alt=""> [Clico](https://partners.dub.co/clico) | AI tool for writing, research, images and video. | 20% off your first purchase | `BERGSIDE20OFF` |  | [details](https://bf26-deals.pages.dev/deal/clico/) |
@@ -85,7 +81,6 @@
 | <img src="https://www.google.com/s2/favicons?domain=krisp.ai&sz=32" width="16" height="16" alt=""> [Krisp](https://krisp.ai/pricing/) | AI noise cancellation and meeting assistant with transcripts and notes. | 55% off annual plans | `KRISPBF2026` |  | [details](https://bf26-deals.pages.dev/deal/krisp/) |
 | <img src="https://www.google.com/s2/favicons?domain=dictiq.app&sz=32" width="16" height="16" alt=""> [Dictiq](https://dictiq.app/licence/?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | Hotkey dictation for Windows that types your speech into any app, on your own PC. | 50% off one-time purchase | `NY50` | Jan 10 | [details](https://bf26-deals.pages.dev/deal/dictiq/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.lalal.ai&sz=32" width="16" height="16" alt=""> [LALAL.AI](https://www.lalal.ai) | AI stem splitter that separates vocals and instruments from audio. | 40% off audio separation, $180 → $108 for year one of Pro |  |  | [details](https://bf26-deals.pages.dev/deal/lalal/) |
-| <img src="https://www.google.com/s2/favicons?domain=kveeky.com&sz=32" width="16" height="16" alt=""> [Kveeky](https://kveeky.com/blog/best-black-friday-ai-voiceover-deals) | AI voiceover generator with 700+ voices. | 35% off | `BF2026` | Dec 15 | [details](https://bf26-deals.pages.dev/deal/kveeky/) |
 | <img src="https://www.google.com/s2/favicons?domain=onemaxagent.com&sz=32" width="16" height="16" alt=""> [OneMax](https://onemaxagent.com/en?ref=mrs) | Mac voice dictation that types clean text and organizes notes into topics. | 33% off Pro, $30 → $20/mo |  | Dec 31 | [details](https://bf26-deals.pages.dev/deal/onemax/) |
 | <img src="https://www.google.com/s2/favicons?domain=halopen.com&sz=32" width="16" height="16" alt=""> [Halopen](https://halopen.com/pricing/?ref=awesome-bf) | Hold-to-talk dictation for macOS that types speech at the cursor in any app. | 30% off first payment, lifetime $199 → $139.30 | `HOLIDAY` | Dec 31 | [details](https://bf26-deals.pages.dev/deal/halopen/) |
 | <img src="https://www.google.com/s2/favicons?domain=suno.com&sz=32" width="16" height="16" alt=""> [Suno](https://suno.com/pricing) | AI music generator that writes and sings full songs from a prompt. | Extra 30% off annual plans |  |  | [details](https://bf26-deals.pages.dev/deal/suno/) |
@@ -112,7 +107,6 @@
 | Product | What it is | Offer | Code | Ends | |
 |---|---|---|---|---|---|
 | <img src="https://www.google.com/s2/favicons?domain=ottokit.com&sz=32" width="16" height="16" alt=""> [OttoKit](https://ottokit.com/) | No-code automation connecting 1,200+ apps, including WordPress. | 57% off lifetime |  |  | [details](https://bf26-deals.pages.dev/deal/ottokit/) |
-| <img src="https://www.google.com/s2/favicons?domain=wovo.one&sz=32" width="16" height="16" alt=""> [Wovo](https://wovo.one/?ref=mrs2026#pricing) | MCP server that lets an AI agent act across all your computers. | 50% off yearly, Pro $144 → $72/yr |  | Dec 15 | [details](https://bf26-deals.pages.dev/deal/wovo/) |
 | <img src="https://www.google.com/s2/favicons?domain=manus.im&sz=32" width="16" height="16" alt=""> [Manus](https://manus.im) | General AI agent for research, websites and decks. | 33% off Max |  |  | [details](https://bf26-deals.pages.dev/deal/manus/) |
 | <img src="https://www.google.com/s2/favicons?domain=n8n.io&sz=32" width="16" height="16" alt=""> [n8n](https://n8n.io/pricing/) | Workflow automation connecting apps and AI agents. | 17% off with annual billing |  |  | [details](https://bf26-deals.pages.dev/deal/n8n/) |
 | <img src="https://www.google.com/s2/favicons?domain=runable.com&sz=32" width="16" height="16" alt=""> [Runable](https://runable.com/pricing) | AI agent that builds websites and content and handles everyday tasks. | Up to $300 in ad credits |  |  | [details](https://bf26-deals.pages.dev/deal/runable/) |

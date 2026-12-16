@@ -3507,37 +3507,6 @@
     "headline": "AT&T Fiber from $35/mo (with wireless bundle) or 1 Gig + $100 Visa Reward Card & 3 mos…"
   },
   {
-    "name": "AtAt",
-    "url": "https://atatapp.com/black-friday?ref=bf-mrs",
-    "deal": "34% off first year of Yearly ($59 → $39), or Lifetime for $89 once ($119 early-bird, $169 regular) · Applied automatically at checkout, no code needed. Yearly renews at $59/year; Monthly ($9/mo) is not discounted. 14-day free trial, macOS 15+ (Apple silicon). Runs Nov 24 – Dec 15, 2026 (UTC). · Nov 24 – Dec 15",
-    "codes": [],
-    "ends": "2026-12-15",
-    "discount": 34,
-    "sources": [
-      "mRs-/Black-Friday-Deals",
-      "danmindru/rare-big-deal",
-      "twf-nikhila/Awesome-Black-Friday-Cyber-Monday-deals",
-      "Pimjo/black-friday-deals",
-      "dqhieu/black-friday-deals",
-      "Shashankt255/black-friday-deals-2026",
-      "thuongtin/awesome-bfcm-2026",
-      "longseespace/mac-black-friday",
-      "Somi-AI/black-friday-deals",
-      "imrishit98/Black-Friday-and-Cyber-Monday-Deals",
-      "gostudio-ai/curated-black-friday-cyber-monday-deals",
-      "hehachris/awesome-black-friday-for-vibe-coders"
-    ],
-    "id": "atat",
-    "category": "AI Tools",
-    "subcategory": "Chat & Assistants",
-    "platforms": [
-      "mac"
-    ],
-    "pricing": "subscription",
-    "description": "Mac assistant that calls AI models from any text field with an @ shortcut.",
-    "headline": "34% off first year, $59 → $39; lifetime $89"
-  },
-  {
     "name": "Atelier Social",
     "url": "https://ateliersocial.io/black-friday",
     "deal": "83% off the first year (Starter $158/yr from $948, Agency $458/yr from $2,748, Scale $898/yr from $5,388) · Applied automatically; no coupon code. Includes a 30-day free trial. Valid until 31 Dec 2026. · until Dec 31",
@@ -6274,44 +6243,6 @@
     "headline": "30% off first year, code BLACKFRIDAY-2026"
   },
   {
-    "name": "CleanClip",
-    "url": "https://pricing.cleanclip.cc/src?ref=tonybf2026",
-    "deal": "Black Friday 2026: 30% OFF, Standard $19.99 $13.99, Pro $29.99 $20.99 (one-time purchase), code BF2026, Nov 4 – Dec 15, 2026.",
-    "codes": [
-      "BF2026"
-    ],
-    "ends": "2026-12-15",
-    "discount": 30,
-    "sources": [
-      "trungdq88/Awesome-Black-Friday-Cyber-Monday",
-      "mRs-/Black-Friday-Deals",
-      "danmindru/rare-big-deal",
-      "twf-nikhila/Awesome-Black-Friday-Cyber-Monday-deals",
-      "Pimjo/black-friday-deals",
-      "dqhieu/black-friday-deals",
-      "sprfrkr/awesome-black-friday-for-developers",
-      "Shashankt255/black-friday-deals-2026",
-      "KevinKaul/black-friday-deals-2026",
-      "thuongtin/awesome-bfcm-2026",
-      "labex-labs/black-friday-cyber-monday-deals",
-      "longseespace/mac-black-friday",
-      "tushargugnani/awesome-black-friday-for-developers",
-      "refinism-B/Awesome-Black-Friday-2026-zh",
-      "s1ntoneli/Awesome-Black-Friday-Cyber-Monday-for-Mac-Apps",
-      "nick-choudhary/dealsdrop",
-      "gostudio-ai/curated-black-friday-cyber-monday-deals"
-    ],
-    "id": "cleanclip",
-    "category": "Mac & Desktop Utilities",
-    "subcategory": "Clipboard, Launchers & Keyboard",
-    "platforms": [
-      "mac"
-    ],
-    "pricing": "one-time",
-    "description": "Mac clipboard manager with searchable history, lists and quick paste shortcuts.",
-    "headline": "30% off one-time, from $19.99 → $13.99"
-  },
-  {
     "name": "CleanMyMac",
     "url": "https://macpaw.com/cleanmymac",
     "deal": "30% off the first year of a CleanMyMac subscription, three plans from 2.33 EUR/mo",
@@ -6411,30 +6342,6 @@
     "pricing": "subscription",
     "description": "AI tool for writing, research, images and video.",
     "headline": "20% off your first purchase"
-  },
-  {
-    "name": "ClipBook",
-    "url": "https://clipbook.app/",
-    "deal": "50% off: $14.99 to $7.49 with code BLACK26, through Dec 15.",
-    "codes": [
-      "BLACK26"
-    ],
-    "ends": "2026-12-15",
-    "discount": 50,
-    "sources": [
-      "thuongtin/awesome-bfcm-2026",
-      "meSingh/awesome-black-friday-dev-deals",
-      "https://www.reddit.com/r/macapps/comments/1xyme2s/comment/19sv5g1k2wfcx/"
-    ],
-    "headline": "50% off, now $7.49",
-    "id": "clipbook",
-    "category": "Mac & Desktop Utilities",
-    "subcategory": "Clipboard, Launchers & Keyboard",
-    "platforms": [
-      "mac"
-    ],
-    "pricing": "one-time",
-    "description": "Open source keyboard-first clipboard manager with tags, paste stacks and text transforms."
   },
   {
     "name": "Clipverb",
@@ -8290,31 +8197,6 @@
     "headline": "$200 free credit for 60 days"
   },
   {
-    "name": "DisplayBuddy",
-    "url": "https://displaybuddy.app/pricing",
-    "deal": "33% off · Expires: 2026-12-15 · macOS app to control brightness, contrast, volume, inputs and presets for external monitors. Code BLACKFRIDAY26. Found in longseespace mac-black-friday README, Nov 11, 2026.",
-    "codes": [
-      "BLACKFRIDAY26"
-    ],
-    "ends": "2026-12-15",
-    "discount": 33,
-    "sources": [
-      "mRs-/Black-Friday-Deals",
-      "thuongtin/awesome-bfcm-2026",
-      "longseespace/mac-black-friday",
-      "s1ntoneli/Awesome-Black-Friday-Cyber-Monday-for-Mac-Apps"
-    ],
-    "id": "displaybuddy",
-    "category": "Mac & Desktop Utilities",
-    "subcategory": "Windows & Screens",
-    "platforms": [
-      "mac"
-    ],
-    "pricing": "one-time",
-    "description": "Controls external monitor brightness and settings from your Mac.",
-    "headline": "33% off"
-  },
-  {
     "name": "DistroChef",
     "url": "https://distrochef.com/pricing",
     "deal": "Black Friday Lifetime deal · 8 seats available; automated services for SEO, GEO, AEO, DR and AI visibility; posted by @DmytroBavykin.",
@@ -10017,32 +9899,6 @@
     "headline": "75% off"
   },
   {
-    "name": "Fast Video Frame Grabber",
-    "url": "https://fast-video-frame-grabber.codystools.online/?utm_source=github&utm_medium=listing&utm_campaign=blackfriday&utm_content=awesome-black-friday",
-    "deal": "30% OFF: $19 $13.30, one-time license for Mac, Windows and Linux, with code BLACKFRIDAY30 (Nov 18 - Dec 15, 2026). 14-day free trial.",
-    "codes": [
-      "BLACKFRIDAY30"
-    ],
-    "ends": "2026-12-15",
-    "discount": 30,
-    "sources": [
-      "trungdq88/Awesome-Black-Friday-Cyber-Monday",
-      "mRs-/Black-Friday-Deals",
-      "refinism-B/Awesome-Black-Friday-2026-zh"
-    ],
-    "id": "fastvideoframegrabber",
-    "category": "Photo, Video & Audio",
-    "subcategory": "Video Editing",
-    "platforms": [
-      "mac",
-      "windows",
-      "linux"
-    ],
-    "pricing": "one-time",
-    "description": "Steps through videos frame by frame and saves exact frames as full-resolution images.",
-    "headline": "30% off, $19 → $13.30 one-time"
-  },
-  {
     "name": "FastestVPN",
     "url": "https://fastestvpn.com/",
     "deal": "Lifetime VPN for $35 one-time (93% off), Lifetime VPN Plus $40 (95% off)",
@@ -10084,28 +9940,6 @@
     "pricing": "subscription",
     "description": "Privacy-focused, cookieless website analytics.",
     "headline": "$10 credit on your first bill"
-  },
-  {
-    "name": "FeedBoss",
-    "url": "https://feedboss.ai/",
-    "deal": "50% off all plans. Nov 5 to Dec 15",
-    "codes": [
-      "BFCM2026"
-    ],
-    "ends": "2026-12-15",
-    "discount": 50,
-    "sources": [
-      "https://www.engagebay.com/blog/black-friday-saas-deals/"
-    ],
-    "headline": "50% off all plans",
-    "id": "feedboss",
-    "category": "Marketing & Sales",
-    "subcategory": "Ads, Leads & Outreach",
-    "platforms": [
-      "web"
-    ],
-    "pricing": "subscription",
-    "description": "AI optimization of product feeds for Google Shopping and ad channels."
   },
   {
     "name": "FGG / MADLIONS",
@@ -12053,34 +11887,6 @@
     "headline": "44% off"
   },
   {
-    "name": "Gorby",
-    "url": "https://gorby.app/offers/black-friday-2026/?utm_source=awesome-bfcm&utm_campaign=black-friday-2026",
-    "deal": "30% OFF the 1-year license ($75 $52.50) and the Lifetime license ($150 $105) with code GORBYBF26. One-time payments, no auto-renewal. Nov 20 – Dec 15, 2026.",
-    "codes": [
-      "GORBYBF26"
-    ],
-    "ends": "2026-12-15",
-    "discount": 30,
-    "sources": [
-      "trungdq88/Awesome-Black-Friday-Cyber-Monday",
-      "mRs-/Black-Friday-Deals",
-      "thuongtin/awesome-bfcm-2026",
-      "refinism-B/Awesome-Black-Friday-2026-zh",
-      "nick-choudhary/dealsdrop"
-    ],
-    "id": "gorby",
-    "category": "Productivity",
-    "subcategory": "Notes & Writing",
-    "platforms": [
-      "web",
-      "windows",
-      "mac"
-    ],
-    "pricing": "one-time",
-    "description": "Self-editing app that flags long sentences, reading level and words to cut.",
-    "headline": "30% OFF the 1-year license ($75 $52.50) and the Lifetime license ($150 $105) with code…"
-  },
-  {
     "name": "Govee Christmas Cone 6.1ft 316 LEDs RGBIC Christmas Tree Light",
     "url": "https://www.amazon.com/Govee-Christmas-Control-Waterproof-Decorations/dp/B0D7VRZ31J?th=1&linkCode=ll2&tag=kashkoli0f-20&linkId=585c1c0518fa3c3a713bd88a97d3bdda&language=en_US&gaOptInStatus=true&ref_=as_li_ss_tl",
     "deal": "31% off · Price: $110 · Posted in r/deals; Amazon link carries an affiliate tag",
@@ -12119,33 +11925,6 @@
     "pricing": "subscription",
     "description": "GPU VPS and dedicated GPU server hosting.",
     "headline": "Up to 60% off GPU hosting, from $11.60/mo"
-  },
-  {
-    "name": "GrackerAI",
-    "url": "https://gracker.ai/blog/black-friday-deals",
-    "deal": "20% OFF with code BF2026 · 2026-12-15",
-    "codes": [
-      "BF2026"
-    ],
-    "ends": "2026-12-15",
-    "discount": 20,
-    "sources": [
-      "danmindru/rare-big-deal",
-      "twf-nikhila/Awesome-Black-Friday-Cyber-Monday-deals",
-      "dqhieu/black-friday-deals",
-      "thuongtin/awesome-bfcm-2026",
-      "meSingh/awesome-black-friday-dev-deals",
-      "gostudio-ai/curated-black-friday-cyber-monday-deals"
-    ],
-    "id": "grackerai",
-    "category": "Marketing & Sales",
-    "subcategory": "SEO",
-    "platforms": [
-      "web"
-    ],
-    "pricing": "subscription",
-    "description": "Tracks and improves how AI search engines cite B2B and security brands.",
-    "headline": "20% off"
   },
   {
     "name": "Graham Spiers podcasts",
@@ -15780,32 +15559,6 @@
     "description": "WordPress automation with an MCP server."
   },
   {
-    "name": "Kveeky",
-    "url": "https://kveeky.com/blog/best-black-friday-ai-voiceover-deals",
-    "deal": "35% OFF with code BF2026 · 2026-12-15",
-    "codes": [
-      "BF2026"
-    ],
-    "ends": "2026-12-15",
-    "discount": 35,
-    "sources": [
-      "danmindru/rare-big-deal",
-      "twf-nikhila/Awesome-Black-Friday-Cyber-Monday-deals",
-      "dqhieu/black-friday-deals",
-      "thuongtin/awesome-bfcm-2026",
-      "gostudio-ai/curated-black-friday-cyber-monday-deals"
-    ],
-    "id": "kveeky",
-    "category": "AI Tools",
-    "subcategory": "Voice & Audio",
-    "platforms": [
-      "web"
-    ],
-    "pricing": "subscription",
-    "description": "AI voiceover generator with 700+ voices.",
-    "headline": "35% off"
-  },
-  {
     "name": "L53 .ggff.net domain",
     "url": "https://customer.l53.net/news/black-friday-special-offer-2026-get-a-free-domain-for-up-to-2-years",
     "deal": "Free .ggff.net domain registration, up to 2 years · Price: $0 · Code kxu26bf8k2y. First 100, 1 per user, new and existing users.",
@@ -16813,32 +16566,6 @@
     "headline": "Price: 29 EUR/year"
   },
   {
-    "name": "LiveAgent",
-    "url": "https://www.liveagent.com/pricing/",
-    "deal": "40% OFF the first year of annual billing with code BLACKFRIDAY40Y (Team $29 $17.40/agent/mo), or 33% OFF 12 months of monthly billing with code BLACKFRIDAY33M ($35 $23.45/agent/mo). Until Dec 15, 2026",
-    "codes": [
-      "BLACKFRIDAY40Y",
-      "BLACKFRIDAY33M"
-    ],
-    "ends": "2026-12-15",
-    "discount": 40,
-    "sources": [
-      "trungdq88/Awesome-Black-Friday-Cyber-Monday",
-      "danmindru/rare-big-deal",
-      "thuongtin/awesome-bfcm-2026",
-      "refinism-B/Awesome-Black-Friday-2026-zh"
-    ],
-    "id": "liveagent",
-    "category": "Business & Finance",
-    "subcategory": "Customer Support & Chat",
-    "platforms": [
-      "web"
-    ],
-    "pricing": "subscription",
-    "description": "Help desk with live chat, email, phone and social inbox plus AI agents.",
-    "headline": "40% OFF the first year of annual billing with code BLACKFRIDAY40Y (Team $29…"
-  },
-  {
     "name": "LiveWebinar",
     "url": "https://www.livewebinar.com/pricing",
     "deal": "50% off the first month with code BF2026M, 30% off the annual plan with code BF2026Y",
@@ -16880,33 +16607,6 @@
     ],
     "pricing": "one-time",
     "description": "Digital store for PC and console game keys."
-  },
-  {
-    "name": "LogicBalls",
-    "url": "https://logicballs.com/blog/black-friday-deals",
-    "deal": "50% OFF with code BF2026 · 2026-12-15",
-    "codes": [
-      "BF2026"
-    ],
-    "ends": "2026-12-15",
-    "discount": 50,
-    "sources": [
-      "danmindru/rare-big-deal",
-      "twf-nikhila/Awesome-Black-Friday-Cyber-Monday-deals",
-      "dqhieu/black-friday-deals",
-      "Shashankt255/black-friday-deals-2026",
-      "thuongtin/awesome-bfcm-2026",
-      "gostudio-ai/curated-black-friday-cyber-monday-deals"
-    ],
-    "id": "logicballs",
-    "category": "AI Tools",
-    "subcategory": "Writing & Content",
-    "platforms": [
-      "web"
-    ],
-    "pricing": "subscription",
-    "description": "AI workspace with thousands of writing, SEO and content tools.",
-    "headline": "50% off"
   },
   {
     "name": "Logitech",
@@ -17110,16 +16810,17 @@
   {
     "name": "LoupeKit",
     "url": "https://loupekit.com/pricing/?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=lifetime-launch",
-    "deal": "€49.99 lifetime launch price, then €74.99 · no code needed · 🟢 Oct 22, 2026 - Dec 24, 2026",
+    "deal": "60% OFF lifetime licence (€49.99 → €19.99) · no code needed · 🟢 Dec 14, 2026 - Jan 5, 2027",
     "codes": [],
-    "ends": "2026-12-24",
+    "ends": "2027-01-05",
+    "discount": 60,
     "sources": [
       "twf-nikhila/Awesome-Black-Friday-Cyber-Monday-deals"
     ],
     "id": "loupekit",
     "category": "Developer Tools",
     "platforms": [],
-    "headline": "€49.99 lifetime launch price, then €74.99"
+    "headline": "60% OFF lifetime licence (€49.99 → €19.99)"
   },
   {
     "name": "Lovehoney",
@@ -18564,35 +18265,6 @@
     ],
     "pricing": "one-time",
     "description": "2D animation software with bone rigging, Debut and Pro editions."
-  },
-  {
-    "name": "MojoAuth",
-    "url": "https://mojoauth.com/blog/black-friday-deals",
-    "deal": "20% OFF paid plans with code BF2026 · 2026-12-15",
-    "codes": [
-      "BF2026"
-    ],
-    "ends": "2026-12-15",
-    "discount": 20,
-    "sources": [
-      "danmindru/rare-big-deal",
-      "twf-nikhila/Awesome-Black-Friday-Cyber-Monday-deals",
-      "Pimjo/black-friday-deals",
-      "dqhieu/black-friday-deals",
-      "Shashankt255/black-friday-deals-2026",
-      "thuongtin/awesome-bfcm-2026",
-      "nick-choudhary/dealsdrop",
-      "gostudio-ai/curated-black-friday-cyber-monday-deals"
-    ],
-    "id": "mojoauth",
-    "category": "Developer Tools",
-    "subcategory": "Backend, APIs & Infra",
-    "platforms": [
-      "web"
-    ],
-    "pricing": "subscription",
-    "description": "Passwordless login API with passkeys, magic links, OTP and social login.",
-    "headline": "20% off paid plans"
   },
   {
     "name": "Mokobara Black Friday Sale",
@@ -22186,32 +21858,6 @@
     "description": "Guitar amp modeling software and smart amps."
   },
   {
-    "name": "Post Affiliate Pro",
-    "url": "https://www.postaffiliatepro.com/black-friday/",
-    "deal": "50% off monthly plans for the first 6 months, 75% off yearly plans for the first 6 months. Nov 16 to Dec 15",
-    "codes": [
-      "BFPAP-50M",
-      "BFPAP-75Y"
-    ],
-    "ends": "2026-12-15",
-    "discount": 75,
-    "sources": [
-      "trungdq88/Awesome-Black-Friday-Cyber-Monday",
-      "thuongtin/awesome-bfcm-2026",
-      "refinism-B/Awesome-Black-Friday-2026-zh",
-      "https://www.engagebay.com/blog/black-friday-saas-deals/"
-    ],
-    "headline": "75% off yearly, 50% off monthly, first 6 months",
-    "id": "postaffiliatepro",
-    "category": "Marketing & Sales",
-    "subcategory": "Ads, Leads & Outreach",
-    "platforms": [
-      "web"
-    ],
-    "pricing": "subscription",
-    "description": "Affiliate program tracking and management software."
-  },
-  {
     "name": "Postiz",
     "url": "https://postiz.com/pricing",
     "deal": "Save about 20% with yearly billing Postiz's pricing FAQ advertises roughly 20% savings with annual billing across its hosted plans. The full year is billed upfront; compare the selected plan's annual total with its monthly price. Renewal and cancellation follow the chosen subscription terms..",
@@ -23150,59 +22796,6 @@
     "pricing": "subscription",
     "description": "Budget VPS hosting with locked renewal prices.",
     "headline": "VPS from $10.18/year"
-  },
-  {
-    "name": "Radar",
-    "url": "https://getradar.co/",
-    "deal": "30% off Radar with code BF26, until Dec 15. · Code: BF26 · Ends: Dec 15",
-    "codes": [
-      "BF26"
-    ],
-    "ends": "2026-12-15",
-    "discount": 30,
-    "sources": [
-      "nick-choudhary/dealsdrop"
-    ],
-    "id": "radar",
-    "category": "Productivity",
-    "subcategory": "Tasks & Projects",
-    "platforms": [
-      "mac"
-    ],
-    "pricing": "one-time",
-    "description": "Productivity utility for Mac.",
-    "headline": "30% off Radar with code BF26, until Dec 15."
-  },
-  {
-    "name": "Radiantly",
-    "url": "https://radiantly.space/pricing",
-    "deal": "60% off the first annual subscription payment for new users · BF60 · Pro: $91.20 for the first year (normally $228/year). Max: $283.20 for the first year (normally $708/year). BF60 does not apply to renewals. Dates are UTC. · Nov 15 – Dec 15",
-    "codes": [
-      "BF60"
-    ],
-    "ends": "2026-12-15",
-    "discount": 60,
-    "newCustomersOnly": true,
-    "sources": [
-      "mRs-/Black-Friday-Deals",
-      "danmindru/rare-big-deal",
-      "twf-nikhila/Awesome-Black-Friday-Cyber-Monday-deals",
-      "Pimjo/black-friday-deals",
-      "dqhieu/black-friday-deals",
-      "thuongtin/awesome-bfcm-2026",
-      "Somi-AI/black-friday-deals",
-      "nick-choudhary/dealsdrop",
-      "gostudio-ai/curated-black-friday-cyber-monday-deals"
-    ],
-    "id": "radiantly",
-    "category": "AI Tools",
-    "subcategory": "Chat & Assistants",
-    "platforms": [
-      "web"
-    ],
-    "pricing": "subscription",
-    "description": "Turns an expert's knowledge into a branded AI agent for clients.",
-    "headline": "60% off first year, Pro $228 → $91.20"
   },
   {
     "name": "RadioPromo.io",
@@ -25499,49 +25092,6 @@
     "headline": "50% off annual plans, Basic $708 → $354/yr"
   },
   {
-    "name": "ScreenSage Pro",
-    "url": "https://screensage.pro/bf2026?ref=tonybf2026",
-    "deal": "Black Friday 2026: up to 53% OFF. Lifetime $449 $209.90 with BFS2026L (53% off); Pro 3 Macs $149 $79.90 with BFS2026P (46% off), pay once, ends Dec 15, 2026.",
-    "codes": [
-      "BFS2026L",
-      "BFS2026P"
-    ],
-    "ends": "2026-12-15",
-    "discount": 53,
-    "sources": [
-      "trungdq88/Awesome-Black-Friday-Cyber-Monday",
-      "mRs-/Black-Friday-Deals",
-      "danmindru/rare-big-deal",
-      "twf-nikhila/Awesome-Black-Friday-Cyber-Monday-deals",
-      "Pimjo/black-friday-deals",
-      "dqhieu/black-friday-deals",
-      "sprfrkr/awesome-black-friday-for-developers",
-      "Shashankt255/black-friday-deals-2026",
-      "KevinKaul/black-friday-deals-2026",
-      "thuongtin/awesome-bfcm-2026",
-      "labex-labs/black-friday-cyber-monday-deals",
-      "longseespace/mac-black-friday",
-      "tushargugnani/awesome-black-friday-for-developers",
-      "thephux/awesome-ios-black-friday",
-      "carmentune/best-black-friday-saas-deals",
-      "tubeagentkit/awesome-black-friday-ai-deals",
-      "refinism-B/Awesome-Black-Friday-2026-zh",
-      "s1ntoneli/Awesome-Black-Friday-Cyber-Monday-for-Mac-Apps",
-      "meSingh/awesome-black-friday-dev-deals",
-      "nick-choudhary/dealsdrop",
-      "gostudio-ai/curated-black-friday-cyber-monday-deals"
-    ],
-    "id": "screensagepro",
-    "category": "Photo, Video & Audio",
-    "subcategory": "Screen Recording",
-    "platforms": [
-      "mac"
-    ],
-    "pricing": "one-time",
-    "description": "Mac screen recorder and editor for demos, with auto cursor zoom and camera layouts.",
-    "headline": "Up to 53% off, lifetime $449 → $209.90"
-  },
-  {
     "name": "Scrollsequence",
     "url": "https://beta.scrollsequence.com/black-friday-cyber-monday-deals",
     "deal": "50% off · Expires: 2026-12-31 · Live: 50% off all plans with code BFCM2026, Nov 24 to Dec 31, 2026.",
@@ -26927,27 +26477,6 @@
     "headline": "50% off lifetime, $24.99 → $12.99"
   },
   {
-    "name": "SmartHost",
-    "url": "https://lowendtalk.com/discussion/224205",
-    "deal": "Code BF2026-LLRF · Price: $10.95/year · Expires: 2026-12-15 · Editor's pick in the hfip VPS guide. 1 vCPU, 1 GB RAM, 10 GB NVMe, 1 TB transfer, 30+ locations, IPv4 + IPv6. Free doubling by commenting in the offer thread. Renews at the same…",
-    "codes": [
-      "BF2026-LLRF"
-    ],
-    "ends": "2026-12-15",
-    "sources": [
-      "thuongtin/awesome-bfcm-2026"
-    ],
-    "id": "smarthost",
-    "category": "Hosting & Cloud",
-    "subcategory": "VPS & Cloud Servers",
-    "platforms": [
-      "web"
-    ],
-    "pricing": "subscription",
-    "description": "Budget VPS hosting.",
-    "headline": "Code BF2026-LLRF"
-  },
-  {
     "name": "Smartlead",
     "url": "https://smartlead.ai/",
     "deal": "50% off your first month on any plan for new sign-ups.",
@@ -27168,32 +26697,6 @@
     ],
     "pricing": "subscription",
     "description": "Social media scheduling and analytics."
-  },
-  {
-    "name": "Social9",
-    "url": "https://social9.com/blog/black-friday-deals",
-    "deal": "30% OFF paid plans with code BF2026 · 2026-12-15",
-    "codes": [
-      "BF2026"
-    ],
-    "ends": "2026-12-15",
-    "discount": 30,
-    "sources": [
-      "danmindru/rare-big-deal",
-      "twf-nikhila/Awesome-Black-Friday-Cyber-Monday-deals",
-      "dqhieu/black-friday-deals",
-      "thuongtin/awesome-bfcm-2026",
-      "gostudio-ai/curated-black-friday-cyber-monday-deals"
-    ],
-    "id": "social9",
-    "category": "Marketing & Sales",
-    "subcategory": "Social Media",
-    "platforms": [
-      "web"
-    ],
-    "pricing": "subscription",
-    "description": "AI social media scheduler that drafts and publishes posts across 11 networks.",
-    "headline": "30% off paid plans"
   },
   {
     "name": "SocialBee",
@@ -27967,35 +27470,6 @@
     "headline": "80% OFF Lifetime Pro ($9.99 → $1.99)"
   },
   {
-    "name": "SSOJet",
-    "url": "https://ssojet.com/blog/black-friday-deals",
-    "deal": "20% OFF with code BF2026 · 2026-12-15",
-    "codes": [
-      "BF2026"
-    ],
-    "ends": "2026-12-15",
-    "discount": 20,
-    "sources": [
-      "danmindru/rare-big-deal",
-      "twf-nikhila/Awesome-Black-Friday-Cyber-Monday-deals",
-      "Pimjo/black-friday-deals",
-      "dqhieu/black-friday-deals",
-      "thuongtin/awesome-bfcm-2026",
-      "meSingh/awesome-black-friday-dev-deals",
-      "nick-choudhary/dealsdrop",
-      "gostudio-ai/curated-black-friday-cyber-monday-deals"
-    ],
-    "id": "ssojet",
-    "category": "Developer Tools",
-    "subcategory": "Backend, APIs & Infra",
-    "platforms": [
-      "web"
-    ],
-    "pricing": "subscription",
-    "description": "Adds SAML, OIDC and SCIM single sign-on to B2B apps.",
-    "headline": "20% off"
-  },
-  {
     "name": "StableHost",
     "url": "https://promos.stablehost.com/",
     "deal": "All-in-One Business Starter Bundle: $19.99/mo for 6 months or $199.99 for the first year",
@@ -28552,33 +28026,6 @@
     "pricing": "one-time",
     "description": "Hosted workspace for building and running teams of AI agents.",
     "headline": "Lifetime access from $69"
-  },
-  {
-    "name": "Super Monitoring",
-    "url": "https://www.supermonitoring.com/",
-    "deal": "50% off, one time. For new customers only. Nov 27 to Dec 15",
-    "codes": [
-      "SUPERBLACK26"
-    ],
-    "ends": "2026-12-15",
-    "discount": 50,
-    "newCustomersOnly": true,
-    "upcoming": true,
-    "sources": [
-      "trungdq88/Awesome-Black-Friday-Cyber-Monday",
-      "thuongtin/awesome-bfcm-2026",
-      "refinism-B/Awesome-Black-Friday-2026-zh",
-      "https://www.engagebay.com/blog/black-friday-saas-deals/"
-    ],
-    "headline": "50% off one time for new customers",
-    "id": "supermonitoring",
-    "category": "Developer Tools",
-    "subcategory": "Monitoring & Analytics",
-    "platforms": [
-      "web"
-    ],
-    "pricing": "subscription",
-    "description": "Website uptime and performance monitoring."
   },
   {
     "name": "SuperDev Pro",
@@ -29847,48 +29294,6 @@
     "description": ".NET and AI courses for developers."
   },
   {
-    "name": "ThemeAtelier",
-    "url": "https://themeatelier.net/",
-    "deal": "40% OFF yearly / 60% OFF lifetime (Nov 6 – Dec 15)",
-    "codes": [],
-    "ends": "2026-12-15",
-    "discount": 60,
-    "sources": [
-      "Shashankt255/black-friday-deals-2026",
-      "KevinKaul/black-friday-deals-2026",
-      "thuongtin/awesome-bfcm-2026"
-    ],
-    "id": "themeatelier",
-    "category": "Websites & E-commerce",
-    "subcategory": "WordPress Themes & Plugins",
-    "platforms": [
-      "wordpress"
-    ],
-    "pricing": "subscription",
-    "description": "Premium WordPress plugins and themes.",
-    "headline": "40% off yearly, 60% off lifetime"
-  },
-  {
-    "name": "ThemeDev",
-    "url": "https://themedev.net/coupon/",
-    "deal": "Up to 85% off ThemeDev plugins and bundles, including Next3 Offload (from $62), NextCRM (from $149) and Evental, applied automatically. Nov 3 to Dec 15",
-    "codes": [],
-    "ends": "2026-12-15",
-    "discount": 85,
-    "sources": [
-      "https://wppool.dev/best-wordpress-black-friday-cyber-monday-deals/"
-    ],
-    "headline": "Up to 85% off plugins and bundles",
-    "id": "themedev",
-    "category": "Websites & E-commerce",
-    "subcategory": "WordPress Themes & Plugins",
-    "platforms": [
-      "wordpress"
-    ],
-    "pricing": "subscription",
-    "description": "WordPress plugins including media offload and CRM tools."
-  },
-  {
     "name": "ThemeWinter",
     "url": "https://themewinter.com/deals/",
     "deal": "Up to 85% off ThemeWinter plugins; Eventin, Pointics, Optiontics and WPCafe up to 70% off, applied automatically. Oct 25 to Dec 27",
@@ -30481,28 +29886,6 @@
     "description": "Blender rigging and animation courses."
   },
   {
-    "name": "Toolnotch",
-    "url": "https://toolnotch.app/pricing",
-    "deal": "Lifetime $4.99 (regular $9.99), code BOLTAIBF · Price: $4.99 (was $9.99) · Expires: 2026-12-15 · Turns the MacBook notch into a live island. One-time, all future tools included. macOS 15+.",
-    "codes": [
-      "BOLTAIBF"
-    ],
-    "ends": "2026-12-15",
-    "sources": [
-      "thuongtin/awesome-bfcm-2026",
-      "longseespace/mac-black-friday"
-    ],
-    "id": "toolnotch",
-    "category": "Mac & Desktop Utilities",
-    "subcategory": "Menu Bar & Dock",
-    "platforms": [
-      "mac"
-    ],
-    "pricing": "one-time",
-    "description": "Turns the MacBook notch into a live island of tools.",
-    "headline": "Lifetime $9.99 → $4.99"
-  },
-  {
     "name": "Top Developer Academy",
     "url": "https://topdeveloperacademy.com/certified-professional-for-software-architecture-foundational-level-training-cpsa-f?fpr=javarevisited",
     "deal": "Top Developer Academy (iSAQB® CPSA-F) · 20% OFF",
@@ -31056,50 +30439,6 @@
     "headline": "2 months free on yearly billing"
   },
   {
-    "name": "TypingMind",
-    "url": "https://www.typingmind.com/?utm_source=mrsbf",
-    "deal": "60% off Lifetime Premium · BLACKFRIDAY2026 · Nov 2 – Dec 15",
-    "codes": [
-      "BLACKFRIDAY2026"
-    ],
-    "ends": "2026-12-15",
-    "discount": 60,
-    "sources": [
-      "trungdq88/Awesome-Black-Friday-Cyber-Monday",
-      "mRs-/Black-Friday-Deals",
-      "danmindru/rare-big-deal",
-      "twf-nikhila/Awesome-Black-Friday-Cyber-Monday-deals",
-      "Pimjo/black-friday-deals",
-      "dqhieu/black-friday-deals",
-      "sprfrkr/awesome-black-friday-for-developers",
-      "Shashankt255/black-friday-deals-2026",
-      "KevinKaul/black-friday-deals-2026",
-      "thuongtin/awesome-bfcm-2026",
-      "labex-labs/black-friday-cyber-monday-deals",
-      "longseespace/mac-black-friday",
-      "tushargugnani/awesome-black-friday-for-developers",
-      "carmentune/best-black-friday-saas-deals",
-      "Somi-AI/black-friday-deals",
-      "imrishit98/Black-Friday-and-Cyber-Monday-Deals",
-      "kacperszurek/blackfriday",
-      "refinism-B/Awesome-Black-Friday-2026-zh",
-      "s1ntoneli/Awesome-Black-Friday-Cyber-Monday-for-Mac-Apps",
-      "meSingh/awesome-black-friday-dev-deals",
-      "nick-choudhary/dealsdrop",
-      "gostudio-ai/curated-black-friday-cyber-monday-deals",
-      "hehachris/awesome-black-friday-for-vibe-coders"
-    ],
-    "id": "typingmind",
-    "category": "AI Tools",
-    "subcategory": "Chat & Assistants",
-    "platforms": [
-      "web"
-    ],
-    "pricing": "one-time",
-    "description": "Chat interface for ChatGPT, Gemini and other models using your own API keys.",
-    "headline": "60% off lifetime Premium"
-  },
-  {
     "name": "Ubersuggest",
     "url": "https://neilpatel.com/ubersuggest/",
     "deal": "Lifetime plan 25% cheaper than last Black Friday, pay once",
@@ -31604,39 +30943,6 @@
     "pricing": "one-time",
     "description": "Interview playbooks for PM, AI engineer and data science roles.",
     "headline": "30% OFF with code BF30"
-  },
-  {
-    "name": "Vantagepoint",
-    "url": "https://vantagepoint.enciphers.com/",
-    "deal": "70% off on all hacking labs and certifications · Nov 2 – Dec 15",
-    "codes": [],
-    "ends": "2026-12-15",
-    "discount": 70,
-    "sources": [
-      "mRs-/Black-Friday-Deals",
-      "danmindru/rare-big-deal",
-      "twf-nikhila/Awesome-Black-Friday-Cyber-Monday-deals",
-      "Pimjo/black-friday-deals",
-      "dqhieu/black-friday-deals",
-      "v3nomtech/infosec-cert-black-friday-2026",
-      "sprfrkr/awesome-black-friday-for-developers",
-      "Shashankt255/black-friday-deals-2026",
-      "KevinKaul/black-friday-deals-2026",
-      "thuongtin/awesome-bfcm-2026",
-      "tushargugnani/awesome-black-friday-for-developers",
-      "ps-lo/InfoSec-and-Tech-Black-Friday",
-      "Dutchosintguy/osint-black-friday-2026",
-      "gostudio-ai/curated-black-friday-cyber-monday-deals"
-    ],
-    "id": "vantagepoint",
-    "category": "Learning",
-    "subcategory": "Cybersecurity Certs & Training",
-    "platforms": [
-      "web"
-    ],
-    "pricing": "subscription",
-    "description": "Pentesting labs and certifications for web, mobile, cloud and red teaming.",
-    "headline": "70% off hacking labs and certifications"
   },
   {
     "name": "Vanto Pro Lifetime",
@@ -32960,42 +32266,6 @@
     "headline": "Free cybersecurity tabletop exercise"
   },
   {
-    "name": "Wovo",
-    "url": "https://wovo.one/?ref=mrs2026#pricing",
-    "deal": "50% off Pro and Max yearly: Pro $144 → $72/yr ($6/mo), Max $348 → $174/yr ($14.50/mo) · Applied automatically at checkout, no coupon code. Price locked for the subscription. New and existing users. Pro up to 5 computers; Max up to 20 computers + on-demand GitHub runners. · until Dec 15",
-    "codes": [],
-    "ends": "2026-12-15",
-    "discount": 50,
-    "sources": [
-      "mRs-/Black-Friday-Deals",
-      "danmindru/rare-big-deal",
-      "twf-nikhila/Awesome-Black-Friday-Cyber-Monday-deals",
-      "Pimjo/black-friday-deals",
-      "dqhieu/black-friday-deals",
-      "Shashankt255/black-friday-deals-2026",
-      "KevinKaul/black-friday-deals-2026",
-      "thuongtin/awesome-bfcm-2026",
-      "labex-labs/black-friday-cyber-monday-deals",
-      "carmentune/best-black-friday-saas-deals",
-      "Somi-AI/black-friday-deals",
-      "s1ntoneli/Awesome-Black-Friday-Cyber-Monday-for-Mac-Apps",
-      "nick-choudhary/dealsdrop",
-      "gostudio-ai/curated-black-friday-cyber-monday-deals",
-      "hehachris/awesome-black-friday-for-vibe-coders"
-    ],
-    "id": "wovo",
-    "category": "AI Tools",
-    "subcategory": "Automation & Workflows",
-    "platforms": [
-      "mac",
-      "windows",
-      "linux"
-    ],
-    "pricing": "subscription",
-    "description": "MCP server that lets an AI agent act across all your computers.",
-    "headline": "50% off yearly, Pro $144 → $72/yr"
-  },
-  {
     "name": "WP Films",
     "url": "https://wpfilm.com/shop/",
     "deal": "50% off original prices across the store",
@@ -33853,28 +33123,6 @@
     "pricing": "subscription",
     "description": "Budget VPS hosting billed yearly.",
     "headline": "VPS from $12.90/year"
-  },
-  {
-    "name": "Zmina",
-    "url": "https://zmina.app/",
-    "deal": "40% off Zmina lifetime license with code BF2026, until Dec 15. · Code: BF2026 · Ends: Dec 15",
-    "codes": [
-      "BF2026"
-    ],
-    "ends": "2026-12-15",
-    "discount": 40,
-    "sources": [
-      "nick-choudhary/dealsdrop"
-    ],
-    "id": "zmina",
-    "category": "Mac & Desktop Utilities",
-    "subcategory": "Files, Storage & System",
-    "platforms": [
-      "mac"
-    ],
-    "pricing": "one-time",
-    "description": "Utility app for Mac.",
-    "headline": "40% off Zmina lifetime license with code BF2026, until Dec 15."
   },
   {
     "name": "Zoho CRM",

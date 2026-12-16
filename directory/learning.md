@@ -2,11 +2,11 @@
 
 [All categories](../README.md) · [Browse on the website](https://bf26-deals.pages.dev/c/learning/) · [Suggest a deal](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/new?template=deal.yml)
 
-**132 live deals**, 50 with promo codes. Biggest discounts first. Last built 2026-12-15.
+**131 live deals**, 50 with promo codes. Biggest discounts first. Last built 2026-12-16.
 
 - [Online Course Platforms](#online-course-platforms) (32)
 - [Programming & Tech](#programming--tech) (32)
-- [Cybersecurity Certs & Training](#cybersecurity-certs--training) (30)
+- [Cybersecurity Certs & Training](#cybersecurity-certs--training) (29)
 - [Cloud & DevOps Certs](#cloud--devops-certs) (6)
 - [Languages](#languages) (5)
 - [Books & Ebooks](#books--ebooks) (20)
@@ -91,7 +91,6 @@
 | Product | What it is | Offer | Code | Ends | |
 |---|---|---|---|---|---|
 | <img src="https://www.google.com/s2/favicons?domain=blackweek.sekurak.pl&sz=32" width="16" height="16" alt=""> [Sekurak](https://blackweek.sekurak.pl/) | Polish security courses and training. | 20% to 80% off courses and training |  |  | [details](https://bf26-deals.pages.dev/deal/sekurak/) |
-| <img src="https://www.google.com/s2/favicons?domain=vantagepoint.enciphers.com&sz=32" width="16" height="16" alt=""> [Vantagepoint](https://vantagepoint.enciphers.com/) | Pentesting labs and certifications for web, mobile, cloud and red teaming. | 70% off hacking labs and certifications |  | Dec 15 | [details](https://bf26-deals.pages.dev/deal/vantagepoint/) |
 | <img src="https://www.google.com/s2/favicons?domain=letsdefend.io&sz=32" width="16" height="16" alt=""> [LetsDefend](https://letsdefend.io/) | Blue team training platform with SOC analyst labs. | 55% off annual VIP, 444.99 PLN → 200.25 PLN | `BLCKFRDY55` |  | [details](https://bf26-deals.pages.dev/deal/letsdefend/) |
 | <img src="https://www.google.com/s2/favicons?domain=appsec.training&sz=32" width="16" height="16" alt=""> [AppSec.training](https://appsec.training) | Online training in application security, DevSecOps and secure development. | 50% off | `BLACKFRIDAY` |  | [details](https://bf26-deals.pages.dev/deal/appsectraining/) |
 | <img src="https://www.google.com/s2/favicons?domain=truecyber.world&sz=32" width="16" height="16" alt=""> [TrueCyber Red Team training](https://truecyber.world/training/red-synopsis.me) | Red team training course with lifetime access. | 50% off lifetime red team training with the next update |  |  | [details](https://bf26-deals.pages.dev/deal/truecyberredteamtraining/) |
