@@ -2,11 +2,11 @@
 
 <a href="https://deals.gostudio.ai"><img src="assets/brand/gostudio-logo.jpg" width="320" alt="GoStudio.ai"></a>
 
-# Curated Black Friday & Cyber Monday Deals 2026
+# Awesome Curated SaaS Deals 2026: Black Friday, Cyber Monday & Holiday Deals
 
 Hand-checked Black Friday, Cyber Monday & holiday deals on SaaS, AI tools, Mac apps, developer tools, design assets and courses
 
-<!-- stats:start -->🔥 <b>802 deals listed</b> · Updated Dec 16, 2026<!-- stats:end -->
+<!-- stats:start -->🔥 <b>803 deals listed</b> · Updated Dec 16, 2026<!-- stats:end -->
 
 🔎 **[Browse & filter every deal on deals.gostudio.ai](https://deals.gostudio.ai/black-friday-deals)** · ✍️ **[Submit your deal](https://deals.gostudio.ai/submit)**
 
@@ -33,7 +33,7 @@ Curated by **[GoStudio.ai](https://www.gostudio.ai/?utm_source=github&utm_medium
 * 📣 [Marketing, Social & Lead Gen](#-marketing-social--lead-gen) (65) - Social media, lead finding & outreach, email marketing, launch directories
 * 🔍 [SEO & AI Search Visibility](#-seo--ai-search-visibility) (28) - SEO, backlinks, rankings, getting recommended by ChatGPT & co.
 * 🌐 [Website Builders, No-Code & WordPress](#-website-builders-no-code--wordpress) (21) - Site builders, no-code & vibe-coding tools, WordPress themes & plugins
-* ✅ [Productivity, Notes & Focus](#-productivity-notes--focus) (74) - Notes, tasks, time tracking, focus & blocking, journaling, email
+* ✅ [Productivity, Notes & Focus](#-productivity-notes--focus) (75) - Notes, tasks, time tracking, focus & blocking, journaling, email
 * 💼 [Business, Finance & Operations](#-business-finance--operations) (64) - Invoicing, expenses, customer feedback & support, e-signature, team admin
 * 🧑‍💻 [Developer Tools](#%E2%80%8D-developer-tools) (83) - Git, databases, APIs, debugging, testing, deploys, servers, monitoring
 * 🧱 [Boilerplates & Starter Kits](#-boilerplates--starter-kits) (20) - Code templates & components to ship a SaaS or app faster
@@ -113,7 +113,7 @@ _AI chat apps, writing & rewriting, knowledge assistants, resumes_
 - **[Transync AI](https://www.transyncai.com/black-friday/?utm_source=gostudio-curated-deals&utm_medium=github&utm_campaign=bfcm2026)**: **22% OFF** Personal Premium annual ($89.90 → $69.90) · auto-applied · 🗓 ~~Nov 24, 2026 - Dec 1, 2026~~<br>Real-time AI translation for meetings, with bilingual subtitles and voice in 60 languages
 - **[Screenpipe](https://screenpipe.com/black-friday?utm_source=gostudio-curated-deals&utm_medium=github&utm_campaign=bfcm2026)**: **20% OFF** first year of annual plans (Basic $250 → $200, Business $500 → $400/seat) · no code needed · 🗓 ~~Nov 25, 2026 - Nov 30, 2026~~<br>Local screen and audio capture turned into searchable memory and reusable workflows for Claude, Codex and Cursor, on macOS, Windows and Linux
 - **[Orwellix](https://orwellix.com/lifetime-deal?utm_source=gostudio-curated-deals&utm_medium=github&utm_campaign=bfcm2026)**: ♾️ **Lifetime plan $249 once** (Premium is normally $468/year) · auto-applied · only 300 deals · 🗓 🟢 Nov 12, 2026 - Dec 31, 2026<br>AI writing editor where an agent edits your whole document in place and you accept or reject every change
-- **[Outlier](https://outlier.host/pricing/?utm_source=gostudio-curated-deals&utm_medium=github&utm_campaign=bfcm2026)**: ♾️ **$16.99 one-time** through Dec 2 (then $39) · auto-applied, no code · 🗓 ~~Nov 13, 2026 - Dec 2, 2026~~<br>Runs open AI models on your own Mac, even offline; chats stay on your Mac unless you use web search or Research. Chat plus a coding agent for your own codebase · free to start
+- **[Outlier](https://outlier.host/pricing/?utm_source=github&utm_medium=deal-list&utm_campaign=holiday-2026)**: 💸 ♾️ **50% off with code `HOLIDAY`, ends 31 Dec** · $39 one-time · 🗓 🟢 Dec 6, 2026 - Dec 31, 2026<br>Runs open AI models on your own Mac, even offline; chats stay on your Mac unless you use web search or Research. Chat plus a coding agent for your own codebase · free to start
 
 <sub>[↑ Back to contents](#-contents)</sub>
 
@@ -196,7 +196,7 @@ _Video editing, AI video & music, screen recording, captions, transcription_
 - **[Oil Studio](https://studio.oiloil.org/en/?utm_source=gostudio-curated-deals&utm_medium=github&utm_campaign=bfcm2026)**: ♾️ **20% OFF** one-time purchase for 2 Macs ($39 → $31.20) · code `BFCM2026` · 🗓 ~~Nov 20, 2026 - Dec 2, 2026~~<br>Native Apple Silicon screen recorder and video editor with click auto-zoom, on-device transcript cutting and a CLI + Agent Skill for Claude Code / Codex
 - **[Mockvid](https://mockvid.com/?utm_source=gostudio-curated-deals&utm_medium=github&utm_campaign=bfcm2026)**: **20% OFF** first year of Studio ($49 → $39.20/yr) · auto-applied · 🗓 ~~Nov 23, 2026 - Dec 1, 2026~~<br>Paste a URL and get a 3D animated mockup video of your website on laptop and phone
 - **[MultiTrim](https://multitrim.app?utm_source=gostudio-curated-deals&utm_medium=github&utm_campaign=bfcm2026)**: ♾️ Pro **€4.99** one-time on the Mac App Store (regular €9.99; lowest price in the previous 30 days €4.99) · no code, auto-applied · local prices vary · 🗓 ~~Nov 27, 2026 - Nov 30, 2026~~<br>Mac app that trims leading and trailing silence from whole folders of audio (MP3, WAV, FLAC, AIFF, AAC/ALAC, Ogg) without re-encoding · free for single files
-- **[Crisp](https://crispvideo.app/pricing/?utm_source=gostudio-curated-deals&utm_medium=github&utm_campaign=bfcm2026)**: ♾️ **$9.99 one-time** through Dec 2 (then $29) · auto-applied, no code · 🗓 ~~Nov 13, 2026 - Dec 2, 2026~~<br>Restores, denoises and upscales old video up to 4K on your own Mac or Windows PC, offline, with a timeline editor · free version available
+- **[Crisp](https://crispvideo.app/pricing/?utm_source=github&utm_medium=deal-list&utm_campaign=holiday-2026)**: 💸 ♾️ **50% off with code `HOLIDAY`, ends 31 Dec** · $29 one-time · 🗓 🟢 Dec 6, 2026 - Dec 31, 2026<br>Restores, denoises and upscales old video up to 4K on your own Mac or Windows PC, offline, with a timeline editor · free version available
 - **[Recut](https://getrecut.com/?utm_source=gostudio-curated-deals&utm_medium=github&utm_campaign=bfcm2026)**: ♾️ **$50 OFF**, one-time purchase ($149 → $99) · auto-applied · 🗓 ~~Nov 12, 2026 - Dec 4, 2026~~<br>Removes silence from videos and podcasts automatically and exports to Premiere, Resolve and Final Cut Pro (Mac, Windows, Linux)
 
 <sub>[↑ Back to contents](#-contents)</sub>
@@ -398,7 +398,7 @@ _SEO, backlinks, rankings, getting recommended by ChatGPT & co._
 - **[GrackerAI](https://gracker.ai/blog/black-friday-deals?utm_source=gostudio-curated-deals&utm_medium=github&utm_campaign=bfcm2026)**: **20% OFF** · code `BF2026` · Individual $99/mo → $79.20/mo · 🗓 ~~Nov 11, 2026 - Dec 15, 2026~~<br>AI search visibility (AEO and GEO) for cybersecurity and B2B SaaS
 - **[Vaneform](https://vaneform.com/pricing?utm_source=gostudio-curated-deals&utm_medium=github&utm_campaign=bfcm2026)**: **20% OFF** first year of Pro Annual ($99 → $79) · code `VFBF2026` (auto-applied) · 🗓 ~~Nov 24, 2026 - Nov 30, 2026~~<br>Website traffic checker for any domain: monthly visits, traffic sources, countries, ranking keywords and backlinks, with an API and MCP server
 - **[List My Site](https://listmy.site/?utm_source=gostudio-curated-deals&utm_medium=github&utm_campaign=bfcm2026)**: **6% OFF** the 100+ directories plan ($169 → $159) · code `GETCITED10` · 🗓 ~~Nov 25, 2026 - Nov 30, 2026~~<br>Manual submission of your SaaS to 100+ high-authority directories for backlinks, Domain Rating and AI visibility
-- **[Check Engine SEO](https://checkengineseo.com/pricing/?utm_source=gostudio-curated-deals&utm_medium=github&utm_campaign=bfcm2026)**: ♾️ **$19.99 one-time** through Dec 2 (then $39) · auto-applied, no code · 🗓 ~~Nov 13, 2026 - Dec 2, 2026~~<br>Desktop SEO audit for Mac and Windows: 99 checks, including whether AI crawlers like GPTBot can read your site, ranked into a fix plan · free version available
+- **[Check Engine SEO](https://checkengineseo.com/pricing/?utm_source=github&utm_medium=deal-list&utm_campaign=holiday-2026)**: 💸 ♾️ **50% off with code `HOLIDAY`, ends 31 Dec** · $39 one-time · 🗓 🟢 Dec 6, 2026 - Dec 31, 2026<br>Desktop SEO audit for Mac and Windows: 99 checks, including whether AI crawlers like GPTBot can read your site, ranked into a fix plan · free version available
 
 <sub>[↑ Back to contents](#-contents)</sub>
 
@@ -508,6 +508,7 @@ _Notes, tasks, time tracking, focus & blocking, journaling, email_
 - **[Roost](https://roostmail.app/black-friday?utm_source=gostudio-curated-deals&utm_medium=github&utm_campaign=bfcm2026)**: ♾️ **14% OFF** Lifetime ($29 → $25, 3 Macs, every future update) · auto-applied, no code · 🗓 ~~Nov 27, 2026 - Dec 1, 2026~~<br>Native Mac mail app for many inboxes: several Gmails, Outlook, iCloud, Zoho, Yandex and any IMAP in one keyboard-first window, with mail kept on your Mac
 - **[DoMyWork](https://domywork.ai/bf2026/?utm_source=gostudio-curated-deals&utm_medium=github&utm_campaign=bfcm2026)**: **First 3 months free** for new companies, all features and unlimited agents · no card, no code needed · 🗓 ~~Nov 26, 2026 - Nov 30, 2026~~<br>Workspace with databases, docs, tasks and dashboards, where your team and AI agents work together
 - **[Caddy Docs](https://apps.apple.com/us/app/caddy-docs/id6802867430?mt=12&utm_source=gostudio-curated-deals&utm_medium=github&utm_campaign=bfcm2026)**: ♾️ **Black Friday price $12.99** one-time on the Mac App Store · no code needed · 🗓 ~~Nov 25, 2026 - Dec 1, 2026~~<br>Colorful tabs at the edge of your Mac hold each project's files, PDFs and notebook, with animated desktop pets living on them
+- **[Taskade Genesis](https://www.taskade.com/pricing?utm_source=gostudio-curated-deals&utm_medium=github&utm_campaign=bfcm2026)**: **30% OFF** the first year of a yearly plan · code `CYBER` · new subscribers only · Pro from $10/mo billed yearly ($120 before code) · 🗓 🟢 Dec 3, 2026 - Dec 31, 2026<br>Taskade Genesis turns one prompt into a working app; Taskade EVE runs agents, automations and projects in one workspace
 
 <sub>[↑ Back to contents](#-contents)</sub>
 
@@ -667,7 +668,7 @@ _Git, databases, APIs, debugging, testing, deploys, servers, monitoring_
 - **[Talking Avatar](https://talking-avatar.dev/black-friday?utm_source=gostudio-curated-deals&utm_medium=github&utm_campaign=bfcm2026)**: **2x credits**: your next top-up is matched up to $100 (pay $100, get $200 of credits) · code `LAUNCH2X` · 🗓 ~~Nov 17, 2026 - Dec 4, 2026~~<br>Real-time photorealistic AI avatars and no-code AI voice agents, from $0.02/min
 - **[Social Fetch](https://socialfetch.dev/black-friday?utm_source=gostudio-curated-deals&utm_medium=github&utm_campaign=bfcm2026)**: **Double credits** on every plan (first month on monthly, first 3 months on annual) · auto-applied, no code · new plans only · 🗓 ~~Nov 19, 2026 - Dec 1, 2026~~<br>REST API and hosted MCP server for public social data as JSON from TikTok, Instagram, YouTube, X, Reddit, LinkedIn and more
 - **[Termalin](https://termal.in/pricing/?utm_source=gostudio-curated-deals&utm_medium=github&utm_campaign=bfcm2026)**: **16 months for the price of 12** on yearly Pro ($96, $8 → $6/mo) + 100 GB cloud storage · auto-applied · 🗓 ~~Nov 23, 2026 - Dec 1, 2026~~<br>SSH, SFTP and RDP client for Windows, macOS, Linux and iOS that also lets ChatGPT and Claude run commands on your servers without SSH keys
-- **[12happy](https://www.12hpy.com/deals/black-friday?utm_source=gostudio-curated-deals&utm_medium=github&utm_campaign=bfcm2026)**: **3 months of Pro free** (normally $15/mo) · code `BLACKFRIDAY` · no card · first 100 accounts · 🗓 ~~Nov 22, 2026 - Dec 1, 2026~~<br>Uptime monitoring and status pages for websites, APIs and cron jobs · free plan available
+- **[12happy](https://www.12hpy.com/deals/holiday?ref=gostudio&utm_source=gostudio-curated-deals&utm_medium=github&utm_campaign=bfcm2026)**: **40% OFF** the first year of Pro, billed yearly ($144 → $86.40, then $144 a year) · code `HAPPY40` · start the 14-day Pro trial, choose yearly, enter the code at checkout · 🗓 🟢 Dec 4, 2026 - Dec 31, 2026<br>Uptime monitoring and status pages for websites, APIs and cron jobs · free plan available
 - **[Beam](https://www.beam.cloud/pricing?utm_source=gostudio-curated-deals&utm_medium=github&utm_campaign=bfcm2026)**: **2x credits**: credit purchases matched 1:1, up to $100 free (buy $20, get $20) · auto-applied · new and existing accounts · 🗓 ~~Nov 27, 2026 - Nov 30, 2026~~<br>Serverless GPUs, sandboxes and VMs for AI apps and agents, billed by usage
 
 <sub>[↑ Back to contents](#-contents)</sub>
@@ -868,7 +869,7 @@ _Fitness, nutrition, travel, home & personal apps_
 - **[The NerveWindow Library](https://nervewindow.com/library/?utm_source=gostudio-curated-deals&utm_medium=github&utm_campaign=bfcm2026)**: 💸 ♾️ **80% OFF** lifetime · $477 → $97, no code needed · 🗓 ~~Nov 16, 2026 - Dec 1, 2026~~<br>Every app and card deck by Alex Zah in one account: 25 apps and card decks on phone and computer for hard moments, like a tense evening or a difficult talk with a partner · [Details on GoStudio Deals](https://deals.gostudio.ai/deals/nervewindow-library)
 - **[Video Wall Live](https://www.videowalllive.com/blackfriday?utm_source=gostudio-curated-deals&utm_medium=github&utm_campaign=bfcm2026)**: 💸 **60% OFF** ($4.99 → $1.99 per camera/month) for new sign-ups · no code needed · 🗓 ~~Nov 2, 2026 - Nov 30, 2026~~<br>Multi-camera live view for Ring that turns your TV or computer into a camera wall (Apple TV, Fire TV, Google TV, Roku, Mac, Windows, web) · [Details on GoStudio Deals](https://deals.gostudio.ai/deals/video-wall-live)
 - **[PepFlow](https://pepflow.app/download?utm_source=gostudio-curated-deals&utm_medium=github&utm_campaign=bfcm2026)**: 💸 **50% OFF** the first year of the annual plan · $29.99 → $14.99 USD · auto-applied in the app, no code needed · 🗓 ~~Nov 20, 2026 - Dec 1, 2026~~<br>Track your peptide routine with dose history, flexible schedules, and reminders · [Details on GoStudio Deals](https://deals.gostudio.ai/deals/pepflow)
-- **[3DRoomDesign.ai](https://3droomdesign.ai/pricing?utm_source=gostudio-curated-deals&utm_medium=github&utm_campaign=bfcm2026)**: **50% bonus credits** on one-time packs · up to 300 extra credits in the first month for new subscribers · auto-applied · 🗓 ~~Nov 17, 2026 - Nov 27, 2026~~<br>AI home and interior design web app: draw floor plans, turn them into 3D and visualize rooms · [Details on GoStudio Deals](https://deals.gostudio.ai/deals/3droomdesign-ai)
+- **[3DRoomDesign.ai](https://3droomdesign.ai/pricing?utm_source=gostudio-curated-deals&utm_medium=github&utm_campaign=christmas2026)**: **20% OFF** the first month for first-time subscribers and **10% OFF** the first eligible credit pack during the sale (excludes Lite, one per account) · auto-applied · 🗓 🟢 Dec 15, 2026 - Dec 27, 2026<br>AI home and interior design web app: draw floor plans, turn them into 3D and visualize rooms · [Details on GoStudio Deals](https://deals.gostudio.ai/deals/3droomdesign-ai)
 - **[Jubs](https://www.tryjubs.com/black-friday?utm_source=gostudio-curated-deals&utm_medium=github&utm_campaign=bfcm2026)**: ♾️ **33% OFF** one-time Premium ($2.99 → $1.99 USD) · automatic in-app discount, no code · 🗓 ~~Nov 27, 2026 - Nov 30, 2026~~<br>Animated holiday widgets for iPhone and iPad Home Screen and StandBy: snow globes, glowing pumpkins and festive scenes · [Details on GoStudio Deals](https://deals.gostudio.ai/deals/jubs)
 - **[intropi](https://intropi.app?utm_source=gostudio-curated-deals&utm_medium=github&utm_campaign=bfcm2026)**: ♾️ **Premium Lifetime for $89.99 once** · Visit https://intropi.app/black-friday and open the app menu → Go Premium → Lifetime → Start Premium · 🗓 🟢 See deal page<br>Self-hypnosis for the nights work follows you to bed and the habits you wake up wanting to change. · [Details on GoStudio Deals](https://deals.gostudio.ai/deals/intropi)
 - **[Domenu](https://domenu.kalifi.ai/recipe-app-no-subscription/?utm_source=gostudio-curated-deals&utm_medium=github&utm_campaign=bfcm2026)**: 💸 ♾️ **96% OFF** Lifetime ($24.99 → $0.99) · auto-applied in the app · 🗓 ~~Nov 24, 2026 - Nov 30, 2026~~<br>Offline-first recipe keeper, weekly meal planner and grocery list for iPhone, iPad and Apple Watch, with import from Instagram, TikTok, the web and Paprika
@@ -993,8 +994,8 @@ _Free credits, free plans, giveaways_
 
 Listing is free. Pick one:
 
-1. 🔁 **Pull request:** [edit the README](https://github.com/gostudio-ai/Curated-Black-Friday-Cyber-Monday-Deals/edit/main/README.md), add one line at the **end** of the right category, then open a pull request. Pick the category by what the product does.
-2. 📝 **Issue form:** [open a "Submit a deal" issue](https://github.com/gostudio-ai/Curated-Black-Friday-Cyber-Monday-Deals/issues/new?template=submit-deal.yml) and we add it for you.
+1. 🔁 **Pull request:** [edit the README](https://github.com/gostudio-ai/awesome-curated-saas-deals/edit/main/README.md), add one line at the **end** of the right category, then open a pull request. Pick the category by what the product does.
+2. 📝 **Issue form:** [open a "Submit a deal" issue](https://github.com/gostudio-ai/awesome-curated-saas-deals/issues/new?template=submit-deal.yml) and we add it for you.
 3. 🌐 **Website:** submit at [deals.gostudio.ai/submit](https://deals.gostudio.ai/submit). Deals added there are added here too.
 
 <details>

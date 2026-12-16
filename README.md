@@ -125,7 +125,7 @@ Merged from these lists. Thank you to their maintainers and contributors.
 - [OnikurYH/awesome-black-friday-for-creators](https://github.com/OnikurYH/awesome-black-friday-for-creators)
 - Web, X and Reddit research: vendor pages, dated 2026 roundups and posts by the vendors themselves, linked on each deal's page.
 
-15677 rows parsed, 4529 unique deals after merging, 2825 expired and 54 unconfirmed listings removed. Descriptions and headlines are written for this list.
+15678 rows parsed, 4529 unique deals after merging, 2825 expired and 54 unconfirmed listings removed. Descriptions and headlines are written for this list.
 
 ## Rebuild
 
