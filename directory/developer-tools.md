@@ -2,15 +2,15 @@
 
 [All categories](../README.md) · [Browse on the website](https://bf26-deals.pages.dev/c/developer-tools/) · [Suggest a deal](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/new?template=deal.yml)
 
-**46 live deals**, 22 with promo codes. Biggest discounts first. Last built 2026-12-16.
+**44 live deals**, 20 with promo codes. Biggest discounts first. Last built 2026-12-17.
 
 - [Git, CI & DevOps](#git-ci--devops) (4)
 - [Testing & Debugging](#testing--debugging) (7)
 - [Editors & Terminals](#editors--terminals) (4)
 - [Mac Dev Utilities](#mac-dev-utilities) (6)
 - [Boilerplates & Starter Kits](#boilerplates--starter-kits) (8)
-- [Backend, APIs & Infra](#backend-apis--infra) (8)
-- [Monitoring & Analytics](#monitoring--analytics) (4)
+- [Backend, APIs & Infra](#backend-apis--infra) (7)
+- [Monitoring & Analytics](#monitoring--analytics) (3)
 - [More](#more) (5)
 
 ## Git, CI & DevOps
@@ -75,7 +75,6 @@
 | <img src="https://www.google.com/s2/favicons?domain=react-pdf.org&sz=32" width="16" height="16" alt=""> [React PDF](https://react-pdf.org/) | React component library for generating PDF documents. | 50% off dev and org licenses | `BFCM2026` |  | [details](https://bf26-deals.pages.dev/deal/reactpdf/) |
 | <img src="https://www.google.com/s2/favicons?domain=x.com&sz=32" width="16" height="16" alt=""> [ZoomCharts JS](https://x.com/ZoomChartsJS) | Interactive JavaScript charting library. | 50% off your first billing period |  |  | [details](https://bf26-deals.pages.dev/deal/zoomchartsjs/) |
 | <img src="https://www.google.com/s2/favicons?domain=nuntly.com&sz=32" width="16" height="16" alt=""> [Nuntly](https://nuntly.com/black-friday?utm_source=dev.express&utm_medium=github&utm_campaign=black-friday-2026) | Transactional email API for developers with EU hosting. | 40% off the first 12 monthly payments with code BLACKFRIDAY26 | `BLACKFRIDAY26` | Dec 31 | [details](https://bf26-deals.pages.dev/deal/nuntly/) |
-| <img src="https://www.google.com/s2/favicons?domain=proweblook.com&sz=32" width="16" height="16" alt=""> [ProWebLook](https://proweblook.com/black-friday?utm_source=awesome-bfcm&utm_medium=deal-list&utm_campaign=bf2026) | APIs for phone, email and WhatsApp number validation and lookups. | 30% OFF all one-time credit packs & subscriptions with code BFCM2026 (WhatsApp 500… | `BFCM2026` | Dec 16 | [details](https://bf26-deals.pages.dev/deal/proweblook/) |
 | <img src="https://www.google.com/s2/favicons?domain=trueproxies.com&sz=32" width="16" height="16" alt=""> [TrueProxies](https://trueproxies.com/) | Proxy service with plans and prepaid traffic packs. | 25% off plans of $100 or more and up to 30% off traffic packs. |  |  | [details](https://bf26-deals.pages.dev/deal/trueproxies/) |
 | <img src="https://www.google.com/s2/favicons?domain=getmcp.com&sz=32" width="16" height="16" alt=""> [GetMCP](https://getmcp.com/black-friday-2026/) | WordPress plugin that connects a site to AI agents through MCP. | Lifetime license from $79, plus 20% off | `BFCM26LIFETIME` |  | [details](https://bf26-deals.pages.dev/deal/getmcp/) |
 | <img src="https://www.google.com/s2/favicons?domain=partners.dub.co&sz=32" width="16" height="16" alt=""> [Firecrawl](https://partners.dub.co/firecrawl) | API that crawls websites and returns clean data for AI apps. | 10% off your first purchase |  |  | [details](https://bf26-deals.pages.dev/deal/firecrawl/) |
@@ -86,7 +85,6 @@
 |---|---|---|---|---|---|
 | <img src="https://www.google.com/s2/favicons?domain=www.aepto.com&sz=32" width="16" height="16" alt=""> [Aepto](https://www.aepto.com) | Monitors uptime, DNS, SSL certificates and domain renewals. | 60% off annual monitoring plans, including renewals | `BF2026` |  | [details](https://bf26-deals.pages.dev/deal/aepto/) |
 | <img src="https://www.google.com/s2/favicons?domain=testomato.com&sz=32" width="16" height="16" alt=""> [Testomato](https://testomato.com/black-friday/) | Uptime and website monitoring with content checks and status pages. | 50% off all plans for a year |  |  | [details](https://bf26-deals.pages.dev/deal/testomato/) |
-| <img src="https://www.google.com/s2/favicons?domain=alertondown.com&sz=32" width="16" height="16" alt=""> [AlertOnDown](https://alertondown.com/black-friday) | Uptime monitoring with status pages and SSL alerts. | 30% OFF all recurring plans for 12 months with code BFCM2026 (Starter $66 $46.20/yr,… | `BFCM2026` | Dec 16 | [details](https://bf26-deals.pages.dev/deal/alertondown/) |
 | <img src="https://www.google.com/s2/favicons?domain=pagethen.com&sz=32" width="16" height="16" alt=""> [PageThen](https://pagethen.com/#pricing) | Captures web pages on a schedule and shows visual changes over time. | $79 lifetime deal, one-time payment with 5GB cloud storage, no code needed |  |  | [details](https://bf26-deals.pages.dev/deal/pagethen/) |
 
 ## More

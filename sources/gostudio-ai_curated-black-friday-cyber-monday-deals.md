@@ -6,7 +6,7 @@
 
 Hand-checked Black Friday, Cyber Monday & holiday deals on SaaS, AI tools, Mac apps, developer tools, design assets and courses
 
-<!-- stats:start -->🔥 <b>803 deals listed</b> · Updated Dec 16, 2026<!-- stats:end -->
+<!-- stats:start -->🔥 <b>803 deals listed</b> · Updated Dec 17, 2026<!-- stats:end -->
 
 🔎 **[Browse & filter every deal on deals.gostudio.ai](https://deals.gostudio.ai/black-friday-deals)** · ✍️ **[Submit your deal](https://deals.gostudio.ai/submit)**
 
@@ -657,7 +657,7 @@ _Git, databases, APIs, debugging, testing, deploys, servers, monitoring_
 - **[LurkAPI](https://lurkapi.com/pricing?utm_source=gostudio-curated-deals&utm_medium=github&utm_campaign=bfcm2026)**: **30% OFF** any credit pack (Pro $39 → $27.30) · code `BLACKFRIDAY30` · 🗓 ~~Nov 20, 2026 - Nov 30, 2026~~<br>Social media data API and MCP server that returns public posts, ads and profiles from 16 platforms as JSON
 - **[pline.ai](https://www.pline.ai/?utm_source=gostudio-curated-deals&utm_medium=github&utm_campaign=bfcm2026)**: **30% OFF** first 3 months on monthly or first year on yearly plans · auto-applied · 🗓 ~~Nov 25, 2026 - Nov 30, 2026~~<br>Web scraping API for LLMs and AI agents
 - **[SocialAPIs](https://socialapis.io/pricing?utm_source=gostudio-curated-deals&utm_medium=github&utm_campaign=bfcm2026)**: **30% OFF** first 3 months of monthly plans (Pro $4.99 → $3.49/mo) · 17% off first year of yearly plans · code `BLACKDATA30` · new customers · 🗓 ~~Nov 24, 2026 - Dec 1, 2026~~<br>REST API for public Facebook and Instagram data: pages, posts, Marketplace, Meta Ad Library ads and Instagram profiles · free plan available
-- **[AlertOnDown](https://alertondown.com/black-friday?utm_source=gostudio-curated-deals&utm_medium=github&utm_campaign=bfcm2026)**: **30% OFF** first 12 months · code `BFCM2026` · or ♾️ Founder lifetime deal from $49 · 🗓 🟢 Nov 27, 2026 - Dec 16, 2026<br>Uptime monitoring from multiple networks, with HTTP waterfalls, white-label status pages, SSL and DNS checks, on-call rotations and an MCP server
+- **[AlertOnDown](https://alertondown.com/black-friday?utm_source=gostudio-curated-deals&utm_medium=github&utm_campaign=bfcm2026)**: **30% OFF** first 12 months · code `BFCM2026` · or ♾️ Founder lifetime deal from $49 · 🗓 ~~Nov 27, 2026 - Dec 16, 2026~~<br>Uptime monitoring from multiple networks, with HTTP waterfalls, white-label status pages, SSL and DNS checks, on-call rotations and an MCP server
 - **[APXY](https://apxy.dev/?utm_source=gostudio-curated-deals&utm_medium=github&utm_campaign=bfcm2026)**: ♾️ **30% OFF** APXY Pro one-time licence for 3 devices ($99 → $69.30) · code `APXY2026` · 🗓 ~~Nov 27, 2026 - Dec 1, 2026~~<br>Local HTTP/HTTPS debugging proxy with a CLI and MCP server so coding agents can check the real requests their code sends, on macOS and Linux
 - **[Context.dev](https://www.context.dev/pricing?utm_source=gostudio-curated-deals&utm_medium=github&utm_campaign=bfcm2026)**: **30% OFF** new purchases of paid plans for **1 year** · auto-applied, no code needed · 🗓 ~~Nov 27, 2026 - Dec 1, 2026~~<br>Web search, scraping and crawling APIs for AI agents and applications
 - **[Synap402](https://synap402.com/?utm_source=gostudio-curated-deals&utm_medium=github&utm_campaign=bfcm2026)**: **$1 for your first 7 days** on the Start plan (then $20/mo) · **25% extra credit** on every card purchase · no code needed · 🗓 ~~Nov 1, 2026 - Nov 30, 2026~~<br>One OpenAI-compatible API key for open models (DeepSeek, Qwen, GLM, Gemma, gpt-oss), with zero data retention

@@ -1,4 +1,4 @@
-# BF26 deals: every live Black Friday 2026 deal (1635), built 2026-12-16
+# BF26 deals: every live Black Friday 2026 deal (1632), built 2026-12-17
 # Format: Name | Category > Subcategory | Offer | Codes | Ends | Deal page | Vendor URL
 DevUtils | Developer Tools > Mac Dev Utilities | 60% off all plans | BLACKFRIDAY2026 | 2026-12-30 | https://bf26-deals.pages.dev/deal/devutils/ | https://devutils.com/?utm_source=mrsbf
 BacklinkGenie | Marketing & Sales > SEO | 30% off monthly or 50% off yearly plans, for life | BFCM30 BFCM50 | 2026-12-31 | https://bf26-deals.pages.dev/deal/backlinkgenie/ | https://backlinkgenie.com/black-friday/?utm_source=bf26-deals&utm_medium=deal&utm_campaign=bfcm2026
@@ -13,7 +13,6 @@ AppSec.training | Learning > Cybersecurity Certs & Training | 50% off | BLACKFRI
 ShipAhead | Developer Tools > Boilerplates & Starter Kits | 50% off | - | 2026-12-31 | https://bf26-deals.pages.dev/deal/shipahead/ | https://shipahe.ad
 Aba Search and Replace | Developer Tools > Editors & Terminals | 50% off lifetime license, $30 → $15 | Sale2026 | 2026-12-31 | https://bf26-deals.pages.dev/deal/abasearchandreplace/ | https://www.abareplace.com
 Clappia | Websites & E-commerce > Website Builders & No-Code | 50% off annual plans for new customers | BLACKFRD | 2026-12-31 | https://bf26-deals.pages.dev/deal/clappia/ | https://www.clappia.com/black-friday-offer?utm_source=github-tonybf&utm_medium=deal-listing&utm_campaign=bf26
-ProWebLook | Developer Tools > Backend, APIs & Infra | 30% OFF all one-time credit packs & subscriptions with code BFCM2026 (WhatsApp 500… | BFCM2026 | 2026-12-16 | https://bf26-deals.pages.dev/deal/proweblook/ | https://proweblook.com/black-friday?utm_source=awesome-bfcm&utm_medium=deal-list&utm_campaign=bf2026
 Proton VPN | Security & Privacy > VPN | 70% off VPN Plus 1-year, $2.99/mo | - | - | https://bf26-deals.pages.dev/deal/protonvpn/ | https://protonvpn.com/black-friday
 AppSecD | Developer Tools > Testing & Debugging | 30% off all paid plans, from $14/mo | - | 2026-12-31 | https://bf26-deals.pages.dev/deal/appsecd/ | https://dedsecops.com/pricing?src=bfcm2026
 Sightline | Photo, Video & Audio > Screen Recording | Lifetime $29.99 → $22.99, or 3 months of Pro free | SIGHTLINELIFEDISCOUNT26 | 2026-12-31 | https://bf26-deals.pages.dev/deal/sightline/ | https://sightlinemac.com/black-friday/
@@ -37,7 +36,6 @@ CiteWing | Marketing & Sales > SEO | 36% off Pro, 50% off directory submission |
 Get Your First Client | Learning > Books & Ebooks | 50% off, $49.99 → $24.99 | BLACK | 2026-12-31 | https://bf26-deals.pages.dev/deal/getyourfirstclient/ | https://getyourfirstclient.freelancerpath.com/?ref=Awesome-Black-Friday-Cyber-Monday-deals&utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026
 Lasso | Mac & Desktop Utilities > Windows & Screens | 50% off one-time purchase, $9.99 → $4.99 | LASSOBF50 | 2026-12-31 | https://bf26-deals.pages.dev/deal/lasso/ | https://www.trylasso.online/?utm_source=trungdq88&utm_medium=deals&utm_campaign=bf2026
 Cutfac | Photo, Video & Audio > Video Editing | 40% off one-time licenses, from $49 → $29.40 | BF2026 | 2026-12-31 | https://bf26-deals.pages.dev/deal/cutfac/ | https://cutfac.com
-AlertOnDown | Developer Tools > Monitoring & Analytics | 30% OFF all recurring plans for 12 months with code BFCM2026 (Starter $66 $46.20/yr,… | BFCM2026 | 2026-12-16 | https://bf26-deals.pages.dev/deal/alertondown/ | https://alertondown.com/black-friday
 Halopen | AI Tools > Voice & Audio | 30% off first payment, lifetime $199 → $139.30 | HOLIDAY | 2026-12-31 | https://bf26-deals.pages.dev/deal/halopen/ | https://halopen.com/pricing/?ref=awesome-bf
 SMBAct | Mac & Desktop Utilities > Windows & Screens | 30% OFF every license with code BF2026 (applied automatically through the link): 1 PC… | BF2026 | 2026-12-31 | https://bf26-deals.pages.dev/deal/smbact/ | https://smblob.com/products/smbact/?promo=BF2026&utm_source=trungdq88-blackfriday
 Pirsch Analytics | Marketing & Sales > Web Analytics | 20% off first payment | BLACKFRIDAY26 | 2026-12-31 | https://bf26-deals.pages.dev/deal/pirschanalytics/ | https://pirsch.io/?ref=Awesome-Black-Friday-Cyber-Monday
@@ -247,7 +245,6 @@ WPX Hosting | Hosting & Cloud > Web & WordPress Hosting | Up to 90% off | - | - 
 GreenGeeks | Hosting & Cloud > Web & WordPress Hosting | Up to 86% off hosting, from $1.95/mo | - | - | https://bf26-deals.pages.dev/deal/greengeeks/ | https://www.greengeeks.com/
 CyberGhost VPN | Security & Privacy > VPN | 83% off | - | - | https://bf26-deals.pages.dev/deal/cyberghostvpn/ | https://www.cyberghostvpn.com/en_US/pricing
 GOG Black Friday Sale | Gaming > Game Stores & Sales | Up to 75% off | - | - | https://bf26-deals.pages.dev/deal/gogblackfridaysale/ | https://www.gog.com/en/black-friday
-InMotion | Hosting & Cloud > Web & WordPress Hosting | Up to 75% off hosting, shared from $3.49/mo | - | 2026-12-16 | https://bf26-deals.pages.dev/deal/inmotion/ | https://www.inmotionhosting.com/
 Interdata | Hosting & Cloud > Web & WordPress Hosting | Up to 75% off hosting, 3 years plus 1 free | - | - | https://bf26-deals.pages.dev/deal/interdata/ | https://interdata.vn/blackfriday/
 ZTM Academy | Learning > Online Course Platforms | 66% off | 441520_zytgk2dn | - | https://bf26-deals.pages.dev/deal/ztmacademy/ | https://academy.zerotomastery.io/a/aff_n13k1nmc/external?affcode=441520_zytgk2dn
 FreshJobs | AI Tools > Writing & Content | 60% off for 2 months | MS86L5ZK5VSU | 2026-12-17 | https://bf26-deals.pages.dev/deal/freshjobs/ | https://freshjobs.tech/#black-friday
@@ -366,6 +363,7 @@ Cherry Servers | Hosting & Cloud > VPS & Cloud Servers | Black Friday sale: up t
 ServerAstra | Hosting & Cloud > VPS & Cloud Servers | 40% off first year | - | - | https://bf26-deals.pages.dev/deal/serverastra/ | https://lowendtalk.com/discussion/comment/4980298/#Comment_4980298
 SurferCloud | Hosting & Cloud > VPS & Cloud Servers | Up to 40% off cloud servers | - | - | https://bf26-deals.pages.dev/deal/surfercloud/ | https://www.surfercloud.com/promos/blackfriday
 Towards AI Academy | Learning > Programming & Tech | Towards AI Academy (Code: BLACKFRIDAY) | BLACKFRIDAY | - | https://bf26-deals.pages.dev/deal/towardsaiacademy/ | https://academy.towardsai.net/bundles/get-it-all?ref=af681e
+Page AI | Websites & E-commerce > Website Builders & No-Code | 37% off | BF26 | 2027-01-01 | https://bf26-deals.pages.dev/deal/pageai/ | https://pageai.pro
 Baeldung | Learning > Programming & Tech | 33% off courses | 22136_bkwjs9xa | - | https://bf26-deals.pages.dev/deal/baeldung/ | https://www.baeldung.com/learn-spring-course?affcode=22136_bkwjs9xa
 push& | Developer Tools > Git, CI & DevOps | 30% off ($99 → $69.30 Pro, $199 → $139.30 Unlimited) | - | 2026-12-22 | https://bf26-deals.pages.dev/deal/push/ | https://pushand.com/pricing?utm_source=mariuslandwehr&utm_medium=listing&utm_campaign=bw2026
 TLFHost | Hosting & Cloud > VPS & Cloud Servers | 30% off annual pricing, recurring | - | - | https://bf26-deals.pages.dev/deal/tlfhost/ | https://tlfhost.com/black-friday-server-deals-2026/
@@ -670,7 +668,6 @@ Turtle Beach Victrix Pro BFG Reloaded PS5 | Hardware & Electronics > Accessories
 Turtle Beach Victrix Pro BFG Reloaded Xbox | Hardware & Electronics > Accessories & Peripherals | 38% off | - | - | https://bf26-deals.pages.dev/deal/turtlebeachvictrixprobfgreloadedxbox/ | https://www.amazon.com/dp/B08bwT9Bz
 Bowers and Wilkins Px7 S2e Headphones Forest Green | Hardware & Electronics > Audio | 37% off | - | - | https://bf26-deals.pages.dev/deal/bowersandwilkinspx7s2eheadphonesforestgreen/ | https://www.amazon.co.uk/dp/B0CH1LT68Z
 Garmin Instinct 3 Solar Black | Hardware & Electronics > Accessories & Peripherals | 37% off | - | - | https://bf26-deals.pages.dev/deal/garmininstinct3solarblack/ | https://www.amazon.com/dp/B0DSG9VCRH
-Page AI | Websites & E-commerce > Website Builders & No-Code | 37% off | BF26 | 2027-01-01 | https://bf26-deals.pages.dev/deal/pageai/ | https://pageai.pro
 Saventify | Health & Lifestyle > Family, Kids & Relationships | 37% off | BF26 | 2027-01-01 | https://bf26-deals.pages.dev/deal/saventify/ | https://saventify.com
 Under Armour Men Blitzing Cap | Hardware & Electronics > Retailer Sales | 37% off | ll2 | - | https://bf26-deals.pages.dev/deal/underarmourmenblitzingcap/ | https://www.amazon.com/Under-Armour-Standard-Blitzing-Stretch/dp/B09WCXWZ68?pf_rd_r=VX6FEWY3MKZ2X68EBD17&pf_rd_p=bf9e228f-d51c-4f66-a798-bd914f129796&sbo=RZvfv%2F%2FHxDF%2BO5021pAnSA%3D%3D&th=1&psc=1&linkCode=ll2&tag=kashkoli0f-20&linkId=e98a633a416367305fa794c92b59c244&language=en_US&gaOptInStatus=true&ref_=as_li_ss_tl
 WD Elements 20TB Desktop External Hard Drive | Hardware & Electronics > Accessories & Peripherals | 37% off | - | - | https://bf26-deals.pages.dev/deal/wdelements20tbdesktopexternalharddrive/ | https://www.amazon.com/dp/B09VCXWPQG

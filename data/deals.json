@@ -1208,34 +1208,6 @@
     "headline": "Save $144 to $240 on yearly plans"
   },
   {
-    "name": "AlertOnDown",
-    "url": "https://alertondown.com/black-friday",
-    "deal": "30% OFF all recurring plans for 12 months with code BFCM2026 (Starter $66 $46.20/yr, Pro $228 $159.60/yr, Scale $564 $394.80/yr). Nov 27 - Dec 16, 2026",
-    "codes": [
-      "BFCM2026"
-    ],
-    "ends": "2026-12-16",
-    "discount": 30,
-    "sources": [
-      "trungdq88/Awesome-Black-Friday-Cyber-Monday",
-      "mRs-/Black-Friday-Deals",
-      "danmindru/rare-big-deal",
-      "twf-nikhila/Awesome-Black-Friday-Cyber-Monday-deals",
-      "thuongtin/awesome-bfcm-2026",
-      "refinism-B/Awesome-Black-Friday-2026-zh",
-      "gostudio-ai/curated-black-friday-cyber-monday-deals"
-    ],
-    "id": "alertondown",
-    "category": "Developer Tools",
-    "subcategory": "Monitoring & Analytics",
-    "platforms": [
-      "web"
-    ],
-    "pricing": "subscription",
-    "description": "Uptime monitoring with status pages and SSL alerts.",
-    "headline": "30% OFF all recurring plans for 12 months with code BFCM2026 (Starter $66 $46.20/yr,…"
-  },
-  {
     "name": "AlgoLedger",
     "url": "https://www.algoledger.io/signup.html",
     "deal": "Starter first month free (code BFSTARTER2026); Pro annual 30% off (BFPRO2026); Elite annual 50% off (BFELITE2026)",
@@ -14075,27 +14047,6 @@
     "description": "Sampled string and woodwind instruments."
   },
   {
-    "name": "InMotion",
-    "url": "https://www.inmotionhosting.com/",
-    "deal": "Up to 75% OFF (97% on reseller, ends Dec 16)",
-    "codes": [],
-    "ends": "2026-12-16",
-    "discount": 75,
-    "sources": [
-      "Shashankt255/black-friday-deals-2026",
-      "KevinKaul/black-friday-deals-2026"
-    ],
-    "id": "inmotion",
-    "category": "Hosting & Cloud",
-    "subcategory": "Web & WordPress Hosting",
-    "platforms": [
-      "web"
-    ],
-    "pricing": "subscription",
-    "description": "Shared, WordPress and reseller web hosting.",
-    "headline": "Up to 75% off hosting, shared from $3.49/mo"
-  },
-  {
     "name": "Inside Wolves",
     "url": "https://www.insidewolves.com/subscribe?coupon=1e060496",
     "deal": "33% off an annual subscription (12 months for the price of 8)",
@@ -22403,37 +22354,6 @@
     ],
     "pricing": "subscription",
     "description": "Stock scanner with charts and indicators."
-  },
-  {
-    "name": "ProWebLook",
-    "url": "https://proweblook.com/black-friday?utm_source=awesome-bfcm&utm_medium=deal-list&utm_campaign=bf2026",
-    "deal": "30% OFF all one-time credit packs & subscriptions with code BFCM2026 (WhatsApp 500 $9.99 $6.99, Email 10K $29 $20.30, Phone 10K $15 $10.50, Unlimited Edge GeoIP $4.99 $3.49/mo). Nov 29 - Dec 16, 2026",
-    "codes": [
-      "BFCM2026"
-    ],
-    "ends": "2026-12-16",
-    "discount": 30,
-    "sources": [
-      "trungdq88/Awesome-Black-Friday-Cyber-Monday",
-      "mRs-/Black-Friday-Deals",
-      "danmindru/rare-big-deal",
-      "twf-nikhila/Awesome-Black-Friday-Cyber-Monday-deals",
-      "Pimjo/black-friday-deals",
-      "thuongtin/awesome-bfcm-2026",
-      "tushargugnani/awesome-black-friday-for-developers",
-      "ps-lo/InfoSec-and-Tech-Black-Friday",
-      "refinism-B/Awesome-Black-Friday-2026-zh",
-      "meSingh/awesome-black-friday-dev-deals"
-    ],
-    "id": "proweblook",
-    "category": "Developer Tools",
-    "subcategory": "Backend, APIs & Infra",
-    "platforms": [
-      "web"
-    ],
-    "pricing": "credits",
-    "description": "APIs for phone, email and WhatsApp number validation and lookups.",
-    "headline": "30% OFF all one-time credit packs & subscriptions with code BFCM2026 (WhatsApp 500…"
   },
   {
     "name": "ProWritingAid",

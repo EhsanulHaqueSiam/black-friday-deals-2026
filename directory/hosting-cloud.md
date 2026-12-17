@@ -2,10 +2,10 @@
 
 [All categories](../README.md) · [Browse on the website](https://bf26-deals.pages.dev/c/hosting-cloud/) · [Suggest a deal](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/new?template=deal.yml)
 
-**98 live deals**, 33 with promo codes. Biggest discounts first. Last built 2026-12-16.
+**97 live deals**, 33 with promo codes. Biggest discounts first. Last built 2026-12-17.
 
 - [Domains](#domains) (8)
-- [Web & WordPress Hosting](#web--wordpress-hosting) (26)
+- [Web & WordPress Hosting](#web--wordpress-hosting) (25)
 - [VPS & Cloud Servers](#vps--cloud-servers) (56)
 - [Databases](#databases) (1)
 - [Cloud Storage & Backup](#cloud-storage--backup) (6)
@@ -38,7 +38,6 @@
 | <img src="https://www.google.com/s2/favicons?domain=www.hostinger.in&sz=32" width="16" height="16" alt=""> [Hostinger India Black Friday](https://www.hostinger.in/black-friday) | Web, WordPress and VPS hosting for India. | Up to 85% off web, WordPress and VPS hosting plans in the Black Friday sale. |  |  | [details](https://bf26-deals.pages.dev/deal/hostingerindiablackfriday/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.hostgator.com&sz=32" width="16" height="16" alt=""> [HostGator](https://www.hostgator.com/) | Shared and WordPress web hosting. | Up to 84% off plus free domain |  |  | [details](https://bf26-deals.pages.dev/deal/hostgator/) |
 | <img src="https://www.google.com/s2/favicons?domain=santohost.com&sz=32" width="16" height="16" alt=""> [SantoHost](https://santohost.com/black-friday/) | WordPress and web hosting provider. | 80% off hosting |  |  | [details](https://bf26-deals.pages.dev/deal/santohost/) |
-| <img src="https://www.google.com/s2/favicons?domain=www.inmotionhosting.com&sz=32" width="16" height="16" alt=""> [InMotion](https://www.inmotionhosting.com/) | Shared, WordPress and reseller web hosting. | Up to 75% off hosting, shared from $3.49/mo |  | Dec 16 | [details](https://bf26-deals.pages.dev/deal/inmotion/) |
 | <img src="https://www.google.com/s2/favicons?domain=interdata.vn&sz=32" width="16" height="16" alt=""> [Interdata](https://interdata.vn/blackfriday/) | Vietnamese web hosting and VPS provider. | Up to 75% off hosting, 3 years plus 1 free |  |  | [details](https://bf26-deals.pages.dev/deal/interdata/) |
 | <img src="https://www.google.com/s2/favicons?domain=partnerstack.ultahost.com&sz=32" width="16" height="16" alt=""> [UltaHost](https://partnerstack.ultahost.com/coupon) | Shared, VPS and dedicated hosting. | Up to 70% off hosting, price locked 3 years |  |  | [details](https://bf26-deals.pages.dev/deal/ultahost/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.host-fusion.com&sz=32" width="16" height="16" alt=""> [Host-Fusion](https://www.host-fusion.com) | Spanish NVMe web hosting. | 50% off forever on new hosting signups |  |  | [details](https://bf26-deals.pages.dev/deal/hostfusion/) |
