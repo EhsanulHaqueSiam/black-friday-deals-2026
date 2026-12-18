@@ -2,14 +2,14 @@
 
 [All categories](../README.md) · [Browse on the website](https://bf26-deals.pages.dev/c/mac-desktop-utilities/) · [Suggest a deal](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/new?template=deal.yml)
 
-**60 live deals**, 26 with promo codes. Biggest discounts first. Last built 2026-12-17.
+**62 live deals**, 27 with promo codes. Biggest discounts first. Last built 2026-12-18.
 
 - [Menu Bar & Dock](#menu-bar--dock) (12)
 - [Windows & Screens](#windows--screens) (6)
 - [Clipboard, Launchers & Keyboard](#clipboard-launchers--keyboard) (8)
 - [Files, Storage & System](#files-storage--system) (32)
 - [Browser Extensions](#browser-extensions) (1)
-- [More](#more) (1)
+- [More](#more) (3)
 
 ## Menu Bar & Dock
 
@@ -100,3 +100,5 @@
 | Product | What it is | Offer | Code | Ends | |
 |---|---|---|---|---|---|
 | <img src="https://www.google.com/s2/favicons?domain=www.vue-pdf-viewer.dev&sz=32" width="16" height="16" alt=""> [Vue PDF Viewer](https://www.vue-pdf-viewer.dev/pricing?utm_source=dev.express&utm_medium=github&utm_campaign=black-friday-2026) |  | 50% off | `BFCM2026` |  | [details](https://bf26-deals.pages.dev/deal/vuepdfviewer/) |
+| <img src="https://www.google.com/s2/favicons?domain=blackoutapp.io&sz=32" width="16" height="16" alt=""> [Blackout](https://blackoutapp.io/) |  | 40% OFF the lifetime licence ($9 → $5.40, one-time purchase) with code CHRISTMAS40,… | `CHRISTMAS40` | Dec 31 | [details](https://bf26-deals.pages.dev/deal/blackout/) |
+| <img src="https://www.google.com/s2/favicons?domain=headroomapp.shop&sz=32" width="16" height="16" alt=""> [Headroom for Mac](https://headroomapp.shop) |  | 30% OFF Christmas sale, one-time purchase ($19 → $13.30), no code needed, up to 3 Macs. |  | Dec 31 | [details](https://bf26-deals.pages.dev/deal/headroomformac/) |

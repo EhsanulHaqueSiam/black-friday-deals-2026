@@ -2,7 +2,7 @@
 
 [All categories](../README.md) · [Browse on the website](https://bf26-deals.pages.dev/c/health-lifestyle/) · [Suggest a deal](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/new?template=deal.yml)
 
-**121 live deals**, 26 with promo codes. Biggest discounts first. Last built 2026-12-17.
+**123 live deals**, 27 with promo codes. Biggest discounts first. Last built 2026-12-18.
 
 - [Fitness & Workouts](#fitness--workouts) (16)
 - [Health & Mental Wellbeing](#health--mental-wellbeing) (13)
@@ -11,7 +11,7 @@
 - [Family, Kids & Relationships](#family-kids--relationships) (6)
 - [Hobbies & Home](#hobbies--home) (45)
 - [Weather & Misc](#weather--misc) (6)
-- [More](#more) (1)
+- [More](#more) (3)
 
 ## Fitness & Workouts
 
@@ -172,4 +172,6 @@
 
 | Product | What it is | Offer | Code | Ends | |
 |---|---|---|---|---|---|
-| <img src="https://www.google.com/s2/favicons?domain=apps.apple.com&sz=32" width="16" height="16" alt=""> [SquatPulse](https://apps.apple.com/us/app/squatpulse-squat-counter/id6805304192?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) |  | 80% OFF Lifetime Pro ($9.99 → $1.99) | `GOODREVIEW` | Dec 31 | [details](https://bf26-deals.pages.dev/deal/squatpulse/) |
+| <img src="https://www.google.com/s2/favicons?domain=apps.apple.com&sz=32" width="16" height="16" alt=""> [SquatPulse](https://apps.apple.com/us/app/squatpulse-squat-counter/id6805304192) |  | 80% OFF Lifetime Pro $9.99 → $1.99 with code GOODREVIEW | `GOODREVIEW` | Dec 31 | [details](https://bf26-deals.pages.dev/deal/squatpulse/) |
+| <img src="https://www.google.com/s2/favicons?domain=apps.apple.com&sz=32" width="16" height="16" alt=""> [Steady: GLP-1 Tracker](https://apps.apple.com/app/id6761083351) |  | 50% OFF Premium Lifetime (one-time in-app purchase), no code needed. |  | Jan 1 | [details](https://bf26-deals.pages.dev/deal/steady/) |
+| <img src="https://www.google.com/s2/favicons?domain=ismoke.pixelmatelabs.com&sz=32" width="16" height="16" alt=""> [iSmoke](https://ismoke.pixelmatelabs.com) |  | First year $49.99 (then $62.99/year) with code RBDISMOKE, entered in the app on the… | `RBDISMOKE` | Mar 31 | [details](https://bf26-deals.pages.dev/deal/ismoke/) |

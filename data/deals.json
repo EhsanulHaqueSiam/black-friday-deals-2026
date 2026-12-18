@@ -4606,6 +4606,23 @@
     "headline": "Price: $559"
   },
   {
+    "name": "Blackout",
+    "url": "https://blackoutapp.io/",
+    "deal": "40% OFF the lifetime licence ($9 → $5.40, one-time purchase) with code CHRISTMAS40, applied from this checkout link. Unlimited Macs, free 7-day trial. · 2026-12-31",
+    "codes": [
+      "CHRISTMAS40"
+    ],
+    "ends": "2026-12-31",
+    "discount": 40,
+    "sources": [
+      "danmindru/rare-big-deal"
+    ],
+    "id": "blackout",
+    "category": "Mac & Desktop Utilities",
+    "platforms": [],
+    "headline": "40% OFF the lifetime licence ($9 → $5.40, one-time purchase) with code CHRISTMAS40,…"
+  },
+  {
     "name": "BlazeTV",
     "url": "https://www.blazetv.com",
     "deal": "$50 off a BlazeTV subscription",
@@ -10723,29 +10740,6 @@
     "headline": "80% off for 4 months, Lite $4.60/mo"
   },
   {
-    "name": "FreshJobs",
-    "url": "https://freshjobs.tech/#black-friday",
-    "deal": "60% OFF for 2 Months with code MS86L5ZK5VSU (Nov 17 – Dec 17)",
-    "codes": [
-      "MS86L5ZK5VSU"
-    ],
-    "ends": "2026-12-17",
-    "discount": 60,
-    "sources": [
-      "dqhieu/black-friday-deals",
-      "thuongtin/awesome-bfcm-2026"
-    ],
-    "id": "freshjobs",
-    "category": "AI Tools",
-    "subcategory": "Writing & Content",
-    "platforms": [
-      "web"
-    ],
-    "pricing": "subscription",
-    "description": "Job listings aggregator with ATS score checks and resume generation.",
-    "headline": "60% off for 2 months"
-  },
-  {
     "name": "Frndly TV Black Friday",
     "url": "https://try.frndlytv.com/",
     "deal": "Premium monthly $0.99/mo for 3 months (reg $12.99) or $99 for a year, via Roku",
@@ -12551,6 +12545,23 @@
     ],
     "pricing": "one-time",
     "description": "10-week German course for A1 to B2."
+  },
+  {
+    "name": "Headroom for Mac",
+    "url": "https://headroomapp.shop",
+    "deal": "30% OFF Christmas sale, one-time purchase ($19 → $13.30), no code needed, up to 3 Macs. · 2026-12-31",
+    "codes": [],
+    "ends": "2026-12-31",
+    "discount": 30,
+    "sources": [
+      "danmindru/rare-big-deal",
+      "twf-nikhila/Awesome-Black-Friday-Cyber-Monday-deals",
+      "thuongtin/awesome-bfcm-2026"
+    ],
+    "id": "headroomformac",
+    "category": "Mac & Desktop Utilities",
+    "platforms": [],
+    "headline": "30% OFF Christmas sale, one-time purchase ($19 → $13.30), no code needed, up to 3 Macs."
   },
   {
     "name": "Heavy Rain",
@@ -14407,6 +14418,23 @@
     "description": "Industrial automation training and standards."
   },
   {
+    "name": "iSmoke",
+    "url": "https://ismoke.pixelmatelabs.com",
+    "deal": "First year $49.99 (then $62.99/year) with code RBDISMOKE, entered in the app on the plans screen. New subscribers. · 2027-03-31",
+    "codes": [
+      "RBDISMOKE"
+    ],
+    "ends": "2027-03-31",
+    "newCustomersOnly": true,
+    "sources": [
+      "danmindru/rare-big-deal"
+    ],
+    "id": "ismoke",
+    "category": "Health & Lifestyle",
+    "platforms": [],
+    "headline": "First year $49.99 (then $62.99/year) with code RBDISMOKE, entered in the app on the…"
+  },
+  {
     "name": "iStat Menus",
     "url": "https://bjango.com/mac/istatmenus/?utm_source=dev.express&utm_medium=github&utm_campaign=black-friday-2026",
     "deal": "50% off · A Mac system monitor that puts CPU, GPU, memory, disk, network, sensor and battery stats in the menu bar",
@@ -15531,20 +15559,22 @@
   },
   {
     "name": "LaiLens",
-    "url": "https://apps.apple.com/us/app/dual-camera-multicam-lailens/id6791878094?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026",
-    "deal": "95% OFF Lifetime Pro ($59.99 → $2.99) · code LAILENSPRO (tap Redeem Code on the in-app paywall) · 🟢 Dec 14, 2026 - Dec 31, 2026",
+    "url": "https://apps.apple.com/us/app/dual-camera-multicam-lailens/id6791878094",
+    "deal": "95% OFF Lifetime Pro $59.99 → $2.99 with code LAILENSPRO. Redeem in app: open the paywall and tap Redeem Code. · 2026-12-31",
     "codes": [
-      "LAILENSPRO"
+      "LAILENSPRO",
+      "2026-12-31"
     ],
     "ends": "2026-12-31",
     "discount": 95,
     "sources": [
+      "danmindru/rare-big-deal",
       "twf-nikhila/Awesome-Black-Friday-Cyber-Monday-deals"
     ],
     "id": "lailens",
     "category": "Photo, Video & Audio",
     "platforms": [],
-    "headline": "95% OFF Lifetime Pro ($59.99 → $2.99)"
+    "headline": "95% OFF Lifetime Pro $59.99 → $2.99 with code LAILENSPRO"
   },
   {
     "name": "LALAL.AI",
@@ -18356,6 +18386,7 @@
     "sources": [
       "trungdq88/Awesome-Black-Friday-Cyber-Monday",
       "mRs-/Black-Friday-Deals",
+      "danmindru/rare-big-deal",
       "thuongtin/awesome-bfcm-2026",
       "refinism-B/Awesome-Black-Friday-2026-zh"
     ],
@@ -19776,29 +19807,6 @@
     "headline": "Pro lifetime $8.99 → $4.99"
   },
   {
-    "name": "NotchLive",
-    "url": "https://notchlive.app/pricing#plans",
-    "deal": "20% off one-time Pro: US$29 → US$23.20 before tax · Automatically applied at checkout. Local pricing may vary. Ends at 17:00 UTC. · Nov 15 – Dec 17",
-    "codes": [],
-    "ends": "2026-12-17",
-    "discount": 20,
-    "sources": [
-      "mRs-/Black-Friday-Deals",
-      "thuongtin/awesome-bfcm-2026",
-      "Somi-AI/black-friday-deals",
-      "s1ntoneli/Awesome-Black-Friday-Cyber-Monday-for-Mac-Apps"
-    ],
-    "id": "notchlive",
-    "category": "AI Tools",
-    "subcategory": "Voice & Audio",
-    "platforms": [
-      "mac"
-    ],
-    "pricing": "one-time",
-    "description": "Private live captions for calls and videos on Mac, with translation and transcripts.",
-    "headline": "20% off Pro, $29 → $23.20"
-  },
-  {
     "name": "NotchNook Pro",
     "url": "https://notchnook.pro/",
     "deal": "50% off NotchNook Pro lifetime or monthly.",
@@ -20087,20 +20095,21 @@
   },
   {
     "name": "Ofox",
-    "url": "https://ofox.ai/promo/gpt-api-december-2026?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026",
-    "deal": "15% OFF eligible rates on 29 GPT models and Gemini text input/output · auto-applied · 🟢 Dec 1, 2026 - Dec 31, 2026",
+    "url": "https://ofox.ai/promo/gpt-api-december-2026",
+    "deal": "15% off eligible rates on 29 GPT models and text input/output for Gemini 4 Hydrogen and Argon. GPT-6.2 Sol text output drops from $10 to $8.50 per million tokens. · 2026-12-31",
     "codes": [
       "gpt-api-december-2026"
     ],
     "ends": "2026-12-31",
     "discount": 15,
     "sources": [
+      "danmindru/rare-big-deal",
       "twf-nikhila/Awesome-Black-Friday-Cyber-Monday-deals"
     ],
     "id": "ofox",
     "category": "Developer Tools",
     "platforms": [],
-    "headline": "15% OFF eligible rates on 29 GPT models and Gemini text input/output"
+    "headline": "15% off eligible rates on 29 GPT models and text input/output for Gemini 4 Hydrogen and…"
   },
   {
     "name": "Oh My Hack 2025",
@@ -24004,32 +24013,6 @@
     "description": "Full-stack Next.js SaaS boilerplate."
   },
   {
-    "name": "SaaSecure",
-    "url": "https://saasecure.dev/#black-friday",
-    "deal": "50% OFF on Lifetime License with code QO388JR0COPL (Nov 17 – Dec 17)",
-    "codes": [
-      "QO388JR0COPL"
-    ],
-    "ends": "2026-12-17",
-    "discount": 50,
-    "sources": [
-      "dqhieu/black-friday-deals",
-      "Shashankt255/black-friday-deals-2026",
-      "thuongtin/awesome-bfcm-2026"
-    ],
-    "id": "saasecure",
-    "category": "Developer Tools",
-    "subcategory": "Testing & Debugging",
-    "platforms": [
-      "mac",
-      "windows",
-      "linux"
-    ],
-    "pricing": "one-time",
-    "description": "Offline scanner that finds security vulnerabilities in source code.",
-    "headline": "50% off lifetime license"
-  },
-  {
     "name": "Salesforge",
     "url": "https://www.salesforge.ai",
     "deal": "39% off annual Pro and Growth plans",
@@ -25322,20 +25305,21 @@
   },
   {
     "name": "Sendtern",
-    "url": "https://sendtern.com/pricing?promo=GITHUB30&utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026",
-    "deal": "30% OFF your first month or first year on any paid plan (Hobby $3 → $2.10/mo, Team $10 → $7/mo) · code GITHUB30 · 🟢 Dec 8, 2026 - Jan 31, 2027",
+    "url": "https://sendtern.com/pricing?promo=GITHUB30",
+    "deal": "30% OFF your first month or first year on any paid plan (from $2.10/mo) with code GITHUB30 (applied automatically via link). · 2027-01-31",
     "codes": [
       "GITHUB30"
     ],
     "ends": "2027-01-31",
     "discount": 30,
     "sources": [
+      "danmindru/rare-big-deal",
       "twf-nikhila/Awesome-Black-Friday-Cyber-Monday-deals"
     ],
     "id": "sendtern",
     "category": "Developer Tools",
     "platforms": [],
-    "headline": "30% OFF your first month or first year on any paid plan (Hobby $3 → $2.10/mo, Team $10…"
+    "headline": "30% OFF your first month or first year on any paid plan (from $2.10/mo) with code…"
   },
   {
     "name": "Sendy",
@@ -26312,6 +26296,21 @@
     "pricing": "physical",
     "description": "Wireless over-ear headphones with haptic bass.",
     "headline": "$120 off"
+  },
+  {
+    "name": "Skylight: Your Weather",
+    "url": "https://apps.apple.com/us/app/skylight-your-weather/id6769922192",
+    "deal": "50% OFF Skylight Ultra (one-time in-app purchase, no subscription), no code needed. · 2026-12-31",
+    "codes": [],
+    "ends": "2026-12-31",
+    "discount": 50,
+    "sources": [
+      "danmindru/rare-big-deal"
+    ],
+    "id": "skylight",
+    "category": "Productivity",
+    "platforms": [],
+    "headline": "50% OFF Skylight Ultra (one-time in-app purchase, no subscription), no code needed."
   },
   {
     "name": "Skynet Technologies USA",
@@ -27374,20 +27373,21 @@
   },
   {
     "name": "SquatPulse",
-    "url": "https://apps.apple.com/us/app/squatpulse-squat-counter/id6805304192?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026",
-    "deal": "80% OFF Lifetime Pro ($9.99 → $1.99) · code GOODREVIEW (redeem via the gift button on the in-app paywall) · 🟢 Dec 14, 2026 - Dec 31, 2026",
+    "url": "https://apps.apple.com/us/app/squatpulse-squat-counter/id6805304192",
+    "deal": "80% OFF Lifetime Pro $9.99 → $1.99 with code GOODREVIEW. Redeem via the gift button at the top-right of the paywall, or in the App Store. · 2026-12-31",
     "codes": [
       "GOODREVIEW"
     ],
     "ends": "2026-12-31",
     "discount": 80,
     "sources": [
+      "danmindru/rare-big-deal",
       "twf-nikhila/Awesome-Black-Friday-Cyber-Monday-deals"
     ],
     "id": "squatpulse",
     "category": "Health & Lifestyle",
     "platforms": [],
-    "headline": "80% OFF Lifetime Pro ($9.99 → $1.99)"
+    "headline": "80% OFF Lifetime Pro $9.99 → $1.99 with code GOODREVIEW"
   },
   {
     "name": "StableHost",
@@ -27538,6 +27538,21 @@
     ],
     "pricing": "one-time",
     "description": "Family home inventory: log where things are and share a shopping list."
+  },
+  {
+    "name": "Steady: GLP-1 Tracker",
+    "url": "https://apps.apple.com/app/id6761083351",
+    "deal": "50% OFF Premium Lifetime (one-time in-app purchase), no code needed. · 2027-01-01",
+    "codes": [],
+    "ends": "2027-01-01",
+    "discount": 50,
+    "sources": [
+      "danmindru/rare-big-deal"
+    ],
+    "id": "steady",
+    "category": "Health & Lifestyle",
+    "platforms": [],
+    "headline": "50% OFF Premium Lifetime (one-time in-app purchase), no code needed."
   },
   {
     "name": "Steam Bundle: Ghostbusters Remastered",
@@ -28430,6 +28445,7 @@
     "newCustomersOnly": true,
     "sources": [
       "trungdq88/Awesome-Black-Friday-Cyber-Monday",
+      "danmindru/rare-big-deal",
       "refinism-B/Awesome-Black-Friday-2026-zh",
       "gostudio-ai/curated-black-friday-cyber-monday-deals"
     ],
@@ -29948,6 +29964,7 @@
     "discount": 20,
     "sources": [
       "trungdq88/Awesome-Black-Friday-Cyber-Monday",
+      "danmindru/rare-big-deal",
       "twf-nikhila/Awesome-Black-Friday-Cyber-Monday-deals",
       "refinism-B/Awesome-Black-Friday-2026-zh"
     ],
@@ -30054,20 +30071,21 @@
   },
   {
     "name": "TriTake",
-    "url": "https://apps.apple.com/us/app/tritake-vlog-teleprompter/id6837666594?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026",
-    "deal": "93% OFF Lifetime Pro ($39.99 → $2.99) · code TRITAKEPROLIFETIME (tap Redeem Code on the in-app paywall) · 🟢 Dec 14, 2026 - Dec 31, 2026",
+    "url": "https://apps.apple.com/us/app/tritake-vlog-teleprompter/id6837666594",
+    "deal": "93% OFF Lifetime Pro $39.99 → $2.99 with code TRITAKEPROLIFETIME. Redeem in app via the paywall Redeem Code button. · 2026-12-31",
     "codes": [
       "TRITAKEPROLIFETIME"
     ],
     "ends": "2026-12-31",
     "discount": 93,
     "sources": [
+      "danmindru/rare-big-deal",
       "twf-nikhila/Awesome-Black-Friday-Cyber-Monday-deals"
     ],
     "id": "tritake",
     "category": "Photo, Video & Audio",
     "platforms": [],
-    "headline": "93% OFF Lifetime Pro ($39.99 → $2.99)"
+    "headline": "93% OFF Lifetime Pro $39.99 → $2.99 with code TRITAKEPROLIFETIME"
   },
   {
     "name": "Trombonophone",
@@ -30654,6 +30672,23 @@
     "headline": "25% off UnlimitedAI on annual plans with code BLACKFRIDAY26."
   },
   {
+    "name": "Unmiss",
+    "url": "https://unmiss.app",
+    "deal": "50% OFF the first year of Unmiss Plus (yearly) with code DEALS50. Until Jan 30, 2027 · 2027-01-30",
+    "codes": [
+      "DEALS50"
+    ],
+    "ends": "2027-01-30",
+    "discount": 50,
+    "sources": [
+      "danmindru/rare-big-deal"
+    ],
+    "id": "unmiss",
+    "category": "Productivity",
+    "platforms": [],
+    "headline": "50% OFF the first year of Unmiss Plus (yearly) with code DEALS50"
+  },
+  {
     "name": "Unwanted Dungeon",
     "url": "https://store.steampowered.com/app/3733160/Unwanted_Dungeon/",
     "deal": "45% off · Price: $4.39 · Notes: Via r/GameDeals.",
@@ -30797,6 +30832,21 @@
     ],
     "pricing": "subscription",
     "description": "US stock research site with screener, valuation comparison and portfolio tracking."
+  },
+  {
+    "name": "Useful Mac Apps Mega Pack",
+    "url": "https://usefulmacapps.com/mega-pack",
+    "deal": "42% OFF buying them separately: $34.99 once for all five ($59.95 → $34.99), no code needed · 2027-01-15",
+    "codes": [],
+    "ends": "2027-01-15",
+    "discount": 42,
+    "sources": [
+      "danmindru/rare-big-deal"
+    ],
+    "id": "usefulmacappsmegapack",
+    "category": "Productivity",
+    "platforms": [],
+    "headline": "42% OFF buying them separately: $34.99 once for all five ($59.95 → $34.99), no code needed"
   },
   {
     "name": "UsenetServer",

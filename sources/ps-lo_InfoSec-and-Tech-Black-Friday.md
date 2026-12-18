@@ -13,9 +13,9 @@ Even if something makes the list, do your due diligence so you aren't getting sc
 
 **Legend:** 💖 training I've taken and liked · ✨ gear or services I've used · ~~struck through~~ means the deal has ended
 
-**17 active deals** of 152 listed
+**16 active deals** of 152 listed
 
-_Last updated: Dec 11, 2026 17:27 PST_
+_Last updated: Dec 17, 2026 07:01 PST_
 
 _Building something with this list? There's a [JSON feed](#machine-readable-feed)._
 
@@ -37,7 +37,6 @@ _Building something with this list? There's a [JSON feed](#machine-readable-feed
 
 | Vendor | Deal | Code | Dates | Focus | Notes |
 |---|---|---|---|---|---|
-| [ProWebLook](https://proweblook.com/pricing) | 30% off API credit packs and subscriptions. | `BFCM2026` | Dec 16 | Blue / OSINT / Dev | OSINT and verification APIs + 19 tool remote MCP server. · via [@dubeychandan996](https://github.com/dubeychandan996) |
 | [ExposureDrift](https://exposuredrift.com) | Early-user pre-launch offer: 50% off for a full year for the first 100 users + 15-day risk-free trial. Launches Dec 14 (end date is a placeholder) | — | Dec 30 | Blue | Continuous attack surface management - JS secret scanning, outside-in API inventory and exposure monitoring. Free DNS, headers/TLS audits and CVE/ransomware trackers available now. · via [@rxrsec](https://github.com/rxrsec) |
 | [AppSecD](https://dedsecops.com/pricing) | 30% off all paid plans — Starter $20 → $14/mo, Team $50 → $35/mo, Premium $200 → $140/mo, Scale $500 → $350/mo; plus a free 14-day evaluation, no card | — | Nov 17 – Dec 31 | Blue | All-in-one application security — SAST (20+ languages), DAST, SCA, secret scanning, IaC/container/Kubernetes/API testing, deduplicated with AI triage and gated in the pull request. Auto-applied at checkout, no code. · via [@ssecurityy](https://github.com/ssecurityy) |
 | [Taskade](https://www.taskade.com/pricing) | 30% off the first invoice on a yearly plan for new subscribers | `CYBER` | Dec 31 (11:59 PM Pacific) | Dev / General | Taskade Genesis turns one prompt into a hosted app; Taskade EVE agents, tasks, and automations run in one workspace. Type CYBER on the payment page at checkout. Yearly Starter, Pro, Business, and Max qualify (Max monthly OK); monthly Starter, Pro, and Business do not. Not Enterprise or one-time licenses. 500 uses. Submitted by the Taskade team. · via [@johnxie](https://github.com/johnxie) |
@@ -74,6 +73,7 @@ _Building something with this list? There's a [JSON feed](#machine-readable-feed
 | ~~[PortDroid](https://portdroid.net/black-friday-2026/)~~ ✨ | ~~50% off PortDroid Pro~~ | ~~`CYBER_2026`~~ | Ended Dec 4 | general | Android network toolkit with 17 tools. Android only; one-time lifetime purchase. Enter the code inside the app, not on the website. |
 | ~~[Akev](https://akev.dev/pricing)~~ | ~~30% off the Pro licence (one-time, $49 → $34.30)~~ | ~~`BLACKFRIDAY`~~ | Ended Dec 6 | Dev | Open-source HTTP(S) debugging proxy for intercepting, mocking and rewriting traffic from browsers, apps, phones and containers. · via [@akevdev](https://github.com/akevdev) |
 | ~~[Hex-Rays](https://hex-rays.com/cyber-week-2026)~~ | ~~50% off IDA Pro (individuals), 30% off IDA Pro (companies)~~ | ~~`CYBER50`~~<br>~~`CYBER30`~~ | Ended Dec 6 | Red / Blue | IDA Pro Disassembler · via [@h0ng10](https://github.com/h0ng10) |
+| ~~[ProWebLook](https://proweblook.com/pricing)~~ | ~~30% off API credit packs and subscriptions.~~ | ~~`BFCM2026`~~ | Ended Dec 16 | Blue / OSINT / Dev | OSINT and verification APIs + 19 tool remote MCP server. · via [@dubeychandan996](https://github.com/dubeychandan996) |
 
 ## Courses & Training
 

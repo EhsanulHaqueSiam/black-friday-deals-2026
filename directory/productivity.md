@@ -2,7 +2,7 @@
 
 [All categories](../README.md) · [Browse on the website](https://bf26-deals.pages.dev/c/productivity/) · [Suggest a deal](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/new?template=deal.yml)
 
-**49 live deals**, 11 with promo codes. Biggest discounts first. Last built 2026-12-17.
+**52 live deals**, 12 with promo codes. Biggest discounts first. Last built 2026-12-18.
 
 - [Notes & Writing](#notes--writing) (9)
 - [Tasks & Projects](#tasks--projects) (8)
@@ -11,7 +11,7 @@
 - [Reading & Knowledge](#reading--knowledge) (5)
 - [Email & Communication](#email--communication) (6)
 - [Documents & PDFs](#documents--pdfs) (10)
-- [More](#more) (5)
+- [More](#more) (8)
 
 ## Notes & Writing
 
@@ -99,5 +99,8 @@
 | <img src="https://www.google.com/s2/favicons?domain=tidymac.space&sz=32" width="16" height="16" alt=""> [Tidy Mac](https://tidymac.space/pricing/?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=xmas2026) |  | 66% OFF one-time licence for 2 Macs ($29 → $9.99) | `SANTA` | Dec 31 | [details](https://bf26-deals.pages.dev/deal/tidymac/) |
 | <img src="https://www.google.com/s2/favicons?domain=tailkits.com&sz=32" width="16" height="16" alt=""> [Tailkits UI](https://tailkits.com/ui/?utm_source=dev.express&utm_medium=github&utm_campaign=black-friday-2026) |  | 60% off | `BLACKFRIDAY2026` |  | [details](https://bf26-deals.pages.dev/deal/tailkitsui/) |
 | <img src="https://www.google.com/s2/favicons?domain=clipverb.app&sz=32" width="16" height="16" alt=""> [Clipverb](https://clipverb.app/?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) |  | 50% OFF one-time licence key from clipverb.app | `NY50` | Jan 10 | [details](https://bf26-deals.pages.dev/deal/clipverb/) |
+| <img src="https://www.google.com/s2/favicons?domain=apps.apple.com&sz=32" width="16" height="16" alt=""> [Skylight: Your Weather](https://apps.apple.com/us/app/skylight-your-weather/id6769922192) |  | 50% OFF Skylight Ultra (one-time in-app purchase, no subscription), no code needed. |  | Dec 31 | [details](https://bf26-deals.pages.dev/deal/skylight/) |
+| <img src="https://www.google.com/s2/favicons?domain=unmiss.app&sz=32" width="16" height="16" alt=""> [Unmiss](https://unmiss.app) |  | 50% OFF the first year of Unmiss Plus (yearly) with code DEALS50 | `DEALS50` | Jan 30 | [details](https://bf26-deals.pages.dev/deal/unmiss/) |
+| <img src="https://www.google.com/s2/favicons?domain=usefulmacapps.com&sz=32" width="16" height="16" alt=""> [Useful Mac Apps Mega Pack](https://usefulmacapps.com/mega-pack) |  | 42% OFF buying them separately: $34.99 once for all five ($59.95 → $34.99), no code needed |  | Jan 15 | [details](https://bf26-deals.pages.dev/deal/usefulmacappsmegapack/) |
 | <img src="https://www.google.com/s2/favicons?domain=mattermail.app&sz=32" width="16" height="16" alt=""> [Matter Mail](https://mattermail.app/?ref=bf-deals-twf&utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) |  | 33% OFF Pro yearly ($29.99 → $19.99) |  | Jan 3 | [details](https://bf26-deals.pages.dev/deal/mattermail/) |
 | <img src="https://www.google.com/s2/favicons?domain=mightybench.com&sz=32" width="16" height="16" alt=""> [MightyBench](https://mightybench.com) |  | 25% OFF every plan with code HOLIDAY25, applied automatically at checkout: 1 Mac $19… | `HOLIDAY25` | Dec 31 | [details](https://bf26-deals.pages.dev/deal/mightybench/) |

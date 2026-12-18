@@ -2,12 +2,12 @@
 
 [All categories](../README.md) · [Browse on the website](https://bf26-deals.pages.dev/c/ai-tools/) · [Suggest a deal](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/new?template=deal.yml)
 
-**77 live deals**, 25 with promo codes. Biggest discounts first. Last built 2026-12-17.
+**75 live deals**, 24 with promo codes. Biggest discounts first. Last built 2026-12-18.
 
 - [Chat & Assistants](#chat--assistants) (9)
-- [Writing & Content](#writing--content) (11)
+- [Writing & Content](#writing--content) (10)
 - [Image & Video](#image--video) (24)
-- [Voice & Audio](#voice--audio) (12)
+- [Voice & Audio](#voice--audio) (11)
 - [Coding & Agents](#coding--agents) (7)
 - [Automation & Workflows](#automation--workflows) (6)
 - [Research & Learning](#research--learning) (4)
@@ -33,7 +33,6 @@
 | Product | What it is | Offer | Code | Ends | |
 |---|---|---|---|---|---|
 | <img src="https://www.google.com/s2/favicons?domain=supacv.com&sz=32" width="16" height="16" alt=""> [SupaCV](https://supacv.com/pricing?interval=month&utm_source=github_bf_list&utm_medium=referral&utm_campaign=bf2026) | Resume checker with a score, AI rewrites and tailoring to job postings. | 80% OFF your first payment on every plan, applied at checkout (no code needed): Pro… |  | Dec 31 | [details](https://bf26-deals.pages.dev/deal/supacv/) |
-| <img src="https://www.google.com/s2/favicons?domain=freshjobs.tech&sz=32" width="16" height="16" alt=""> [FreshJobs](https://freshjobs.tech/#black-friday) | Job listings aggregator with ATS score checks and resume generation. | 60% off for 2 months | `MS86L5ZK5VSU` | Dec 17 | [details](https://bf26-deals.pages.dev/deal/freshjobs/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.grammarly.com&sz=32" width="16" height="16" alt=""> [Grammarly](https://www.grammarly.com/plans) | AI writing assistant that checks grammar, clarity and tone. | 50% off Pro for one subscription period |  |  | [details](https://bf26-deals.pages.dev/deal/grammarly/) |
 | <img src="https://www.google.com/s2/favicons?domain=prowritingaid.com&sz=32" width="16" height="16" alt=""> [ProWritingAid](https://prowritingaid.com/) | Grammar checker and style editor for writers, with AI story tools. | 50% off Premium yearly and lifetime plans |  |  | [details](https://bf26-deals.pages.dev/deal/prowritingaid/) |
 | <img src="https://www.google.com/s2/favicons?domain=seowriting.ai&sz=32" width="16" height="16" alt=""> [SEO Writing](https://seowriting.ai?fp_ref=javin38) | AI writer for SEO articles. | 25% off yearly plus an extra 40% off | `BLACKFRIDAY40` |  | [details](https://bf26-deals.pages.dev/deal/seowriting/) |
@@ -86,7 +85,6 @@
 | <img src="https://www.google.com/s2/favicons?domain=suno.com&sz=32" width="16" height="16" alt=""> [Suno](https://suno.com/pricing) | AI music generator that writes and sings full songs from a prompt. | Extra 30% off annual plans |  |  | [details](https://bf26-deals.pages.dev/deal/suno/) |
 | <img src="https://www.google.com/s2/favicons?domain=voxwrite.app&sz=32" width="16" height="16" alt=""> [VoxWrite](https://voxwrite.app/?utm_source=trungdq88-blackfriday#pricing) | Voice-to-text browser extension that rewrites speech into finished text. | 30% OFF Lifetime (own API keys) with code BF2026: €39.99 €27.99, one-time. 30% OFF the… | `BF2026` `BF2026SAAS` | Dec 31 | [details](https://bf26-deals.pages.dev/deal/voxwrite/) |
 | <img src="https://www.google.com/s2/favicons?domain=voiceleap.ai&sz=32" width="16" height="16" alt=""> [VoiceLeap](https://voiceleap.ai) | Near real-time voice translation for calls and videos on Mac. | 25% OFF Standard annual ($29 $21.75/year) and Standard Lifetime ($49 $36.75 once) with… | `HOLIDAY_26` | Jan 3 | [details](https://bf26-deals.pages.dev/deal/voiceleap/) |
-| <img src="https://www.google.com/s2/favicons?domain=notchlive.app&sz=32" width="16" height="16" alt=""> [NotchLive](https://notchlive.app/pricing#plans) | Private live captions for calls and videos on Mac, with translation and transcripts. | 20% off Pro, $29 → $23.20 |  | Dec 17 | [details](https://bf26-deals.pages.dev/deal/notchlive/) |
 | <img src="https://www.google.com/s2/favicons?domain=apps.apple.com&sz=32" width="16" height="16" alt=""> [FineVoice AI](https://apps.apple.com/app/id6832481120?utm_source=gostudio-curated-deals&utm_medium=github&utm_campaign=bfcm2026) | AI voice generator and voice changer app. | 15% off | `GOSTUDIO15` |  | [details](https://bf26-deals.pages.dev/deal/finevoiceai/) |
 | <img src="https://www.google.com/s2/favicons?domain=takedictation.com&sz=32" width="16" height="16" alt=""> [Take Dictation](https://takedictation.com/?utm_source=gostudio-curated-deals&utm_medium=github&utm_campaign=bfcm2026) | Private voice dictation that types your words anywhere on a Mac. | $$29 one-time household licence |  | Dec 31 | [details](https://bf26-deals.pages.dev/deal/takedictation/) |
 
