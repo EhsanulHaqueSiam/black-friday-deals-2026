@@ -96,6 +96,14 @@
   "deal": "15% off eligible rates on 29 GPT models and text input/output for Gemini 4 Hydrogen and Argon. GPT-6.2 Sol text output drops from $10 to $8.50 per million tokens. · 2026-12-31"
  },
  {
+  "id": "ofoxdeepseekweekendpass",
+  "name": "Ofox DeepSeek Weekend Pass",
+  "url": "https://ofox.ai/promo/deepseek-weekend?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=deepseek_weekend_1214&utm_content=offer_row",
+  "section": "🧑‍💻 Developer Tools > ",
+  "about": "Pay-as-you-go API for DeepSeek V4.1 Flash 1214",
+  "deal": "50% OFF DeepSeek's official weekend rates ($0.075 input and $0.30 output per 1M tokens) · auto-applied · 🟢 Dec 19, 2026 - Dec 20, 2026"
+ },
+ {
   "id": "sendtern",
   "name": "Sendtern",
   "url": "https://sendtern.com/pricing?promo=GITHUB30",

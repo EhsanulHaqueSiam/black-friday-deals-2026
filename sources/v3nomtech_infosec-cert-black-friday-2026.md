@@ -20,7 +20,7 @@
 > Prices, codes and dates change without notice. **Always confirm on the vendor's checkout page before you pay.** Spot something wrong or a new deal? [Open an issue](../../issues/new/choose) or send a PR.
 
 <!-- DEALS:START -->
-**16 live** · **0 upcoming** · **14 not announced yet** · 21 expired — _statuses auto-refreshed Dec 18, 2026_
+**15 live** · **0 upcoming** · **14 not announced yet** · 22 expired — _statuses auto-refreshed Dec 19, 2026_
 
 ## ⭐ Featured deals
 
@@ -32,7 +32,6 @@
 
 ### ⏰ Ending next
 
-- **[White Knight Labs](https://training.whiteknightlabs.com/)** · 50% off — code `WKLBLACKFRIDAY26` · ends Dec 18, 2026
 - **[AppSec.training](https://appsec.training)** · 50% off — code `blackfriday` · ends Dec 31, 2026
 - **[GenAI Security Lab](https://genaisecuritylab.com/pricing)** · Cert launch prices: GSCP $249 → $199, GSCE $499 → $399 · Yearly plan $348 → $228 (34% off) · 4-Month Pass $116 → $99 · ends Dec 31, 2026
 - **[OffSec](https://www.offsec.com/products/learn-one/)** · $550 off (20%) — $2,749 → $2,199/year · ends Jan 04, 2027
@@ -42,7 +41,6 @@
 
 | Status | Vendor | Offer | Discount | Code | Ends | Verified |
 |---|---|---|---|---|---|---|
-| 🔥 Ending soon | **[White Knight Labs](https://training.whiteknightlabs.com/)** | Certification courses, individual Academy classes, 6- and 12-month Academy passes<br><sub>ARTOC, ODPC, OAOTC, ELPT</sub><br><sub>ℹ️ Month-to-month Academy not included. Vendor banner also promises deeper discounts on course bundles and live-training upgrades.</sub> | 50% off | `WKLBLACKFRIDAY26` | Dec 18, 2026 | ✔️ vendor |
 | ✅ Live | **[CyberWarFare Labs](https://cyberwarfare.live/bundles)** | 40+ red/blue/cloud/AI-security certification courses + themed bundles<br><sub>CRTA, AI-RTA, MCRTA, CRTS v2, CARTS, AzRTS, GCRTS, CCDA, CTIA</sub><br><sub>ℹ️ No code needed for bundles/courses. Extra 10% off carts ≥ $99 and 20% off ≥ $149 (code required). Premium Membership $1,999 → $1,499, All Access $1,799 → $999 (code given at checkout). End date not published.</sub> | Up to 91% off — most courses $9, cloud red team $49, bundles $29–$149 | _auto_ | — | ✔️ vendor |
 | ✅ Live | **[HackTricks Training](https://hacktricks-training.com/bundles/)** | Cloud red team course bundles (AWS / GCP / Azure)<br><sub>ARTE, ARTA, GRTE, GRTA, AzRTE, AzRTA</sub><br><sub>ℹ️ Prices in EUR. End date not published. Community lists also report 20% off single courses and 15% off labs & exams — not shown on the vendor site.</sub> | Extra 10% off bundles on top of the 25% bundle discount (e.g. €4,396 → €2,857) | _auto_ | — | ✔️ vendor |
 | ✅ Live | **[Modern Security](https://www.modernsecurity.io/courses/ai-security-certification)** | AI Security Certification<br><sub>ℹ️ Hands-on AI Security training from trainers who presented at Northsec, Defcon and Blackhat. Code msec-bf20 at checkout; offer ends Jan 4, 2027.</sub> | 20% off | `msec-bf20` | Jan 04, 2027 | ✔️ vendor |
@@ -113,6 +111,7 @@ These vendors usually run a Black Friday promo but haven't announced 2026 terms.
 | [The Cyber Instructor](https://learn.thecyberinstructor.com/) | Sitewide sale incl. the 6-week live AI for Cybersecurity bootcamp (AI red teaming, securing LLM apps, agents, governance) and the self-paced TCI Pro subscription | 30% off (AI for Cybersecurity bootcamp $2,099 → $1,469) | Nov 30, 2026 |
 | [TheXero Training Academy](https://training.thexero.co.uk/blackfriday) | Wireless Operator (Wi-Fi pentesting) course — founding-member price | 67% off — $599 → $197 | Dec 01, 2026 |
 | [TrainSec](https://trainsec.net/cybersecurity-courses-black-friday-2026/) | Most individual courses — malware analysis, EDR internals, Windows internals, hardware hacking, detection engineering | 40% off | Nov 30, 2026 |
+| [White Knight Labs](https://training.whiteknightlabs.com/) | Certification courses, individual Academy classes, 6- and 12-month Academy passes | 50% off | Dec 18, 2026 |
 | [Wireshark Labs](https://wiresharklabs.org/) | Hands-on Wireshark packet-analysis labs — WCA Labs (Wireshark Certified Analyst exam prep) and Ranger Lab (real-world troubleshooting and security cases) | WCA Labs $199.99 → $99.99 · Ranger Lab $249.99 → $179.99 | Dec 01, 2026 |
 | [Zero-Point Security](https://www.zeropointsecurity.co.uk/courses) | Get up to 40% off. | 30% - 40% off | Dec 07, 2026 |
 

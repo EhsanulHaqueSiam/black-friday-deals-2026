@@ -1,4 +1,4 @@
-# BF26 deals: every live Black Friday 2026 deal (1636), built 2026-12-18
+# BF26 deals: every live Black Friday 2026 deal (1634), built 2026-12-19
 # Format: Name | Category > Subcategory | Offer | Codes | Ends | Deal page | Vendor URL
 DevUtils | Developer Tools > Mac Dev Utilities | 60% off all plans | BLACKFRIDAY2026 | 2026-12-30 | https://bf26-deals.pages.dev/deal/devutils/ | https://devutils.com/?utm_source=mrsbf
 BacklinkGenie | Marketing & Sales > SEO | 30% off monthly or 50% off yearly plans, for life | BFCM30 BFCM50 | 2026-12-31 | https://bf26-deals.pages.dev/deal/backlinkgenie/ | https://backlinkgenie.com/black-friday/?utm_source=bf26-deals&utm_medium=deal&utm_campaign=bfcm2026
@@ -77,7 +77,6 @@ Off Grid AI Pro | AI Tools > Chat & Assistants | Lifetime license $119 $34.99 | 
 HOL Guard | AI Tools > Coding & Agents | 30% off the firewall for AI agents | PROTECT-YOUR-AGENT | - | https://bf26-deals.pages.dev/deal/holguard/ | https://hol.org/guard
 Testomato | Developer Tools > Monitoring & Analytics | 50% off all plans for a year | - | - | https://bf26-deals.pages.dev/deal/testomato/ | https://testomato.com/black-friday/
 Vulnsy | Security & Privacy > Antivirus & Security Suites | 50% off Pro for 6 months | BLACKFRIDAY | 2026-12-31 | https://bf26-deals.pages.dev/deal/vulnsy/ | https://www.vulnsy.com/
-White Knight Labs | Learning > Cybersecurity Certs & Training | 50% off certification courses and Academy passes | WKLBLACKFRIDAY26 | 2026-12-18 | https://bf26-deals.pages.dev/deal/whiteknightlabs/ | https://training.whiteknightlabs.com/
 Right Suite | AI Tools > Research & Learning | First month of Starter free, then $4.99/mo | BLACKFRIDAY | 2026-12-31 | https://bf26-deals.pages.dev/deal/rightsuite/ | https://rightsuite.co/?ref=black-friday-deals
 Scarlet Shark | Security & Privacy > Antivirus & Security Suites | 100% OFF the Basic plan for 5 months | cybermonday2026 | 2027-01-30 | https://bf26-deals.pages.dev/deal/scarletshark/ | https://scarletshark.com/promo/cybermonday2026.html?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026
 ChemiCloud | Hosting & Cloud > Web & WordPress Hosting | Up to 88% off hosting, from $1.49/mo | - | - | https://bf26-deals.pages.dev/deal/chemicloud/ | https://chemicloud.com/
@@ -138,7 +137,6 @@ AVE AI Video Editor | Photo, Video & Audio > Video Editing | 30% off Pro lifetim
 Heretic Lazy Shot | Design > Mockups & Screenshots | 30% off every lifetime license: 1 device €14.99 → €10.49, 3 devices €29.99 → €20.99 | BF2026 | 2026-12-31 | https://bf26-deals.pages.dev/deal/hereticlazyshot/ | https://giglabo.com/heretic/applications/heretic-lazy-shot?utm_source=mrs-black-friday-deals#pricing
 Mast | Business & Finance > Personal Finance & Investing | 2 years of Core for $249 once (normally $478) | - | 2026-12-31 | https://bf26-deals.pages.dev/deal/mast/ | https://mastrules.com/en/founders?utm_source=github-mrs&utm_medium=launch&utm_campaign=bf2026
 Taskade Genesis | AI Tools | 30% OFF the first payment for new subscribers with code CYBER at checkout | CYBER | 2026-12-31 | https://bf26-deals.pages.dev/deal/taskadegenesis/ | https://www.taskade.com/pricing
-MailerLite | Marketing & Sales > Email Marketing & Newsletters | 26% off annual plans, from $144 → $107/yr | LITEFRIDAY26 | 2026-12-18 | https://bf26-deals.pages.dev/deal/mailerlite/ | https://www.mailerlite.com/pricing
 Zoho CRM | Marketing & Sales > CRM & Sales | Up to 25% off annual | - | - | https://bf26-deals.pages.dev/deal/zohocrm/ | https://www.zoho.com/
 Oura Ring Gen 4 | Hardware & Electronics > Accessories & Peripherals | 10 to 20% off plus a free month of membership | - | - | https://bf26-deals.pages.dev/deal/ouraringgen4/ | https://ouraring.com/
 n8n | AI Tools > Automation & Workflows | 17% off with annual billing | - | - | https://bf26-deals.pages.dev/deal/n8n/ | https://n8n.io/pricing/
@@ -578,6 +576,7 @@ Native Instruments | Photo, Video & Audio > Music & Audio Production | 50% off b
 NEEWER | Hardware & Electronics > Cameras & Drones | 25% to 50% off sitewide. | - | - | https://bf26-deals.pages.dev/deal/neewer/ | https://neewer.com/
 Norwegian Cruise Line Black Friday | Health & Lifestyle > Travel & Navigation | 50% off all cruises plus Free at Sea perks, with bonus offers during the sale. | - | - | https://bf26-deals.pages.dev/deal/norwegiancruiselineblackfriday/ | https://www.ncl.com/cruise-deals
 NotchNook Pro | Mac & Desktop Utilities > Menu Bar & Dock | 50% off NotchNook Pro lifetime or monthly. | - | - | https://bf26-deals.pages.dev/deal/notchnookpro/ | https://notchnook.pro/
+Ofox DeepSeek Weekend Pass | Developer Tools | 50% OFF DeepSeek's official weekend rates ($0.075 input and $0.30 output per 1M tokens) | - | 2026-12-20 | https://bf26-deals.pages.dev/deal/ofoxdeepseekweekendpass/ | https://ofox.ai/promo/deepseek-weekend?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=deepseek_weekend_1214&utm_content=offer_row
 Old Navy Black Friday | Health & Lifestyle > Hobbies & Home | 50% off select styles plus an extra 30% off with code EXTRA. | EXTRA | - | https://bf26-deals.pages.dev/deal/oldnavyblackfriday/ | https://oldnavy.gap.com/
 Paulmi & Harsh Black Friday | Health & Lifestyle > Hobbies & Home | Up to 50% off sarees, lehengas and Indian silhouettes. | - | - | https://bf26-deals.pages.dev/deal/paulmiharshblackfriday/ | https://paulmiandharsh.com/
 ProductShot AI | AI Tools > Image & Video | Up to 50% off ProductShot AI plans for Black Friday. | - | - | https://bf26-deals.pages.dev/deal/productshotai/ | https://productshotai.app/
@@ -1526,7 +1525,6 @@ TranslatePress | Websites & E-commerce > WordPress Themes & Plugins | 30% off al
 Trayage | Mac & Desktop Utilities > Files, Storage & System | 30% off the menu bar app, direct or on the Mac App Store | - | - | https://bf26-deals.pages.dev/deal/trayage/ | https://trayage.app/blog/trayage-black-friday-2026/
 UiChemy | Websites & E-commerce > Website Builders & No-Code | Up to 30% off Composer Lifetime plans | - | - | https://bf26-deals.pages.dev/deal/uichemy/ | https://uichemy.com/pricing/
 Viral Audio | Photo, Video & Audio > Music & Audio Production | 30% off all libraries | - | - | https://bf26-deals.pages.dev/deal/viralaudio/ | https://viral-audio.com/
-Void & Vista | Photo, Video & Audio > Music & Audio Production | 30% off everything | - | 2026-12-18 | https://bf26-deals.pages.dev/deal/voidvista/ | https://www.voidandvista.com/en-us/blogs/news/black-friday-2026-30-off
 ZZZ Comics | Learning > Books & Ebooks | 30% off everything | - | - | https://bf26-deals.pages.dev/deal/zzzcomics/ | https://x.com/zzzcomics
 Arma Hobby | Health & Lifestyle > Hobbies & Home | 25% off other 1/72 kits with a featured kit | - | - | https://bf26-deals.pages.dev/deal/armahobby/ | https://x.com/ArmaHobby
 Graphixly | Learning > Online Course Platforms | Extra 25% off all courses | BLACKFRIDAY | - | https://bf26-deals.pages.dev/deal/graphixly/ | https://Graphixly.com

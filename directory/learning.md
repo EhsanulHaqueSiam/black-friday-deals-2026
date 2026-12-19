@@ -2,11 +2,11 @@
 
 [All categories](../README.md) · [Browse on the website](https://bf26-deals.pages.dev/c/learning/) · [Suggest a deal](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/new?template=deal.yml)
 
-**131 live deals**, 50 with promo codes. Biggest discounts first. Last built 2026-12-18.
+**130 live deals**, 49 with promo codes. Biggest discounts first. Last built 2026-12-19.
 
 - [Online Course Platforms](#online-course-platforms) (32)
 - [Programming & Tech](#programming--tech) (32)
-- [Cybersecurity Certs & Training](#cybersecurity-certs--training) (29)
+- [Cybersecurity Certs & Training](#cybersecurity-certs--training) (28)
 - [Cloud & DevOps Certs](#cloud--devops-certs) (6)
 - [Languages](#languages) (5)
 - [Books & Ebooks](#books--ebooks) (20)
@@ -94,7 +94,6 @@
 | <img src="https://www.google.com/s2/favicons?domain=letsdefend.io&sz=32" width="16" height="16" alt=""> [LetsDefend](https://letsdefend.io/) | Blue team training platform with SOC analyst labs. | 55% off annual VIP, 444.99 PLN → 200.25 PLN | `BLCKFRDY55` |  | [details](https://bf26-deals.pages.dev/deal/letsdefend/) |
 | <img src="https://www.google.com/s2/favicons?domain=appsec.training&sz=32" width="16" height="16" alt=""> [AppSec.training](https://appsec.training) | Online training in application security, DevSecOps and secure development. | 50% off | `BLACKFRIDAY` |  | [details](https://bf26-deals.pages.dev/deal/appsectraining/) |
 | <img src="https://www.google.com/s2/favicons?domain=truecyber.world&sz=32" width="16" height="16" alt=""> [TrueCyber Red Team training](https://truecyber.world/training/red-synopsis.me) | Red team training course with lifetime access. | 50% off lifetime red team training with the next update |  |  | [details](https://bf26-deals.pages.dev/deal/truecyberredteamtraining/) |
-| <img src="https://www.google.com/s2/favicons?domain=training.whiteknightlabs.com&sz=32" width="16" height="16" alt=""> [White Knight Labs](https://training.whiteknightlabs.com/) | Offensive security certification courses and academy passes. | 50% off certification courses and Academy passes | `WKLBLACKFRIDAY26` | Dec 18 | [details](https://bf26-deals.pages.dev/deal/whiteknightlabs/) |
 | <img src="https://www.google.com/s2/favicons?domain=academy.bluraven.io&sz=32" width="16" height="16" alt=""> [Blu Raven Academy](https://academy.bluraven.io/black-friday-2026) | Courses on KQL, threat hunting and detection engineering. | Up to 40% off security courses | `BFCM25` |  | [details](https://bf26-deals.pages.dev/deal/bluravenacademy/) |
 | <img src="https://www.google.com/s2/favicons?domain=cqureacademy.com&sz=32" width="16" height="16" alt=""> [CQURE Academy](https://cqureacademy.com) | Cybersecurity training courses and live classes. | Up to 40% off security courses, 25% off live classes |  |  | [details](https://bf26-deals.pages.dev/deal/cqureacademy/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.hackers-arise.com&sz=32" width="16" height="16" alt=""> [Hackers Arise](https://www.hackers-arise.com/) | Ethical hacking and cybersecurity training courses. | 40% off | `CYBER40` |  | [details](https://bf26-deals.pages.dev/deal/hackersarise/) |

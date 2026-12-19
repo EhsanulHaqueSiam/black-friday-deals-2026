@@ -2,10 +2,10 @@
 
 [All categories](../README.md) · [Browse on the website](https://bf26-deals.pages.dev/c/marketing-sales/) · [Suggest a deal](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/new?template=deal.yml)
 
-**92 live deals**, 26 with promo codes. Biggest discounts first. Last built 2026-12-18.
+**91 live deals**, 25 with promo codes. Biggest discounts first. Last built 2026-12-19.
 
 - [SEO](#seo) (29)
-- [Email Marketing & Newsletters](#email-marketing--newsletters) (10)
+- [Email Marketing & Newsletters](#email-marketing--newsletters) (9)
 - [Social Media](#social-media) (15)
 - [Ads, Leads & Outreach](#ads-leads--outreach) (25)
 - [CRM & Sales](#crm--sales) (5)
@@ -53,7 +53,6 @@
 | <img src="https://www.google.com/s2/favicons?domain=moosend.com&sz=32" width="16" height="16" alt=""> [Moosend](https://moosend.com/) | Email marketing and automation platform. | 50% off the Pro plan | `BFCM50` |  | [details](https://bf26-deals.pages.dev/deal/moosend/) |
 | <img src="https://www.google.com/s2/favicons?domain=try.activecampaign.com&sz=32" width="16" height="16" alt=""> [ActiveCampaign](https://try.activecampaign.com/prices) | Email marketing automation with a built-in CRM. | 40% off for new subscribers |  |  | [details](https://bf26-deals.pages.dev/deal/activecampaign/) |
 | <img src="https://www.google.com/s2/favicons?domain=sequenzy.com&sz=32" width="16" height="16" alt=""> [Sequenzy](https://sequenzy.com/black-friday?utm_source=awesome-bfcm) | Email marketing for SaaS and stores: newsletters, sequences and transactional email. | 30% off annual plans | `BLACKFRIDAY` |  | [details](https://bf26-deals.pages.dev/deal/sequenzy/) |
-| <img src="https://www.google.com/s2/favicons?domain=www.mailerlite.com&sz=32" width="16" height="16" alt=""> [MailerLite](https://www.mailerlite.com/pricing) | Email marketing with newsletters, automations and landing pages. | 26% off annual plans, from $144 → $107/yr | `LITEFRIDAY26` | Dec 18 | [details](https://bf26-deals.pages.dev/deal/mailerlite/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.beehiiv.com&sz=32" width="16" height="16" alt=""> [Beehiiv](https://www.beehiiv.com/) | Platform to write, grow and monetize email newsletters. | 20% off annual plans | `BFCM2026` |  | [details](https://bf26-deals.pages.dev/deal/beehiiv/) |
 | <img src="https://www.google.com/s2/favicons?domain=appsumo.com&sz=32" width="16" height="16" alt=""> [Acumbamail](https://appsumo.com/products/acumbamail/) | Email campaigns, newsletters and landing pages in one tool. | Lifetime deal $839 → $109 once |  |  | [details](https://bf26-deals.pages.dev/deal/acumbamail/) |
 | <img src="https://www.google.com/s2/favicons?domain=appsumo.com&sz=32" width="16" height="16" alt=""> [Emailit](https://appsumo.com/products/emailit/) | Transactional email and marketing campaigns via API or SMTP. | Lifetime deal $288 → $54 once |  |  | [details](https://bf26-deals.pages.dev/deal/emailit/) |

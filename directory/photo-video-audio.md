@@ -2,12 +2,12 @@
 
 [All categories](../README.md) · [Browse on the website](https://bf26-deals.pages.dev/c/photo-video-audio/) · [Suggest a deal](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/new?template=deal.yml)
 
-**84 live deals**, 20 with promo codes. Biggest discounts first. Last built 2026-12-18.
+**83 live deals**, 20 with promo codes. Biggest discounts first. Last built 2026-12-19.
 
 - [Video Editing](#video-editing) (11)
 - [Screen Recording](#screen-recording) (7)
 - [Photo Editing](#photo-editing) (15)
-- [Music & Audio Production](#music--audio-production) (39)
+- [Music & Audio Production](#music--audio-production) (38)
 - [Podcasts & Transcription](#podcasts--transcription) (10)
 - [More](#more) (2)
 
@@ -92,7 +92,6 @@
 | <img src="https://www.google.com/s2/favicons?domain=grumpymonkeyplugins.com&sz=32" width="16" height="16" alt=""> [Grumpy Monkey Plugins](https://grumpymonkeyplugins.com/collections/all-products) | Audio plugin developer. | Up to 33% off sitewide |  | Dec 31 | [details](https://bf26-deals.pages.dev/deal/grumpymonkeyplugins/) |
 | <img src="https://www.google.com/s2/favicons?domain=apps.apple.com&sz=32" width="16" height="16" alt=""> [Mid East Drummer](https://apps.apple.com/app/id1326542395) | Middle Eastern percussion groove app. | 30% off |  |  | [details](https://bf26-deals.pages.dev/deal/mideastdrummer/) |
 | <img src="https://www.google.com/s2/favicons?domain=viral-audio.com&sz=32" width="16" height="16" alt=""> [Viral Audio](https://viral-audio.com/) | Kontakt instrument libraries. | 30% off all libraries |  |  | [details](https://bf26-deals.pages.dev/deal/viralaudio/) |
-| <img src="https://www.google.com/s2/favicons?domain=www.voidandvista.com&sz=32" width="16" height="16" alt=""> [Void & Vista](https://www.voidandvista.com/en-us/blogs/news/black-friday-2026-30-off) | Sample packs and sound design tools. | 30% off everything |  | Dec 18 | [details](https://bf26-deals.pages.dev/deal/voidvista/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.ableton.com&sz=32" width="16" height="16" alt=""> [Ableton Live 12](https://www.ableton.com/) | Digital audio workstation for recording, producing and performing music. | 20% off all licenses, free upgrade to Live 13 |  | Jan 1 | [details](https://bf26-deals.pages.dev/deal/abletonlive12/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.inletaudio.com&sz=32" width="16" height="16" alt=""> [Inlet Audio](https://www.inletaudio.com/collections/instruments) | Sampled string and woodwind instruments. | Up to 20% off bundles |  |  | [details](https://bf26-deals.pages.dev/deal/inletaudio/) |
 | <img src="https://www.google.com/s2/favicons?domain=noiseengineering.us&sz=32" width="16" height="16" alt=""> [Noise Engineering](https://noiseengineering.us/collections/all/) | Eurorack modules and plugins. | 15% off modules and plugins |  |  | [details](https://bf26-deals.pages.dev/deal/noiseengineering/) |

@@ -17187,32 +17187,6 @@
     "headline": "2 months free with annual billing"
   },
   {
-    "name": "MailerLite",
-    "url": "https://www.mailerlite.com/pricing",
-    "deal": "26% off any annual plan: Comfort from $107/yr (was $144), Power from $222/yr (was $300); monthly users can switch to annual. Nov 17 - Dec 18, 2026",
-    "codes": [
-      "LITEFRIDAY26"
-    ],
-    "ends": "2026-12-18",
-    "discount": 26,
-    "sources": [
-      "thoughtcook/verified-black-friday",
-      "meSingh/awesome-black-friday-dev-deals",
-      "nick-choudhary/dealsdrop",
-      "OnikurYH/awesome-black-friday-for-creators",
-      "https://www.mailerlite.com/blog/black-friday-software-deals"
-    ],
-    "headline": "26% off annual plans, from $144 → $107/yr",
-    "id": "mailerlite",
-    "category": "Marketing & Sales",
-    "subcategory": "Email Marketing & Newsletters",
-    "platforms": [
-      "web"
-    ],
-    "pricing": "subscription",
-    "description": "Email marketing with newsletters, automations and landing pages."
-  },
-  {
     "name": "Maillayer",
     "url": "https://maillayer.com",
     "deal": "60% OFF Lifetime license: $59.60 instead of $149 (no code needed)",
@@ -20110,6 +20084,21 @@
     "category": "Developer Tools",
     "platforms": [],
     "headline": "15% off eligible rates on 29 GPT models and text input/output for Gemini 4 Hydrogen and…"
+  },
+  {
+    "name": "Ofox DeepSeek Weekend Pass",
+    "url": "https://ofox.ai/promo/deepseek-weekend?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=deepseek_weekend_1214&utm_content=offer_row",
+    "deal": "50% OFF DeepSeek's official weekend rates ($0.075 input and $0.30 output per 1M tokens) · auto-applied · 🟢 Dec 19, 2026 - Dec 20, 2026",
+    "codes": [],
+    "ends": "2026-12-20",
+    "discount": 50,
+    "sources": [
+      "twf-nikhila/Awesome-Black-Friday-Cyber-Monday-deals"
+    ],
+    "id": "ofoxdeepseekweekendpass",
+    "category": "Developer Tools",
+    "platforms": [],
+    "headline": "50% OFF DeepSeek's official weekend rates ($0.075 input and $0.30 output per 1M tokens)"
   },
   {
     "name": "Oh My Hack 2025",
@@ -31527,27 +31516,6 @@
     "headline": "60% off Pro with annual billing"
   },
   {
-    "name": "Void & Vista",
-    "url": "https://www.voidandvista.com/en-us/blogs/news/black-friday-2026-30-off",
-    "deal": "30% off everything, through Dec 18.",
-    "codes": [],
-    "ends": "2026-12-18",
-    "discount": 30,
-    "sources": [
-      "https://www.reddit.com/r/AudioProductionDeals/comments/1y1ey4l/void_vista_black_friday_sale_30_off_site_wide/"
-    ],
-    "headline": "30% off everything",
-    "id": "voidvista",
-    "category": "Photo, Video & Audio",
-    "subcategory": "Music & Audio Production",
-    "platforms": [
-      "mac",
-      "windows"
-    ],
-    "pricing": "one-time",
-    "description": "Sample packs and sound design tools."
-  },
-  {
     "name": "VoxWrite",
     "url": "https://voxwrite.app/?utm_source=trungdq88-blackfriday#pricing",
     "deal": "30% OFF Lifetime (own API keys) with code BF2026: €39.99 €27.99, one-time. 30% OFF the first 4 months of the managed SaaS plan with code BF2026SAAS: €7.99 €5.59/month (7-day free trial). Nov 27 – Dec 31, 2026",
@@ -31813,32 +31781,6 @@
     "pricing": "subscription",
     "description": "Visual web design and development platform with hosting and CMS.",
     "headline": "Up to 50% off annual"
-  },
-  {
-    "name": "White Knight Labs",
-    "url": "https://training.whiteknightlabs.com/",
-    "deal": "Certification courses, individual Academy classes, 6- and 12-month Academy passes · ARTOC, ODPC, OAOTC, ELPT · Month-to-month Academy not included. Vendor banner also promises deeper discounts on course bundles and live-training upgrades. · 50% off · Code: WKLBLACKFRIDAY26 · Ends: Dec 18, 2026",
-    "codes": [
-      "WKLBLACKFRIDAY26"
-    ],
-    "ends": "2026-12-18",
-    "discount": 50,
-    "sources": [
-      "v3nomtech/infosec-cert-black-friday-2026",
-      "Shashankt255/black-friday-deals-2026",
-      "KevinKaul/black-friday-deals-2026",
-      "thuongtin/awesome-bfcm-2026",
-      "ps-lo/InfoSec-and-Tech-Black-Friday"
-    ],
-    "id": "whiteknightlabs",
-    "category": "Learning",
-    "subcategory": "Cybersecurity Certs & Training",
-    "platforms": [
-      "web"
-    ],
-    "pricing": "one-time",
-    "description": "Offensive security certification courses and academy passes.",
-    "headline": "50% off certification courses and Academy passes"
   },
   {
     "name": "Whittle.fm",
