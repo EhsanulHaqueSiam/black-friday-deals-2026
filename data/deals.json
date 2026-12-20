@@ -21168,6 +21168,22 @@
     "headline": "75% off"
   },
   {
+    "name": "PepeHost",
+    "url": "https://pepehost.eu/en/?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026",
+    "deal": "10% extra balance on top-ups · code PEPEHOST10 · 🟢 Dec 19, 2026 - Dec 31, 2026",
+    "codes": [
+      "PEPEHOST10"
+    ],
+    "ends": "2026-12-31",
+    "sources": [
+      "twf-nikhila/Awesome-Black-Friday-Cyber-Monday-deals"
+    ],
+    "id": "pepehost",
+    "category": "Developer Tools",
+    "platforms": [],
+    "headline": "10% extra balance on top-ups"
+  },
+  {
     "name": "Permalink Manager Pro",
     "url": "https://permalinkmanager.pro/pricing/",
     "deal": "30% off all Pro plans.",

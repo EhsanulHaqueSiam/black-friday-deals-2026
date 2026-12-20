@@ -2,7 +2,7 @@
 
 [All categories](../README.md) · [Browse on the website](https://bf26-deals.pages.dev/c/marketing-sales/) · [Suggest a deal](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/new?template=deal.yml)
 
-**91 live deals**, 25 with promo codes. Biggest discounts first. Last built 2026-12-19.
+**91 live deals**, 25 with promo codes. Biggest discounts first. Last built 2026-12-20.
 
 - [SEO](#seo) (29)
 - [Email Marketing & Newsletters](#email-marketing--newsletters) (9)

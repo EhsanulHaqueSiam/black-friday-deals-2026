@@ -2,7 +2,7 @@
 
 [All categories](../README.md) · [Browse on the website](https://bf26-deals.pages.dev/c/photo-video-audio/) · [Suggest a deal](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/new?template=deal.yml)
 
-**83 live deals**, 20 with promo codes. Biggest discounts first. Last built 2026-12-19.
+**83 live deals**, 20 with promo codes. Biggest discounts first. Last built 2026-12-20.
 
 - [Video Editing](#video-editing) (11)
 - [Screen Recording](#screen-recording) (7)

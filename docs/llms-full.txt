@@ -1,4 +1,4 @@
-# BF26 deals: every live Black Friday 2026 deal (1634), built 2026-12-19
+# BF26 deals: every live Black Friday 2026 deal (1635), built 2026-12-20
 # Format: Name | Category > Subcategory | Offer | Codes | Ends | Deal page | Vendor URL
 DevUtils | Developer Tools > Mac Dev Utilities | 60% off all plans | BLACKFRIDAY2026 | 2026-12-30 | https://bf26-deals.pages.dev/deal/devutils/ | https://devutils.com/?utm_source=mrsbf
 BacklinkGenie | Marketing & Sales > SEO | 30% off monthly or 50% off yearly plans, for life | BFCM30 BFCM50 | 2026-12-31 | https://bf26-deals.pages.dev/deal/backlinkgenie/ | https://backlinkgenie.com/black-friday/?utm_source=bf26-deals&utm_medium=deal&utm_campaign=bfcm2026
@@ -1090,6 +1090,7 @@ onn 43-inch 1080p FHD Smart TV Powered by VIZIO | Hardware & Electronics > Smart
 Oura Ring 5 | Hardware & Electronics > Accessories & Peripherals | Price: $299 (list $399) | - | - | https://bf26-deals.pages.dev/deal/ouraring5/ | https://www.amazon.com/dp/B0GRKB4QH8
 OVH | Hosting & Cloud > VPS & Cloud Servers | Various VPS and dedicated server promos | - | - | https://bf26-deals.pages.dev/deal/ovh/ | https://www.ovhcloud.com/pl/black-friday/
 PaneStack | Mac & Desktop Utilities > Files, Storage & System | Launch price $4.99 for first 20 copies | - | - | https://bf26-deals.pages.dev/deal/panestack/ | https://panestack.app
+PepeHost | Developer Tools | 10% extra balance on top-ups | PEPEHOST10 | 2026-12-31 | https://bf26-deals.pages.dev/deal/pepehost/ | https://pepehost.eu/en/?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026
 PlayStation DualSense Edge Wireless Controller | Hardware & Electronics > Accessories & Peripherals | $30.99 off | - | - | https://bf26-deals.pages.dev/deal/playstationdualsenseedgewirelesscontroller/ | https://www.amazon.com/dp/B0BSYFB99D
 PNY NVIDIA GeForce RTX 5080 OC Triple Fan | Hardware & Electronics > Accessories & Peripherals | Price: $1,249 | - | - | https://bf26-deals.pages.dev/deal/pnynvidiageforcertx5080octriplefan/ | https://www.walmart.com/ip/PNY-NVIDIA-GeForce-RTX-5080-OC-Triple-Fan-Graphics-Card-16GB-GDDR7-2-99-Slot/18171006499
 POCO X8s Smartphone 5G | Hardware & Electronics > Phones, Tablets & Computers | 100 GBP off | - | - | https://bf26-deals.pages.dev/deal/pocox8ssmartphone5g/ | https://www.amazon.co.uk/dp/B0HJG33PSM
@@ -1239,6 +1240,7 @@ Hunting Zero-Days in Embedded Devices | Learning > Cybersecurity Certs & Trainin
 The Good Inside | Health & Lifestyle > Health & Mental Wellbeing | 25% off supplements plus free shipping in most markets | BFCM2026 | - | https://bf26-deals.pages.dev/deal/thegoodinside/ | https://thegoodinside.com/
 FinOps Foundation | Learning > Cloud & DevOps Certs | 20% off FinOps certifications | COMTECHIES_20 | - | https://bf26-deals.pages.dev/deal/finopsfoundation/ | https://learn.finops.org/path/finops-certified-practitioner-self-paced
 Latent | Developer Tools > Mac Dev Utilities | $9.99 instead of $12.99 | - | - | https://bf26-deals.pages.dev/deal/latent/ | https://latentmac.com
+Product School | Learning > Online Course Platforms | $1,000 off all courses | - | - | https://bf26-deals.pages.dev/deal/productschool/ | https://productschool.com
 Verci | Entertainment > Music | $12.99 → $9.99 | - | - | https://bf26-deals.pages.dev/deal/verci/ | https://www.verci.xyz/
 Xermius | Developer Tools > Editors & Terminals | Lifetime license $59 one-time | - | - | https://bf26-deals.pages.dev/deal/xermius/ | https://x.com/xmanvn
 Pulse Audio | Photo, Video & Audio > Music & Audio Production | Up to 96% off | - | - | https://bf26-deals.pages.dev/deal/pulseaudio/ | https://pulse.audio/
@@ -1601,7 +1603,6 @@ NuPhy Halo IO | Hardware & Electronics > Accessories & Peripherals | Buy one, ge
 Octane Fundamentals | Learning > Online Course Platforms | Discount with code, free updates for life | BF2026 | - | https://bf26-deals.pages.dev/deal/octanefundamentals/ | https://www.motionpunk-courses.com/p/octane-fundamentals
 PassCollect | Health & Lifestyle > Weather & Misc | Lifetime half price, first year $0.99 | - | - | https://bf26-deals.pages.dev/deal/passcollect/ | https://lucadevelops.com
 PointsCard | Websites & E-commerce > E-commerce & Payments | $6.99 → $4.99/mo starting price for loyalty card plans | - | - | https://bf26-deals.pages.dev/deal/pointscard/ | https://pointscard.app
-Product School | Learning > Online Course Platforms | $1,000 off all courses | - | - | https://bf26-deals.pages.dev/deal/productschool/ | https://productschool.com
 ProofHub | Productivity > Tasks & Projects | Ultimate Control $135 → $89/mo for 6 months | HOLIDAY26 | - | https://bf26-deals.pages.dev/deal/proofhub/ | https://www.proofhub.com/
 QuietSpeech | Mac & Desktop Utilities > Clipboard, Launchers & Keyboard | Lifetime $29 one-time | - | - | https://bf26-deals.pages.dev/deal/quietspeech/ | https://quietspeech.app
 RFOXiA Developer Bundle | Hardware & Electronics > Accessories & Peripherals | Developer Bundle $199 → $139.30 | RFOXIA | - | https://bf26-deals.pages.dev/deal/rfoxiadeveloperbundle/ | https://x.com/RFOXiA1
