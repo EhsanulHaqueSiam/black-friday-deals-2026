@@ -6,7 +6,7 @@
 
 Hand-checked Black Friday, Cyber Monday & holiday deals on SaaS, AI tools, Mac apps, developer tools, design assets and courses
 
-<!-- stats:start -->🔥 <b>803 deals listed</b> · Updated Dec 20, 2026<!-- stats:end -->
+<!-- stats:start -->🔥 <b>803 deals listed</b> · Updated Dec 21, 2026<!-- stats:end -->
 
 🔎 **[Browse & filter every deal on deals.gostudio.ai](https://deals.gostudio.ai/black-friday-deals)** · ✍️ **[Submit your deal](https://deals.gostudio.ai/submit)**
 
@@ -683,7 +683,7 @@ _Code templates & components to ship a SaaS or app faster_
 - **[CozyCommerce](https://cozycommerce.dev/pricing?utm_source=gostudio-curated-deals&utm_medium=github&utm_campaign=bfcm2026)**: 💸 **50% OFF** all plans · code `BLFCM2026` · 🗓 ~~Nov 16, 2026 - Dec 1, 2026~~<br>Next.js and Tailwind eCommerce kit with 100+ components and 20+ pages · [Details on GoStudio Deals](https://deals.gostudio.ai/deals/cozycommerce)
 - **[NextMerce](https://nextmerce.com/pricing?utm_source=gostudio-curated-deals&utm_medium=github&utm_campaign=bfcm2026)**: 💸 **50% OFF** all plans · code `BLFCM2026` · 🗓 ~~Nov 16, 2026 - Dec 1, 2026~~<br>Next.js eCommerce boilerplate · [Details on GoStudio Deals](https://deals.gostudio.ai/deals/nextmerce)
 - **[NextJS Templates](https://nextjstemplates.com/all-access?utm_source=gostudio-curated-deals&utm_medium=github&utm_campaign=bfcm2026)**: **40% OFF** all plans · code `BLFCM2026` · 🗓 ~~Nov 16, 2026 - Dec 1, 2026~~<br>20+ Next.js templates, starter kits and boilerplates · [Details on GoStudio Deals](https://deals.gostudio.ai/deals/nextjs-templates)
-- **[ZeroDirs](https://zerodirs.com?utm_source=gostudio-curated-deals&utm_medium=github&utm_campaign=bfcm2026)**: 💸 ♾️ **73% OFF** ($179 → $49) · 🗓 🟢 Nov 20, 2026 - Dec 20, 2026<br>SEO-first, AI-agent-ready directory boilerplate with a $0/mo hosting bill
+- **[ZeroDirs](https://zerodirs.com?utm_source=gostudio-curated-deals&utm_medium=github&utm_campaign=bfcm2026)**: 💸 ♾️ **73% OFF** ($179 → $49) · 🗓 ~~Nov 20, 2026 - Dec 20, 2026~~<br>SEO-first, AI-agent-ready directory boilerplate with a $0/mo hosting bill
 - **[Star Foundry](https://kosmorph.gumroad.com/l/talent-agency?utm_source=gostudio-curated-deals&utm_medium=github&utm_campaign=bfcm2026)**: 💸 ♾️ **64% OFF** Extended license (up to 10 sites) $279 → $99 · code `CYBER26` · first 25 buyers · 🗓 ~~Nov 24, 2026 - Dec 2, 2026~~<br>Next.js website template for talent, creator and influencer agencies in English and Arabic (RTL): 4 designs, 72 pages, admin panel, static export
 - **[ShipReady 2026](https://sprintcraft-studio.netlify.app/shipready/?utm_source=gostudio-curated-deals&utm_medium=github&utm_campaign=bfcm2026)**: 💸 ♾️ **61% OFF** one-time ($49 → $19) · no code needed · 🗓 ~~Nov 22, 2026 - Dec 1, 2026~~<br>5 single-file HTML/Tailwind SaaS landing page templates + 25-pt CRO Playbook
 - **[getpylaunch](https://getpylaunch.com?utm_source=gostudio-curated-deals&utm_medium=github&utm_campaign=bfcm2026)**: 💸 ♾️ **60% OFF** one-time licence (Single $55 → $22, Unlimited $104 → $41.60) · auto-applied · 🗓 ~~Nov 24, 2026 - Dec 1, 2026~~<br>FastAPI SaaS starter kit with Stripe subscriptions, EU VAT and an HTMX frontend

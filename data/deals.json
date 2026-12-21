@@ -6438,29 +6438,6 @@
     "headline": "$11.99/year"
   },
   {
-    "name": "CloudTalk",
-    "url": "https://www.cloudtalk.io/black-friday-deal/",
-    "deal": "50% off your first month. For new customers. Nov 11 to Dec 20",
-    "codes": [
-      "BLACKFRIDAYDEAL50"
-    ],
-    "ends": "2026-12-20",
-    "discount": 50,
-    "newCustomersOnly": true,
-    "sources": [
-      "https://www.engagebay.com/blog/black-friday-saas-deals/"
-    ],
-    "headline": "50% off your first month",
-    "id": "cloudtalk",
-    "category": "Business & Finance",
-    "subcategory": "Customer Support & Chat",
-    "platforms": [
-      "web"
-    ],
-    "pricing": "subscription",
-    "description": "Cloud call center and business phone software."
-  },
-  {
     "name": "Cloudy with a Chance of Kittens",
     "url": "https://store.steampowered.com/app/3237870/Cloudy_with_a_Chance_of_Kittens/",
     "deal": "15% off · Notes: Steam; r/GameDeals",
@@ -6912,26 +6889,6 @@
     "pricing": "one-time",
     "description": "Restaurant eGift card for the inKind One dining network.",
     "headline": "35% off"
-  },
-  {
-    "name": "Costco Gold Star Membership",
-    "url": "https://www.stacksocial.com/sales/costco-1-year-gold-star-membership-45-digital-costco-shop-card?aid=a-x8krt9c9",
-    "deal": "$65 for 1-year membership plus $45 digital shop card (effectively $20 after card) · Price: $65 · Expires: 2026-12-20 · New members or memberships expired for more than 18 months; US and Puerto Rico residents only. Purchase by Dec 20, 2026, redeem by Jan 31, 2027. Limit 2 purchases, one per…",
-    "codes": [],
-    "ends": "2026-12-20",
-    "newCustomersOnly": true,
-    "sources": [
-      "thuongtin/awesome-bfcm-2026"
-    ],
-    "id": "costcogoldstarmembership",
-    "category": "Hardware & Electronics",
-    "subcategory": "Retailer Sales",
-    "platforms": [
-      "physical"
-    ],
-    "pricing": "subscription",
-    "description": "Annual warehouse club membership, bundled with a shop card.",
-    "headline": "$65 for 1-year membership plus $45 digital shop card (effectively $20 after card)"
   },
   {
     "name": "Coupler.io",
@@ -8264,13 +8221,12 @@
   {
     "name": "DJ-Accessibility Pro for WordPress",
     "url": "https://dj-extensions.com/yootheme/dj-accessibility?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026",
-    "deal": "60% OFF all DJ-Extensions products · code XMAS2026 · Dec 21, 2026 - Jan 6, 2027",
+    "deal": "60% OFF all DJ-Extensions products · code XMAS2026 · 🟢 Dec 21, 2026 - Jan 6, 2027",
     "codes": [
       "XMAS2026"
     ],
     "ends": "2027-01-06",
     "discount": 60,
-    "upcoming": true,
     "sources": [
       "twf-nikhila/Awesome-Black-Friday-Cyber-Monday-deals"
     ],
@@ -12122,29 +12078,6 @@
     "headline": "60% off"
   },
   {
-    "name": "Groupboss",
-    "url": "https://groupboss.io/cyber-monday-deal",
-    "deal": "40% off yearly (first year); 30% off monthly (first 3 months). Nov 20 to Dec 20",
-    "codes": [
-      "GBCM40",
-      "GBCM30"
-    ],
-    "ends": "2026-12-20",
-    "discount": 40,
-    "sources": [
-      "https://www.engagebay.com/blog/black-friday-saas-deals/"
-    ],
-    "headline": "40% off first year of yearly, 30% off monthly",
-    "id": "groupboss",
-    "category": "Marketing & Sales",
-    "subcategory": "Ads, Leads & Outreach",
-    "platforms": [
-      "browser-extension"
-    ],
-    "pricing": "subscription",
-    "description": "Collects leads from Facebook group membership answers."
-  },
-  {
     "name": "GrowSpot: Plant Care & Light",
     "url": "https://growspotapp.com/lifetime/?from=lifetime-mrs",
     "deal": "Lifetime Plus free with a code until Dec 21, while codes last · All Plus features for as long as GrowSpot runs, no subscription, one per account; iPhone (iOS 16.3+) and Android. The code, the steps and Apple's terms for the iPhone code are on the linked page. · Nov 27 – Dec 21",
@@ -12562,6 +12495,21 @@
     "category": "Mac & Desktop Utilities",
     "platforms": [],
     "headline": "30% OFF Christmas sale, one-time purchase ($19 → $13.30), no code needed, up to 3 Macs."
+  },
+  {
+    "name": "Healia: Sleep Score & Recovery",
+    "url": "https://apps.apple.com/app/id6812623223",
+    "deal": "100% OFF Lifetime ($12.99 → $0), no code needed. Starts on 2026-12-26 (Dec 26–27, 2026, excluding Asia-Pacific) · 2026-12-27",
+    "codes": [],
+    "ends": "2026-12-27",
+    "discount": 100,
+    "sources": [
+      "danmindru/rare-big-deal"
+    ],
+    "id": "healia",
+    "category": "Health & Lifestyle",
+    "platforms": [],
+    "headline": "100% OFF Lifetime ($12.99 → $0), no code needed"
   },
   {
     "name": "Heavy Rain",
@@ -16994,6 +16942,21 @@
     "headline": "Up to $655 off, plus up to $513 in free gifts (first 50 orders each day)"
   },
   {
+    "name": "Mac Toolkit",
+    "url": "https://trydeals.online/",
+    "deal": "58% OFF holiday bundle: $44.98 $18.99 for all four, tax included, no code needed. One-time purchase, no subscription, 7-day money-back guarantee · 2027-01-01",
+    "codes": [],
+    "ends": "2027-01-01",
+    "discount": 58,
+    "sources": [
+      "danmindru/rare-big-deal"
+    ],
+    "id": "mactoolkit",
+    "category": "Productivity",
+    "platforms": [],
+    "headline": "58% OFF holiday bundle: $44.98 $18.99 for all four, tax included, no code needed"
+  },
+  {
     "name": "MacBook Neo",
     "url": "https://9to5toys.com/2026/11/17/rare-deal-macbook-neo-today-black-friday/",
     "deal": "$50 off · $649.99 (was $699.99) for 256GB; 512GB $749.99 (was $799.99) · Rare $50 price drop on current-gen MacBook Neo lineup Buy link inside the 9to5Toys article (Amazon). 256GB $649.99, 512GB with Touch ID keyboard $749.99.",
@@ -20086,21 +20049,6 @@
     "headline": "15% off eligible rates on 29 GPT models and text input/output for Gemini 4 Hydrogen and…"
   },
   {
-    "name": "Ofox DeepSeek Weekend Pass",
-    "url": "https://ofox.ai/promo/deepseek-weekend?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=deepseek_weekend_1214&utm_content=offer_row",
-    "deal": "50% OFF DeepSeek's official weekend rates ($0.075 input and $0.30 output per 1M tokens) · auto-applied · 🟢 Dec 19, 2026 - Dec 20, 2026",
-    "codes": [],
-    "ends": "2026-12-20",
-    "discount": 50,
-    "sources": [
-      "twf-nikhila/Awesome-Black-Friday-Cyber-Monday-deals"
-    ],
-    "id": "ofoxdeepseekweekendpass",
-    "category": "Developer Tools",
-    "platforms": [],
-    "headline": "50% OFF DeepSeek's official weekend rates ($0.075 input and $0.30 output per 1M tokens)"
-  },
-  {
     "name": "Oh My Hack 2025",
     "url": "https://eventory.cc/event/oh-my-hack-2025/tickets",
     "deal": "konferencja o bezpieczeństwie - bilety Early Bird 798 PLN",
@@ -20393,27 +20341,6 @@
     "pricing": "subscription",
     "description": "Removes your personal data from people search sites.",
     "headline": "20% off, plus 17% off annual plans"
-  },
-  {
-    "name": "Optinify",
-    "url": "https://apps.shopify.com/pop-ups-builder",
-    "deal": "40% off all plans: first 3 months on monthly plans, first year on yearly plans. Nov 20 to Dec 20",
-    "codes": [],
-    "ends": "2026-12-20",
-    "discount": 40,
-    "sources": [
-      "thuongtin/awesome-bfcm-2026",
-      "https://www.engagebay.com/blog/black-friday-saas-deals/"
-    ],
-    "headline": "40% off all plans",
-    "id": "optinify",
-    "category": "Websites & E-commerce",
-    "subcategory": "E-commerce & Payments",
-    "platforms": [
-      "web"
-    ],
-    "pricing": "subscription",
-    "description": "Pop-up builder for Shopify stores to capture emails and sales."
   },
   {
     "name": "OptinMonster",
@@ -23007,28 +22934,6 @@
     ],
     "pricing": "one-time",
     "description": "Escape Motions painting apps: Rebelle, Flame Painter, Amberlight and Inspirit."
-  },
-  {
-    "name": "Receiptmakerly",
-    "url": "https://receiptmakerly.com/cyber-monday-deal",
-    "deal": "20% recurring on monthly and yearly plans. Nov 20 to Dec 20",
-    "codes": [
-      "RMCM20"
-    ],
-    "ends": "2026-12-20",
-    "discount": 20,
-    "sources": [
-      "https://www.engagebay.com/blog/black-friday-saas-deals/"
-    ],
-    "headline": "20% off monthly and yearly plans, recurring",
-    "id": "receiptmakerly",
-    "category": "Business & Finance",
-    "subcategory": "Accounting & Invoicing",
-    "platforms": [
-      "web"
-    ],
-    "pricing": "subscription",
-    "description": "Online receipt generator with templates."
   },
   {
     "name": "Recraft",
@@ -26727,26 +26632,6 @@
     ],
     "pricing": "one-time",
     "description": "Analog-style mixing plugins."
-  },
-  {
-    "name": "SONOFF",
-    "url": "https://x.com/sonoff_global",
-    "deal": "Up to 40% off select products plus up to $50 Spend and Save, Nov 20 - Dec 20",
-    "codes": [],
-    "ends": "2026-12-20",
-    "discount": 40,
-    "sources": [
-      "https://x.com/sonoff_global/status/2123764121405415511"
-    ],
-    "headline": "Up to 40% off plus up to $50 spend and save",
-    "id": "sonoff",
-    "category": "Hardware & Electronics",
-    "subcategory": "Smart Home",
-    "platforms": [
-      "physical"
-    ],
-    "pricing": "physical",
-    "description": "Smart home switches, sensors and hubs."
   },
   {
     "name": "Sonos Beam Gen 2 Black Soundbar with Dolby Atmos",
@@ -31778,6 +31663,21 @@
     "description": "WordPress and WooCommerce plugins, including product feed tools."
   },
   {
+    "name": "WebCull",
+    "url": "https://webcull.com/offers",
+    "deal": "50% OFF Lifetime Premium ($299 to $149) or 5 years ($150 to $75). One payment, for yourself or as a gift. · 2026-12-31",
+    "codes": [],
+    "ends": "2026-12-31",
+    "discount": 50,
+    "sources": [
+      "danmindru/rare-big-deal"
+    ],
+    "id": "webcull",
+    "category": "Productivity",
+    "platforms": [],
+    "headline": "50% OFF Lifetime Premium ($299 to $149) or 5 years ($150 to $75)"
+  },
+  {
     "name": "Webflow",
     "url": "https://webflow.com/",
     "deal": "Up to 50% OFF annual",
@@ -33008,32 +32908,6 @@
     ],
     "pricing": "one-time",
     "description": "Mac dictation app that cleans filler words and punctuation in any app."
-  },
-  {
-    "name": "ZeroDirs",
-    "url": "https://zerodirs.com/#pricing",
-    "deal": "73% off ($49 vs $179) for Black Friday · One-time purchase. Enter EARLY BIRD at checkout. · Nov 20 – Dec 20",
-    "codes": [],
-    "ends": "2026-12-20",
-    "discount": 73,
-    "sources": [
-      "mRs-/Black-Friday-Deals",
-      "danmindru/rare-big-deal",
-      "twf-nikhila/Awesome-Black-Friday-Cyber-Monday-deals",
-      "dqhieu/black-friday-deals",
-      "thuongtin/awesome-bfcm-2026",
-      "carmentune/best-black-friday-saas-deals",
-      "gostudio-ai/curated-black-friday-cyber-monday-deals"
-    ],
-    "id": "zerodirs",
-    "category": "Developer Tools",
-    "subcategory": "Boilerplates & Starter Kits",
-    "platforms": [
-      "web"
-    ],
-    "pricing": "one-time",
-    "description": "SEO-focused directory website boilerplate with free hosting setup.",
-    "headline": "73% off, $179 → $49"
   },
   {
     "name": "ZgoCloud",

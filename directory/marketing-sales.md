@@ -2,12 +2,12 @@
 
 [All categories](../README.md) · [Browse on the website](https://bf26-deals.pages.dev/c/marketing-sales/) · [Suggest a deal](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/new?template=deal.yml)
 
-**91 live deals**, 25 with promo codes. Biggest discounts first. Last built 2026-12-20.
+**90 live deals**, 24 with promo codes. Biggest discounts first. Last built 2026-12-21.
 
 - [SEO](#seo) (29)
 - [Email Marketing & Newsletters](#email-marketing--newsletters) (9)
 - [Social Media](#social-media) (15)
-- [Ads, Leads & Outreach](#ads-leads--outreach) (25)
+- [Ads, Leads & Outreach](#ads-leads--outreach) (24)
 - [CRM & Sales](#crm--sales) (5)
 - [Web Analytics](#web-analytics) (8)
 
@@ -93,7 +93,6 @@
 | <img src="https://www.google.com/s2/favicons?domain=scrap.io&sz=32" width="16" height="16" alt=""> [Scrap.io](https://scrap.io/pricing) | Extracts Google Maps businesses with emails, phones and social profiles. | 50% off annual plans, Basic $708 → $354/yr |  |  | [details](https://bf26-deals.pages.dev/deal/scrap/) |
 | <img src="https://www.google.com/s2/favicons?domain=smartlead.ai&sz=32" width="16" height="16" alt=""> [Smartlead](https://smartlead.ai/) | Cold email outreach platform with mailbox warmup. | 50% off your first month on any plan for new sign-ups. |  |  | [details](https://bf26-deals.pages.dev/deal/smartlead/) |
 | <img src="https://www.google.com/s2/favicons?domain=emelia.io&sz=32" width="16" height="16" alt=""> [Emelia](https://emelia.io/blackfriday?utm_source=awesome-bfcm) | B2B prospecting with cold email, LinkedIn campaigns and contact finding. | 30% to 40% off annual plans, from €370 → €259 |  |  | [details](https://bf26-deals.pages.dev/deal/emelia/) |
-| <img src="https://www.google.com/s2/favicons?domain=groupboss.io&sz=32" width="16" height="16" alt=""> [Groupboss](https://groupboss.io/cyber-monday-deal) | Collects leads from Facebook group membership answers. | 40% off first year of yearly, 30% off monthly | `GBCM40` `GBCM30` | Dec 20 | [details](https://bf26-deals.pages.dev/deal/groupboss/) |
 | <img src="https://www.google.com/s2/favicons?domain=partnerstack.lusha.com&sz=32" width="16" height="16" alt=""> [Lusha](https://partnerstack.lusha.com/pkg6s1a4597a-omvn4r) | B2B contact database and sales intelligence. | 35% off annual, up to 40% off Pro annual |  |  | [details](https://bf26-deals.pages.dev/deal/lusha/) |
 | <img src="https://www.google.com/s2/favicons?domain=reply.io&sz=32" width="16" height="16" alt=""> [Reply.io](https://reply.io/) | Sales outreach platform with email sequences and an AI SDR. | 40% off, plus 25% off AI SDR annual plans | `BF26REPLY` `BF26JASON` |  | [details](https://bf26-deals.pages.dev/deal/reply/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.saleshandy.com&sz=32" width="16" height="16" alt=""> [Saleshandy](https://www.saleshandy.com/) | Cold email outreach with sequences and a lead finder. | Up to 40% off yearly plans | `BFCM26` |  | [details](https://bf26-deals.pages.dev/deal/saleshandy/) |

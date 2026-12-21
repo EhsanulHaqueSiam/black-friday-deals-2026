@@ -2,16 +2,16 @@
 
 [All categories](../README.md) · [Browse on the website](https://bf26-deals.pages.dev/c/developer-tools/) · [Suggest a deal](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/new?template=deal.yml)
 
-**45 live deals**, 20 with promo codes. Biggest discounts first. Last built 2026-12-20.
+**43 live deals**, 20 with promo codes. Biggest discounts first. Last built 2026-12-21.
 
 - [Git, CI & DevOps](#git-ci--devops) (4)
 - [Testing & Debugging](#testing--debugging) (6)
 - [Editors & Terminals](#editors--terminals) (4)
 - [Mac Dev Utilities](#mac-dev-utilities) (6)
-- [Boilerplates & Starter Kits](#boilerplates--starter-kits) (8)
+- [Boilerplates & Starter Kits](#boilerplates--starter-kits) (7)
 - [Backend, APIs & Infra](#backend-apis--infra) (7)
 - [Monitoring & Analytics](#monitoring--analytics) (3)
-- [More](#more) (7)
+- [More](#more) (6)
 
 ## Git, CI & DevOps
 
@@ -57,7 +57,6 @@
 
 | Product | What it is | Offer | Code | Ends | |
 |---|---|---|---|---|---|
-| <img src="https://www.google.com/s2/favicons?domain=zerodirs.com&sz=32" width="16" height="16" alt=""> [ZeroDirs](https://zerodirs.com/#pricing) | SEO-focused directory website boilerplate with free hosting setup. | 73% off, $179 → $49 |  | Dec 20 | [details](https://bf26-deals.pages.dev/deal/zerodirs/) |
 | <img src="https://www.google.com/s2/favicons?domain=thefrontkit.com&sz=32" width="16" height="16" alt=""> [Frontkit](https://thefrontkit.com/templates?utm_source=dev.express&utm_medium=github&utm_campaign=black-friday-2026) | Next.js business app templates and UI kits with full source code. | Up to 70% off kits |  |  | [details](https://bf26-deals.pages.dev/deal/frontkit/) |
 | <img src="https://www.google.com/s2/favicons?domain=expokit.in&sz=32" width="16" height="16" alt=""> [ExpoKit](https://expokit.in) | React Native and Expo starter kit for building mobile apps. | 50% off the one-time Pro starter kit with future releases |  |  | [details](https://bf26-deals.pages.dev/deal/expokit/) |
 | <img src="https://www.google.com/s2/favicons?domain=pimjo.com&sz=32" width="16" height="16" alt=""> [SaaSBold](https://pimjo.com/black-friday-cyber-monday-deal) | Full-stack Next.js SaaS boilerplate. | 50% off all plans |  |  | [details](https://bf26-deals.pages.dev/deal/saasbold/) |
@@ -92,7 +91,6 @@
 |---|---|---|---|---|---|
 | <img src="https://www.google.com/s2/favicons?domain=loupekit.com&sz=32" width="16" height="16" alt=""> [LoupeKit](https://loupekit.com/pricing/?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=lifetime-launch) |  | 60% OFF lifetime licence (€49.99 → €19.99) |  | Jan 5 | [details](https://bf26-deals.pages.dev/deal/loupekit/) |
 | <img src="https://www.google.com/s2/favicons?domain=mopup.online&sz=32" width="16" height="16" alt=""> [Mopup](https://mopup.online/?ref=blackfriday-awesome) |  | 50% OFF lifetime: $19.99 $9.99 one-time for every Mac you own, code HOLIDAY2026 applied… | `HOLIDAY2026` | Dec 31 | [details](https://bf26-deals.pages.dev/deal/mopup/) |
-| <img src="https://www.google.com/s2/favicons?domain=ofox.ai&sz=32" width="16" height="16" alt=""> [Ofox DeepSeek Weekend Pass](https://ofox.ai/promo/deepseek-weekend?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=deepseek_weekend_1214&utm_content=offer_row) |  | 50% OFF DeepSeek's official weekend rates ($0.075 input and $0.30 output per 1M tokens) |  | Dec 20 | [details](https://bf26-deals.pages.dev/deal/ofoxdeepseekweekendpass/) |
 | <img src="https://www.google.com/s2/favicons?domain=sendtern.com&sz=32" width="16" height="16" alt=""> [Sendtern](https://sendtern.com/pricing?promo=GITHUB30) |  | 30% OFF your first month or first year on any paid plan (from $2.10/mo) with code… | `GITHUB30` | Jan 31 | [details](https://bf26-deals.pages.dev/deal/sendtern/) |
 | <img src="https://www.google.com/s2/favicons?domain=transcript-yt.com&sz=32" width="16" height="16" alt=""> [TranscriptYT](https://transcript-yt.com/pricing) |  | 20% OFF all plans (first 3 months) and all one-time credit packs with code BF2026:… | `BF2026` | Jan 5 | [details](https://bf26-deals.pages.dev/deal/transcriptyt/) |
 | <img src="https://www.google.com/s2/favicons?domain=ofox.ai&sz=32" width="16" height="16" alt=""> [Ofox](https://ofox.ai/promo/gpt-api-december-2026) |  | 15% off eligible rates on 29 GPT models and text input/output for Gemini 4 Hydrogen and… | `gpt-api-december-2026` | Dec 31 | [details](https://bf26-deals.pages.dev/deal/ofox/) |

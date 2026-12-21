@@ -2,12 +2,12 @@
 
 [All categories](../README.md) · [Browse on the website](https://bf26-deals.pages.dev/c/websites-e-commerce/) · [Suggest a deal](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/new?template=deal.yml)
 
-**91 live deals**, 19 with promo codes. Biggest discounts first. Last built 2026-12-20.
+**90 live deals**, 19 with promo codes. Biggest discounts first. Last built 2026-12-21.
 
 - [Website Builders & No-Code](#website-builders--no-code) (20)
 - [WordPress Themes & Plugins](#wordpress-themes--plugins) (51)
 - [Forms & Surveys](#forms--surveys) (6)
-- [E-commerce & Payments](#e-commerce--payments) (13)
+- [E-commerce & Payments](#e-commerce--payments) (12)
 - [More](#more) (1)
 
 ## Website Builders & No-Code
@@ -111,7 +111,6 @@
 | <img src="https://www.google.com/s2/favicons?domain=adtribes.io&sz=32" width="16" height="16" alt=""> [AdTribes](https://adtribes.io) | WooCommerce product feeds for Google Shopping, Meta and TikTok. | 50% off every plan |  |  | [details](https://bf26-deals.pages.dev/deal/adtribes/) |
 | <img src="https://www.google.com/s2/favicons?domain=magefan.com&sz=32" width="16" height="16" alt=""> [Magefan](https://magefan.com/) | Magento 2 extensions. | Up to 50% off extensions and renewals |  |  | [details](https://bf26-deals.pages.dev/deal/magefan/) |
 | <img src="https://www.google.com/s2/favicons?domain=x.com&sz=32" width="16" height="16" alt=""> [Revnous](https://x.com/revnous) | Shopify app to bulk-edit and schedule sale prices. | 50% off any plan |  |  | [details](https://bf26-deals.pages.dev/deal/revnous/) |
-| <img src="https://www.google.com/s2/favicons?domain=apps.shopify.com&sz=32" width="16" height="16" alt=""> [Optinify](https://apps.shopify.com/pop-ups-builder) | Pop-up builder for Shopify stores to capture emails and sales. | 40% off all plans |  | Dec 20 | [details](https://bf26-deals.pages.dev/deal/optinify/) |
 | <img src="https://www.google.com/s2/favicons?domain=x.com&sz=32" width="16" height="16" alt=""> [Setary](https://x.com/setaryapp) | Bulk editor for WordPress and WooCommerce. | 40% off your first payment | `BULKSAVINGS` |  | [details](https://bf26-deals.pages.dev/deal/setary/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.helium10.com&sz=32" width="16" height="16" alt=""> [Helium 10](https://www.helium10.com/) | Product research and management tools for Amazon sellers. | 35% off 2027 Season Pass Diamond plan |  |  | [details](https://bf26-deals.pages.dev/deal/helium10/) |
 | <img src="https://www.google.com/s2/favicons?domain=foxecom.com&sz=32" width="16" height="16" alt=""> [XFlow](https://foxecom.com/pages/bfcm-2026) | Shopify app from Foxecom for store growth. | 35% off for 3 months |  |  | [details](https://bf26-deals.pages.dev/deal/xflow/) |
@@ -124,4 +123,4 @@
 
 | Product | What it is | Offer | Code | Ends | |
 |---|---|---|---|---|---|
-| <img src="https://www.google.com/s2/favicons?domain=dj-extensions.com&sz=32" width="16" height="16" alt=""> [DJ-Accessibility Pro for WordPress](https://dj-extensions.com/yootheme/dj-accessibility?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) |  | **Soon.** 60% OFF all DJ-Extensions products | `XMAS2026` | Jan 6 | [details](https://bf26-deals.pages.dev/deal/djaccessibilityproforwordpress/) |
+| <img src="https://www.google.com/s2/favicons?domain=dj-extensions.com&sz=32" width="16" height="16" alt=""> [DJ-Accessibility Pro for WordPress](https://dj-extensions.com/yootheme/dj-accessibility?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) |  | 60% OFF all DJ-Extensions products | `XMAS2026` | Jan 6 | [details](https://bf26-deals.pages.dev/deal/djaccessibilityproforwordpress/) |

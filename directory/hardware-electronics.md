@@ -2,14 +2,14 @@
 
 [All categories](../README.md) · [Browse on the website](https://bf26-deals.pages.dev/c/hardware-electronics/) · [Suggest a deal](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/new?template=deal.yml)
 
-**471 live deals**, 36 with promo codes. Biggest discounts first. Last built 2026-12-20.
+**469 live deals**, 36 with promo codes. Biggest discounts first. Last built 2026-12-21.
 
 - [Phones, Tablets & Computers](#phones-tablets--computers) (91)
 - [Audio](#audio) (43)
-- [Smart Home](#smart-home) (59)
+- [Smart Home](#smart-home) (58)
 - [Accessories & Peripherals](#accessories--peripherals) (211)
 - [Cameras & Drones](#cameras--drones) (21)
-- [Retailer Sales](#retailer-sales) (46)
+- [Retailer Sales](#retailer-sales) (45)
 
 ## Phones, Tablets & Computers
 
@@ -173,7 +173,6 @@
 | <img src="https://www.google.com/s2/favicons?domain=www.bestbuy.com&sz=32" width="16" height="16" alt=""> [LG 77 inch Class C6H OLED evo AI 4K Smart webOS TV](https://www.bestbuy.com/product/lg-77-class-c6h-oled-evo-ai-4k-smart-webos-tv-with-perfect-black-perfect-color-and-brightness-booster-pro-2026/JJ8VPZKKFW/sku/6673142) | 77-inch OLED 4K smart TV from LG. | About 46% off |  |  | [details](https://bf26-deals.pages.dev/deal/lg77inchclassc6holedevoai4ksmartwebostv/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.amazon.com&sz=32" width="16" height="16" alt=""> [Roborock Qrevo 2 Pro Robot Vacuum and Mop](https://www.amazon.com/dp/B0GXF7ZQPY) | Robot vacuum and mop with 20,000Pa suction and edge mopping. | 44% off |  |  | [details](https://bf26-deals.pages.dev/deal/roborockqrevo2prorobotvacuumandmop/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.amazon.com&sz=32" width="16" height="16" alt=""> [Insignia 50-inch F50 Series 4K Fire TV](https://www.amazon.com/dp/B0F1DGM1TM) | 50-inch 4K smart TV with Fire TV built in from Insignia. | 40% off |  |  | [details](https://bf26-deals.pages.dev/deal/insignia50inchf50series4kfiretv/) |
-| <img src="https://www.google.com/s2/favicons?domain=x.com&sz=32" width="16" height="16" alt=""> [SONOFF](https://x.com/sonoff_global) | Smart home switches, sensors and hubs. | Up to 40% off plus up to $50 spend and save |  | Dec 20 | [details](https://bf26-deals.pages.dev/deal/sonoff/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.amazon.com&sz=32" width="16" height="16" alt=""> [BLUEAIR Blue Pure air purifier](https://www.amazon.com/BLUEAIR-Purifiers-HEPASilent-Allergies-Purifier/dp/B0BN2MGV5H) | HEPA air purifier from Blueair. | $133.50 off (38% off), Early Black Friday |  |  | [details](https://bf26-deals.pages.dev/deal/blueairbluepureairpurifier/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.amazon.com&sz=32" width="16" height="16" alt=""> [Roborock Qrevo Edge 2 Robot Vacuum and Mop](https://www.amazon.com/dp/B0GMPVKDWS) | Low-profile robot vacuum and mop with anti-tangle brushes. | $500 OFF, $799.99 (regular $1,299.99), about 38% off |  |  | [details](https://bf26-deals.pages.dev/deal/roborockqrevoedge2robotvacuumandmop/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.wyze.com&sz=32" width="16" height="16" alt=""> [Wyze Black Friday](https://www.wyze.com/) | Smart home cameras, sensors and devices. | Up to 35% off Wyze smart home cameras and devices. |  |  | [details](https://bf26-deals.pages.dev/deal/wyzeblackfriday/) |
@@ -498,7 +497,6 @@
 | <img src="https://www.google.com/s2/favicons?domain=www.hackcloth.com&sz=32" width="16" height="16" alt=""> [HackCloth](https://www.hackcloth.com/) | Hacker-themed apparel and merch. | Free shipping + Buy 2 get 20% off storewide |  | Dec 31 | [details](https://bf26-deals.pages.dev/deal/hackcloth/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.amazon.in&sz=32" width="16" height="16" alt=""> [Amazon.in Black Friday Sale](https://www.amazon.in/blackfriday) | Indian online store for electronics, home, fashion and beauty. | Amazon India Black Friday Sale from Nov 27 on phones, electronics, home, fashion and… |  |  | [details](https://bf26-deals.pages.dev/deal/amazoninblackfridaysale/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.asus.com&sz=32" width="16" height="16" alt=""> [ASUS India Black Friday](https://www.asus.com/in/deals/asus-blackfriday-sale/) | ASUS India online store for Vivobook, Zenbook, TUF and ROG laptops. | Black Friday offers on Vivobook, Zenbook, TUF and ROG laptops at the ASUS India store. |  |  | [details](https://bf26-deals.pages.dev/deal/asusindiablackfriday/) |
-| <img src="https://www.google.com/s2/favicons?domain=www.stacksocial.com&sz=32" width="16" height="16" alt=""> [Costco Gold Star Membership](https://www.stacksocial.com/sales/costco-1-year-gold-star-membership-45-digital-costco-shop-card?aid=a-x8krt9c9) | Annual warehouse club membership, bundled with a shop card. | $65 for 1-year membership plus $45 digital shop card (effectively $20 after card) |  | Dec 20 | [details](https://bf26-deals.pages.dev/deal/costcogoldstarmembership/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.dell.com&sz=32" width="16" height="16" alt=""> [Dell India Black Friday](https://www.dell.com/en-in/shop/deals/lp/black-friday-laptop-computer-deals) | Dell India online store for laptops, desktops and accessories. | Black Friday Sale on Dell laptops, desktops and accessories at Dell India, with free… |  |  | [details](https://bf26-deals.pages.dev/deal/dellindiablackfriday/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.dyson.com&sz=32" width="16" height="16" alt=""> [Dyson Black Friday deals](https://www.dyson.com/deals) | Vacuums, air purifiers and hair care appliances from Dyson. | Black Friday prices on Dyson vacuums, e.g |  |  | [details](https://bf26-deals.pages.dev/deal/dysonblackfridaydeals/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.lego.com&sz=32" width="16" height="16" alt=""> [LEGO Cyber Monday 2026](https://www.lego.com/en-us) | Official store for LEGO building sets. | Free gifts with $50+ and $150+ purchases, 4x Insiders points |  |  | [details](https://bf26-deals.pages.dev/deal/legocybermonday2026/) |

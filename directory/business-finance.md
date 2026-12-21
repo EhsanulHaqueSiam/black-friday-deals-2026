@@ -2,11 +2,11 @@
 
 [All categories](../README.md) · [Browse on the website](https://bf26-deals.pages.dev/c/business-finance/) · [Suggest a deal](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/new?template=deal.yml)
 
-**57 live deals**, 14 with promo codes. Biggest discounts first. Last built 2026-12-20.
+**55 live deals**, 12 with promo codes. Biggest discounts first. Last built 2026-12-21.
 
 - [Personal Finance & Investing](#personal-finance--investing) (16)
-- [Accounting & Invoicing](#accounting--invoicing) (8)
-- [Customer Support & Chat](#customer-support--chat) (11)
+- [Accounting & Invoicing](#accounting--invoicing) (7)
+- [Customer Support & Chat](#customer-support--chat) (10)
 - [Team & Operations](#team--operations) (10)
 - [Startup & Indie Tools](#startup--indie-tools) (3)
 - [Legal & Documents](#legal--documents) (8)
@@ -42,7 +42,6 @@
 | <img src="https://www.google.com/s2/favicons?domain=apps.microsoft.com&sz=32" width="16" height="16" alt=""> [BooksRail](https://apps.microsoft.com/detail/9PL6X2RTW7T9?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | Windows double-entry accounting for rental property, stored in an encrypted file. | 50% off one-time unlock |  | Jan 10 | [details](https://bf26-deals.pages.dev/deal/booksrail/) |
 | <img src="https://www.google.com/s2/favicons?domain=x.com&sz=32" width="16" height="16" alt=""> [EasyPay Gibraltar](https://x.com/EasyPay_News) | Payroll and HR software for Gibraltar businesses. | 50% off new subscriptions and upgrades |  |  | [details](https://bf26-deals.pages.dev/deal/easypaygibraltar/) |
 | <img src="https://www.google.com/s2/favicons?domain=waveapps.com&sz=32" width="16" height="16" alt=""> [Wave](https://waveapps.com/) | Invoicing, payments and accounting for small businesses. | Up to 25% off Wave Bookkeeping and up to $40 off coaching from Wave Advisors. |  |  | [details](https://bf26-deals.pages.dev/deal/wave/) |
-| <img src="https://www.google.com/s2/favicons?domain=receiptmakerly.com&sz=32" width="16" height="16" alt=""> [Receiptmakerly](https://receiptmakerly.com/cyber-monday-deal) | Online receipt generator with templates. | 20% off monthly and yearly plans, recurring | `RMCM20` | Dec 20 | [details](https://bf26-deals.pages.dev/deal/receiptmakerly/) |
 | <img src="https://www.google.com/s2/favicons?domain=join.dext.com&sz=32" width="16" height="16" alt=""> [Dext](https://join.dext.com/coupon) | Extracts receipt and invoice data for bookkeeping. | 15% off for 12 months |  |  | [details](https://bf26-deals.pages.dev/deal/dext/) |
 | <img src="https://www.google.com/s2/favicons?domain=referral.bill.com&sz=32" width="16" height="16" alt=""> [BILL](https://referral.bill.com/promo) | Accounts payable, receivable and spend automation for businesses. | Automated financial operations and accounts payable. |  |  | [details](https://bf26-deals.pages.dev/deal/bill/) |
 
@@ -51,7 +50,6 @@
 | Product | What it is | Offer | Code | Ends | |
 |---|---|---|---|---|---|
 | <img src="https://www.google.com/s2/favicons?domain=nirohelp.com&sz=32" width="16" height="16" alt=""> [NiroHelp](https://nirohelp.com/pricing/) | AI order support plugin for WooCommerce stores. | Up to 70% off |  |  | [details](https://bf26-deals.pages.dev/deal/nirohelp/) |
-| <img src="https://www.google.com/s2/favicons?domain=www.cloudtalk.io&sz=32" width="16" height="16" alt=""> [CloudTalk](https://www.cloudtalk.io/black-friday-deal/) | Cloud call center and business phone software. | 50% off your first month | `BLACKFRIDAYDEAL50` | Dec 20 | [details](https://bf26-deals.pages.dev/deal/cloudtalk/) |
 | <img src="https://www.google.com/s2/favicons?domain=knowlith.com&sz=32" width="16" height="16" alt=""> [Knowlith](https://knowlith.com/) | Product support hub with knowledge base, AI widget and roadmap. | 40% off any plan, first year |  | Dec 31 | [details](https://bf26-deals.pages.dev/deal/knowlith/) |
 | <img src="https://www.google.com/s2/favicons?domain=x.com&sz=32" width="16" height="16" alt=""> [Resolver Pro](https://x.com/resolverchatbot) | WordPress support chatbot plugin. | 33% off annual and lifetime licenses |  |  | [details](https://bf26-deals.pages.dev/deal/resolverpro/) |
 | <img src="https://www.google.com/s2/favicons?domain=ainisa.com&sz=32" width="16" height="16" alt=""> [Ainisa](https://ainisa.com/pricing) | AI agent that answers customer chats on WhatsApp and Instagram. | 30% off the first month of AI customer chat | `BF30` |  | [details](https://bf26-deals.pages.dev/deal/ainisa/) |

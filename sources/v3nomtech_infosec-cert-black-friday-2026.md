@@ -20,15 +20,15 @@
 > Prices, codes and dates change without notice. **Always confirm on the vendor's checkout page before you pay.** Spot something wrong or a new deal? [Open an issue](../../issues/new/choose) or send a PR.
 
 <!-- DEALS:START -->
-**15 live** · **0 upcoming** · **14 not announced yet** · 22 expired — _statuses auto-refreshed Dec 20, 2026_
+**15 live** · **0 upcoming** · **14 not announced yet** · 22 expired — _statuses auto-refreshed Dec 21, 2026_
 
 ## ⭐ Featured deals
 
 > Hand-picked by the maintainer: the best value right now.
 
-| Vendor | Deal | Code | Ends | Status |
-|---|---|---|---|---|
-| <a href="https://genaisecuritylab.com/pricing"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/logos/genai-security-lab-dark.png"><img src="assets/logos/genai-security-lab.png" alt="GenAI Security Lab" width="140"></picture></a><br>**[GenAI Security Lab](https://genaisecuritylab.com/pricing)**<br><sub>GSCP, GSCE</sub> | Cert launch prices: GSCP $249 → $199, GSCE $499 → $399 · Yearly plan $348 → $228 (34% off) · 4-Month Pass $116 → $99<br><sub>⭐ Yearly members get a further 25% off certs (GSCP $149.25, GSCE $299.25); students get 40% off.</sub> | _auto_ | Dec 31, 2026 | 📌 ✅ Live |
+| Vendor | Deal |
+|---|---|
+| <a href="https://genaisecuritylab.com/pricing"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/logos/genai-security-lab-dark.png"><img src="assets/logos/genai-security-lab.png" alt="GenAI Security Lab" width="140"></picture></a><br>**[GenAI Security Lab](https://genaisecuritylab.com/pricing)**<br><sub>GSCP, GSCE</sub> | Hands-on AI security training: 200+ labs on LLM, MCP and agentic AI security<br>🔥 40% OFF yearly + 4-Month Pass · no code needed |
 
 ### ⏰ Ending next
 
