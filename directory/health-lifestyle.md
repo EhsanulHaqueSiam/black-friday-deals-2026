@@ -2,16 +2,16 @@
 
 [All categories](../README.md) · [Browse on the website](https://bf26-deals.pages.dev/c/health-lifestyle/) · [Suggest a deal](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/new?template=deal.yml)
 
-**124 live deals**, 27 with promo codes. Biggest discounts first. Last built 2026-12-21.
+**124 live deals**, 28 with promo codes. Biggest discounts first. Last built 2026-12-22.
 
 - [Fitness & Workouts](#fitness--workouts) (16)
 - [Health & Mental Wellbeing](#health--mental-wellbeing) (13)
 - [Food & Nutrition](#food--nutrition) (9)
-- [Travel & Navigation](#travel--navigation) (25)
+- [Travel & Navigation](#travel--navigation) (24)
 - [Family, Kids & Relationships](#family-kids--relationships) (6)
-- [Hobbies & Home](#hobbies--home) (45)
+- [Hobbies & Home](#hobbies--home) (44)
 - [Weather & Misc](#weather--misc) (6)
-- [More](#more) (4)
+- [More](#more) (6)
 
 ## Fitness & Workouts
 
@@ -75,7 +75,6 @@
 | <img src="https://www.google.com/s2/favicons?domain=x.com&sz=32" width="16" height="16" alt=""> [Dryads Pathfinder](https://x.com/DryadsOutdoors) | Outdoor maps and trail planning app. | 50% off the subscription |  |  | [details](https://bf26-deals.pages.dev/deal/dryadspathfinder/) |
 | <img src="https://www.google.com/s2/favicons?domain=fardelapp.com&sz=32" width="16" height="16" alt=""> [Fardel](https://fardelapp.com/?ref=Awesome-Black-Friday-Cyber-Monday) | iPhone trip planner with packing lists, itineraries, shared costs and offline guides. | 50% off Pro lifetime, $79.99 → $39.99 |  | Jan 1 | [details](https://bf26-deals.pages.dev/deal/fardel/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.ncl.com&sz=32" width="16" height="16" alt=""> [Norwegian Cruise Line Black Friday](https://www.ncl.com/cruise-deals) | Cruise line with sailings to the Caribbean, Europe, Alaska and more. | 50% off all cruises plus Free at Sea perks, with bonus offers during the sale. |  |  | [details](https://bf26-deals.pages.dev/deal/norwegiancruiselineblackfriday/) |
-| <img src="https://www.google.com/s2/favicons?domain=apps.apple.com&sz=32" width="16" height="16" alt=""> [OptiSafari](https://apps.apple.com/us/app/optisafari-walking-fog-map/id6827416840) | Offline fog-of-war exploration map with 23,000+ landmarks. | 50% off lifetime |  | Dec 21 | [details](https://bf26-deals.pages.dev/deal/optisafari/) |
 | <img src="https://www.google.com/s2/favicons?domain=tripsy.app&sz=32" width="16" height="16" alt=""> [Tripsy Pro](https://tripsy.app/black-friday) | Trip planner app that organizes itineraries, flights and bookings. | 50% off Tripsy Pro lifetime license. |  |  | [details](https://bf26-deals.pages.dev/deal/tripsypro/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.uniworld.com&sz=32" width="16" height="16" alt=""> [Uniworld Black Friday](https://www.uniworld.com/us/) | Luxury river cruise line. | 50% off the second guest on select 2027 river cruises. |  |  | [details](https://bf26-deals.pages.dev/deal/uniworldblackfriday/) |
 | <img src="https://www.google.com/s2/favicons?domain=outboundhotels.com&sz=32" width="16" height="16" alt=""> [Outbound Hotels Black Friday](https://outboundhotels.com/) | Hotels in outdoor and adventure destinations. | Up to 40% off Outbound hotels in outdoor destinations for 2027 stays. |  |  | [details](https://bf26-deals.pages.dev/deal/outboundhotelsblackfriday/) |
@@ -151,7 +150,6 @@
 | <img src="https://www.google.com/s2/favicons?domain=www.amazon.com&sz=32" width="16" height="16" alt=""> [CASABREWS 5418 Pro Espresso Machine](https://www.amazon.com/CASABREWS-5418-PRO-Stainless-Cappuccino/dp/B0F4DBXT8X) | Stainless steel espresso and cappuccino machine from CASABREWS. | 19% off |  |  | [details](https://bf26-deals.pages.dev/deal/casabrews5418proespressomachine/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.breville.com&sz=32" width="16" height="16" alt=""> [Breville Black Friday](https://www.breville.com/us/en/home/index.html) | Espresso machines, ovens and kitchen appliances. | Black Friday prices on Breville espresso machines and ovens, e.g |  |  | [details](https://bf26-deals.pages.dev/deal/brevilleblackfriday/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.amazon.com&sz=32" width="16" height="16" alt=""> [CASABREWS 3700 Essential Espresso Machine](https://www.amazon.com/CASABREWS-Professional-Cappuccino-Removable-Stainless/dp/B0BRSP8YT6) | Beginner-friendly home espresso machine from CASABREWS. | Price: $98.99 |  |  | [details](https://bf26-deals.pages.dev/deal/casabrews3700essentialespressomachine/) |
-| <img src="https://www.google.com/s2/favicons?domain=growspotapp.com&sz=32" width="16" height="16" alt=""> [GrowSpot: Plant Care & Light](https://growspotapp.com/lifetime/?from=lifetime-mrs) | Plant care app that checks whether a plant will thrive in a spot. | Lifetime Plus free with a code until Dec 21, while codes last |  | Dec 21 | [details](https://bf26-deals.pages.dev/deal/growspot/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.lowes.com&sz=32" width="16" height="16" alt=""> [Kreg Pocket-Hole Jig K4](https://www.lowes.com/pd/Kreg-Pocket-Hole-Jig-K4/5016940195) | Pocket-hole jig for woodworking joinery. | Price: $49.98 |  |  | [details](https://bf26-deals.pages.dev/deal/kregpocketholejigk4/) |
 | <img src="https://www.google.com/s2/favicons?domain=sellout.woot.com&sz=32" width="16" height="16" alt=""> [Olympia Tools Foldable Push Cart Dolly 600 Lb](https://sellout.woot.com/offers/olympia-tools-foldable-push-cart-dolly-3) | Foldable push cart dolly rated for 600 lb. | Price: $19.99 |  |  | [details](https://bf26-deals.pages.dev/deal/olympiatoolsfoldablepushcartdolly600lb/) |
 | <img src="https://www.google.com/s2/favicons?domain=smrtmugg.com&sz=32" width="16" height="16" alt=""> [SmrtMugg](https://smrtmugg.com) | Self-heating smart mug. | Go $79.99 → $49.99, 2 for $79.99 |  |  | [details](https://bf26-deals.pages.dev/deal/smrtmugg/) |
@@ -174,5 +172,7 @@
 |---|---|---|---|---|---|
 | <img src="https://www.google.com/s2/favicons?domain=apps.apple.com&sz=32" width="16" height="16" alt=""> [Healia: Sleep Score & Recovery](https://apps.apple.com/app/id6812623223) |  | 100% OFF Lifetime ($12.99 → $0), no code needed |  | Dec 27 | [details](https://bf26-deals.pages.dev/deal/healia/) |
 | <img src="https://www.google.com/s2/favicons?domain=apps.apple.com&sz=32" width="16" height="16" alt=""> [SquatPulse](https://apps.apple.com/us/app/squatpulse-squat-counter/id6805304192) |  | 80% OFF Lifetime Pro $9.99 → $1.99 with code GOODREVIEW | `GOODREVIEW` | Dec 31 | [details](https://bf26-deals.pages.dev/deal/squatpulse/) |
+| <img src="https://www.google.com/s2/favicons?domain=gridhound.app&sz=32" width="16" height="16" alt=""> [Grid Hound](https://gridhound.app/pricing/?utm_source=twf&utm_medium=deals&utm_campaign=holiday-2026) |  | 50% OFF one-time licence ($29 → $14.50) | `HOLIDAY` | Dec 24 | [details](https://bf26-deals.pages.dev/deal/gridhound/) |
 | <img src="https://www.google.com/s2/favicons?domain=apps.apple.com&sz=32" width="16" height="16" alt=""> [Steady: GLP-1 Tracker](https://apps.apple.com/app/id6761083351) |  | 50% OFF Premium Lifetime (one-time in-app purchase), no code needed. |  | Jan 1 | [details](https://bf26-deals.pages.dev/deal/steady/) |
+| <img src="https://www.google.com/s2/favicons?domain=dropify.cloud&sz=32" width="16" height="16" alt=""> [Dropify](https://dropify.cloud/pricing?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) |  | $15 lifetime All Access (then $25) |  | Dec 28 | [details](https://bf26-deals.pages.dev/deal/dropify/) |
 | <img src="https://www.google.com/s2/favicons?domain=ismoke.pixelmatelabs.com&sz=32" width="16" height="16" alt=""> [iSmoke](https://ismoke.pixelmatelabs.com) |  | First year $49.99 (then $62.99/year) with code RBDISMOKE, entered in the app on the… | `RBDISMOKE` | Mar 31 | [details](https://bf26-deals.pages.dev/deal/ismoke/) |

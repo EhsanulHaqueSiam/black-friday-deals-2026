@@ -2,7 +2,7 @@
 
 [All categories](../README.md) · [Browse on the website](https://bf26-deals.pages.dev/c/ai-tools/) · [Suggest a deal](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/new?template=deal.yml)
 
-**75 live deals**, 24 with promo codes. Biggest discounts first. Last built 2026-12-21.
+**76 live deals**, 24 with promo codes. Biggest discounts first. Last built 2026-12-22.
 
 - [Chat & Assistants](#chat--assistants) (9)
 - [Writing & Content](#writing--content) (10)
@@ -12,7 +12,7 @@
 - [Automation & Workflows](#automation--workflows) (6)
 - [Research & Learning](#research--learning) (4)
 - [AI APIs & Credits](#ai-apis--credits) (2)
-- [More](#more) (2)
+- [More](#more) (3)
 
 ## Chat & Assistants
 
@@ -132,4 +132,5 @@
 | Product | What it is | Offer | Code | Ends | |
 |---|---|---|---|---|---|
 | <img src="https://www.google.com/s2/favicons?domain=daylanes.app&sz=32" width="16" height="16" alt=""> [Daylanes](https://daylanes.app/?utm_source=dev.express&utm_medium=github&utm_campaign=black-friday-2026) |  | 50% off | `BLACKFRIDAY` |  | [details](https://bf26-deals.pages.dev/deal/daylanes/) |
+| <img src="https://www.google.com/s2/favicons?domain=aimakevideo.com&sz=32" width="16" height="16" alt=""> [aiMakeVideo](https://aimakevideo.com/pricing) |  | 30% OFF yearly plans (Yearly toggle on the pricing page), no code needed |  | Jan 1 | [details](https://bf26-deals.pages.dev/deal/aimakevideo/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.taskade.com&sz=32" width="16" height="16" alt=""> [Taskade Genesis](https://www.taskade.com/pricing) |  | 30% OFF the first payment for new subscribers with code CYBER at checkout | `CYBER` | Dec 31 | [details](https://bf26-deals.pages.dev/deal/taskadegenesis/) |

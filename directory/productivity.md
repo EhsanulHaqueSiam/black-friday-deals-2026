@@ -2,7 +2,7 @@
 
 [All categories](../README.md) · [Browse on the website](https://bf26-deals.pages.dev/c/productivity/) · [Suggest a deal](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/new?template=deal.yml)
 
-**54 live deals**, 12 with promo codes. Biggest discounts first. Last built 2026-12-21.
+**56 live deals**, 13 with promo codes. Biggest discounts first. Last built 2026-12-22.
 
 - [Notes & Writing](#notes--writing) (9)
 - [Tasks & Projects](#tasks--projects) (8)
@@ -11,7 +11,7 @@
 - [Reading & Knowledge](#reading--knowledge) (5)
 - [Email & Communication](#email--communication) (6)
 - [Documents & PDFs](#documents--pdfs) (10)
-- [More](#more) (10)
+- [More](#more) (12)
 
 ## Notes & Writing
 
@@ -99,7 +99,9 @@
 | <img src="https://www.google.com/s2/favicons?domain=tidymac.space&sz=32" width="16" height="16" alt=""> [Tidy Mac](https://tidymac.space/pricing/?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=xmas2026) |  | 66% OFF one-time licence for 2 Macs ($29 → $9.99) | `SANTA` | Dec 31 | [details](https://bf26-deals.pages.dev/deal/tidymac/) |
 | <img src="https://www.google.com/s2/favicons?domain=tailkits.com&sz=32" width="16" height="16" alt=""> [Tailkits UI](https://tailkits.com/ui/?utm_source=dev.express&utm_medium=github&utm_campaign=black-friday-2026) |  | 60% off | `BLACKFRIDAY2026` |  | [details](https://bf26-deals.pages.dev/deal/tailkitsui/) |
 | <img src="https://www.google.com/s2/favicons?domain=trydeals.online&sz=32" width="16" height="16" alt=""> [Mac Toolkit](https://trydeals.online/) |  | 58% OFF holiday bundle: $44.98 $18.99 for all four, tax included, no code needed |  | Jan 1 | [details](https://bf26-deals.pages.dev/deal/mactoolkit/) |
+| <img src="https://www.google.com/s2/favicons?domain=cardlifeboat.com&sz=32" width="16" height="16" alt=""> [Card Lifeboat](https://cardlifeboat.com/pricing/?utm_source=twf&utm_medium=deals&utm_campaign=holiday-2026) |  | 50% OFF one-time licence ($29 → $14.50) | `HOLIDAY` | Dec 24 | [details](https://bf26-deals.pages.dev/deal/cardlifeboat/) |
 | <img src="https://www.google.com/s2/favicons?domain=clipverb.app&sz=32" width="16" height="16" alt=""> [Clipverb](https://clipverb.app/?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) |  | 50% OFF one-time licence key from clipverb.app | `NY50` | Jan 10 | [details](https://bf26-deals.pages.dev/deal/clipverb/) |
+| <img src="https://www.google.com/s2/favicons?domain=apps.apple.com&sz=32" width="16" height="16" alt=""> [Scrabby: Transcribe Interviews](https://apps.apple.com/app/apple-store/id6835217364?pt=129192922&ct=twf&mt=8&utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) |  | 50% OFF the one-time unlock |  | Jan 10 | [details](https://bf26-deals.pages.dev/deal/scrabby/) |
 | <img src="https://www.google.com/s2/favicons?domain=apps.apple.com&sz=32" width="16" height="16" alt=""> [Skylight: Your Weather](https://apps.apple.com/us/app/skylight-your-weather/id6769922192) |  | 50% OFF Skylight Ultra (one-time in-app purchase, no subscription), no code needed. |  | Dec 31 | [details](https://bf26-deals.pages.dev/deal/skylight/) |
 | <img src="https://www.google.com/s2/favicons?domain=unmiss.app&sz=32" width="16" height="16" alt=""> [Unmiss](https://unmiss.app) |  | 50% OFF the first year of Unmiss Plus (yearly) with code DEALS50 | `DEALS50` | Jan 30 | [details](https://bf26-deals.pages.dev/deal/unmiss/) |
 | <img src="https://www.google.com/s2/favicons?domain=webcull.com&sz=32" width="16" height="16" alt=""> [WebCull](https://webcull.com/offers) |  | 50% OFF Lifetime Premium ($299 to $149) or 5 years ($150 to $75) |  | Dec 31 | [details](https://bf26-deals.pages.dev/deal/webcull/) |

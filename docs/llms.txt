@@ -1,15 +1,15 @@
 # BF26 deals: Black Friday & Cyber Monday 2026 deals directory
 
-> 1630 live Black Friday and Cyber Monday 2026 deals (353 with promo codes) on software, AI tools, VPNs, hosting, domains, courses, games and hardware. Merged from 28 community deal lists plus web, X and Reddit research, deduplicated, tagged and updated daily. Built 2026-12-21.
+> 1634 live Black Friday and Cyber Monday 2026 deals (356 with promo codes) on software, AI tools, VPNs, hosting, domains, courses, games and hardware. Merged from 28 community deal lists plus web, X and Reddit research, deduplicated, tagged and updated daily. Built 2026-12-22.
 
 Black Friday 2026 is Friday, November 27. Cyber Monday is Monday, November 30. Prices and codes come from vendors and deal lists; check at checkout.
 
-Updated December 21, 2026. How deals are sourced, checked and ranked: https://bf26-deals.pages.dev/about/
+Updated December 22, 2026. How deals are sourced, checked and ranked: https://bf26-deals.pages.dev/about/
 
 ## Best deal by type (guides with comparison tables)
 - [Best VPN Black Friday Deals 2026](https://bf26-deals.pages.dev/best/vpn/): Proton VPN: 70% off VPN Plus 1-year, $2.99/mo; 17 deals
 - [Best Web Hosting Black Friday Deals 2026](https://bf26-deals.pages.dev/best/web-hosting/): ChemiCloud: Up to 88% off hosting, from $1.49/mo; 25 deals
-- [Best AI Tools Black Friday Deals 2026](https://bf26-deals.pages.dev/best/ai-tools/): Kling AI: 50% off the first year of annual plans; 75 deals
+- [Best AI Tools Black Friday Deals 2026](https://bf26-deals.pages.dev/best/ai-tools/): Kling AI: 50% off the first year of annual plans; 76 deals
 - [Best Mac Apps Black Friday Deals 2026](https://bf26-deals.pages.dev/best/mac-apps/): DevUtils: 60% off all plans (code BLACKFRIDAY2026), ends Dec 30; 88 deals
 - [Best Online Courses Black Friday Deals 2026](https://bf26-deals.pages.dev/best/online-courses/): Babbel: Up to 33% off lifetime, all languages; 130 deals
 - [Best Password Managers Black Friday Deals 2026](https://bf26-deals.pages.dev/best/password-managers/): RoboForm: 64% off annual; 3 deals
@@ -33,7 +33,7 @@ Updated December 21, 2026. How deals are sourced, checked and ranked: https://bf
 - [Gaming](https://bf26-deals.pages.dev/c/gaming/): GOG Black Friday Sale: Up to 75% off
 - [Hardware & Electronics](https://bf26-deals.pages.dev/c/hardware-electronics/): Logitech: Up to 60% off mice, keyboards and gear
 - [Health & Lifestyle](https://bf26-deals.pages.dev/c/health-lifestyle/): Nutrify - AI Calorie Tracker: 60% off first year, $49.99 → $19.99, ends Dec 30
-- [Bundles & Deal Sites](https://bf26-deals.pages.dev/c/bundles-deal-sites/): BundleHunt Black Friday Bundle 2026: 44 Mac apps for $216.79, was $2,358
+- [Bundles & Deal Sites](https://bf26-deals.pages.dev/c/bundles-deal-sites/): BundleWP: 87% off all 11 products, $1,029 → $129 (code BUNDLE129), ends Dec 31
 
 ## Editors' picks
 - [Proton VPN](https://bf26-deals.pages.dev/deal/protonvpn/): Proton VPN: 70% off VPN Plus 1-year, $2.99/mo

@@ -1,11 +1,27 @@
 [
  {
+  "id": "aimakevideo",
+  "name": "aiMakeVideo",
+  "url": "https://aimakevideo.com/pricing",
+  "section": "AI Tools > Productivity",
+  "about": "Buy credits once and spend them on AI video, images and trend templates. Packs from $9.90 never auto-renew; monthly plans are optional.",
+  "deal": "30% OFF yearly plans (Yearly toggle on the pricing page), no code needed · 2027-01-01"
+ },
+ {
   "id": "blackout",
   "name": "Blackout",
   "url": "https://blackoutapp.io/",
   "section": "MacOS Apps > Menu Bar & More",
   "about": "Turn off your MacBook's built-in screen with the lid open and work on your external monitor, while the keyboard, trackpad, Touch ID and camera stay in reach. Menu bar app that switches automatically when a monitor connects. macOS 15 or later, Apple silicon and Intel. One-time purchase.",
   "deal": "40% OFF the lifetime licence ($9 → $5.40, one-time purchase) with code CHRISTMAS40, applied from this checkout link. Unlimited Macs, free 7-day trial. · 2026-12-31"
+ },
+ {
+  "id": "cardlifeboat",
+  "name": "Card Lifeboat",
+  "url": "https://cardlifeboat.com/pricing/?utm_source=twf&utm_medium=deals&utm_campaign=holiday-2026",
+  "section": "🧹 Disk, Files & Backup > ",
+  "about": "Recovers deleted photos and files from memory cards and USB sticks on Mac or Windows · free to scan, preview and save 10 files",
+  "deal": "50% OFF one-time licence ($29 → $14.50) · code HOLIDAY · 🟢 Dec 6, 2026 - Dec 24, 2026"
  },
  {
   "id": "clipverb",
@@ -30,6 +46,22 @@
   "section": "🌐 Website Builders, No-Code & WordPress > ",
   "about": "Visitor toolbar for WordPress with text resizing, contrast and color adjustments, and reading tools",
   "deal": "60% OFF all DJ-Extensions products · code XMAS2026 · 🟢 Dec 21, 2026 - Jan 6, 2027"
+ },
+ {
+  "id": "dropify",
+  "name": "Dropify",
+  "url": "https://dropify.cloud/pricing?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026",
+  "section": "📱 Lifestyle, Health & Travel > ",
+  "about": "Alerts for drops, restocks and price changes at official artist and brand stores",
+  "deal": "$15 lifetime All Access (then $25) · auto-applied, no code · 🟢 Dec 22, 2026 - Dec 28, 2026"
+ },
+ {
+  "id": "gridhound",
+  "name": "Grid Hound",
+  "url": "https://gridhound.app/pricing/?utm_source=twf&utm_medium=deals&utm_campaign=holiday-2026",
+  "section": "📱 Lifestyle, Health & Travel > ",
+  "about": "Plans MGRS land-navigation lanes on Mac or Windows, with true-scale USGS prints on Mac · free to start",
+  "deal": "50% OFF one-time licence ($29 → $14.50) · code HOLIDAY · 🟢 Dec 6, 2026 - Dec 24, 2026"
  },
  {
   "id": "headroomformac",
@@ -118,6 +150,14 @@
   "section": "🧑‍💻 Developer Tools > ",
   "about": "Minecraft server hosting from Poland with weekly billing from €0.99 and a free 7-day test server",
   "deal": "10% extra balance on top-ups · code PEPEHOST10 · 🟢 Dec 19, 2026 - Dec 31, 2026"
+ },
+ {
+  "id": "scrabby",
+  "name": "Scrabby: Transcribe Interviews",
+  "url": "https://apps.apple.com/app/apple-store/id6835217364?pt=129192922&ct=twf&mt=8&utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026",
+  "section": "🎤 Dictation, Transcription & Voice > ",
+  "about": "Private AI transcription that runs entirely on your iPhone, with transcripts that show who said what",
+  "deal": "50% OFF the one-time unlock · auto-applied, no code · 🟢 Dec 21, 2026 - Jan 10, 2027"
  },
  {
   "id": "sendtern",

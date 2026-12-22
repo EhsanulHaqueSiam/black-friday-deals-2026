@@ -2,7 +2,7 @@
 
 [All categories](../README.md) · [Browse on the website](https://bf26-deals.pages.dev/c/photo-video-audio/) · [Suggest a deal](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/new?template=deal.yml)
 
-**83 live deals**, 20 with promo codes. Biggest discounts first. Last built 2026-12-21.
+**83 live deals**, 20 with promo codes. Biggest discounts first. Last built 2026-12-22.
 
 - [Video Editing](#video-editing) (11)
 - [Screen Recording](#screen-recording) (7)
@@ -19,7 +19,7 @@
 | <img src="https://www.google.com/s2/favicons?domain=www.movavi.com&sz=32" width="16" height="16" alt=""> [Movavi](https://www.movavi.com/) | Video editing and multimedia software suite for Windows and Mac. | Up to 80% off Unlimited |  |  | [details](https://bf26-deals.pages.dev/deal/movavi/) |
 | <img src="https://www.google.com/s2/favicons?domain=aejuice.com&sz=32" width="16" height="16" alt=""> [AEJuice](https://aejuice.com/) | Transitions and add-on packs for After Effects and DaVinci Resolve. | About 50% off most bundles and subscriptions |  | Dec 31 | [details](https://bf26-deals.pages.dev/deal/aejuice/) |
 | <img src="https://www.google.com/s2/favicons?domain=aiteleprompterapp.com&sz=32" width="16" height="16" alt=""> [AI Teleprompter](https://aiteleprompterapp.com) | Voice-following teleprompter for iPhone and iPad. | 50% OFF Annual first year and Lifetime, November 20, 2026 – January 1, 2027 |  | Jan 1 | [details](https://bf26-deals.pages.dev/deal/aiteleprompter/) |
-| <img src="https://www.google.com/s2/favicons?domain=crispvideo.app&sz=32" width="16" height="16" alt=""> [Crisp](https://crispvideo.app/pricing/?utm_source=github&utm_medium=deal-list&utm_campaign=holiday-2026) | Offline AI upscaler and restorer for videos and photos on Mac and Windows. | One-time purchase $29 → $9.99 | `HOLIDAY` | Dec 31 | [details](https://bf26-deals.pages.dev/deal/crisp/) |
+| <img src="https://www.google.com/s2/favicons?domain=crispvideo.app&sz=32" width="16" height="16" alt=""> [Crisp](https://crispvideo.app/pricing/?utm_source=github&utm_medium=deal-list&utm_campaign=holiday-2026) | Offline AI upscaler and restorer for videos and photos on Mac and Windows. | One-time purchase $29 → $9.99 | `HOLIDAY` | Dec 24 | [details](https://bf26-deals.pages.dev/deal/crisp/) |
 | <img src="https://www.google.com/s2/favicons?domain=junglesoftware.com&sz=32" width="16" height="16" alt=""> [Jungle Software](https://junglesoftware.com) | Filmmaking software like Gorilla production scheduling. | 50% off the first year of annual plans |  |  | [details](https://bf26-deals.pages.dev/deal/junglesoftware/) |
 | <img src="https://www.google.com/s2/favicons?domain=cutfac.com&sz=32" width="16" height="16" alt=""> [Cutfac](https://cutfac.com) | Mac app for making and refining short videos with Claude Code or Codex. | 40% off one-time licenses, from $49 → $29.40 | `BF2026` | Dec 31 | [details](https://bf26-deals.pages.dev/deal/cutfac/) |
 | <img src="https://www.google.com/s2/favicons?domain=fayazmodz.gumroad.com&sz=32" width="16" height="16" alt=""> [AI Roto](https://fayazmodz.gumroad.com/l/ai-roto) | Offline automatic rotoscoping add-on for Blender. | 30% off |  |  | [details](https://bf26-deals.pages.dev/deal/airoto/) |
