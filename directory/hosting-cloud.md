@@ -2,7 +2,7 @@
 
 [All categories](../README.md) · [Browse on the website](https://bf26-deals.pages.dev/c/hosting-cloud/) · [Suggest a deal](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/new?template=deal.yml)
 
-**97 live deals**, 33 with promo codes. Biggest discounts first. Last built 2026-12-22.
+**97 live deals**, 33 with promo codes. Biggest discounts first. Last built 2026-12-23.
 
 - [Domains](#domains) (8)
 - [Web & WordPress Hosting](#web--wordpress-hosting) (25)

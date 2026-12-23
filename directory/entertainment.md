@@ -2,7 +2,7 @@
 
 [All categories](../README.md) · [Browse on the website](https://bf26-deals.pages.dev/c/entertainment/) · [Suggest a deal](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/new?template=deal.yml)
 
-**44 live deals**, 9 with promo codes. Biggest discounts first. Last built 2026-12-22.
+**44 live deals**, 9 with promo codes. Biggest discounts first. Last built 2026-12-23.
 
 - [Streaming Video](#streaming-video) (18)
 - [Music](#music) (8)

@@ -2,9 +2,9 @@
 
 [All categories](../README.md) · [Browse on the website](https://bf26-deals.pages.dev/c/developer-tools/) · [Suggest a deal](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/new?template=deal.yml)
 
-**43 live deals**, 20 with promo codes. Biggest discounts first. Last built 2026-12-22.
+**42 live deals**, 20 with promo codes. Biggest discounts first. Last built 2026-12-23.
 
-- [Git, CI & DevOps](#git-ci--devops) (4)
+- [Git, CI & DevOps](#git-ci--devops) (3)
 - [Testing & Debugging](#testing--debugging) (6)
 - [Editors & Terminals](#editors--terminals) (4)
 - [Mac Dev Utilities](#mac-dev-utilities) (6)
@@ -19,7 +19,6 @@
 |---|---|---|---|---|---|
 | <img src="https://www.google.com/s2/favicons?domain=bifrost.nativephp.com&sz=32" width="16" height="16" alt=""> [Bifrost (NativePHP)](https://bifrost.nativephp.com/newsletter) | Builds, signs and uploads iOS apps from the cloud, no Mac needed. | Up to 50% off cloud builds for iOS apps |  |  | [details](https://bf26-deals.pages.dev/deal/bifrost/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.git-tower.com&sz=32" width="16" height="16" alt=""> [Tower](https://www.git-tower.com/) | Git client for Mac and Windows. | 50% off new licenses | `BF2026` |  | [details](https://bf26-deals.pages.dev/deal/tower/) |
-| <img src="https://www.google.com/s2/favicons?domain=pushand.com&sz=32" width="16" height="16" alt=""> [push&](https://pushand.com/pricing?utm_source=mariuslandwehr&utm_medium=listing&utm_campaign=bw2026) | Menu bar app that tracks unpushed commits across repos and worktrees. | 30% off ($99 → $69.30 Pro, $199 → $139.30 Unlimited) |  | Dec 22 | [details](https://bf26-deals.pages.dev/deal/push/) |
 | <img src="https://www.google.com/s2/favicons?domain=serverdog.app&sz=32" width="16" height="16" alt=""> [ServerDog](https://serverdog.app) | Mac app that provisions VPS servers, deploys PHP and Node sites, and monitors them. | Lifetime $199 → $149, Standard $99 → $69 |  |  | [details](https://bf26-deals.pages.dev/deal/serverdog/) |
 
 ## Testing & Debugging
