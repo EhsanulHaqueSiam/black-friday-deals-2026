@@ -13,7 +13,7 @@ Black Friday, Cyber Monday, Christmas & New Year deals for developers, techies &
 
 <div align="center">
 
-<!-- stats:start -->🔥 <b>853 deals listed</b> · Updated Dec 23, 2026<!-- stats:end -->
+<!-- stats:start -->🔥 <b>857 deals listed</b> · Updated Dec 24, 2026<!-- stats:end -->
 
 🔎 **[Browse & search all deals](https://twf-nikhila.github.io/Awesome-Black-Friday-Cyber-Monday-deals/)** · 📬 **[Subscribe to get the best deals in your inbox](https://app.vbout.com/subscribe-twf/f/63323)**
 
@@ -81,16 +81,16 @@ Add it to your website, README, or launch post:
 * 🧑‍💻 [Developer Tools](#%E2%80%8D-developer-tools) (71) - Git, databases, APIs, debugging, testing, deploys, servers, monitoring
 * 🤖 [AI Coding Agents & MCP Tools](#-ai-coding-agents--mcp-tools) (21) - Coding agents, agent skills & workbenches, MCP servers, prompt testing
 * 🧱 [Boilerplates & Starter Kits](#-boilerplates--starter-kits) (20) - Code templates & components to ship a SaaS or app faster
-* 🎨 [UI Kits, Icons & Design Assets](#-ui-kits-icons--design-assets) (32) - Tailwind/React components, Figma kits, icons, themes, animations
+* 🎨 [UI Kits, Icons & Design Assets](#-ui-kits-icons--design-assets) (33) - Tailwind/React components, Figma kits, icons, themes, animations
 * 🌐 [Website Builders, No-Code & WordPress](#-website-builders-no-code--wordpress) (23) - Site builders, no-code & vibe-coding tools, WordPress themes & plugins
-* 💻 [Mac & Desktop Utilities](#-mac--desktop-utilities) (81) - Clipboard, window & Dock managers, launchers, menu bar, displays
+* 💻 [Mac & Desktop Utilities](#-mac--desktop-utilities) (83) - Clipboard, window & Dock managers, launchers, menu bar, displays
 * 🧹 [Disk, Files & Backup](#-disk-files--backup) (35) - Disk cleaners & analyzers, file managers & search, backup & sync
 * ✅ [Productivity, Notes & Focus](#-productivity-notes--focus) (66) - Notes, tasks, time tracking, focus & blocking, journaling, email
 * 🔐 [Security & Privacy](#-security--privacy) (34) - Pentesting, threat monitoring, encrypted email & files, privacy tools
 * 📱 [Lifestyle, Health & Travel](#-lifestyle-health--travel) (50) - Fitness, nutrition, travel, home & personal apps
 * 📚 [Courses & Books](#-courses--books) (42) - Courses, books, certifications & guides
 * 📩 [Newsletters, Communities & Databases](#-newsletters-communities--databases) (8) - Paid newsletters, communities, curated databases & lists
-* 🎁 [Free Stuff](#-free-stuff) (14) - Free credits, free plans, giveaways
+* 🎁 [Free Stuff](#-free-stuff) (15) - Free credits, free plans, giveaways
 * 🔖 [Other places to list Black Friday Deals](#-other-places-to-list-black-friday-deals) - More lists and trackers to submit your deal to
 
 **Legend:** 💸 50% OFF or more · ♾️ Lifetime / buy-once deal · 🟢 Live now · ⏳ Not started yet · ~~Dates~~ Ended
@@ -687,6 +687,7 @@ Add it to your website, README, or launch post:
 | [Pixels71](https://www.pixels71.com/pricing?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | Website templates for Framer, Next.js and Astro, plus Figma design files | ♾️ **40% OFF** the All-Access Pass, $59 once (was $99) · no code needed | ~~Nov 24, 2026 - Dec 1, 2026~~ |
 | [LogoGoGo](https://logogogo.app/?utm_source=twf-nikhila&utm_medium=github&utm_campaign=bf2026) | Turn one master SVG logo into every color version, with vector, PNG and favicon export and a permanent branded client portal for brand designers | 💸 **50% OFF** Annual Pro ($190 → $95/yr) and Studio ($490 → $245/yr) · code `BF50` | ~~Nov 26, 2026 - Nov 30, 2026~~ |
 | [QuietCraft UI Pro](https://jumpertheme.gumroad.com/l/quietcraft-ui-pro/FIRST50?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | React 19 and Tailwind CSS v4 component kit: 24 components, dark and light themes and Figma tokens | 💸 ♾️ **60% OFF** for the first 10 buyers ($5 → $2) · code `FIRST10` · then 40% off ($3) · code `FIRST50` | ~~Nov 27, 2026 - Dec 1, 2026~~ |
+| [SpriteAI.io](https://spriteai.io/christmas-sale) | Create matching game sprites, icons and interface art for 2D games | **15% OFF** the first year of annual plans · plus a $19 Holiday Pack (800 non-expiring credits) · auto-applied | 🟢 Dec 22, 2026 - Jan 6, 2027 |
 
 ## 🌐 Website Builders, No-Code & WordPress
 | **Name** | **Description**| **Deal details** (Discount & coupon code)| **Start-End date** |
@@ -746,7 +747,6 @@ Add it to your website, README, or launch post:
 | [TeachingInk](https://apps.apple.com/app/id6761326660?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | Screen annotation and whiteboard for Mac | 💸 ♾️ **50% OFF** Lifetime Unlock · no code needed | ~~Nov 27, 2026 - Nov 30, 2026~~ |
 | [EchoKeys](https://apps.apple.com/app/id6764276614?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | Shows your keyboard shortcuts on screen as you press them | 💸 ♾️ **50% OFF** Lifetime Unlock · no code needed | ~~Nov 27, 2026 - Nov 30, 2026~~ |
 | [Notchet](https://aqibjaved.dev/apps/notchet/?ref=bf-gh-twf&utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | Clipboard manager in the MacBook notch: press Option Command V, pick what you copied, and it pastes where you were. Also on iPhone and iPad | 💸 ♾️ **50% OFF** lifetime ($9.99 → $4.99) · code `NOTCHET50` | ~~Nov 17, 2026 - Dec 2, 2026~~ |
-| [Lidnight](https://lidnight.app/en/buy/?from=sad-c-twf&utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | Mac menu bar app that keeps a MacBook awake with the lid closed while AI coding agents (Claude Code, Codex) run, and lets it sleep when they finish | 💸 ♾️ **50% OFF** one-time license (1 Mac $9.99 → $5.00, 3 Macs $14.99 → $7.50) · code `NY50` | ⏳ Jan 1, 2027 - Jan 14, 2027 |
 | [CopyShelf](https://copyshelf.app/download/?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | Clipboard manager for Windows that files text, images, links and files into four separate tabs | 💸 ♾️ **50% OFF** one-time licence key from copyshelf.app · code `NY50` at checkout | 🟢 Dec 1, 2026 - Jan 10, 2027 |
 | [Lingon Pro](https://www.peterborgapps.com/lingon?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | Run scripts, apps and commands automatically on a schedule or on events on your Mac | **20% OFF** · auto-applied | ~~Nov 23, 2026 - Nov 30, 2026~~ |
 | [Smultron](https://www.peterborgapps.com/smultron?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | Simple, powerful text editor for Mac | **20% OFF** · auto-applied | ~~Nov 23, 2026 - Nov 30, 2026~~ |
@@ -799,6 +799,9 @@ Add it to your website, README, or launch post:
 | [Uptend](https://macappkit.com/uptend/?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | Native macOS app updater for direct downloads, Homebrew and Mac App Store apps | **40% OFF** Pro first year ($9.99 → $5.99) · code `BF2026` | ~~Nov 24, 2026 - Dec 3, 2026~~ |
 | [NeoTiler](https://getneotiler.com/?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=ny30) | Native macOS window manager with keyboard shortcuts, custom snap areas, trackpad gestures and live Dock previews | ♾️ **30% OFF** lifetime ($9.99 → $6.99) · code `NY30` (auto-applied) | 🟢 Dec 12, 2026 - Jan 4, 2027 |
 | [LeafyApp](https://getleafyapp.com/?ref=twf-deals&utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | Mac app that explains any word on your screen in the sentence it's in, even in a PDF or a video | 💸 **83% OFF** first year of Pro ($59.99 → $9.99), or first month $6.99 → $1.50 · auto-applied, no code | 🟢 Dec 22, 2026 - Dec 31, 2026 |
+| [Mouse Hider](https://soponext.com/g/mouse-hider-post?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | Hides the Mac pointer after a pause, on a screen edge or with a shortcut | 💸 ♾️ **50% OFF** one-time purchase ($1.99 → $0.99) · auto-applied on the Mac App Store | 🟢 Dec 24, 2026 - Jan 3, 2027 |
+| [Virtual Wall](https://soponext.com/g/virtual-wall-post?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | Keeps the pointer on the Mac screen you are using and lets it cross to the other monitor only when you want | 💸 ♾️ **67% OFF** one-time purchase ($2.99 → $0.99) · auto-applied on the Mac App Store | 🟢 Dec 24, 2026 - Jan 3, 2027 |
+| [Infinity Monitor](https://soponext.com/g/infinity-monitor-post?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | Wraps the Mac pointer from one screen edge to the opposite one, so your hand travels less | 💸 ♾️ **50% OFF** one-time purchase ($1.99 → $0.99) · auto-applied on the Mac App Store | 🟢 Dec 24, 2026 - Jan 3, 2027 |
 
 ## 🧹 Disk, Files & Backup
 | **Name** | **Description**| **Deal details** (Discount & coupon code)| **Start-End date** |
@@ -996,10 +999,10 @@ Add it to your website, README, or launch post:
 | [Grid Hound](https://gridhound.app/pricing/?utm_source=twf&utm_medium=deals&utm_campaign=holiday-2026) | Plans MGRS land-navigation lanes on Mac or Windows, with true-scale USGS prints on Mac · free to start | 💸 ♾️ **50% OFF** one-time licence ($29 → $14.50) · code `HOLIDAY` | 🟢 Dec 6, 2026 - Dec 24, 2026 |
 | [Undersleep](https://apps.apple.com/app/apple-store/id6803688584?pt=129192922&ct=twf&mt=8&utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | iPhone and Apple Watch app that shows your last two weeks of sleep in one number | 💸 ♾️ **50% OFF** the one-time unlock · auto-applied, no code | 🟢 Dec 21, 2026 - Jan 10, 2027 |
 | [Dropify](https://dropify.cloud/pricing?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | Alerts for drops, restocks and price changes at official artist and brand stores | ♾️ **$15 lifetime** All Access (then $25) · auto-applied, no code | 🟢 Dec 22, 2026 - Dec 28, 2026 |
-| [Crumb](https://apps.apple.com/app/id6839725225?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | Recipe keeper for iPhone that saves recipes from websites, photos or text and shows them one step at a time while you cook | 💸 ♾️ **60% OFF** lifetime ($4.99 → $1.99) · no code needed (US prices) | ⏳ Dec 24, 2026 - Dec 31, 2026 |
-| [Duo Deck](https://apps.apple.com/app/id6839725494?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | Question cards for couples on one iPhone, with would-you-rather pairs and a "Know me" quiz | 💸 ♾️ **50% OFF** lifetime ($3.99 → $1.99) · no code needed (US prices) | ⏳ Dec 24, 2026 - Dec 31, 2026 |
-| [Oddball](https://apps.apple.com/app/id6839720335?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | Imposter word game for 3 to 20 people passing one iPhone, offline and without ads | ♾️ **33% OFF** lifetime ($2.99 → $1.99) · no code needed (US prices) | ⏳ Dec 24, 2026 - Dec 31, 2026 |
-| [Northglow](https://apps.apple.com/app/id6839725699?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | Aurora forecast for iPhone that combines aurora chance, cloud and darkness into one score for where you are | 💸 ♾️ **60% OFF** lifetime ($4.99 → $1.99) · no code needed (US prices) | ⏳ Dec 24, 2026 - Dec 31, 2026 |
+| [Crumb](https://apps.apple.com/app/id6839725225?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | Recipe keeper for iPhone that saves recipes from websites, photos or text and shows them one step at a time while you cook | 💸 ♾️ **60% OFF** lifetime ($4.99 → $1.99) · no code needed (US prices) | 🟢 Dec 24, 2026 - Dec 31, 2026 |
+| [Duo Deck](https://apps.apple.com/app/id6839725494?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | Question cards for couples on one iPhone, with would-you-rather pairs and a "Know me" quiz | 💸 ♾️ **50% OFF** lifetime ($3.99 → $1.99) · no code needed (US prices) | 🟢 Dec 24, 2026 - Dec 31, 2026 |
+| [Oddball](https://apps.apple.com/app/id6839720335?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | Imposter word game for 3 to 20 people passing one iPhone, offline and without ads | ♾️ **33% OFF** lifetime ($2.99 → $1.99) · no code needed (US prices) | 🟢 Dec 24, 2026 - Dec 31, 2026 |
+| [Northglow](https://apps.apple.com/app/id6839725699?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | Aurora forecast for iPhone that combines aurora chance, cloud and darkness into one score for where you are | 💸 ♾️ **60% OFF** lifetime ($4.99 → $1.99) · no code needed (US prices) | 🟢 Dec 24, 2026 - Dec 31, 2026 |
 
 ## 📚 Courses & Books
 | **Name** | **Description**| **Deal details** (Discount & coupon code)| **Start-End date** |
@@ -1076,6 +1079,7 @@ Add it to your website, README, or launch post:
 | [VeloSign: Fill & Sign PDF](https://apps.apple.com/us/app/velosign-fill-sign-pdf/id6846526528?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | On-device iPhone PDF signer, form filler and scanner | **FREE** Lifetime Pro in-app purchase (normally $49.99) · no code needed | ~~Dec 14, 2026 - Dec 17, 2026~~ |
 | [MeowChat: Cat Translator & Toy](https://apps.apple.com/us/app/meowchat-cat-translator-toy/id6469098971?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | Cat meow translator, cat soundboard and daily cat mood log for iPhone and iPad | **FREE** lifetime Remove Ads unlock (normally $4.99; separate from the optional VIP subscription) · auto-applied in app | ~~Dec 14, 2026 - Dec 17, 2026~~ |
 | [Healia: Sleep Score & Recovery](https://apps.apple.com/us/app/healia-sleep-score-recovery/id6812623223?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=christmas2026) | Sleep score, recovery and readiness for Apple Watch and iPhone, on-device with no account needed | **FREE** Lifetime Pro (normally $24.99) · no code needed | ⏳ Dec 26, 2026 - Dec 27, 2026 |
+| [Notchi](https://notch.website/?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | Local-first, open-source personal AI for the Mac notch and menu bar, with no account needed | **FREE forever** if you download and claim it by Dec 31 (then $19 one-time) · no code needed | 🟢 Dec 24, 2026 - Dec 31, 2026 |
 
 # 📅 Previous years
 

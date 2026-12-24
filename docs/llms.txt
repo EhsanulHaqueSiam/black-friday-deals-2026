@@ -1,10 +1,10 @@
 # BF26 deals: Black Friday & Cyber Monday 2026 deals directory
 
-> 1638 live Black Friday and Cyber Monday 2026 deals (357 with promo codes) on software, AI tools, VPNs, hosting, domains, courses, games and hardware. Merged from 28 community deal lists plus web, X and Reddit research, deduplicated, tagged and updated daily. Built 2026-12-23.
+> 1638 live Black Friday and Cyber Monday 2026 deals (356 with promo codes) on software, AI tools, VPNs, hosting, domains, courses, games and hardware. Merged from 28 community deal lists plus web, X and Reddit research, deduplicated, tagged and updated daily. Built 2026-12-24.
 
 Black Friday 2026 is Friday, November 27. Cyber Monday is Monday, November 30. Prices and codes come from vendors and deal lists; check at checkout.
 
-Updated December 23, 2026. How deals are sourced, checked and ranked: https://bf26-deals.pages.dev/about/
+Updated December 24, 2026. How deals are sourced, checked and ranked: https://bf26-deals.pages.dev/about/
 
 ## Best deal by type (guides with comparison tables)
 - [Best VPN Black Friday Deals 2026](https://bf26-deals.pages.dev/best/vpn/): Proton VPN: 70% off VPN Plus 1-year, $2.99/mo; 17 deals

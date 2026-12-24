@@ -2,14 +2,14 @@
 
 [All categories](../README.md) · [Browse on the website](https://bf26-deals.pages.dev/c/design/) · [Suggest a deal](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/new?template=deal.yml)
 
-**50 live deals**, 20 with promo codes. Biggest discounts first. Last built 2026-12-23.
+**51 live deals**, 20 with promo codes. Biggest discounts first. Last built 2026-12-24.
 
 - [UI Kits & Templates](#ui-kits--templates) (11)
 - [Icons, Fonts & Illustrations](#icons-fonts--illustrations) (3)
 - [Design & Prototyping Tools](#design--prototyping-tools) (20)
 - [Mockups & Screenshots](#mockups--screenshots) (1)
 - [Stock Photos, Video & Music](#stock-photos-video--music) (14)
-- [More](#more) (1)
+- [More](#more) (2)
 
 ## UI Kits & Templates
 
@@ -90,3 +90,4 @@
 | Product | What it is | Offer | Code | Ends | |
 |---|---|---|---|---|---|
 | <img src="https://www.google.com/s2/favicons?domain=video2docs.com&sz=32" width="16" height="16" alt=""> [video2docs](https://video2docs.com/?utm_source=dev.express&utm_medium=github&utm_campaign=black-friday-2026) |  | 30% off | `BLACKFRIDAY30` |  | [details](https://bf26-deals.pages.dev/deal/video2docs/) |
+| <img src="https://www.google.com/s2/favicons?domain=spriteai.io&sz=32" width="16" height="16" alt=""> [SpriteAI.io](https://spriteai.io/christmas-sale) |  | 15% OFF the first year of annual plans |  | Jan 6 | [details](https://bf26-deals.pages.dev/deal/spriteai/) |

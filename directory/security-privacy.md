@@ -2,13 +2,13 @@
 
 [All categories](../README.md) · [Browse on the website](https://bf26-deals.pages.dev/c/security-privacy/) · [Suggest a deal](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/new?template=deal.yml)
 
-**47 live deals**, 8 with promo codes. Biggest discounts first. Last built 2026-12-23.
+**46 live deals**, 7 with promo codes. Biggest discounts first. Last built 2026-12-24.
 
 - [VPN](#vpn) (17)
 - [Password Managers](#password-managers) (3)
 - [Antivirus & Security Suites](#antivirus--security-suites) (15)
 - [Privacy & Data Removal](#privacy--data-removal) (7)
-- [Secure Email & Storage](#secure-email--storage) (5)
+- [Secure Email & Storage](#secure-email--storage) (4)
 
 ## VPN
 
@@ -76,7 +76,6 @@
 
 | Product | What it is | Offer | Code | Ends | |
 |---|---|---|---|---|---|
-| <img src="https://www.google.com/s2/favicons?domain=proton.me&sz=32" width="16" height="16" alt=""> [Proton](https://proton.me) | Encrypted email, VPN, password manager and cloud storage. | 50% off 1-year Mail Plus and Unlimited | `BF2026NEW` |  | [details](https://bf26-deals.pages.dev/deal/proton/) |
 | <img src="https://www.google.com/s2/favicons?domain=proton.me&sz=32" width="16" height="16" alt=""> [Proton Mail](https://proton.me/mail/black-friday) | End-to-end encrypted email and calendar based in Switzerland. | 50% off annual plan | `BF2026NEW` |  | [details](https://bf26-deals.pages.dev/deal/protonmail/) |
 | <img src="https://www.google.com/s2/favicons?domain=proton.me&sz=32" width="16" height="16" alt=""> [Proton Unlimited](https://proton.me/pricing) | Bundle of Proton Mail, VPN, Drive and Pass with end-to-end encryption. | 50% off 1-year plan, $6.49/mo |  |  | [details](https://bf26-deals.pages.dev/deal/protonunlimited/) |
 | <img src="https://www.google.com/s2/favicons?domain=apps.apple.com&sz=32" width="16" height="16" alt=""> [Vault: Photos, Videos & Files](https://apps.apple.com/us/app/vault-photos-videos-files/id6826777976) | Encrypted offline photo and file vault with no ads or tracking. | 50% off Lifetime Pro |  |  | [details](https://bf26-deals.pages.dev/deal/vault/) |

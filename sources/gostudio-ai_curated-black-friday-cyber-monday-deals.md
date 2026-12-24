@@ -6,7 +6,7 @@
 
 Hand-checked Black Friday, Cyber Monday & holiday deals on SaaS, AI tools, Mac apps, developer tools, design assets and courses
 
-<!-- stats:start -->🔥 <b>803 deals listed</b> · Updated Dec 23, 2026<!-- stats:end -->
+<!-- stats:start -->🔥 <b>803 deals listed</b> · Updated Dec 24, 2026<!-- stats:end -->
 
 🔎 **[Browse & filter every deal on deals.gostudio.ai](https://deals.gostudio.ai/black-friday-deals)** · ✍️ **[Submit your deal](https://deals.gostudio.ai/submit)**
 

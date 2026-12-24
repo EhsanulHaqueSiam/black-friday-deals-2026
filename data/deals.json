@@ -3952,6 +3952,7 @@
       "thuongtin/awesome-bfcm-2026",
       "Somi-AI/black-friday-deals",
       "imrishit98/Black-Friday-and-Cyber-Monday-Deals",
+      "tubeagentkit/awesome-black-friday-ai-deals",
       "refinism-B/Awesome-Black-Friday-2026-zh",
       "nick-choudhary/dealsdrop",
       "gostudio-ai/curated-black-friday-cyber-monday-deals",
@@ -7229,7 +7230,7 @@
   {
     "name": "Crumb",
     "url": "https://apps.apple.com/app/id6839725225?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026",
-    "deal": "60% OFF lifetime ($4.99 → $1.99) · no code needed (US prices) · Dec 24, 2026 - Dec 31, 2026",
+    "deal": "60% OFF lifetime ($4.99 → $1.99) · no code needed (US prices) · 🟢 Dec 24, 2026 - Dec 31, 2026",
     "codes": [],
     "ends": "2026-12-31",
     "discount": 60,
@@ -8929,7 +8930,7 @@
   {
     "name": "Duo Deck",
     "url": "https://apps.apple.com/app/id6839725494?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026",
-    "deal": "50% OFF lifetime ($3.99 → $1.99) · no code needed (US prices) · Dec 24, 2026 - Dec 31, 2026",
+    "deal": "50% OFF lifetime ($3.99 → $1.99) · no code needed (US prices) · 🟢 Dec 24, 2026 - Dec 31, 2026",
     "codes": [],
     "ends": "2026-12-31",
     "discount": 50,
@@ -19781,7 +19782,7 @@
   {
     "name": "Northglow",
     "url": "https://apps.apple.com/app/id6839725699?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026",
-    "deal": "60% OFF lifetime ($4.99 → $1.99) · no code needed (US prices) · Dec 24, 2026 - Dec 31, 2026",
+    "deal": "60% OFF lifetime ($4.99 → $1.99) · no code needed (US prices) · 🟢 Dec 24, 2026 - Dec 31, 2026",
     "codes": [],
     "ends": "2026-12-31",
     "discount": 60,
@@ -20088,7 +20089,7 @@
   {
     "name": "Oddball",
     "url": "https://apps.apple.com/app/id6839720335?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026",
-    "deal": "33% OFF lifetime ($2.99 → $1.99) · no code needed (US prices) · Dec 24, 2026 - Dec 31, 2026",
+    "deal": "33% OFF lifetime ($2.99 → $1.99) · no code needed (US prices) · 🟢 Dec 24, 2026 - Dec 31, 2026",
     "codes": [],
     "ends": "2026-12-31",
     "discount": 33,
@@ -22259,35 +22260,6 @@
     ],
     "pricing": "subscription",
     "description": "Project management and team collaboration platform."
-  },
-  {
-    "name": "Proton",
-    "url": "https://proton.me",
-    "deal": "50% off 1-year Mail Plus and Unlimited plans (source) · Code: BF2026NEW · Ends: not stated",
-    "codes": [
-      "BF2026NEW"
-    ],
-    "discount": 50,
-    "sources": [
-      "thuongtin/awesome-bfcm-2026",
-      "carmentune/best-black-friday-saas-deals",
-      "tubeagentkit/awesome-black-friday-ai-deals",
-      "meSingh/awesome-black-friday-dev-deals"
-    ],
-    "id": "proton",
-    "category": "Security & Privacy",
-    "subcategory": "Secure Email & Storage",
-    "platforms": [
-      "web",
-      "windows",
-      "mac",
-      "linux",
-      "ios",
-      "android"
-    ],
-    "pricing": "subscription",
-    "description": "Encrypted email, VPN, password manager and cloud storage.",
-    "headline": "50% off 1-year Mail Plus and Unlimited"
   },
   {
     "name": "Proton Mail",
@@ -25524,7 +25496,6 @@
       "Shashankt255/black-friday-deals-2026",
       "thuongtin/awesome-bfcm-2026",
       "labex-labs/black-friday-cyber-monday-deals",
-      "tubeagentkit/awesome-black-friday-ai-deals",
       "refinism-B/Awesome-Black-Friday-2026-zh",
       "meSingh/awesome-black-friday-dev-deals",
       "nick-choudhary/dealsdrop"
@@ -27326,6 +27297,21 @@
     "description": "Music and podcast streaming with ad-free and offline listening."
   },
   {
+    "name": "SpriteAI.io",
+    "url": "https://spriteai.io/christmas-sale",
+    "deal": "15% OFF the first year of annual plans · plus a $19 Holiday Pack (800 non-expiring credits) · auto-applied · 🟢 Dec 22, 2026 - Jan 6, 2027",
+    "codes": [],
+    "ends": "2027-01-06",
+    "discount": 15,
+    "sources": [
+      "twf-nikhila/Awesome-Black-Friday-Cyber-Monday-deals"
+    ],
+    "id": "spriteai",
+    "category": "Design",
+    "platforms": [],
+    "headline": "15% OFF the first year of annual plans"
+  },
+  {
     "name": "Square Enix Black Friday Sale on Steam",
     "url": "https://store.steampowered.com/publisher/squareenix",
     "deal": "Up to 85% off · Price: $7.49 · Final Fantasy VII Rebirth $7.49, 85% off; Final Fantasy VII Remake also on sale",
@@ -28428,6 +28414,7 @@
     "sources": [
       "twf-nikhila/Awesome-Black-Friday-Cyber-Monday-deals",
       "ps-lo/InfoSec-and-Tech-Black-Friday",
+      "tubeagentkit/awesome-black-friday-ai-deals",
       "meSingh/awesome-black-friday-dev-deals",
       "https://www.taskade.com/pricing"
     ],
