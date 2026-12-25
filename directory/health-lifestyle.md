@@ -2,7 +2,7 @@
 
 [All categories](../README.md) · [Browse on the website](https://bf26-deals.pages.dev/c/health-lifestyle/) · [Suggest a deal](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/new?template=deal.yml)
 
-**127 live deals**, 28 with promo codes. Biggest discounts first. Last built 2026-12-24.
+**127 live deals**, 28 with promo codes. Biggest discounts first. Last built 2026-12-25.
 
 - [Fitness & Workouts](#fitness--workouts) (16)
 - [Health & Mental Wellbeing](#health--mental-wellbeing) (13)
@@ -174,8 +174,8 @@
 | <img src="https://www.google.com/s2/favicons?domain=apps.apple.com&sz=32" width="16" height="16" alt=""> [Crumb](https://apps.apple.com/app/id6839725225?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) |  | 60% OFF lifetime ($4.99 → $1.99) |  | Dec 31 | [details](https://bf26-deals.pages.dev/deal/crumb/) |
 | <img src="https://www.google.com/s2/favicons?domain=apps.apple.com&sz=32" width="16" height="16" alt=""> [Northglow](https://apps.apple.com/app/id6839725699?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) |  | 60% OFF lifetime ($4.99 → $1.99) |  | Dec 31 | [details](https://bf26-deals.pages.dev/deal/northglow/) |
 | <img src="https://www.google.com/s2/favicons?domain=apps.apple.com&sz=32" width="16" height="16" alt=""> [Duo Deck](https://apps.apple.com/app/id6839725494?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) |  | 50% OFF lifetime ($3.99 → $1.99) |  | Dec 31 | [details](https://bf26-deals.pages.dev/deal/duodeck/) |
-| <img src="https://www.google.com/s2/favicons?domain=gridhound.app&sz=32" width="16" height="16" alt=""> [Grid Hound](https://gridhound.app/pricing/?utm_source=twf&utm_medium=deals&utm_campaign=holiday-2026) |  | 50% OFF one-time licence ($29 → $14.50) | `HOLIDAY` | Dec 24 | [details](https://bf26-deals.pages.dev/deal/gridhound/) |
 | <img src="https://www.google.com/s2/favicons?domain=apps.apple.com&sz=32" width="16" height="16" alt=""> [Steady: GLP-1 Tracker](https://apps.apple.com/app/id6761083351) |  | 50% OFF Premium Lifetime (one-time in-app purchase), no code needed. |  | Jan 1 | [details](https://bf26-deals.pages.dev/deal/steady/) |
 | <img src="https://www.google.com/s2/favicons?domain=apps.apple.com&sz=32" width="16" height="16" alt=""> [Oddball](https://apps.apple.com/app/id6839720335?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) |  | 33% OFF lifetime ($2.99 → $1.99) |  | Dec 31 | [details](https://bf26-deals.pages.dev/deal/oddball/) |
+| <img src="https://www.google.com/s2/favicons?domain=gridhound.app&sz=32" width="16" height="16" alt=""> [Grid Hound](https://gridhound.app/pricing/?utm_source=twf&utm_medium=deals&utm_campaign=holiday-2026) |  | 27% OFF one-time licence ($29 → $21.17) | `NEWYEAR27` | Jan 31 | [details](https://bf26-deals.pages.dev/deal/gridhound/) |
 | <img src="https://www.google.com/s2/favicons?domain=dropify.cloud&sz=32" width="16" height="16" alt=""> [Dropify](https://dropify.cloud/pricing?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) |  | $15 lifetime All Access (then $25) |  | Dec 28 | [details](https://bf26-deals.pages.dev/deal/dropify/) |
 | <img src="https://www.google.com/s2/favicons?domain=ismoke.pixelmatelabs.com&sz=32" width="16" height="16" alt=""> [iSmoke](https://ismoke.pixelmatelabs.com) |  | First year $49.99 (then $62.99/year) with code RBDISMOKE, entered in the app on the… | `RBDISMOKE` | Mar 31 | [details](https://bf26-deals.pages.dev/deal/ismoke/) |

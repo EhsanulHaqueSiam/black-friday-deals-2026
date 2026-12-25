@@ -3758,29 +3758,6 @@
     "description": "Antivirus and security suite for computers and phones."
   },
   {
-    "name": "AVE AI Video Editor",
-    "url": "https://www.aivideoeditor.app/pro/?utm_source=mac-ios-black-friday&utm_medium=referral&utm_campaign=ave_eoy_2026",
-    "deal": "30% off AVE Pro Lifetime (USD $99 to $69.30 before tax) · Automatically applied at checkout; no code. Monthly plan excluded. Ends Dec 24 at 17:00 UTC. · Nov 16 – Dec 24",
-    "codes": [],
-    "ends": "2026-12-24",
-    "discount": 30,
-    "sources": [
-      "mRs-/Black-Friday-Deals",
-      "danmindru/rare-big-deal",
-      "thuongtin/awesome-bfcm-2026",
-      "s1ntoneli/Awesome-Black-Friday-Cyber-Monday-for-Mac-Apps"
-    ],
-    "id": "aveaivideoeditor",
-    "category": "Photo, Video & Audio",
-    "subcategory": "Video Editing",
-    "platforms": [
-      "mac"
-    ],
-    "pricing": "one-time",
-    "description": "Mac video editor for screen demos with transcript-based editing and an AI assistant.",
-    "headline": "30% off Pro lifetime, $99 → $69.30"
-  },
-  {
     "name": "AVG",
     "url": "https://www.avg.com/",
     "deal": "60% off AVG Internet Security and Ultimate, from $31.20 for the first year",
@@ -5705,19 +5682,19 @@
   {
     "name": "Card Lifeboat",
     "url": "https://cardlifeboat.com/pricing/?utm_source=twf&utm_medium=deals&utm_campaign=holiday-2026",
-    "deal": "50% OFF one-time licence ($29 → $14.50) · code HOLIDAY · 🟢 Dec 6, 2026 - Dec 24, 2026",
+    "deal": "27% OFF one-time licence ($29 → $21.17) · code NEWYEAR27 · 🟢 Dec 25, 2026 - Jan 31, 2027",
     "codes": [
-      "HOLIDAY"
+      "NEWYEAR27"
     ],
-    "ends": "2026-12-24",
-    "discount": 50,
+    "ends": "2027-01-31",
+    "discount": 27,
     "sources": [
       "twf-nikhila/Awesome-Black-Friday-Cyber-Monday-deals"
     ],
     "id": "cardlifeboat",
     "category": "Productivity",
     "platforms": [],
-    "headline": "50% OFF one-time licence ($29 → $14.50)"
+    "headline": "27% OFF one-time licence ($29 → $21.17)"
   },
   {
     "name": "Carrd Templates (carrdtemplates.com)",
@@ -6034,12 +6011,12 @@
   {
     "name": "Check Engine SEO",
     "url": "https://checkengineseo.com/pricing/?utm_source=github&utm_medium=deal-list&utm_campaign=holiday-2026",
-    "deal": "50% OFF one-time licence ($39 → $19.50) · code HOLIDAY · 🟢 Dec 6, 2026 - Dec 31, 2026",
+    "deal": "27% OFF one-time licence ($39 → $28.47) · code NEWYEAR27 · 🟢 Dec 25, 2026 - Jan 31, 2027",
     "codes": [
-      "HOLIDAY"
+      "NEWYEAR27"
     ],
-    "ends": "2026-12-31",
-    "discount": 50,
+    "ends": "2027-01-31",
+    "discount": 27,
     "sources": [
       "mRs-/Black-Friday-Deals",
       "danmindru/rare-big-deal",
@@ -7116,12 +7093,12 @@
   {
     "name": "Crisp",
     "url": "https://crispvideo.app/pricing/?utm_source=github&utm_medium=deal-list&utm_campaign=holiday-2026",
-    "deal": "50% OFF one-time licence ($19 → $9.50) · code HOLIDAY · 🟢 Dec 6, 2026 - Dec 24, 2026",
+    "deal": "27% OFF one-time licence ($19 → $13.87) · code NEWYEAR27 · 🟢 Dec 25, 2026 - Jan 31, 2027",
     "codes": [
-      "HOLIDAY"
+      "NEWYEAR27"
     ],
-    "ends": "2026-12-24",
-    "discount": 50,
+    "ends": "2027-01-31",
+    "discount": 27,
     "sources": [
       "mRs-/Black-Friday-Deals",
       "danmindru/rare-big-deal",
@@ -12188,19 +12165,19 @@
   {
     "name": "Grid Hound",
     "url": "https://gridhound.app/pricing/?utm_source=twf&utm_medium=deals&utm_campaign=holiday-2026",
-    "deal": "50% OFF one-time licence ($29 → $14.50) · code HOLIDAY · 🟢 Dec 6, 2026 - Dec 24, 2026",
+    "deal": "27% OFF one-time licence ($29 → $21.17) · code NEWYEAR27 · 🟢 Dec 25, 2026 - Jan 31, 2027",
     "codes": [
-      "HOLIDAY"
+      "NEWYEAR27"
     ],
-    "ends": "2026-12-24",
-    "discount": 50,
+    "ends": "2027-01-31",
+    "discount": 27,
     "sources": [
       "twf-nikhila/Awesome-Black-Friday-Cyber-Monday-deals"
     ],
     "id": "gridhound",
     "category": "Health & Lifestyle",
     "platforms": [],
-    "headline": "50% OFF one-time licence ($29 → $14.50)"
+    "headline": "27% OFF one-time licence ($29 → $21.17)"
   },
   {
     "name": "Grounded",
@@ -13988,6 +13965,21 @@
     "pricing": "physical",
     "description": "Furniture and home goods retailer.",
     "headline": "Up to 30% off select IKEA designs."
+  },
+  {
+    "name": "image2ai",
+    "url": "https://image2ai.cloud/ai-image-generator-christmas-sale?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026",
+    "deal": "16% to 20% OFF yearly plans (Pro $226.80 → $190.80, Max $418.80 → $334.80 a year; renews at the sale price) · auto-applied · 🟢 Dec 2, 2026 - Jan 2, 2027",
+    "codes": [],
+    "ends": "2027-01-02",
+    "discount": 20,
+    "sources": [
+      "twf-nikhila/Awesome-Black-Friday-Cyber-Monday-deals"
+    ],
+    "id": "image2ai",
+    "category": "Photo, Video & Audio",
+    "platforms": [],
+    "headline": "16% to 20% OFF yearly plans (Pro $226.80 → $190.80, Max $418.80 → $334.80 a year"
   },
   {
     "name": "Image3D",
@@ -19044,27 +19036,6 @@
     "headline": "50% off first month or first year"
   },
   {
-    "name": "NanoPocket",
-    "url": "https://nanopocket.ai/black-friday",
-    "deal": "Up to 30% off · $49.90 (was $69.90); FaceStudio V Pro $84.90 launch · Expires: 2026-12-24 · Nov 24-Dec 24 PT, no code. Nano FaceStudio Pro 1.2 $49.90 one-time (regular $69.90), batch face swap, Windows and Apple Silicon Mac. New app Nano FaceStudio V Pro $84.90 launch…",
-    "codes": [],
-    "ends": "2026-12-24",
-    "discount": 30,
-    "sources": [
-      "thuongtin/awesome-bfcm-2026"
-    ],
-    "id": "nanopocket",
-    "category": "AI Tools",
-    "subcategory": "Image & Video",
-    "platforms": [
-      "windows",
-      "mac"
-    ],
-    "pricing": "one-time",
-    "description": "Desktop apps for AI face swap in photos and video.",
-    "headline": "Up to 30% off, $69.90 → $49.90"
-  },
-  {
     "name": "Native Instruments",
     "url": "https://www.native-instruments.com/en/specials/",
     "deal": "50% off best sellers and bundles (Ends Dec 31)",
@@ -20787,12 +20758,12 @@
   {
     "name": "Outlier",
     "url": "https://outlier.host/pricing/?utm_source=github&utm_medium=deal-list&utm_campaign=holiday-2026",
-    "deal": "50% OFF one-time licence ($39 → $19.50) · code HOLIDAY · 🟢 Dec 6, 2026 - Dec 31, 2026",
+    "deal": "27% OFF one-time licence ($39 → $28.47) · code NEWYEAR27 · 🟢 Dec 25, 2026 - Jan 31, 2027",
     "codes": [
-      "HOLIDAY"
+      "NEWYEAR27"
     ],
-    "ends": "2026-12-31",
-    "discount": 50,
+    "ends": "2027-01-31",
+    "discount": 27,
     "sources": [
       "mRs-/Black-Friday-Deals",
       "danmindru/rare-big-deal",
@@ -30201,25 +30172,6 @@
     "headline": "40% off"
   },
   {
-    "name": "TryHackMe Advent of Cyber 2026",
-    "url": "https://tryhackme.com/adventofcyber26",
-    "deal": "Free daily beginner-friendly security challenges · Dates: Dec 1 – Dec 24 · New task daily at 4 PM GMT. Free account.",
-    "codes": [],
-    "ends": "2026-12-24",
-    "sources": [
-      "ps-lo/InfoSec-and-Tech-Black-Friday"
-    ],
-    "id": "tryhackmeadventofcyber2026",
-    "category": "Learning",
-    "subcategory": "Cybersecurity Certs & Training",
-    "platforms": [
-      "web"
-    ],
-    "pricing": "subscription",
-    "description": "Free daily beginner security challenges through December.",
-    "headline": "Free daily beginner security challenges"
-  },
-  {
     "name": "TryHackMe Vouchers",
     "url": "https://tryhackme.com/r/subscriptions",
     "deal": "platforma do nauki pentestów/CTFów - karta podarunkowa na pakiet Premium (szerszy dostęp do materiałów i Kali Linux w chmurze bez limitu)",
@@ -31829,39 +31781,6 @@
     ],
     "pricing": "subscription",
     "description": "Plays only the podcast segments about a topic you search, ads skipped."
-  },
-  {
-    "name": "Whizi",
-    "url": "https://whizi.io/pricing/?utm_source=bf26-deals&utm_medium=deal-list&utm_campaign=bf2026",
-    "deal": "30% off the first year of any annual plan, applied automatically at checkout. Starter $131.99 to $92.39, Pro $239.99 to $167.99, Powerhouse $419.99 to $293.99 for the first year (US prices; local currency elsewhere). New annual subscriptions; renews at the regular price. Ends Dec 24, 2026, 11:59 pm PT.",
-    "codes": [],
-    "ends": "2026-12-24",
-    "discount": 30,
-    "sources": [
-      "mRs-/Black-Friday-Deals",
-      "danmindru/rare-big-deal",
-      "twf-nikhila/Awesome-Black-Friday-Cyber-Monday-deals",
-      "Pimjo/black-friday-deals",
-      "dqhieu/black-friday-deals",
-      "Shashankt255/black-friday-deals-2026",
-      "thuongtin/awesome-bfcm-2026",
-      "Somi-AI/black-friday-deals",
-      "meSingh/awesome-black-friday-dev-deals",
-      "gostudio-ai/curated-black-friday-cyber-monday-deals",
-      "https://whizi.io/pricing/ (Annual tab shows the Black Friday banner and first-year prices)"
-    ],
-    "headline": "30% off the first year of any annual plan",
-    "vendor": true,
-    "id": "whizi",
-    "category": "AI Tools",
-    "subcategory": "Chat & Assistants",
-    "platforms": [
-      "web",
-      "ios",
-      "android"
-    ],
-    "pricing": "subscription",
-    "description": "One subscription for ChatGPT, Claude, Gemini and other models, plus image, video and music."
   },
   {
     "name": "WHMCS Global Services",

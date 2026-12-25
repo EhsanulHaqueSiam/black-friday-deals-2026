@@ -2,11 +2,11 @@
 
 [All categories](../README.md) · [Browse on the website](https://bf26-deals.pages.dev/c/ai-tools/) · [Suggest a deal](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/new?template=deal.yml)
 
-**77 live deals**, 25 with promo codes. Biggest discounts first. Last built 2026-12-24.
+**75 live deals**, 25 with promo codes. Biggest discounts first. Last built 2026-12-25.
 
-- [Chat & Assistants](#chat--assistants) (9)
+- [Chat & Assistants](#chat--assistants) (8)
 - [Writing & Content](#writing--content) (10)
-- [Image & Video](#image--video) (24)
+- [Image & Video](#image--video) (23)
 - [Voice & Audio](#voice--audio) (11)
 - [Coding & Agents](#coding--agents) (7)
 - [Automation & Workflows](#automation--workflows) (6)
@@ -22,8 +22,7 @@
 | <img src="https://www.google.com/s2/favicons?domain=1min.ai&sz=32" width="16" height="16" alt=""> [1minAI](https://1min.ai/) | Web platform with GPT, Gemini and other leading AI models in one place. | 86% off Advanced Business lifetime |  |  | [details](https://bf26-deals.pages.dev/deal/1minai/) |
 | <img src="https://www.google.com/s2/favicons?domain=nexos.ai&sz=32" width="16" height="16" alt=""> [nexos.ai](https://nexos.ai/) | Business AI workspace with access to many models under team controls. | 75% off annual plan |  |  | [details](https://bf26-deals.pages.dev/deal/nexos/) |
 | <img src="https://www.google.com/s2/favicons?domain=sintra.ai&sz=32" width="16" height="16" alt=""> [Sintra AI](https://sintra.ai/) | AI assistants for small business tasks like marketing and support. | 70% off 12-month plan |  |  | [details](https://bf26-deals.pages.dev/deal/sintraai/) |
-| <img src="https://www.google.com/s2/favicons?domain=outlier.host&sz=32" width="16" height="16" alt=""> [Outlier](https://outlier.host/pricing/?utm_source=github&utm_medium=deal-list&utm_campaign=holiday-2026) | Private local AI assistant for Apple silicon Macs. | One-time purchase $39 → $16.99 | `HOLIDAY` | Dec 31 | [details](https://bf26-deals.pages.dev/deal/outlier/) |
-| <img src="https://www.google.com/s2/favicons?domain=whizi.io&sz=32" width="16" height="16" alt=""> [Whizi](https://whizi.io/pricing/?utm_source=bf26-deals&utm_medium=deal-list&utm_campaign=bf2026) | One subscription for ChatGPT, Claude, Gemini and other models, plus image, video and music. | 30% off the first year of any annual plan |  | Dec 24 | [details](https://bf26-deals.pages.dev/deal/whizi/) |
+| <img src="https://www.google.com/s2/favicons?domain=outlier.host&sz=32" width="16" height="16" alt=""> [Outlier](https://outlier.host/pricing/?utm_source=github&utm_medium=deal-list&utm_campaign=holiday-2026) | Private local AI assistant for Apple silicon Macs. | One-time purchase $39 → $16.99 | `NEWYEAR27` | Jan 31 | [details](https://bf26-deals.pages.dev/deal/outlier/) |
 | <img src="https://www.google.com/s2/favicons?domain=unlimitedai.tools&sz=32" width="16" height="16" alt=""> [UnlimitedAI](https://unlimitedai.tools/) | AI chat platform with access to multiple models. | 25% off UnlimitedAI on annual plans with code BLACKFRIDAY26. | `BLACKFRIDAY26` |  | [details](https://bf26-deals.pages.dev/deal/unlimitedai/) |
 | <img src="https://www.google.com/s2/favicons?domain=carry.md&sz=32" width="16" height="16" alt=""> [Carry](https://carry.md/#pricing) | Browser extension that saves ChatGPT, Claude and Gemini chats as Markdown files. | Lifetime license $79 → $59 | `BLACKFRIDAY20` |  | [details](https://bf26-deals.pages.dev/deal/carry/) |
 | <img src="https://www.google.com/s2/favicons?domain=getoffgridai.co&sz=32" width="16" height="16" alt=""> [Off Grid AI Pro](https://getoffgridai.co/pro/) | Private on-device AI for meeting notes, dictation, writing and chat. | Lifetime license $119 $34.99 | `CHRISTMAS` | Jan 2 | [details](https://bf26-deals.pages.dev/deal/offgridaipro/) |
@@ -66,7 +65,6 @@
 | <img src="https://www.google.com/s2/favicons?domain=getimg.ai&sz=32" width="16" height="16" alt=""> [getimg.ai](https://getimg.ai/pricing?utm_source=dev.express&utm_medium=github&utm_campaign=black-friday-2026) | AI image and video generator with an API for developers. | 40% off your first payment |  |  | [details](https://bf26-deals.pages.dev/deal/getimg/) |
 | <img src="https://www.google.com/s2/favicons?domain=openartai.pxf.io&sz=32" width="16" height="16" alt=""> [OpenArt AI](https://openartai.pxf.io/c/6191520/3106413/38572?utm_source=impact&utm_medium=affiliate&utm_content=link) | AI image and video generation with many models. | Up to 40% off first year on annual plans |  |  | [details](https://bf26-deals.pages.dev/deal/openartai/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.recraft.ai&sz=32" width="16" height="16" alt=""> [Recraft](https://www.recraft.ai) | AI image and vector generation tool for designers. | 40% off new annual design plans, from $6/mo |  |  | [details](https://bf26-deals.pages.dev/deal/recraft/) |
-| <img src="https://www.google.com/s2/favicons?domain=nanopocket.ai&sz=32" width="16" height="16" alt=""> [NanoPocket](https://nanopocket.ai/black-friday) | Desktop apps for AI face swap in photos and video. | Up to 30% off, $69.90 → $49.90 |  | Dec 24 | [details](https://bf26-deals.pages.dev/deal/nanopocket/) |
 | <img src="https://www.google.com/s2/favicons?domain=suapp.ai&sz=32" width="16" height="16" alt=""> [SUAPP AI](http://suapp.ai) | AI that turns CAD drawings and sketches into 3D renders. | 30% off annual Pro and Max, buy 2 get 1 free |  |  | [details](https://bf26-deals.pages.dev/deal/suappai/) |
 | <img src="https://www.google.com/s2/favicons?domain=x.com&sz=32" width="16" height="16" alt=""> [Shhots AI](https://x.com/shhotsAI) | AI UGC and cinematic ad generator. | 20% off | `BF20` |  | [details](https://bf26-deals.pages.dev/deal/shhotsai/) |
 | <img src="https://www.google.com/s2/favicons?domain=pixeldojo.ai&sz=32" width="16" height="16" alt=""> [PixelDojo](https://pixeldojo.ai?utm_source=gostudio-curated-deals&utm_medium=github&utm_campaign=bfcm2026) | One subscription for top AI image and video models. | 10% off first month | `DOJO10` |  | [details](https://bf26-deals.pages.dev/deal/pixeldojo/) |

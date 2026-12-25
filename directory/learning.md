@@ -2,11 +2,11 @@
 
 [All categories](../README.md) · [Browse on the website](https://bf26-deals.pages.dev/c/learning/) · [Suggest a deal](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/new?template=deal.yml)
 
-**130 live deals**, 49 with promo codes. Biggest discounts first. Last built 2026-12-24.
+**129 live deals**, 49 with promo codes. Biggest discounts first. Last built 2026-12-25.
 
 - [Online Course Platforms](#online-course-platforms) (32)
 - [Programming & Tech](#programming--tech) (32)
-- [Cybersecurity Certs & Training](#cybersecurity-certs--training) (28)
+- [Cybersecurity Certs & Training](#cybersecurity-certs--training) (27)
 - [Cloud & DevOps Certs](#cloud--devops-certs) (6)
 - [Languages](#languages) (5)
 - [Books & Ebooks](#books--ebooks) (20)
@@ -113,7 +113,6 @@
 | <img src="https://www.google.com/s2/favicons?domain=eventory.cc&sz=32" width="16" height="16" alt=""> [Oh My Hack 2025](https://eventory.cc/event/oh-my-hack-2025/tickets) | Tickets to the Oh My Hack security conference. | Early bird tickets 798 PLN |  |  | [details](https://bf26-deals.pages.dev/deal/ohmyhack2025/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.securityblue.team&sz=32" width="16" height="16" alt=""> [Security Blue Team](https://www.securityblue.team/black-friday-2024) | Blue team certifications and training including BTL1. | BTL1 course £414 → £359 |  |  | [details](https://bf26-deals.pages.dev/deal/securityblueteam/) |
 | <img src="https://www.google.com/s2/favicons?domain=sklep.securitum.pl&sz=32" width="16" height="16" alt=""> [Sekurak Cyberstarter 2024](https://sklep.securitum.pl/sekurak-cyberstarter) | Tickets to an online cybersecurity starter conference. | Online conference tickets 306.27 → 91.88 PLN | `BLACKCS` |  | [details](https://bf26-deals.pages.dev/deal/sekurakcyberstarter2024/) |
-| <img src="https://www.google.com/s2/favicons?domain=tryhackme.com&sz=32" width="16" height="16" alt=""> [TryHackMe Advent of Cyber 2026](https://tryhackme.com/adventofcyber26) | Free daily beginner security challenges through December. | Free daily beginner security challenges |  | Dec 24 | [details](https://bf26-deals.pages.dev/deal/tryhackmeadventofcyber2026/) |
 | <img src="https://www.google.com/s2/favicons?domain=tryhackme.com&sz=32" width="16" height="16" alt=""> [TryHackMe Vouchers](https://tryhackme.com/r/subscriptions) | Gift vouchers for TryHackMe Premium security training. | Premium gift card vouchers |  |  | [details](https://bf26-deals.pages.dev/deal/tryhackmevouchers/) |
 | <img src="https://www.google.com/s2/favicons?domain=insights.wortell.nl&sz=32" width="16" height="16" alt=""> [Wortell](https://insights.wortell.nl/table-top) | Free facilitated cybersecurity tabletop exercise for organisations. | Free cybersecurity tabletop exercise |  |  | [details](https://bf26-deals.pages.dev/deal/wortell/) |
 | <img src="https://www.google.com/s2/favicons?domain=wideo.zaufanatrzeciastrona.pl&sz=32" width="16" height="16" alt=""> [Wykłady ZaufanaTrzeciaStrona](https://wideo.zaufanatrzeciastrona.pl/) | Recorded Polish security talks. | Talk recordings from free to 99 PLN |  |  | [details](https://bf26-deals.pages.dev/deal/wykadyzaufanatrzeciastrona/) |
