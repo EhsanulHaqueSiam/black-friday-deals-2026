@@ -2,7 +2,7 @@
 
 [All categories](../README.md) · [Browse on the website](https://bf26-deals.pages.dev/c/productivity/) · [Suggest a deal](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/new?template=deal.yml)
 
-**56 live deals**, 13 with promo codes. Biggest discounts first. Last built 2026-12-25.
+**57 live deals**, 14 with promo codes. Biggest discounts first. Last built 2026-12-26.
 
 - [Notes & Writing](#notes--writing) (9)
 - [Tasks & Projects](#tasks--projects) (8)
@@ -11,7 +11,7 @@
 - [Reading & Knowledge](#reading--knowledge) (5)
 - [Email & Communication](#email--communication) (6)
 - [Documents & PDFs](#documents--pdfs) (10)
-- [More](#more) (12)
+- [More](#more) (13)
 
 ## Notes & Writing
 
@@ -108,3 +108,4 @@
 | <img src="https://www.google.com/s2/favicons?domain=mattermail.app&sz=32" width="16" height="16" alt=""> [Matter Mail](https://mattermail.app/?ref=bf-deals-twf&utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) |  | 33% OFF Pro yearly ($29.99 → $19.99) |  | Jan 3 | [details](https://bf26-deals.pages.dev/deal/mattermail/) |
 | <img src="https://www.google.com/s2/favicons?domain=cardlifeboat.com&sz=32" width="16" height="16" alt=""> [Card Lifeboat](https://cardlifeboat.com/pricing/?utm_source=twf&utm_medium=deals&utm_campaign=holiday-2026) |  | 27% OFF one-time licence ($29 → $21.17) | `NEWYEAR27` | Jan 31 | [details](https://bf26-deals.pages.dev/deal/cardlifeboat/) |
 | <img src="https://www.google.com/s2/favicons?domain=mightybench.com&sz=32" width="16" height="16" alt=""> [MightyBench](https://mightybench.com) |  | 25% OFF every plan with code HOLIDAY25, applied automatically at checkout: 1 Mac $19… | `HOLIDAY25` | Dec 31 | [details](https://bf26-deals.pages.dev/deal/mightybench/) |
+| <img src="https://www.google.com/s2/favicons?domain=transcriptsocial.io&sz=32" width="16" height="16" alt=""> [TranscriptSocial](https://transcriptsocial.io/pricing?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) |  | 20% OFF all plans for the first 3 months (Starter $9 → $7.20/mo) and all one-time… | `HOLIDAY20` | Jan 5 | [details](https://bf26-deals.pages.dev/deal/transcriptsocial/) |

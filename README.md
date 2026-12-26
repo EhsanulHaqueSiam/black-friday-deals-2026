@@ -4,7 +4,7 @@
 <img alt="live deals: 1,651" src="https://img.shields.io/badge/live%20deals-1%2C651-ff6a2b?style=flat-square&labelColor=111">
 <img alt="promo codes: 356" src="https://img.shields.io/badge/promo%20codes-356-fff?style=flat-square&labelColor=111">
 <img alt="lists merged: 36" src="https://img.shields.io/badge/lists%20merged-36-fff?style=flat-square&labelColor=111">
-<img alt="updated: 2026-12-25" src="https://img.shields.io/badge/updated-2026--12--25-fff?style=flat-square&labelColor=111">
+<img alt="updated: 2026-12-26" src="https://img.shields.io/badge/updated-2026--12--26-fff?style=flat-square&labelColor=111">
 </p>
 
 <h3 align="center"><a href="https://bf26-deals.pages.dev/">Open the website</a> · <a href="#browse-by-category">Browse by category</a> · <a href="https://bf26-deals.pages.dev/submit/">List your deal</a> · <a href="https://bf26-deals.pages.dev/data.json">JSON data</a></h3>
@@ -24,7 +24,7 @@ Search by product or company (typos are forgiven), filter by category, platform 
 
 **How "Popular" works:** deals are ranked by what people actually do on the site: likes (▲), shares, "Get deal" clicks, opens from search and page views, plus how many independent deal lists carry the deal. Counts update live.
 
-Black Friday is **Nov 27, 2026**, Cyber Monday is **Nov 30, 2026**. Last built **2026-12-25**.
+Black Friday is **Nov 27, 2026**, Cyber Monday is **Nov 30, 2026**. Last built **2026-12-26**.
 
 ## For companies: list your deal for free
 
@@ -41,12 +41,12 @@ Black Friday is **Nov 27, 2026**, Cyber Monday is **Nov 30, 2026**. Last built *
 
 | Category | Deals | Subcategories |
 |---|---|---|
-| 🤖 [AI Tools](directory/ai-tools.md) | 75 | Chat & Assistants 8, Writing & Content 10, Image & Video 23, Voice & Audio 11, Coding & Agents 7, Automation & Workflows 6, Research & Learning 4, AI APIs & Credits 2, More 4 |
+| 🤖 [AI Tools](directory/ai-tools.md) | 76 | Chat & Assistants 8, Writing & Content 10, Image & Video 23, Voice & Audio 11, Coding & Agents 7, Automation & Workflows 6, Research & Learning 4, AI APIs & Credits 2, More 5 |
 | 🛠️ [Developer Tools](directory/developer-tools.md) | 42 | Git, CI & DevOps 3, Testing & Debugging 6, Editors & Terminals 4, Mac Dev Utilities 6, Boilerplates & Starter Kits 7, Backend, APIs & Infra 7, Monitoring & Analytics 3, More 6 |
-| 🎨 [Design](directory/design.md) | 51 | UI Kits & Templates 11, Icons, Fonts & Illustrations 3, Design & Prototyping Tools 20, Mockups & Screenshots 1, Stock Photos, Video & Music 14, More 2 |
+| 🎨 [Design](directory/design.md) | 51 | UI Kits & Templates 11, Icons, Fonts & Illustrations 3, Design & Prototyping Tools 19, Mockups & Screenshots 1, Stock Photos, Video & Music 14, More 3 |
 | 🎬 [Photo, Video & Audio](directory/photo-video-audio.md) | 83 | Video Editing 10, Screen Recording 7, Photo Editing 15, Music & Audio Production 38, Podcasts & Transcription 10, More 3 |
-| ✅ [Productivity](directory/productivity.md) | 56 | Notes & Writing 9, Tasks & Projects 8, Calendar & Time Tracking 2, Focus & Habits 4, Reading & Knowledge 5, Email & Communication 6, Documents & PDFs 10, More 12 |
-| 💻 [Mac & Desktop Utilities](directory/mac-desktop-utilities.md) | 63 | Menu Bar & Dock 12, Windows & Screens 6, Clipboard, Launchers & Keyboard 8, Files, Storage & System 32, Browser Extensions 1, More 4 |
+| ✅ [Productivity](directory/productivity.md) | 57 | Notes & Writing 9, Tasks & Projects 8, Calendar & Time Tracking 2, Focus & Habits 4, Reading & Knowledge 5, Email & Communication 6, Documents & PDFs 10, More 13 |
+| 💻 [Mac & Desktop Utilities](directory/mac-desktop-utilities.md) | 62 | Menu Bar & Dock 11, Windows & Screens 6, Clipboard, Launchers & Keyboard 8, Files, Storage & System 32, Browser Extensions 1, More 4 |
 | 🔒 [Security & Privacy](directory/security-privacy.md) | 46 | VPN 17, Password Managers 3, Antivirus & Security Suites 15, Privacy & Data Removal 7, Secure Email & Storage 4 |
 | ☁️ [Hosting & Cloud](directory/hosting-cloud.md) | 97 | Domains 8, Web & WordPress Hosting 25, VPS & Cloud Servers 56, Databases 1, Cloud Storage & Backup 6, Email Hosting 1 |
 | 🛒 [Websites & E-commerce](directory/websites-e-commerce.md) | 90 | Website Builders & No-Code 20, WordPress Themes & Plugins 51, Forms & Surveys 6, E-commerce & Payments 12, More 1 |
@@ -56,7 +56,7 @@ Black Friday is **Nov 27, 2026**, Cyber Monday is **Nov 30, 2026**. Last built *
 | 🍿 [Entertainment](directory/entertainment.md) | 44 | Streaming Video 18, Music 8, Audiobooks & Reading 4, News & Magazines 14 |
 | 🎮 [Gaming](directory/gaming.md) | 116 | Game Stores & Sales 18, Game Subscriptions 2, Games & Apps 96 |
 | 🔌 [Hardware & Electronics](directory/hardware-electronics.md) | 469 | Phones, Tablets & Computers 91, Audio 43, Smart Home 58, Accessories & Peripherals 211, Cameras & Drones 21, Retailer Sales 45 |
-| 🌿 [Health & Lifestyle](directory/health-lifestyle.md) | 127 | Fitness & Workouts 16, Health & Mental Wellbeing 13, Food & Nutrition 9, Travel & Navigation 23, Family, Kids & Relationships 6, Hobbies & Home 44, Weather & Misc 6, More 10 |
+| 🌿 [Health & Lifestyle](directory/health-lifestyle.md) | 126 | Fitness & Workouts 16, Health & Mental Wellbeing 13, Food & Nutrition 9, Travel & Navigation 23, Family, Kids & Relationships 5, Hobbies & Home 44, Weather & Misc 6, More 10 |
 | 📦 [Bundles & Deal Sites](directory/bundles-deal-sites.md) | 2 | Bundles 2 |
 | 🔞 [Adult (18+)](directory/adult-18.md) | 16 | Adult Sites & Subscriptions 7, Adult Games 1, Adult Toys & Wellness 8 |
 
@@ -69,13 +69,10 @@ Black Friday is **Nov 27, 2026**, Cyber Monday is **Nov 30, 2026**. Last built *
 
 ## Ending in the next 3 days
 
-10 deals end by Dec 28. The 10 biggest discounts are below; [see all of them on the website](https://bf26-deals.pages.dev/).
+7 deals end by Dec 29. The 7 biggest discounts are below; [see all of them on the website](https://bf26-deals.pages.dev/).
 
 | Product | What it is | Offer | Code | Ends | |
 |---|---|---|---|---|---|
-| <img src="https://www.google.com/s2/favicons?domain=aqibjaved.dev&sz=32" width="16" height="16" alt=""> [Aqib Javed Mac apps Black Friday sale](https://aqibjaved.dev/black-friday/?ref=reddit-macapps) | Mac utilities including Notchet, Offload and DisplayShift. | Up to 50% off |  | Dec 25 | [details](https://bf26-deals.pages.dev/deal/aqibjavedmacappsblackfridaysale/) |
-| <img src="https://www.google.com/s2/favicons?domain=briefpic.app&sz=32" width="16" height="16" alt=""> [BriefPic](https://briefpic.app/en/trial?utm_source=mrs-deals&utm_medium=directory&utm_campaign=holiday2026) | Browser tool to make printable gift certificates, menus and table tents. | 50% off the one-time Starter Pack, $3.99 to $1.99 | `XMAS50` | Dec 25 | [details](https://bf26-deals.pages.dev/deal/briefpic/) |
-| <img src="https://www.google.com/s2/favicons?domain=pagecub.com&sz=32" width="16" height="16" alt=""> [PageCub](https://pagecub.com/pricing) | Personalized illustrated storybooks written around your child. | 25% off the digital storybook ($19.99 → about $14.99) |  | Dec 25 | [details](https://bf26-deals.pages.dev/deal/pagecub/) |
 | <img src="https://www.google.com/s2/favicons?domain=apps.apple.com&sz=32" width="16" height="16" alt=""> [Dragon's Gambit: Chess](https://apps.apple.com/app/id6768390263) | Offline chess with story mode, historical scenarios and 2,500 puzzles. | 50% off on iOS and Android |  | Dec 26 | [details](https://bf26-deals.pages.dev/deal/dragonsgambit/) |
 | <img src="https://www.google.com/s2/favicons?domain=servarica.com&sz=32" width="16" height="16" alt=""> [ServaRica](https://servarica.com/black-friday/) | VPS and dedicated server hosting in Canada. | 20% off dedicated-core plans |  | Dec 26 | [details](https://bf26-deals.pages.dev/deal/servarica/) |
 | <img src="https://www.google.com/s2/favicons?domain=apps.apple.com&sz=32" width="16" height="16" alt=""> [Healia: Sleep Score & Recovery](https://apps.apple.com/app/id6812623223) |  | 100% OFF Lifetime ($12.99 → $0), no code needed |  | Dec 27 | [details](https://bf26-deals.pages.dev/deal/healia/) |
@@ -126,7 +123,7 @@ Merged from these lists. Thank you to their maintainers and contributors.
 - [OnikurYH/awesome-black-friday-for-creators](https://github.com/OnikurYH/awesome-black-friday-for-creators)
 - Web, X and Reddit research: vendor pages, dated 2026 roundups and posts by the vendors themselves, linked on each deal's page.
 
-15716 rows parsed, 4553 unique deals after merging, 2849 expired and 54 unconfirmed listings removed. Descriptions and headlines are written for this list.
+15607 rows parsed, 4556 unique deals after merging, 2852 expired and 54 unconfirmed listings removed. Descriptions and headlines are written for this list.
 
 ## Rebuild
 

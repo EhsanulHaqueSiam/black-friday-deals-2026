@@ -2,7 +2,7 @@
 
 [All categories](../README.md) · [Browse on the website](https://bf26-deals.pages.dev/c/ai-tools/) · [Suggest a deal](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/new?template=deal.yml)
 
-**75 live deals**, 25 with promo codes. Biggest discounts first. Last built 2026-12-25.
+**76 live deals**, 25 with promo codes. Biggest discounts first. Last built 2026-12-26.
 
 - [Chat & Assistants](#chat--assistants) (8)
 - [Writing & Content](#writing--content) (10)
@@ -12,7 +12,7 @@
 - [Automation & Workflows](#automation--workflows) (6)
 - [Research & Learning](#research--learning) (4)
 - [AI APIs & Credits](#ai-apis--credits) (2)
-- [More](#more) (4)
+- [More](#more) (5)
 
 ## Chat & Assistants
 
@@ -129,6 +129,7 @@
 
 | Product | What it is | Offer | Code | Ends | |
 |---|---|---|---|---|---|
+| <img src="https://www.google.com/s2/favicons?domain=builditomi.com&sz=32" width="16" height="16" alt=""> [BuildItOmi](https://builditomi.com/2027?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) |  | 90% OFF one month or one year of any plan, paid once with no renewal (Plus $200 → $20… |  | Jan 1 | [details](https://bf26-deals.pages.dev/deal/builditomi/) |
 | <img src="https://www.google.com/s2/favicons?domain=daylanes.app&sz=32" width="16" height="16" alt=""> [Daylanes](https://daylanes.app/?utm_source=dev.express&utm_medium=github&utm_campaign=black-friday-2026) |  | 50% off | `BLACKFRIDAY` |  | [details](https://bf26-deals.pages.dev/deal/daylanes/) |
 | <img src="https://www.google.com/s2/favicons?domain=agentmash.ai&sz=32" width="16" height="16" alt=""> [Agentmash](https://agentmash.ai?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=newyear2027) |  | 30% OFF first payment on Agentmash Pro | `NEWYEAR30` | Jan 5 | [details](https://bf26-deals.pages.dev/deal/agentmash/) |
 | <img src="https://www.google.com/s2/favicons?domain=aimakevideo.com&sz=32" width="16" height="16" alt=""> [aiMakeVideo](https://aimakevideo.com/pricing) |  | 30% OFF yearly plans (Yearly toggle on the pricing page), no code needed |  | Jan 1 | [details](https://bf26-deals.pages.dev/deal/aimakevideo/) |

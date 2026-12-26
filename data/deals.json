@@ -2832,26 +2832,6 @@
     "headline": "Up to 20% off."
   },
   {
-    "name": "Aqib Javed Mac apps Black Friday sale",
-    "url": "https://aqibjaved.dev/black-friday/?ref=reddit-macapps",
-    "deal": "Up to 50% off · $4.99 lifetime per app, $14.99 all four · Expires: 2026-12-25 · Notchet 50% off $4.99 lifetime, Offload 38% off $4.99, DisplayShift 29% off $4.99, Scrollwise free with Pro $2.99. Sale keys work until Dec 25.",
-    "codes": [],
-    "ends": "2026-12-25",
-    "discount": 50,
-    "sources": [
-      "thuongtin/awesome-bfcm-2026"
-    ],
-    "id": "aqibjavedmacappsblackfridaysale",
-    "category": "Mac & Desktop Utilities",
-    "subcategory": "Menu Bar & Dock",
-    "platforms": [
-      "mac"
-    ],
-    "pricing": "one-time",
-    "description": "Mac utilities including Notchet, Offload and DisplayShift.",
-    "headline": "Up to 50% off"
-  },
-  {
     "name": "Arcadium: Space Odyssey",
     "url": "https://store.steampowered.com/app/2352670/Arcadium__Space_Odyssey/",
     "deal": "45% off · Price: $4.39",
@@ -5217,29 +5197,6 @@
     "headline": "Black Friday prices on Breville espresso machines and ovens, e.g"
   },
   {
-    "name": "BriefPic",
-    "url": "https://briefpic.app/en/trial?utm_source=mrs-deals&utm_medium=directory&utm_campaign=holiday2026",
-    "deal": "50% off the one-time Starter Pack, $3.99 to $1.99 · XMAS50 · One payment buys 450 HD credits that never expire. No subscription required. USD before applicable tax. · Dec 1 – Dec 25",
-    "codes": [
-      "XMAS50"
-    ],
-    "ends": "2026-12-25",
-    "discount": 50,
-    "sources": [
-      "mRs-/Black-Friday-Deals",
-      "twf-nikhila/Awesome-Black-Friday-Cyber-Monday-deals"
-    ],
-    "id": "briefpic",
-    "category": "Design",
-    "subcategory": "Design & Prototyping Tools",
-    "platforms": [
-      "web"
-    ],
-    "pricing": "credits",
-    "description": "Browser tool to make printable gift certificates, menus and table tents.",
-    "headline": "50% off the one-time Starter Pack, $3.99 to $1.99"
-  },
-  {
     "name": "Brilliant",
     "url": "https://brilliant.org/subscribe/",
     "deal": "30% off annual Premium: $14/mo individual or $28/mo Family (up to 6 people), billed yearly. End date not stated",
@@ -5392,6 +5349,21 @@
     ],
     "pricing": "subscription",
     "description": "Link building service for improving search rankings."
+  },
+  {
+    "name": "BuildItOmi",
+    "url": "https://builditomi.com/2027?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026",
+    "deal": "90% OFF one month or one year of any plan, paid once with no renewal (Plus $200 → $20 for a year) · a friend gets the same plan free · auto-applied · 🟢 Dec 26, 2026 - Jan 1, 2027",
+    "codes": [],
+    "ends": "2027-01-01",
+    "discount": 90,
+    "sources": [
+      "twf-nikhila/Awesome-Black-Friday-Cyber-Monday-deals"
+    ],
+    "id": "builditomi",
+    "category": "AI Tools",
+    "platforms": [],
+    "headline": "90% OFF one month or one year of any plan, paid once with no renewal (Plus $200 → $20…"
   },
   {
     "name": "BundleHunt Black Friday Bundle 2026",
@@ -20929,30 +20901,6 @@
     "headline": "37% off"
   },
   {
-    "name": "PageCub",
-    "url": "https://pagecub.com/pricing",
-    "deal": "25% off the digital storybook ($19.99 → about $14.99). One payment per book, no subscription. · applied automatically at checkout, no code needed · Nov 27 – Dec 25",
-    "codes": [],
-    "ends": "2026-12-25",
-    "discount": 25,
-    "sources": [
-      "mRs-/Black-Friday-Deals",
-      "twf-nikhila/Awesome-Black-Friday-Cyber-Monday-deals",
-      "Shashankt255/black-friday-deals-2026",
-      "thuongtin/awesome-bfcm-2026",
-      "gostudio-ai/curated-black-friday-cyber-monday-deals"
-    ],
-    "id": "pagecub",
-    "category": "Health & Lifestyle",
-    "subcategory": "Family, Kids & Relationships",
-    "platforms": [
-      "web"
-    ],
-    "pricing": "one-time",
-    "description": "Personalized illustrated storybooks written around your child.",
-    "headline": "25% off the digital storybook ($19.99 → about $14.99)"
-  },
-  {
     "name": "PageThen",
     "url": "https://pagethen.com/#pricing",
     "deal": "$79 lifetime deal, one-time payment with 5GB cloud storage, no code needed",
@@ -27360,6 +27308,21 @@
     "headline": "80% OFF Lifetime Pro $9.99 → $1.99 with code GOODREVIEW"
   },
   {
+    "name": "ssych",
+    "url": "https://ssych.com/library/pricing?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=christmas2026",
+    "deal": "40% OFF lifetime ($239 → $143.40) · no code needed · 🟢 Dec 25, 2026 - Dec 31, 2026",
+    "codes": [],
+    "ends": "2026-12-31",
+    "discount": 40,
+    "sources": [
+      "twf-nikhila/Awesome-Black-Friday-Cyber-Monday-deals"
+    ],
+    "id": "ssych",
+    "category": "Design",
+    "platforms": [],
+    "headline": "40% OFF lifetime ($239 → $143.40)"
+  },
+  {
     "name": "StableHost",
     "url": "https://promos.stablehost.com/",
     "deal": "All-in-One Business Starter Bundle: $19.99/mo for 6 months or $199.99 for the first year",
@@ -29923,6 +29886,23 @@
     ],
     "pricing": "one-time",
     "description": "Transcription training courses."
+  },
+  {
+    "name": "TranscriptSocial",
+    "url": "https://transcriptsocial.io/pricing?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026",
+    "deal": "20% OFF all plans for the first 3 months (Starter $9 → $7.20/mo) and all one-time credit packs · code HOLIDAY20 (auto-applied) · 🟢 Dec 26, 2026 - Jan 5, 2027",
+    "codes": [
+      "HOLIDAY20"
+    ],
+    "ends": "2027-01-05",
+    "discount": 20,
+    "sources": [
+      "twf-nikhila/Awesome-Black-Friday-Cyber-Monday-deals"
+    ],
+    "id": "transcriptsocial",
+    "category": "Productivity",
+    "platforms": [],
+    "headline": "20% OFF all plans for the first 3 months (Starter $9 → $7.20/mo) and all one-time…"
   },
   {
     "name": "TranscriptYT",

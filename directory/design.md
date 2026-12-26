@@ -2,14 +2,14 @@
 
 [All categories](../README.md) · [Browse on the website](https://bf26-deals.pages.dev/c/design/) · [Suggest a deal](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/new?template=deal.yml)
 
-**51 live deals**, 20 with promo codes. Biggest discounts first. Last built 2026-12-25.
+**51 live deals**, 19 with promo codes. Biggest discounts first. Last built 2026-12-26.
 
 - [UI Kits & Templates](#ui-kits--templates) (11)
 - [Icons, Fonts & Illustrations](#icons-fonts--illustrations) (3)
-- [Design & Prototyping Tools](#design--prototyping-tools) (20)
+- [Design & Prototyping Tools](#design--prototyping-tools) (19)
 - [Mockups & Screenshots](#mockups--screenshots) (1)
 - [Stock Photos, Video & Music](#stock-photos-video--music) (14)
-- [More](#more) (2)
+- [More](#more) (3)
 
 ## UI Kits & Templates
 
@@ -42,7 +42,6 @@
 | <img src="https://www.google.com/s2/favicons?domain=x.com&sz=32" width="16" height="16" alt=""> [Ripplix](https://x.com/ripplix_) | Motion design references with AI prompts, Figma plugin and MCP server. | 70% off lifetime Pro for motion design references |  |  | [details](https://bf26-deals.pages.dev/deal/ripplix/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.mockplus.com&sz=32" width="16" height="16" alt=""> [Mockplus](https://www.mockplus.com/black-friday-deals-2026) | Prototyping and design collaboration tools. | Up to 60% off all products |  |  | [details](https://bf26-deals.pages.dev/deal/mockplus/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.microspot.com&sz=32" width="16" height="16" alt=""> [MacDraft Pro](https://www.microspot.com/) | 2D CAD and drafting app for Mac for floor plans and technical drawings. | What you get: 55% off MacDraft Pro. |  |  | [details](https://bf26-deals.pages.dev/deal/macdraftpro/) |
-| <img src="https://www.google.com/s2/favicons?domain=briefpic.app&sz=32" width="16" height="16" alt=""> [BriefPic](https://briefpic.app/en/trial?utm_source=mrs-deals&utm_medium=directory&utm_campaign=holiday2026) | Browser tool to make printable gift certificates, menus and table tents. | 50% off the one-time Starter Pack, $3.99 to $1.99 | `XMAS50` | Dec 25 | [details](https://bf26-deals.pages.dev/deal/briefpic/) |
 | <img src="https://www.google.com/s2/favicons?domain=codia.ai&sz=32" width="16" height="16" alt=""> [Codia](https://codia.ai/ai-ui-design-generator) | AI Figma plugins for screenshot to design, UI generation and slides. | Up to 50% off upgrades, slide plugin $120 for year one |  |  | [details](https://bf26-deals.pages.dev/deal/codia/) |
 | <img src="https://www.google.com/s2/favicons?domain=lottiefiles.com&sz=32" width="16" height="16" alt=""> [LottieFiles](https://lottiefiles.com/pricing?utm_source=dev.express&utm_medium=github&utm_campaign=black-friday-2026) | Platform for creating, editing and shipping Lottie animations. | 50% off the Individual plan, billed annually |  |  | [details](https://bf26-deals.pages.dev/deal/lottiefiles/) |
 | <img src="https://www.google.com/s2/favicons?domain=designtech.so&sz=32" width="16" height="16" alt=""> [QuickTools](https://designtech.so/) | Set of design utilities from DesignTech. | What you get: 50% off QuickTools. |  |  | [details](https://bf26-deals.pages.dev/deal/quicktools/) |
@@ -89,5 +88,6 @@
 
 | Product | What it is | Offer | Code | Ends | |
 |---|---|---|---|---|---|
+| <img src="https://www.google.com/s2/favicons?domain=ssych.com&sz=32" width="16" height="16" alt=""> [ssych](https://ssych.com/library/pricing?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=christmas2026) |  | 40% OFF lifetime ($239 → $143.40) |  | Dec 31 | [details](https://bf26-deals.pages.dev/deal/ssych/) |
 | <img src="https://www.google.com/s2/favicons?domain=video2docs.com&sz=32" width="16" height="16" alt=""> [video2docs](https://video2docs.com/?utm_source=dev.express&utm_medium=github&utm_campaign=black-friday-2026) |  | 30% off | `BLACKFRIDAY30` |  | [details](https://bf26-deals.pages.dev/deal/video2docs/) |
 | <img src="https://www.google.com/s2/favicons?domain=spriteai.io&sz=32" width="16" height="16" alt=""> [SpriteAI.io](https://spriteai.io/christmas-sale) |  | 15% OFF the first year of annual plans |  | Jan 6 | [details](https://bf26-deals.pages.dev/deal/spriteai/) |

@@ -2,9 +2,9 @@
 
 [All categories](../README.md) · [Browse on the website](https://bf26-deals.pages.dev/c/mac-desktop-utilities/) · [Suggest a deal](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/new?template=deal.yml)
 
-**63 live deals**, 27 with promo codes. Biggest discounts first. Last built 2026-12-25.
+**62 live deals**, 27 with promo codes. Biggest discounts first. Last built 2026-12-26.
 
-- [Menu Bar & Dock](#menu-bar--dock) (12)
+- [Menu Bar & Dock](#menu-bar--dock) (11)
 - [Windows & Screens](#windows--screens) (6)
 - [Clipboard, Launchers & Keyboard](#clipboard-launchers--keyboard) (8)
 - [Files, Storage & System](#files-storage--system) (32)
@@ -15,7 +15,6 @@
 
 | Product | What it is | Offer | Code | Ends | |
 |---|---|---|---|---|---|
-| <img src="https://www.google.com/s2/favicons?domain=aqibjaved.dev&sz=32" width="16" height="16" alt=""> [Aqib Javed Mac apps Black Friday sale](https://aqibjaved.dev/black-friday/?ref=reddit-macapps) | Mac utilities including Notchet, Offload and DisplayShift. | Up to 50% off |  | Dec 25 | [details](https://bf26-deals.pages.dev/deal/aqibjavedmacappsblackfridaysale/) |
 | <img src="https://www.google.com/s2/favicons?domain=chirpy.pro&sz=32" width="16" height="16" alt=""> [Chirpy](https://chirpy.pro/) | Productivity utility app with a lifetime license option. | 50% off Chirpy lifetime license. |  |  | [details](https://bf26-deals.pages.dev/deal/chirpy/) |
 | <img src="https://www.google.com/s2/favicons?domain=bjango.com&sz=32" width="16" height="16" alt=""> [iStat Menus](https://bjango.com/mac/istatmenus/?utm_source=dev.express&utm_medium=github&utm_campaign=black-friday-2026) | Mac menu bar system monitor for CPU, GPU, memory, disk and network. | 50% off |  |  | [details](https://bf26-deals.pages.dev/deal/istatmenus/) |
 | <img src="https://www.google.com/s2/favicons?domain=magicdock.app&sz=32" width="16" height="16" alt=""> [Magic Dock](https://magicdock.app/) | Dock customization utility for Mac. | 50% off: $7.50 instead of $15. |  |  | [details](https://bf26-deals.pages.dev/deal/magicdock/) |

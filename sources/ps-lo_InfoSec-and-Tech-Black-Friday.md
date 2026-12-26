@@ -13,9 +13,9 @@ Even if something makes the list, do your due diligence so you aren't getting sc
 
 **Legend:** 💖 training I've taken and liked · ✨ gear or services I've used · ~~struck through~~ means the deal has ended
 
-**15 active deals** of 152 listed
+**14 active deals** of 152 listed
 
-_Last updated: Dec 19, 2026 06:04 PST_
+_Last updated: Dec 25, 2026 07:40 PST_
 
 _Building something with this list? There's a [JSON feed](#machine-readable-feed)._
 
@@ -204,9 +204,9 @@ _Building something with this list? There's a [JSON feed](#machine-readable-feed
 
 | Vendor | Deal | Code | Dates | Focus | Notes |
 |---|---|---|---|---|---|
-| [TryHackMe Advent of Cyber 2026](https://tryhackme.com/adventofcyber26) | Free daily beginner-friendly security challenges | — | Dec 1 – Dec 24 | Red / Blue | New task daily at 4 PM GMT. Free account. |
 | [The Firewall Trail](https://pslorenz.github.io/firewall-trail/) | Free, always | — | Ongoing | Blue | Oregon Trail–style browser game. Survive a year in security, from the help desk to the boardroom. Full disclosure, I made this one. Bugs and feedback welcome via GitHub issues. |
 | ~~[Steam (hacking & programming games)](https://store.steampowered.com/)~~ | ~~Black Friday sale — watch Hacknet (low $1.49), EXAPUNKS, Zachtronics Puzzle Pack~~ | — | Ended Nov 30 |  | Bitburner is free year-round. Hacknet teaches real Linux commands. |
+| ~~[TryHackMe Advent of Cyber 2026](https://tryhackme.com/adventofcyber26)~~ | ~~Free daily beginner-friendly security challenges~~ | — | Ended Dec 24 | Red / Blue | New task daily at 4 PM GMT. Free account. |
 
 ## Services
 

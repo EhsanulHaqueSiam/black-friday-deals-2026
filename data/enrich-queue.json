@@ -24,6 +24,14 @@
   "deal": "40% OFF the lifetime licence ($9 → $5.40, one-time purchase) with code CHRISTMAS40, applied from this checkout link. Unlimited Macs, free 7-day trial. · 2026-12-31"
  },
  {
+  "id": "builditomi",
+  "name": "BuildItOmi",
+  "url": "https://builditomi.com/2027?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026",
+  "section": "📝 AI Assistants & Writing > ",
+  "about": "One plan for four AI products: an app and website builder, a terminal AI engineer, a research and documents workspace, and a personal agent",
+  "deal": "90% OFF one month or one year of any plan, paid once with no renewal (Plus $200 → $20 for a year) · a friend gets the same plan free · auto-applied · 🟢 Dec 26, 2026 - Jan 1, 2027"
+ },
+ {
   "id": "cardlifeboat",
   "name": "Card Lifeboat",
   "url": "https://cardlifeboat.com/pricing/?utm_source=twf&utm_medium=deals&utm_campaign=holiday-2026",
@@ -248,6 +256,14 @@
   "deal": "80% OFF Lifetime Pro $9.99 → $1.99 with code GOODREVIEW. Redeem via the gift button at the top-right of the paywall, or in the App Store. · 2026-12-31"
  },
  {
+  "id": "ssych",
+  "name": "ssych",
+  "url": "https://ssych.com/library/pricing?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=christmas2026",
+  "section": "🎨 UI Kits, Icons & Design Assets > ",
+  "about": "React and shadcn/ui components for trading, fintech and dashboard screens: 110 free, 28 Pro and 15 full screens",
+  "deal": "40% OFF lifetime ($239 → $143.40) · no code needed · 🟢 Dec 25, 2026 - Dec 31, 2026"
+ },
+ {
   "id": "steady",
   "name": "Steady: GLP-1 Tracker",
   "url": "https://apps.apple.com/app/id6761083351",
@@ -278,6 +294,14 @@
   "section": "🧹 Disk, Files & Backup > ",
   "about": "Mac storage cleaner that splits System Data into named parts, maps every folder and sends deletes to the Trash with Undo · free to download and scan",
   "deal": "66% OFF one-time licence for 2 Macs ($29 → $9.99) · code SANTA (auto-applied) · first 20 buyers · 🟢 Dec 9, 2026 - Dec 31, 2026"
+ },
+ {
+  "id": "transcriptsocial",
+  "name": "TranscriptSocial",
+  "url": "https://transcriptsocial.io/pricing?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026",
+  "section": "🎤 Dictation, Transcription & Voice > ",
+  "about": "TikTok, Instagram Reel and YouTube transcripts by API, MCP server or free web tools",
+  "deal": "20% OFF all plans for the first 3 months (Starter $9 → $7.20/mo) and all one-time credit packs · code HOLIDAY20 (auto-applied) · 🟢 Dec 26, 2026 - Jan 5, 2027"
  },
  {
   "id": "transcriptyt",

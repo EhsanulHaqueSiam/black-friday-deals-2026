@@ -2,13 +2,13 @@
 
 [All categories](../README.md) · [Browse on the website](https://bf26-deals.pages.dev/c/health-lifestyle/) · [Suggest a deal](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/new?template=deal.yml)
 
-**127 live deals**, 28 with promo codes. Biggest discounts first. Last built 2026-12-25.
+**126 live deals**, 28 with promo codes. Biggest discounts first. Last built 2026-12-26.
 
 - [Fitness & Workouts](#fitness--workouts) (16)
 - [Health & Mental Wellbeing](#health--mental-wellbeing) (13)
 - [Food & Nutrition](#food--nutrition) (9)
 - [Travel & Navigation](#travel--navigation) (23)
-- [Family, Kids & Relationships](#family-kids--relationships) (6)
+- [Family, Kids & Relationships](#family-kids--relationships) (5)
 - [Hobbies & Home](#hobbies--home) (44)
 - [Weather & Misc](#weather--misc) (6)
 - [More](#more) (10)
@@ -102,7 +102,6 @@
 | <img src="https://www.google.com/s2/favicons?domain=x.com&sz=32" width="16" height="16" alt=""> [Commitr](https://x.com/CommitrApp) | College baseball recruiting tool. | 50% off your first Pro payment |  |  | [details](https://bf26-deals.pages.dev/deal/commitr/) |
 | <img src="https://www.google.com/s2/favicons?domain=apps.apple.com&sz=32" width="16" height="16" alt=""> [Long Distance: Your Couple App](https://apps.apple.com/app/id6757593531) | Couples app that shares photos and doodles to a partner's widget, plus notes and quizzes. | 50% off first year of Shared Premium, $49.99 → $24.99 | `BLACKFRIDAY` | Dec 31 | [details](https://bf26-deals.pages.dev/deal/longdistance/) |
 | <img src="https://www.google.com/s2/favicons?domain=saventify.com&sz=32" width="16" height="16" alt=""> [Saventify](https://saventify.com) | Digital invitations with instant sending and RSVP tracking. | 37% off | `BF26` | Jan 1 | [details](https://bf26-deals.pages.dev/deal/saventify/) |
-| <img src="https://www.google.com/s2/favicons?domain=pagecub.com&sz=32" width="16" height="16" alt=""> [PageCub](https://pagecub.com/pricing) | Personalized illustrated storybooks written around your child. | 25% off the digital storybook ($19.99 → about $14.99) |  | Dec 25 | [details](https://bf26-deals.pages.dev/deal/pagecub/) |
 | <img src="https://www.google.com/s2/favicons?domain=apps.apple.com&sz=32" width="16" height="16" alt=""> [Seesaw](https://apps.apple.com/app/id6755359501) | iPhone app for couples with date night ideas. | Free, normally $2.99 |  |  | [details](https://bf26-deals.pages.dev/deal/seesaw/) |
 
 ## Hobbies & Home
