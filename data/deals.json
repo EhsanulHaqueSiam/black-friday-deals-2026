@@ -8606,27 +8606,6 @@
     "description": "AI story editing assistant and multicam auto editing for Final Cut Pro."
   },
   {
-    "name": "Dragon's Gambit: Chess",
-    "url": "https://apps.apple.com/app/id6768390263",
-    "deal": "50% off: iOS $4.99 to $2.49 through Dec 26; Android $4.99 to $2.50 Nov 23 to Dec 6.",
-    "codes": [],
-    "ends": "2026-12-26",
-    "discount": 50,
-    "sources": [
-      "https://www.reddit.com/r/AppHookup/comments/1y2n8ai/iosandroid_dragons_gambit_chess_499_249_250/"
-    ],
-    "headline": "50% off on iOS and Android",
-    "id": "dragonsgambit",
-    "category": "Gaming",
-    "subcategory": "Games & Apps",
-    "platforms": [
-      "ios",
-      "android"
-    ],
-    "pricing": "one-time",
-    "description": "Offline chess with story mode, historical scenarios and 2,500 puzzles."
-  },
-  {
     "name": "Drambo",
     "url": "https://apps.apple.com/app/id1469365718",
     "deal": "40% off on the App Store",
@@ -25428,26 +25407,6 @@
     "pricing": "subscription",
     "description": "Email marketing for SaaS and stores: newsletters, sequences and transactional email.",
     "headline": "30% off annual plans"
-  },
-  {
-    "name": "ServaRica",
-    "url": "https://servarica.com/black-friday/",
-    "deal": "20% off dedicated-core plans; shared CPU VPS from $36/yr · Shared Slim 2 from $36/yr · Expires: 2026-12-26 · Montreal VPS/storage provider since 2010. Sale Nov 26-Dec 26, prices recurring on renewal. Shared CPU VPS from $36/yr, new hybrid storage VPS lines, 20% off every dedicated-core…",
-    "codes": [],
-    "ends": "2026-12-26",
-    "discount": 20,
-    "sources": [
-      "thuongtin/awesome-bfcm-2026"
-    ],
-    "id": "servarica",
-    "category": "Hosting & Cloud",
-    "subcategory": "VPS & Cloud Servers",
-    "platforms": [
-      "web"
-    ],
-    "pricing": "subscription",
-    "description": "VPS and dedicated server hosting in Canada.",
-    "headline": "20% off dedicated-core plans"
   },
   {
     "name": "ServerAstra",

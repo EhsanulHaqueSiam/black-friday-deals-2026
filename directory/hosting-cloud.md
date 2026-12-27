@@ -2,11 +2,11 @@
 
 [All categories](../README.md) · [Browse on the website](https://bf26-deals.pages.dev/c/hosting-cloud/) · [Suggest a deal](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/new?template=deal.yml)
 
-**97 live deals**, 33 with promo codes. Biggest discounts first. Last built 2026-12-26.
+**96 live deals**, 33 with promo codes. Biggest discounts first. Last built 2026-12-27.
 
 - [Domains](#domains) (8)
 - [Web & WordPress Hosting](#web--wordpress-hosting) (25)
-- [VPS & Cloud Servers](#vps--cloud-servers) (56)
+- [VPS & Cloud Servers](#vps--cloud-servers) (55)
 - [Databases](#databases) (1)
 - [Cloud Storage & Backup](#cloud-storage--backup) (6)
 - [Email Hosting](#email-hosting) (1)
@@ -79,7 +79,6 @@
 | <img src="https://www.google.com/s2/favicons?domain=www.edisglobal.com&sz=32" width="16" height="16" alt=""> [EDIS](https://www.edisglobal.com/zh-Hans/black-friday) | VPS hosting in many global locations. | 25% off annual: pay 11 months, get 12 | `EDIS-SELECT25` |  | [details](https://bf26-deals.pages.dev/deal/edis/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.edisglobal.com&sz=32" width="16" height="16" alt=""> [EDIS Global](https://www.edisglobal.com/black-friday?utm_source=dev.express&utm_medium=github&utm_campaign=black-friday-2026) | VPS hosting across many global locations. | 25% off | `EDIS-BF-2026` |  | [details](https://bf26-deals.pages.dev/deal/edisglobal/) |
 | <img src="https://www.google.com/s2/favicons?domain=vncoupon.com&sz=32" width="16" height="16" alt=""> [AvaHost](https://vncoupon.com/avahost-vps-dedicated-servers-coupon-deals/) | Shared hosting, VPS and dedicated servers. | 20% off any plan, VPS from €11/year |  |  | [details](https://bf26-deals.pages.dev/deal/avahost/) |
-| <img src="https://www.google.com/s2/favicons?domain=servarica.com&sz=32" width="16" height="16" alt=""> [ServaRica](https://servarica.com/black-friday/) | VPS and dedicated server hosting in Canada. | 20% off dedicated-core plans |  | Dec 26 | [details](https://bf26-deals.pages.dev/deal/servarica/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.bodhost.com&sz=32" width="16" height="16" alt=""> [bodHOST](https://www.bodhost.com) | VPS and web hosting provider. | 15% off VPS hosting |  |  | [details](https://bf26-deals.pages.dev/deal/bodhost/) |
 | <img src="https://www.google.com/s2/favicons?domain=lowendtalk.com&sz=32" width="16" height="16" alt=""> [AspireHosting](https://lowendtalk.com/discussion/comment/4977886/#Comment_4977886) | VPS hosting provider with servers in Florida. | Price: $10/year |  |  | [details](https://bf26-deals.pages.dev/deal/aspirehosting/) |
 | <img src="https://www.google.com/s2/favicons?domain=lowendtalk.com&sz=32" width="16" height="16" alt=""> [C-Servers](https://lowendtalk.com/discussion/comment/4982717/#Comment_4982717) | VPS provider with Intel Xeon servers. | Price: $45/year |  |  | [details](https://bf26-deals.pages.dev/deal/cservers/) |

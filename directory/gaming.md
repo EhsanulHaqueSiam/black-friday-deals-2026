@@ -2,11 +2,11 @@
 
 [All categories](../README.md) · [Browse on the website](https://bf26-deals.pages.dev/c/gaming/) · [Suggest a deal](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/new?template=deal.yml)
 
-**116 live deals**, 13 with promo codes. Biggest discounts first. Last built 2026-12-26.
+**115 live deals**, 13 with promo codes. Biggest discounts first. Last built 2026-12-27.
 
 - [Game Stores & Sales](#game-stores--sales) (18)
 - [Game Subscriptions](#game-subscriptions) (2)
-- [Games & Apps](#games--apps) (96)
+- [Games & Apps](#games--apps) (95)
 
 ## Game Stores & Sales
 
@@ -91,7 +91,6 @@
 | <img src="https://www.google.com/s2/favicons?domain=store.steampowered.com&sz=32" width="16" height="16" alt=""> [1000xRESIST](https://store.steampowered.com/app/1675830/1000xRESIST/) | Narrative sci-fi adventure game about memory and clones. | 50% off |  |  | [details](https://bf26-deals.pages.dev/deal/1000xresist/) |
 | <img src="https://www.google.com/s2/favicons?domain=store.steampowered.com&sz=32" width="16" height="16" alt=""> [BloodDome99](https://store.steampowered.com/app/2351890/BloodDome99/) | Fast arena shooter game with a cyberpunk bloodsport theme. | 50% off |  |  | [details](https://bf26-deals.pages.dev/deal/blooddome99/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.newegg.com&sz=32" width="16" height="16" alt=""> [Dead by Daylight](https://www.newegg.com/behaviour-interactive-inc-dead-by-daylight-chucky-chapter-pc/p/N82E16832968183) | Chucky chapter DLC for the asymmetric horror game Dead by Daylight. | 50% off |  |  | [details](https://bf26-deals.pages.dev/deal/deadbydaylight/) |
-| <img src="https://www.google.com/s2/favicons?domain=apps.apple.com&sz=32" width="16" height="16" alt=""> [Dragon's Gambit: Chess](https://apps.apple.com/app/id6768390263) | Offline chess with story mode, historical scenarios and 2,500 puzzles. | 50% off on iOS and Android |  | Dec 26 | [details](https://bf26-deals.pages.dev/deal/dragonsgambit/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.amazon.com&sz=32" width="16" height="16" alt=""> [EA Sports Madden NFL 27 PS5](https://www.amazon.com/dp/B0boQ0N4v) | American football video game for PlayStation 5 on disc. | 50% off |  |  | [details](https://bf26-deals.pages.dev/deal/easportsmaddennfl27ps5/) |
 | <img src="https://www.google.com/s2/favicons?domain=buy.guildwars2.com&sz=32" width="16" height="16" alt=""> [Guild Wars 2 expansions and bundles](https://buy.guildwars2.com/en-us#expansions) | Expansions and bundles for a fantasy online RPG. | 35% off Guild Wars 2 expansions and bundles |  |  | [details](https://bf26-deals.pages.dev/deal/guildwars2expansionsandbundles/) |
 | <img src="https://www.google.com/s2/favicons?domain=x.com&sz=32" width="16" height="16" alt=""> [Nioh 3](https://x.com/TeamNINJAStudio) | Samurai action RPG from Team NINJA. | 50% off Standard Edition, 25% off Season Pass |  |  | [details](https://bf26-deals.pages.dev/deal/nioh3/) |
