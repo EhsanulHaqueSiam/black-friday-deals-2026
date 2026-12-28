@@ -8741,9 +8741,9 @@
   {
     "name": "Dropify",
     "url": "https://dropify.cloud/pricing?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026",
-    "deal": "$15 lifetime All Access (then $25) · auto-applied, no code · 🟢 Dec 22, 2026 - Dec 28, 2026",
+    "deal": "$15 lifetime All Access (then $25) · auto-applied, no code · 🟢 Dec 22, 2026 - Jan 15, 2027",
     "codes": [],
-    "ends": "2026-12-28",
+    "ends": "2027-01-15",
     "sources": [
       "twf-nikhila/Awesome-Black-Friday-Cyber-Monday-deals"
     ],
@@ -12549,21 +12549,6 @@
     "headline": "30% OFF Christmas sale, one-time purchase ($19 → $13.30), no code needed, up to 3 Macs."
   },
   {
-    "name": "Healia: Sleep Score & Recovery",
-    "url": "https://apps.apple.com/app/id6812623223",
-    "deal": "100% OFF Lifetime ($12.99 → $0), no code needed. Starts on 2026-12-26 (Dec 26–27, 2026, excluding Asia-Pacific) · 2026-12-27",
-    "codes": [],
-    "ends": "2026-12-27",
-    "discount": 100,
-    "sources": [
-      "danmindru/rare-big-deal"
-    ],
-    "id": "healia",
-    "category": "Health & Lifestyle",
-    "platforms": [],
-    "headline": "100% OFF Lifetime ($12.99 → $0), no code needed"
-  },
-  {
     "name": "Heavy Rain",
     "url": "https://etail.market/heavy-rain-3",
     "deal": "92% off · Price: 1.64 EUR · Heavy Rain game key, 92% off.",
@@ -13931,26 +13916,6 @@
     "category": "Photo, Video & Audio",
     "platforms": [],
     "headline": "16% to 20% OFF yearly plans (Pro $226.80 → $190.80, Max $418.80 → $334.80 a year"
-  },
-  {
-    "name": "Image3D",
-    "url": "https://image3d.io/christmas-deal/",
-    "deal": "60% OFF, $79 one-time (reg. $199) for 8,000 permanent non-expiring credits + Ultra unlocked · 2026-12-27",
-    "codes": [],
-    "ends": "2026-12-27",
-    "discount": 60,
-    "sources": [
-      "danmindru/rare-big-deal"
-    ],
-    "id": "image3d",
-    "category": "AI Tools",
-    "subcategory": "Image & Video",
-    "platforms": [
-      "web"
-    ],
-    "pricing": "credits",
-    "description": "AI that turns an image or text into a watertight 3D mesh for printing.",
-    "headline": "60% OFF, $79 one-time (reg. $199) for 8,000 permanent non-expiring credits + Ultra…"
   },
   {
     "name": "InboxPurge",
@@ -29122,26 +29087,6 @@
     ],
     "pricing": "one-time",
     "description": ".NET and AI courses for developers."
-  },
-  {
-    "name": "ThemeWinter",
-    "url": "https://themewinter.com/deals/",
-    "deal": "Up to 85% off ThemeWinter plugins; Eventin, Pointics, Optiontics and WPCafe up to 70% off, applied automatically. Oct 25 to Dec 27",
-    "codes": [],
-    "ends": "2026-12-27",
-    "discount": 85,
-    "sources": [
-      "https://wppool.dev/best-wordpress-black-friday-cyber-monday-deals/"
-    ],
-    "headline": "Up to 85% off plugins",
-    "id": "themewinter",
-    "category": "Websites & E-commerce",
-    "subcategory": "WordPress Themes & Plugins",
-    "platforms": [
-      "wordpress"
-    ],
-    "pricing": "subscription",
-    "description": "WordPress plugins for events, restaurants and product options."
   },
   {
     "name": "ThemeXriver",

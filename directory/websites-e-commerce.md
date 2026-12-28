@@ -2,10 +2,10 @@
 
 [All categories](../README.md) · [Browse on the website](https://bf26-deals.pages.dev/c/websites-e-commerce/) · [Suggest a deal](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/new?template=deal.yml)
 
-**90 live deals**, 19 with promo codes. Biggest discounts first. Last built 2026-12-27.
+**89 live deals**, 19 with promo codes. Biggest discounts first. Last built 2026-12-28.
 
 - [Website Builders & No-Code](#website-builders--no-code) (20)
-- [WordPress Themes & Plugins](#wordpress-themes--plugins) (51)
+- [WordPress Themes & Plugins](#wordpress-themes--plugins) (50)
 - [Forms & Surveys](#forms--surveys) (6)
 - [E-commerce & Payments](#e-commerce--payments) (12)
 - [More](#more) (1)
@@ -41,7 +41,6 @@
 |---|---|---|---|---|---|
 | <img src="https://www.google.com/s2/favicons?domain=www.wpxpo.com&sz=32" width="16" height="16" alt=""> [WPXPO](https://www.wpxpo.com/offer/) | WordPress and WooCommerce plugins such as PostX and WowStore. | 10 plugins for the price of 3, lifetime from $399 |  |  | [details](https://bf26-deals.pages.dev/deal/wpxpo/) |
 | <img src="https://www.google.com/s2/favicons?domain=divigear.com&sz=32" width="16" height="16" alt=""> [DiviGear](https://divigear.com/) | Plugins and layouts for the Divi WordPress theme. | Up to 85% off everything |  |  | [details](https://bf26-deals.pages.dev/deal/divigear/) |
-| <img src="https://www.google.com/s2/favicons?domain=themewinter.com&sz=32" width="16" height="16" alt=""> [ThemeWinter](https://themewinter.com/deals/) | WordPress plugins for events, restaurants and product options. | Up to 85% off plugins |  | Dec 27 | [details](https://bf26-deals.pages.dev/deal/themewinter/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.bitapps.pro&sz=32" width="16" height="16" alt=""> [Bit Apps](https://www.bitapps.pro/) | Suite of WordPress plugins for forms, automation, file management and more. | Up to 74% off |  |  | [details](https://bf26-deals.pages.dev/deal/bitapps/) |
 | <img src="https://www.google.com/s2/favicons?domain=wpamelia.com&sz=32" width="16" height="16" alt=""> [Amelia](https://wpamelia.com/pricing/) | Appointment and event booking plugin for WordPress. | Up to 70% off plans |  |  | [details](https://bf26-deals.pages.dev/deal/amelia/) |
 | <img src="https://www.google.com/s2/favicons?domain=codexpert.io&sz=32" width="16" height="16" alt=""> [Codexpert](https://codexpert.io/) | WooCommerce extensions and WordPress plugins. | Up to 70% off |  |  | [details](https://bf26-deals.pages.dev/deal/codexpert/) |
