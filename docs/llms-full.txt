@@ -1,4 +1,4 @@
-# BF26 deals: every live Black Friday 2026 deal (1630), built 2026-12-28
+# BF26 deals: every live Black Friday 2026 deal (1629), built 2026-12-29
 # Format: Name | Category > Subcategory | Offer | Codes | Ends | Deal page | Vendor URL
 DevUtils | Developer Tools > Mac Dev Utilities | 60% off all plans | BLACKFRIDAY2026 | 2026-12-30 | https://bf26-deals.pages.dev/deal/devutils/ | https://devutils.com/?utm_source=mrsbf
 BacklinkGenie | Marketing & Sales > SEO | 30% off monthly or 50% off yearly plans, for life | BFCM30 BFCM50 | 2026-12-31 | https://bf26-deals.pages.dev/deal/backlinkgenie/ | https://backlinkgenie.com/black-friday/?utm_source=bf26-deals&utm_medium=deal&utm_campaign=bfcm2026
@@ -223,7 +223,6 @@ PawnHoster | Hosting & Cloud > VPS & Cloud Servers | 30% off all VPS plans, year
 Sendtern | Developer Tools | 30% OFF your first month or first year on any paid plan (from $2.10/mo) with code… | GITHUB30 | 2027-01-31 | https://bf26-deals.pages.dev/deal/sendtern/ | https://sendtern.com/pricing?promo=GITHUB30
 Ofox | Developer Tools | 15% off eligible rates on 29 GPT models and text input/output for Gemini 4 Hydrogen and… | gpt-api-december-2026 | 2026-12-31 | https://bf26-deals.pages.dev/deal/ofox/ | https://ofox.ai/promo/gpt-api-december-2026
 APEX HostMate | Hosting & Cloud > Databases | Up to 37.5% OFF the first term for new orders (AHM-256M, Germany): 6 months $62 $55.47… | YEAREND15 YEAREND30 YEAREND50 | 2026-12-31 | https://bf26-deals.pages.dev/deal/apexhostmate/ | https://apexhostmate.com/deals/year-end-sale?utm_source=awesome-bfcm&utm_medium=deal-list&utm_campaign=bf2026
-Audible | Entertainment > Audiobooks & Reading | $0.99/mo for 3 months plus $20 credit | - | 2026-12-28 | https://bf26-deals.pages.dev/deal/audible/ | https://www.audible.com/
 CheckView | Developer Tools > Testing & Debugging | Price: $19 | BF26LIFE | - | https://bf26-deals.pages.dev/deal/checkview/ | https://checkview.io/black-friday/?utm_source=dev.express&utm_medium=github&utm_campaign=black-friday-2026
 Hetzner Storage Box | Hosting & Cloud > Cloud Storage & Backup | 5TB backup storage for €13.41/mo | - | - | https://bf26-deals.pages.dev/deal/hetznerstoragebox/ | https://www.hetzner.com/storage/storage-box/
 Linode (Akamai) | Hosting & Cloud > VPS & Cloud Servers | $100 free credit for 60 days | - | - | https://bf26-deals.pages.dev/deal/linode/ | https://www.linode.com/

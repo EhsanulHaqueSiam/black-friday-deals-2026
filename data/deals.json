@@ -3577,29 +3577,6 @@
     "description": "Music and video converter tools."
   },
   {
-    "name": "Audible",
-    "url": "https://www.audible.com/",
-    "deal": "$0.99/mo for 3 months + $20 credit (reg $8.99/mo), ends Dec 28",
-    "codes": [],
-    "ends": "2026-12-28",
-    "sources": [
-      "Shashankt255/black-friday-deals-2026",
-      "KevinKaul/black-friday-deals-2026",
-      "thuongtin/awesome-bfcm-2026"
-    ],
-    "id": "audible",
-    "category": "Entertainment",
-    "subcategory": "Audiobooks & Reading",
-    "platforms": [
-      "web",
-      "ios",
-      "android"
-    ],
-    "pricing": "subscription",
-    "description": "Audiobook and podcast subscription service.",
-    "headline": "$0.99/mo for 3 months plus $20 credit"
-  },
-  {
     "name": "Aura Identity Protection",
     "url": "https://www.aura.com/",
     "deal": "Up to 66% off: Individual from $8/mo with credit monitoring and up to $1M identity theft insurance, Couple 62% off, family plans also discounted",

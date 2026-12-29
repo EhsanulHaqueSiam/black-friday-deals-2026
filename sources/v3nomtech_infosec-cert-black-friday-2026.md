@@ -20,7 +20,7 @@
 > Prices, codes and dates change without notice. **Always confirm on the vendor's checkout page before you pay.** Spot something wrong or a new deal? [Open an issue](../../issues/new/choose) or send a PR.
 
 <!-- DEALS:START -->
-**15 live** · **0 upcoming** · **14 not announced yet** · 22 expired — _statuses auto-refreshed Dec 28, 2026_
+**15 live** · **0 upcoming** · **14 not announced yet** · 22 expired — _statuses auto-refreshed Dec 29, 2026_
 
 ## ⭐ Featured deals
 
@@ -53,7 +53,7 @@
 
 | Status | Vendor | Offer | Discount | Code | Ends | Verified |
 |---|---|---|---|---|---|---|
-| ✅ Live | **[AppSec.training](https://appsec.training)** | Application security, DevSecOps and secure SDLC training | 50% off | `blackfriday` | Dec 31, 2026 | ✔️ vendor |
+| 🔥 Ending soon | **[AppSec.training](https://appsec.training)** | Application security, DevSecOps and secure SDLC training | 50% off | `blackfriday` | Dec 31, 2026 | ✔️ vendor |
 | ✅ Live | **[Blu Raven Academy](https://academy.bluraven.io/black-friday-2026)** | KQL, threat hunting & detection engineering courses<br><sub>ℹ️ Vendor shows a countdown but no end date (community lists say Nov 30).</sub> | Up to 40% off (most courses 40%, Advanced Threat Hunting 25%) | `BFCM25` | — | ✔️ vendor |
 | ✅ Live | **[Practical Networking](https://classes.pracnet.net/courses/practical-tls)** | Practical TLS course<br><sub>ℹ️ Not mentioned on the vendor site; course page and checkout show $297 before a code is applied. Unconfirmed — check at checkout (community lists say ends Dec 6).</sub> | 83% off — $297 → $50 | `BF2026TLS` | — | ⚠️ unconfirmed |
 | ✅ Live | **[Red Team LLC (redteam.vip)](https://redteam.vip/courses/)** | Early-access pricing on 10 full-spectrum red team courses (physical entry, RFID & access control, social engineering, recon, reporting)<br><sub>ℹ️ Standing early-access price, not a Black Friday sale. Early buyers get every future video for their courses at no extra cost. Legal, Ethical & Regulatory Foundations goes from $99 to $199 on Dec 1; other courses move to full price as their videos are finished. Submitted by the course author.</sub> | $99 per course (full price $199–$399) · all 10 courses $799 | _auto_ | — | ✔️ vendor |
@@ -62,9 +62,9 @@
 
 | Status | Vendor | Offer | Discount | Code | Ends | Verified |
 |---|---|---|---|---|---|---|
+| 🔥 Ending soon | **[GenAI Security Lab](https://genaisecuritylab.com/pricing)** | 200+ hands-on AI security labs against deliberately vulnerable LLM, RAG, agent and MCP apps + GSCP/GSCE certifications<br><sub>GSCP, GSCE</sub><br><sub>ℹ️ No code needed. Launch prices end Dec 31; plan prices are standing.</sub> | Cert launch prices: GSCP $249 → $199, GSCE $499 → $399 · Yearly plan $348 → $228 (34% off) · 4-Month Pass $116 → $99 | _auto_ | Dec 31, 2026 | ✔️ vendor |
 | ✅ Live | **[AppSecEngineer](https://www.appsecengineer.com/individuals/pricing)** | Hands-on AI security labs (securing AI agents & LLM apps) plus AppSec, cloud security, Kubernetes and threat modeling training<br><sub>ℹ️ Banner on appsecengineer.com. End date not published (community lists say Nov 30).</sub> | 40% off Pro Plus annual plans and Bootcamps (Pro Plus $499 → ~$299/year) | `LEVELUP40` | — | ✔️ vendor |
 | ✅ Live | **[CyberWarFare Labs](https://cyberwarfare.live/cwl-cyber-infinity)** | CWL Cyber Infinity — yearly access (incl. CRTA & AI-RTA) or monthly access<br><sub>CRTA, AI-RTA</sub><br><sub>ℹ️ INFINITY49 = yearly, INFINITY5 = monthly. End date not published.</sub> | Yearly $99 → $49 · Monthly $9 → $5 | `INFINITY49 / INFINITY5` | — | ✔️ vendor |
-| ✅ Live | **[GenAI Security Lab](https://genaisecuritylab.com/pricing)** | 200+ hands-on AI security labs against deliberately vulnerable LLM, RAG, agent and MCP apps + GSCP/GSCE certifications<br><sub>GSCP, GSCE</sub><br><sub>ℹ️ No code needed. Launch prices end Dec 31; plan prices are standing.</sub> | Cert launch prices: GSCP $249 → $199, GSCE $499 → $399 · Yearly plan $348 → $228 (34% off) · 4-Month Pass $116 → $99 | _auto_ | Dec 31, 2026 | ✔️ vendor |
 | ✅ Live | **[LabEx](https://labex.io/pricing)** | LabEx Pro (Linux, cybersecurity, DevOps hands-on labs)<br><sub>ℹ️ 2026BF30 = 1-year plan, 2026BF50 = 2-year plan. End date not published (community lists say Dec 7).</sub> | Pro 1 yr $99 → $69.90 (30% off) · Pro 2 yr $199 → $99.90 (50% off) | `2026BF30 / 2026BF50` | — | ✔️ vendor |
 
 ## 👀 Watchlist — not announced yet
