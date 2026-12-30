@@ -1,17 +1,17 @@
-<p align="center"><a href="https://bf26-deals.pages.dev/"><img src="assets/banner.svg" alt="BF26 deals: 1,645 live Black Friday and Cyber Monday 2026 deals" width="100%"></a></p>
+<p align="center"><a href="https://bf26-deals.pages.dev/"><img src="assets/banner.svg" alt="BF26 deals: 1,646 live Black Friday and Cyber Monday 2026 deals" width="100%"></a></p>
 
 <p align="center">
-<img alt="live deals: 1,645" src="https://img.shields.io/badge/live%20deals-1%2C645-ff6a2b?style=flat-square&labelColor=111">
-<img alt="promo codes: 356" src="https://img.shields.io/badge/promo%20codes-356-fff?style=flat-square&labelColor=111">
+<img alt="live deals: 1,646" src="https://img.shields.io/badge/live%20deals-1%2C646-ff6a2b?style=flat-square&labelColor=111">
+<img alt="promo codes: 357" src="https://img.shields.io/badge/promo%20codes-357-fff?style=flat-square&labelColor=111">
 <img alt="lists merged: 36" src="https://img.shields.io/badge/lists%20merged-36-fff?style=flat-square&labelColor=111">
-<img alt="updated: 2026-12-29" src="https://img.shields.io/badge/updated-2026--12--29-fff?style=flat-square&labelColor=111">
+<img alt="updated: 2026-12-30" src="https://img.shields.io/badge/updated-2026--12--30-fff?style=flat-square&labelColor=111">
 </p>
 
 <h3 align="center"><a href="https://bf26-deals.pages.dev/">Open the website</a> · <a href="#browse-by-category">Browse by category</a> · <a href="https://bf26-deals.pages.dev/submit/">List your deal</a> · <a href="https://bf26-deals.pages.dev/data.json">JSON data</a></h3>
 
 # Black Friday & Cyber Monday 2026 Deals Directory
 
-**1645 live deals**, **356 with promo codes**, from 36 community deal lists on GitHub plus web, X and Reddit research. Duplicates, expired offers and "coming soon" placeholders are removed, and every deal is tagged by category, platform and pricing.
+**1646 live deals**, **357 with promo codes**, from 36 community deal lists on GitHub plus web, X and Reddit research. Duplicates, expired offers and "coming soon" placeholders are removed, and every deal is tagged by category, platform and pricing.
 
 <table><tr>
 <td width="68%"><a href="https://bf26-deals.pages.dev/"><img src="assets/site-desktop.png" alt="The BF26 deals website on desktop"></a></td>
@@ -24,7 +24,7 @@ Search by product or company (typos are forgiven), filter by category, platform 
 
 **How "Popular" works:** deals are ranked by what people actually do on the site: likes (▲), shares, "Get deal" clicks, opens from search and page views, plus how many independent deal lists carry the deal. Counts update live.
 
-Black Friday is **Nov 27, 2026**, Cyber Monday is **Nov 30, 2026**. Last built **2026-12-29**.
+Black Friday is **Nov 27, 2026**, Cyber Monday is **Nov 30, 2026**. Last built **2026-12-30**.
 
 ## For companies: list your deal for free
 
@@ -41,7 +41,7 @@ Black Friday is **Nov 27, 2026**, Cyber Monday is **Nov 30, 2026**. Last built *
 
 | Category | Deals | Subcategories |
 |---|---|---|
-| 🤖 [AI Tools](directory/ai-tools.md) | 75 | Chat & Assistants 8, Writing & Content 10, Image & Video 22, Voice & Audio 11, Coding & Agents 7, Automation & Workflows 6, Research & Learning 4, AI APIs & Credits 2, More 5 |
+| 🤖 [AI Tools](directory/ai-tools.md) | 76 | Chat & Assistants 8, Writing & Content 10, Image & Video 22, Voice & Audio 11, Coding & Agents 7, Automation & Workflows 6, Research & Learning 4, AI APIs & Credits 2, More 6 |
 | 🛠️ [Developer Tools](directory/developer-tools.md) | 42 | Git, CI & DevOps 3, Testing & Debugging 6, Editors & Terminals 4, Mac Dev Utilities 6, Boilerplates & Starter Kits 7, Backend, APIs & Infra 7, Monitoring & Analytics 3, More 6 |
 | 🎨 [Design](directory/design.md) | 51 | UI Kits & Templates 11, Icons, Fonts & Illustrations 3, Design & Prototyping Tools 19, Mockups & Screenshots 1, Stock Photos, Video & Music 14, More 3 |
 | 🎬 [Photo, Video & Audio](directory/photo-video-audio.md) | 83 | Video Editing 10, Screen Recording 7, Photo Editing 15, Music & Audio Production 38, Podcasts & Transcription 10, More 3 |
@@ -69,7 +69,7 @@ Black Friday is **Nov 27, 2026**, Cyber Monday is **Nov 30, 2026**. Last built *
 
 ## Ending in the next 3 days
 
-123 deals end by Jan 1. The 40 biggest discounts are below; [see all of them on the website](https://bf26-deals.pages.dev/).
+127 deals end by Jan 2. The 40 biggest discounts are below; [see all of them on the website](https://bf26-deals.pages.dev/).
 
 | Product | What it is | Offer | Code | Ends | |
 |---|---|---|---|---|---|
@@ -156,7 +156,7 @@ Merged from these lists. Thank you to their maintainers and contributors.
 - [OnikurYH/awesome-black-friday-for-creators](https://github.com/OnikurYH/awesome-black-friday-for-creators)
 - Web, X and Reddit research: vendor pages, dated 2026 roundups and posts by the vendors themselves, linked on each deal's page.
 
-15607 rows parsed, 4556 unique deals after merging, 2858 expired and 54 unconfirmed listings removed. Descriptions and headlines are written for this list.
+15608 rows parsed, 4557 unique deals after merging, 2858 expired and 54 unconfirmed listings removed. Descriptions and headlines are written for this list.
 
 ## Rebuild
 

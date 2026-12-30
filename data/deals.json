@@ -20197,6 +20197,24 @@
     "headline": "Perpetual license 530 → 265 PLN"
   },
   {
+    "name": "Onbiom Plus",
+    "url": "https://onbiom.com/pricing?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026",
+    "deal": "100% OFF the first month of monthly Plus (then $19/mo) · code STUDIO100 · new customers, first 20 redemptions, card required · 🟢 Dec 30, 2026 - Jan 12, 2027",
+    "codes": [
+      "STUDIO100"
+    ],
+    "ends": "2027-01-12",
+    "discount": 100,
+    "newCustomersOnly": true,
+    "sources": [
+      "twf-nikhila/Awesome-Black-Friday-Cyber-Monday-deals"
+    ],
+    "id": "onbiomplus",
+    "category": "AI Tools",
+    "platforms": [],
+    "headline": "100% OFF the first month of monthly Plus (then $19/mo)"
+  },
+  {
     "name": "OneMacApp",
     "url": "https://onemacapp.com",
     "deal": "60% OFF all plans, one-time purchase: 1 Mac $11.60 instead of $29, 2 Macs $19.60 instead of $49, 3 Macs $27.60 instead of $69 (no code needed)",

@@ -13,7 +13,7 @@ Black Friday, Cyber Monday, Christmas & New Year deals for developers, techies &
 
 <div align="center">
 
-<!-- stats:start -->🔥 <b>862 deals listed</b> · Updated Dec 29, 2026<!-- stats:end -->
+<!-- stats:start -->🔥 <b>864 deals listed</b> · Updated Dec 30, 2026<!-- stats:end -->
 
 🔎 **[Browse & search all deals](https://twf-nikhila.github.io/Awesome-Black-Friday-Cyber-Monday-deals/)** · 📬 **[Subscribe to get the best deals in your inbox](https://app.vbout.com/subscribe-twf/f/63323)**
 
@@ -73,7 +73,7 @@ Add it to your website, README, or launch post:
 * 🎤 [Dictation, Transcription & Voice](#-dictation-transcription--voice) (34) - Dictation, meeting notes & call recording, transcription, text to speech, AI voices
 * 📸 [Photo, Image & Screenshot](#-photo-image--screenshot) (54) - Image editing & compression, AI images, screenshots, color tools
 * 📝 [AI Assistants & Writing](#-ai-assistants--writing) (42) - AI chat apps, writing & rewriting, knowledge assistants, resumes
-* 🔍 [SEO & AI Search Visibility](#-seo--ai-search-visibility) (30) - SEO, backlinks, rankings, getting recommended by ChatGPT & co.
+* 🔍 [SEO & AI Search Visibility](#-seo--ai-search-visibility) (31) - SEO, backlinks, rankings, getting recommended by ChatGPT & co.
 * 📣 [Marketing, Email & Lead Gen](#-marketing-email--lead-gen) (44) - Lead finding & outreach, email marketing, ads, analytics, launch directories
 * 💬 [Social Media Tools](#-social-media-tools) (23) - Scheduling, post & carousel creation, LinkedIn & X growth, social analytics
 * 💼 [Business & Operations](#-business--operations) (48) - Customer feedback & support, e-signature, contracts, scheduling, team admin
@@ -90,7 +90,7 @@ Add it to your website, README, or launch post:
 * 📱 [Lifestyle, Health & Travel](#-lifestyle-health--travel) (50) - Fitness, nutrition, travel, home & personal apps
 * 📚 [Courses & Books](#-courses--books) (42) - Courses, books, certifications & guides
 * 📩 [Newsletters, Communities & Databases](#-newsletters-communities--databases) (8) - Paid newsletters, communities, curated databases & lists
-* 🎁 [Free Stuff](#-free-stuff) (16) - Free credits, free plans, giveaways
+* 🎁 [Free Stuff](#-free-stuff) (17) - Free credits, free plans, giveaways
 * 🔖 [Other places to list Black Friday Deals](#-other-places-to-list-black-friday-deals) - More lists and trackers to submit your deal to
 
 **Legend:** 💸 50% OFF or more · ♾️ Lifetime / buy-once deal · 🟢 Live now · ⏳ Not started yet · ~~Dates~~ Ended
@@ -378,6 +378,7 @@ Add it to your website, README, or launch post:
 | [Notra](https://www.usenotra.com/pricing?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | AI visibility (GEO) for brands and agencies: shows whether ChatGPT, Claude, Gemini, Copilot and Google AI recommend you and who they name instead, and writes content that helps you get cited | **25% OFF** every paid plan for the first 6 months on monthly billing (Starter $100 → $75/mo, Growth $250 → $187.50/mo, Scale $550 → $412.50/mo) · auto-applied, no code · new customers | ~~Nov 27, 2026 - Dec 2, 2026~~ |
 | [Effortless Backlinks](https://effortlessbacklinks.com?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | Gets your website listed on up to 100 vetted directories, submitted by hand with proof of every submission | **30% OFF** every plan (25 directories €79 → €55.30, one-time payment) · code `BF2026` | ~~Nov 27, 2026 - Nov 30, 2026~~ |
 | [ASO Atlas](https://asoatlas.com/?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=holiday2026) | App Store keyword research and rank tracking for iOS, Mac and Google Play apps, plus MCP for AI agents | **30% OFF** first year of the Yearly plan ($100 → $70) · auto-applied or code `HOLIDAY30` | 🟢 Dec 15, 2026 - Jan 5, 2027 |
+| [Onbiom Plus](https://onbiom.com/pricing?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | Turn website search and AI visibility findings into a client proposal PDF | 💸 **100% OFF** the first month of monthly Plus (then $19/mo) · code `STUDIO100` · new customers, first 20 redemptions, card required | 🟢 Dec 30, 2026 - Jan 12, 2027 |
 
 ## 📣 Marketing, Email & Lead Gen
 | **Name** | **Description**| **Deal details** (Discount & coupon code)| **Start-End date** |
@@ -553,7 +554,7 @@ Add it to your website, README, or launch post:
 | [FormBold](https://formbold.com/pricing?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | Form backend and API that sends submissions to email, Slack and Notion | **40% OFF** all paid plans, recurring · code `BLFCM2026` | ~~Nov 16, 2026 - Dec 7, 2026~~ |
 | [Static.run](https://static.run/pricing?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | Static site hosting with analytics and one-click deploy | **30% OFF** all paid plans, recurring · code `BLFCM2026` | ~~Nov 16, 2026 - Dec 7, 2026~~ |
 | [DevWorkspace Pro](https://devworkspacepro.com/?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | Desktop workspace that keeps each project's files, Git, terminals, services and logs together, and sends failed CI runs and GitHub issues to Claude Code, Codex or OpenCode. macOS, Windows and Linux | **40% OFF** all plans (new purchases; first payment only) · code `NEWYEAR2027` | 🟢 Dec 22, 2026 - Jan 31, 2027 |
-| [HiAPI](https://hiapi.ai/en/promotions/christmas-2026?utm_source=github&utm_medium=referral&utm_campaign=xmas2026&utm_content=twf-deal) | One pay-as-you-go API key for image, video, audio and LLM models: GPT Image, Seedance, Kling, Veo, DeepSeek, Claude | **Up to 10% extra credit** on top-ups ($50+ gets 5%, $100+ gets 8%, $300+ gets 10%; up to $50 bonus per account) · auto-applied, no code | 🟢 Dec 15, 2026 - Dec 28, 2026 |
+| [HiAPI](https://hiapi.ai/en/promotions/christmas-2026?utm_source=github&utm_medium=referral&utm_campaign=xmas2026&utm_content=twf-deal) | One pay-as-you-go API key for image, video, audio and LLM models: GPT Image, Seedance, Kling, Veo, DeepSeek, Claude | **Up to 10% extra credit** on top-ups ($50+ gets 5%, $100+ gets 8%, $300+ gets 10%; up to $50 bonus per account) · auto-applied, no code | ~~Dec 15, 2026 - Dec 28, 2026~~ |
 | [Akev](https://akev.dev/pricing?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | Open-source HTTP(S) debugging proxy to inspect, mock and rewrite traffic from browsers, apps, phones and containers | ♾️ **30% OFF** Pro licence, one-time ($49 → $34.30) · code `BLACKFRIDAY` | ~~Nov 15, 2026 - Dec 6, 2026~~ |
 | [KeygenGo](https://keygengo.5km.tech/black-friday?utm_source=gh-twf-nikhila&utm_medium=github&utm_campaign=bf2026) | Native Mac client for Keygen.sh · manage licenses, users, products and machines for cloud or self-hosted accounts | 💸 ♾️ **50% OFF** Lifetime ($39.99 → $19.99, no code needed) · Annual first year $9.99 (was $19.99) · code `BF2026YEAR` | ~~Nov 20, 2026 - Dec 6, 2026~~ |
 | [Wasmer Pro](https://wasmer.io/black-friday-2026?utm_source=github_twf&utm_medium=community&utm_campaign=black_friday_2026) | Deploy websites and apps on Wasmer Edge | 💸 **50% OFF** Pro for 12 months · code `BLACKFRIDAY26` · $10 → $5/month or $100 → $50 for the first year · first-time Pro customers | ~~Nov 16, 2026 - Nov 30, 2026~~ |
@@ -1085,6 +1086,7 @@ Add it to your website, README, or launch post:
 | [Healia: Sleep Score & Recovery](https://apps.apple.com/us/app/healia-sleep-score-recovery/id6812623223?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=christmas2026) | Sleep score, recovery and readiness for Apple Watch and iPhone, on-device with no account needed | **FREE** Lifetime Pro (normally $24.99) · no code needed | ~~Dec 26, 2026 - Dec 27, 2026~~ |
 | [Notchi](https://notch.website/?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | Local-first, open-source personal AI for the Mac notch and menu bar, with no account needed | **FREE forever** if you download and claim it by Dec 31 (then $19 one-time) · no code needed | 🟢 Dec 24, 2026 - Dec 31, 2026 |
 | [ReadySetSay](https://readysetsay.com/free?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | 12 calm picture games for iPhone and iPad that a child of about 2 to 7 plays with a grown-up, made with late talkers in mind | **FREE** lifetime unlock of all 12 games (normally $4.99) · no code needed | 🟢 Dec 22, 2026 - Jan 4, 2027 |
+| [TrueVial: Bubble Level Tool](https://apps.apple.com/us/app/truevial-bubble-level-tool/id6852155103?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | 12-in-1 iPhone bubble level, laser level, angle finder, metal detector and ruler, with no ads | **FREE** Lifetime Pro (normally $29.99) · no code needed | 🟢 Dec 30, 2026 - Jan 1, 2027 |
 
 # 📅 Previous years
 
