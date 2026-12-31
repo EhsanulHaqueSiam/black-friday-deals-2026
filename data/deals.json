@@ -2793,26 +2793,6 @@
     "headline": "Up to 50% off"
   },
   {
-    "name": "Apricity",
-    "url": "https://trytesorin.com/apricity/",
-    "deal": "Lifetime Premium 50% off: $49.99 to $24.99 with one App Store code per person, through Dec 30.",
-    "codes": [],
-    "ends": "2026-12-30",
-    "discount": 50,
-    "sources": [
-      "https://www.reddit.com/r/iosapps/comments/1xyw380/comment/19ssho66of28x/"
-    ],
-    "headline": "50% off Lifetime Premium",
-    "id": "apricity",
-    "category": "Productivity",
-    "subcategory": "Reading & Knowledge",
-    "platforms": [
-      "ios"
-    ],
-    "pricing": "one-time",
-    "description": "Ebook reader with a notebook per book and offline natural voice read-aloud."
-  },
-  {
     "name": "Aputure",
     "url": "https://aputure.com/en-US/collections/black-friday-sale",
     "deal": "Up to 20% off.",
@@ -4906,30 +4886,6 @@
     "headline": "79% off"
   },
   {
-    "name": "BoringLaunch",
-    "url": "https://www.boringlaunch.com/?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026",
-    "deal": "50% OFF Basic ($299 $149) and Not Boring ($499 $249) · code BASIC50 · one-time payment · 🟢 Nov 21, 2026 - Dec 30, 2026",
-    "codes": [
-      "BASIC50"
-    ],
-    "ends": "2026-12-30",
-    "discount": 50,
-    "sources": [
-      "twf-nikhila/Awesome-Black-Friday-Cyber-Monday-deals",
-      "thuongtin/awesome-bfcm-2026",
-      "gostudio-ai/curated-black-friday-cyber-monday-deals"
-    ],
-    "id": "boringlaunch",
-    "category": "Marketing & Sales",
-    "subcategory": "SEO",
-    "platforms": [
-      "web"
-    ],
-    "pricing": "one-time",
-    "description": "Done-for-you submissions to 50 to 100+ startup directories for backlinks.",
-    "headline": "50% off listings, Basic $299 → $149"
-  },
-  {
     "name": "Bose",
     "url": "https://www.bose.com/c/black-friday-deals",
     "deal": "Black Friday Week: up to 50% off headphones, earbuds and speakers, up to $300 trade-in credit, up to 15% off Lifestyle home theater bundles",
@@ -5631,19 +5587,16 @@
   {
     "name": "Card Lifeboat",
     "url": "https://cardlifeboat.com/pricing/?utm_source=twf&utm_medium=deals&utm_campaign=holiday-2026",
-    "deal": "27% OFF one-time licence ($29 → $21.17) · code NEWYEAR27 · 🟢 Dec 25, 2026 - Jan 31, 2027",
-    "codes": [
-      "NEWYEAR27"
-    ],
+    "deal": "only $9.99 one-time licence until January 31, then $29 · no code needed · 🟢 Dec 25, 2026 - Jan 31, 2027",
+    "codes": [],
     "ends": "2027-01-31",
-    "discount": 27,
     "sources": [
       "twf-nikhila/Awesome-Black-Friday-Cyber-Monday-deals"
     ],
     "id": "cardlifeboat",
     "category": "Productivity",
     "platforms": [],
-    "headline": "27% OFF one-time licence ($29 → $21.17)"
+    "headline": "only $9.99 one-time licence until January 31, then $29"
   },
   {
     "name": "Carrd Templates (carrdtemplates.com)",
@@ -5960,12 +5913,12 @@
   {
     "name": "Check Engine SEO",
     "url": "https://checkengineseo.com/pricing/?utm_source=github&utm_medium=deal-list&utm_campaign=holiday-2026",
-    "deal": "27% OFF one-time licence ($39 → $28.47) · code NEWYEAR27 · 🟢 Dec 25, 2026 - Jan 31, 2027",
+    "deal": "50% off with code HOLIDAY, ends 31 Dec · $39 one-time · 🗓 🟢 Dec 6, 2026 - Dec 31, 2026",
     "codes": [
-      "NEWYEAR27"
+      "HOLIDAY"
     ],
-    "ends": "2027-01-31",
-    "discount": 27,
+    "ends": "2026-12-31",
+    "discount": 50,
     "sources": [
       "mRs-/Black-Friday-Deals",
       "danmindru/rare-big-deal",
@@ -6092,28 +6045,6 @@
     "pricing": "one-time",
     "description": "Productivity utility app with a lifetime license option.",
     "headline": "50% off Chirpy lifetime license."
-  },
-  {
-    "name": "ChocolateBar",
-    "url": "https://chocolatebar.app/",
-    "deal": "33% off ChocolateBar with code BLACKFRIDAY, until Dec 30. · Code: BLACKFRIDAY · Ends: Dec 30",
-    "codes": [
-      "BLACKFRIDAY"
-    ],
-    "ends": "2026-12-30",
-    "discount": 33,
-    "sources": [
-      "nick-choudhary/dealsdrop"
-    ],
-    "id": "chocolatebar",
-    "category": "Mac & Desktop Utilities",
-    "subcategory": "Menu Bar & Dock",
-    "platforms": [
-      "mac"
-    ],
-    "pricing": "one-time",
-    "description": "Mac menu bar manager that hides and groups icons.",
-    "headline": "33% off ChocolateBar with code BLACKFRIDAY, until Dec 30."
   },
   {
     "name": "Circleback",
@@ -7042,12 +6973,12 @@
   {
     "name": "Crisp",
     "url": "https://crispvideo.app/pricing/?utm_source=github&utm_medium=deal-list&utm_campaign=holiday-2026",
-    "deal": "27% OFF one-time licence ($19 → $13.87) · code NEWYEAR27 · 🟢 Dec 25, 2026 - Jan 31, 2027",
+    "deal": "50% off with code HOLIDAY, ends 31 Dec · $29 one-time · 🗓 🟢 Dec 6, 2026 - Dec 31, 2026",
     "codes": [
-      "NEWYEAR27"
+      "HOLIDAY"
     ],
-    "ends": "2027-01-31",
-    "discount": 27,
+    "ends": "2026-12-31",
+    "discount": 50,
     "sources": [
       "mRs-/Black-Friday-Deals",
       "danmindru/rare-big-deal",
@@ -7991,44 +7922,6 @@
     "description": "Practical Kubernetes and DevOps courses."
   },
   {
-    "name": "DevUtils",
-    "url": "https://devutils.com/?utm_source=mrsbf",
-    "deal": "60% off all plans · BLACKFRIDAY2026 · Nov 2 – Dec 30",
-    "codes": [
-      "BLACKFRIDAY2026"
-    ],
-    "ends": "2026-12-30",
-    "discount": 60,
-    "sources": [
-      "trungdq88/Awesome-Black-Friday-Cyber-Monday",
-      "mRs-/Black-Friday-Deals",
-      "danmindru/rare-big-deal",
-      "twf-nikhila/Awesome-Black-Friday-Cyber-Monday-deals",
-      "Pimjo/black-friday-deals",
-      "dqhieu/black-friday-deals",
-      "sprfrkr/awesome-black-friday-for-developers",
-      "Shashankt255/black-friday-deals-2026",
-      "KevinKaul/black-friday-deals-2026",
-      "thuongtin/awesome-bfcm-2026",
-      "labex-labs/black-friday-cyber-monday-deals",
-      "thoughtcook/verified-black-friday",
-      "tushargugnani/awesome-black-friday-for-developers",
-      "refinism-B/Awesome-Black-Friday-2026-zh",
-      "s1ntoneli/Awesome-Black-Friday-Cyber-Monday-for-Mac-Apps",
-      "meSingh/awesome-black-friday-dev-deals",
-      "gostudio-ai/curated-black-friday-cyber-monday-deals"
-    ],
-    "id": "devutils",
-    "category": "Developer Tools",
-    "subcategory": "Mac Dev Utilities",
-    "platforms": [
-      "mac"
-    ],
-    "pricing": "one-time",
-    "description": "Offline toolbox of developer utilities for Mac, such as formatters, converters and decoders.",
-    "headline": "60% off all plans"
-  },
-  {
     "name": "Dewlance EPYC VPS",
     "url": "https://www.dewlance.com/",
     "deal": "Pre-Black Friday pricing · Price: From $64/yr · US AMD EPYC 7351P KVM VPS with NVMe SSD, dedicated IPv4 and Linux root access. Bronze plan: 4GB RAM, 40GB NVMe, 500GB monthly traffic, 1Gbps port, $64/yr (about $5.33/mo). Up to…",
@@ -8481,30 +8374,6 @@
     ],
     "pricing": "subscription",
     "description": "French adult film studio streaming subscription."
-  },
-  {
-    "name": "Dorik",
-    "url": "https://dorik.com/",
-    "deal": "60% OFF, code BLACKFRIDAY2026 (Nov 2 – Dec 30)",
-    "codes": [
-      "BLACKFRIDAY2026"
-    ],
-    "ends": "2026-12-30",
-    "discount": 60,
-    "sources": [
-      "Shashankt255/black-friday-deals-2026",
-      "KevinKaul/black-friday-deals-2026",
-      "thuongtin/awesome-bfcm-2026"
-    ],
-    "id": "dorik",
-    "category": "Websites & E-commerce",
-    "subcategory": "Website Builders & No-Code",
-    "platforms": [
-      "web"
-    ],
-    "pricing": "subscription",
-    "description": "No-code website builder with AI site generation.",
-    "headline": "60% off"
   },
   {
     "name": "DoublOne Studios Mac apps",
@@ -12093,19 +11962,16 @@
   {
     "name": "Grid Hound",
     "url": "https://gridhound.app/pricing/?utm_source=twf&utm_medium=deals&utm_campaign=holiday-2026",
-    "deal": "27% OFF one-time licence ($29 → $21.17) · code NEWYEAR27 · 🟢 Dec 25, 2026 - Jan 31, 2027",
-    "codes": [
-      "NEWYEAR27"
-    ],
+    "deal": "only $9.99 one-time licence until January 31, then $29 · no code needed · 🟢 Dec 25, 2026 - Jan 31, 2027",
+    "codes": [],
     "ends": "2027-01-31",
-    "discount": 27,
     "sources": [
       "twf-nikhila/Awesome-Black-Friday-Cyber-Monday-deals"
     ],
     "id": "gridhound",
     "category": "Health & Lifestyle",
     "platforms": [],
-    "headline": "27% OFF one-time licence ($29 → $21.17)"
+    "headline": "only $9.99 one-time licence until January 31, then $29"
   },
   {
     "name": "Grounded",
@@ -19569,60 +19435,6 @@
     "description": "Eurorack modules and plugins."
   },
   {
-    "name": "Nomu - Intermittent Fasting",
-    "url": "https://www.tappect.com/get/nomu",
-    "deal": "57% OFF the first year of Yearly: $29.99 $12.99 USD, then $29.99/year, for new subscribers. Lifetime: $49.99 $29.99 USD (one-time purchase). November 20 – December 30, 2026. Applied automatically in the app, no code needed. US pricing; local prices vary.",
-    "codes": [],
-    "ends": "2026-12-30",
-    "discount": 57,
-    "newCustomersOnly": true,
-    "sources": [
-      "trungdq88/Awesome-Black-Friday-Cyber-Monday",
-      "mRs-/Black-Friday-Deals",
-      "danmindru/rare-big-deal",
-      "twf-nikhila/Awesome-Black-Friday-Cyber-Monday-deals",
-      "Pimjo/black-friday-deals",
-      "dqhieu/black-friday-deals",
-      "Shashankt255/black-friday-deals-2026",
-      "KevinKaul/black-friday-deals-2026",
-      "thuongtin/awesome-bfcm-2026",
-      "thephux/awesome-ios-black-friday",
-      "refinism-B/Awesome-Black-Friday-2026-zh",
-      "gostudio-ai/curated-black-friday-cyber-monday-deals"
-    ],
-    "id": "nomu",
-    "category": "Health & Lifestyle",
-    "subcategory": "Food & Nutrition",
-    "platforms": [
-      "ios",
-      "android"
-    ],
-    "pricing": "subscription",
-    "description": "Intermittent fasting timer with schedules and streaks.",
-    "headline": "57% off first year, $29.99 → $12.99"
-  },
-  {
-    "name": "Nomu Intermittent Fasting",
-    "url": "https://apps.apple.com/app/id6759592087",
-    "deal": "57% off first year of Yearly · $12.99 (was $29.99) first year · Expires: 2026-12-30 · No code, new subscribers, applied in the app. Lifetime $49.99 to $29.99. Fasting timer for 16:8, 18:6, OMAD and extended fasts. iOS and watchOS. Nov 20-Dec 30, 2026. Listed in…",
-    "codes": [],
-    "ends": "2026-12-30",
-    "discount": 57,
-    "newCustomersOnly": true,
-    "sources": [
-      "thuongtin/awesome-bfcm-2026"
-    ],
-    "id": "nomuintermittentfasting",
-    "category": "Health & Lifestyle",
-    "subcategory": "Food & Nutrition",
-    "platforms": [
-      "ios"
-    ],
-    "pricing": "subscription",
-    "description": "Intermittent fasting tracker for iPhone.",
-    "headline": "57% off first year, $29.99 → $12.99"
-  },
-  {
     "name": "Noom",
     "url": "https://www.noom.com/",
     "deal": "Black Friday code on select 12-month plans with a Noom Weight subscription",
@@ -19856,61 +19668,6 @@
     ],
     "pricing": "physical",
     "description": "Mechanical keyboards."
-  },
-  {
-    "name": "Nutrify - AI Calorie Tracker",
-    "url": "https://nutrifytracker.com/api/go?store=auto&campaign=holiday_sale&source=awesome_bfcm&medium=deal_list",
-    "deal": "60% OFF the first year of Yearly: $49.99 $19.99 USD, then $49.99/year, for new subscribers. Lifetime: $99 $79 USD (one-time purchase). November 20 – December 30, 2026. Applied automatically in the app, no code needed. US pricing; local prices vary.",
-    "codes": [],
-    "ends": "2026-12-30",
-    "discount": 60,
-    "newCustomersOnly": true,
-    "sources": [
-      "trungdq88/Awesome-Black-Friday-Cyber-Monday",
-      "mRs-/Black-Friday-Deals",
-      "danmindru/rare-big-deal",
-      "twf-nikhila/Awesome-Black-Friday-Cyber-Monday-deals",
-      "Pimjo/black-friday-deals",
-      "dqhieu/black-friday-deals",
-      "Shashankt255/black-friday-deals-2026",
-      "KevinKaul/black-friday-deals-2026",
-      "thuongtin/awesome-bfcm-2026",
-      "thephux/awesome-ios-black-friday",
-      "Somi-AI/black-friday-deals",
-      "refinism-B/Awesome-Black-Friday-2026-zh",
-      "gostudio-ai/curated-black-friday-cyber-monday-deals"
-    ],
-    "id": "nutrify",
-    "category": "Health & Lifestyle",
-    "subcategory": "Food & Nutrition",
-    "platforms": [
-      "ios",
-      "android"
-    ],
-    "pricing": "subscription",
-    "description": "Calorie and macro tracker that logs meals from a photo.",
-    "headline": "60% off first year, $49.99 → $19.99"
-  },
-  {
-    "name": "Nutrify AI Calorie Tracker",
-    "url": "https://apps.apple.com/app/id6737628384",
-    "deal": "60% off first year of Yearly · $19.99 (was $49.99) first year · Expires: 2026-12-30 · No code, new subscribers, applied in the app. Lifetime $99 to $79. Calorie and macro tracker: snap a photo of a meal to log calories and macros. Nov 20-Dec 30, 2026. Listed in…",
-    "codes": [],
-    "ends": "2026-12-30",
-    "discount": 60,
-    "newCustomersOnly": true,
-    "sources": [
-      "thuongtin/awesome-bfcm-2026"
-    ],
-    "id": "nutrifyaicalorietracker",
-    "category": "Health & Lifestyle",
-    "subcategory": "Food & Nutrition",
-    "platforms": [
-      "ios"
-    ],
-    "pricing": "subscription",
-    "description": "iPhone calorie tracker that logs meals with AI.",
-    "headline": "60% off first year, $49.99 → $19.99"
   },
   {
     "name": "Octane Fundamentals",
@@ -20669,12 +20426,12 @@
   {
     "name": "Outlier",
     "url": "https://outlier.host/pricing/?utm_source=github&utm_medium=deal-list&utm_campaign=holiday-2026",
-    "deal": "27% OFF one-time licence ($39 → $28.47) · code NEWYEAR27 · 🟢 Dec 25, 2026 - Jan 31, 2027",
+    "deal": "50% off with code HOLIDAY, ends 31 Dec · $39 one-time · 🗓 🟢 Dec 6, 2026 - Dec 31, 2026",
     "codes": [
-      "NEWYEAR27"
+      "HOLIDAY"
     ],
-    "ends": "2027-01-31",
-    "discount": 27,
+    "ends": "2026-12-31",
+    "discount": 50,
     "sources": [
       "mRs-/Black-Friday-Deals",
       "danmindru/rare-big-deal",

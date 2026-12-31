@@ -2,12 +2,12 @@
 
 [All categories](../README.md) · [Browse on the website](https://bf26-deals.pages.dev/c/developer-tools/) · [Suggest a deal](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/new?template=deal.yml)
 
-**42 live deals**, 20 with promo codes. Biggest discounts first. Last built 2026-12-30.
+**41 live deals**, 19 with promo codes. Biggest discounts first. Last built 2026-12-31.
 
 - [Git, CI & DevOps](#git-ci--devops) (3)
 - [Testing & Debugging](#testing--debugging) (6)
 - [Editors & Terminals](#editors--terminals) (4)
-- [Mac Dev Utilities](#mac-dev-utilities) (6)
+- [Mac Dev Utilities](#mac-dev-utilities) (5)
 - [Boilerplates & Starter Kits](#boilerplates--starter-kits) (7)
 - [Backend, APIs & Infra](#backend-apis--infra) (7)
 - [Monitoring & Analytics](#monitoring--analytics) (3)
@@ -46,7 +46,6 @@
 | Product | What it is | Offer | Code | Ends | |
 |---|---|---|---|---|---|
 | <img src="https://www.google.com/s2/favicons?domain=apps.apple.com&sz=32" width="16" height="16" alt=""> [EzClean](https://apps.apple.com/us/app/ezclean-your-disk-cleaner/id6581486175?mt=12) | Mac disk cleaner that clears the caches developer tools rebuild. | 80% OFF Premium yearly: $14.99 $2.99 with offer code BLACKFRIDAY2026 (redeem on the Mac… | `BLACKFRIDAY2026` | Dec 31 | [details](https://bf26-deals.pages.dev/deal/ezclean/) |
-| <img src="https://www.google.com/s2/favicons?domain=devutils.com&sz=32" width="16" height="16" alt=""> [DevUtils](https://devutils.com/?utm_source=mrsbf) | Offline toolbox of developer utilities for Mac, such as formatters, converters and decoders. | 60% off all plans | `BLACKFRIDAY2026` | Dec 30 | [details](https://bf26-deals.pages.dev/deal/devutils/) |
 | <img src="https://www.google.com/s2/favicons?domain=foyer.pinweb.io&sz=32" width="16" height="16" alt=""> [Foyer](https://foyer.pinweb.io/) | Menu bar app that keeps local dev servers and Ollama models running. | $6 → $3 for a lifetime license for up to 3 Macs | `BLACKFRIDAY` |  | [details](https://bf26-deals.pages.dev/deal/foyer/) |
 | <img src="https://www.google.com/s2/favicons?domain=dmgkit.app&sz=32" width="16" height="16" alt=""> [DMGKit](https://dmgkit.app) | Builds, signs and notarizes custom DMG and PKG installers for Mac apps. | 40% off the one-time license | `DMGKIT40BF` |  | [details](https://bf26-deals.pages.dev/deal/dmgkit/) |
 | <img src="https://www.google.com/s2/favicons?domain=spacewisemac.in&sz=32" width="16" height="16" alt=""> [Spacewise](https://spacewisemac.in/) | Cleans developer caches and build files to free disk space. | 25% off lifetime, $7.99 → $5.99 | `BLACKFRI25` | Jan 7 | [details](https://bf26-deals.pages.dev/deal/spacewise/) |

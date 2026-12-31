@@ -2,13 +2,13 @@
 
 [All categories](../README.md) · [Browse on the website](https://bf26-deals.pages.dev/c/productivity/) · [Suggest a deal](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/new?template=deal.yml)
 
-**57 live deals**, 14 with promo codes. Biggest discounts first. Last built 2026-12-30.
+**56 live deals**, 13 with promo codes. Biggest discounts first. Last built 2026-12-31.
 
 - [Notes & Writing](#notes--writing) (9)
 - [Tasks & Projects](#tasks--projects) (8)
 - [Calendar & Time Tracking](#calendar--time-tracking) (2)
 - [Focus & Habits](#focus--habits) (4)
-- [Reading & Knowledge](#reading--knowledge) (5)
+- [Reading & Knowledge](#reading--knowledge) (4)
 - [Email & Communication](#email--communication) (6)
 - [Documents & PDFs](#documents--pdfs) (10)
 - [More](#more) (13)
@@ -60,7 +60,6 @@
 
 | Product | What it is | Offer | Code | Ends | |
 |---|---|---|---|---|---|
-| <img src="https://www.google.com/s2/favicons?domain=trytesorin.com&sz=32" width="16" height="16" alt=""> [Apricity](https://trytesorin.com/apricity/) | Ebook reader with a notebook per book and offline natural voice read-aloud. | 50% off Lifetime Premium |  | Dec 30 | [details](https://bf26-deals.pages.dev/deal/apricity/) |
 | <img src="https://www.google.com/s2/favicons?domain=apps.apple.com&sz=32" width="16" height="16" alt=""> [Bookmark Links: PostPocket](https://apps.apple.com/app/id6670723615) | Saves links to read later while you scroll. | 50% off lifetime plan ($9.99 -> $4.99) |  | Jan 3 | [details](https://bf26-deals.pages.dev/deal/bookmarklinks/) |
 | <img src="https://www.google.com/s2/favicons?domain=dailyreaderapp.com&sz=32" width="16" height="16" alt=""> [Daily Reader](https://dailyreaderapp.com/) | Reading app that delivers daily book passages. | 50% off the annual Plus reading plan | `READER50Y` |  | [details](https://bf26-deals.pages.dev/deal/dailyreader/) |
 | <img src="https://www.google.com/s2/favicons?domain=partners.dub.co&sz=32" width="16" height="16" alt=""> [Fabric](https://partners.dub.co/fabric) | AI workspace for organizing files, links and notes. | 20% off for 6 months for new users |  |  | [details](https://bf26-deals.pages.dev/deal/fabric/) |
@@ -106,6 +105,6 @@
 | <img src="https://www.google.com/s2/favicons?domain=webcull.com&sz=32" width="16" height="16" alt=""> [WebCull](https://webcull.com/offers) |  | 50% OFF Lifetime Premium ($299 to $149) or 5 years ($150 to $75) |  | Dec 31 | [details](https://bf26-deals.pages.dev/deal/webcull/) |
 | <img src="https://www.google.com/s2/favicons?domain=usefulmacapps.com&sz=32" width="16" height="16" alt=""> [Useful Mac Apps Mega Pack](https://usefulmacapps.com/mega-pack) |  | 42% OFF buying them separately: $34.99 once for all five ($59.95 → $34.99), no code needed |  | Jan 15 | [details](https://bf26-deals.pages.dev/deal/usefulmacappsmegapack/) |
 | <img src="https://www.google.com/s2/favicons?domain=mattermail.app&sz=32" width="16" height="16" alt=""> [Matter Mail](https://mattermail.app/?ref=bf-deals-twf&utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) |  | 33% OFF Pro yearly ($29.99 → $19.99) |  | Jan 3 | [details](https://bf26-deals.pages.dev/deal/mattermail/) |
-| <img src="https://www.google.com/s2/favicons?domain=cardlifeboat.com&sz=32" width="16" height="16" alt=""> [Card Lifeboat](https://cardlifeboat.com/pricing/?utm_source=twf&utm_medium=deals&utm_campaign=holiday-2026) |  | 27% OFF one-time licence ($29 → $21.17) | `NEWYEAR27` | Jan 31 | [details](https://bf26-deals.pages.dev/deal/cardlifeboat/) |
 | <img src="https://www.google.com/s2/favicons?domain=mightybench.com&sz=32" width="16" height="16" alt=""> [MightyBench](https://mightybench.com) |  | 25% OFF every plan with code HOLIDAY25, applied automatically at checkout: 1 Mac $19… | `HOLIDAY25` | Dec 31 | [details](https://bf26-deals.pages.dev/deal/mightybench/) |
 | <img src="https://www.google.com/s2/favicons?domain=transcriptsocial.io&sz=32" width="16" height="16" alt=""> [TranscriptSocial](https://transcriptsocial.io/pricing?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) |  | 20% OFF all plans for the first 3 months (Starter $9 → $7.20/mo) and all one-time… | `HOLIDAY20` | Jan 5 | [details](https://bf26-deals.pages.dev/deal/transcriptsocial/) |
+| <img src="https://www.google.com/s2/favicons?domain=cardlifeboat.com&sz=32" width="16" height="16" alt=""> [Card Lifeboat](https://cardlifeboat.com/pricing/?utm_source=twf&utm_medium=deals&utm_campaign=holiday-2026) |  | only $9.99 one-time licence until January 31, then $29 |  | Jan 31 | [details](https://bf26-deals.pages.dev/deal/cardlifeboat/) |

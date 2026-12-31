@@ -2,11 +2,11 @@
 
 [All categories](../README.md) · [Browse on the website](https://bf26-deals.pages.dev/c/health-lifestyle/) · [Suggest a deal](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/new?template=deal.yml)
 
-**125 live deals**, 28 with promo codes. Biggest discounts first. Last built 2026-12-30.
+**121 live deals**, 27 with promo codes. Biggest discounts first. Last built 2026-12-31.
 
 - [Fitness & Workouts](#fitness--workouts) (16)
 - [Health & Mental Wellbeing](#health--mental-wellbeing) (13)
-- [Food & Nutrition](#food--nutrition) (9)
+- [Food & Nutrition](#food--nutrition) (5)
 - [Travel & Navigation](#travel--navigation) (23)
 - [Family, Kids & Relationships](#family-kids--relationships) (5)
 - [Hobbies & Home](#hobbies--home) (44)
@@ -56,10 +56,6 @@
 
 | Product | What it is | Offer | Code | Ends | |
 |---|---|---|---|---|---|
-| <img src="https://www.google.com/s2/favicons?domain=nutrifytracker.com&sz=32" width="16" height="16" alt=""> [Nutrify - AI Calorie Tracker](https://nutrifytracker.com/api/go?store=auto&campaign=holiday_sale&source=awesome_bfcm&medium=deal_list) | Calorie and macro tracker that logs meals from a photo. | 60% off first year, $49.99 → $19.99 |  | Dec 30 | [details](https://bf26-deals.pages.dev/deal/nutrify/) |
-| <img src="https://www.google.com/s2/favicons?domain=apps.apple.com&sz=32" width="16" height="16" alt=""> [Nutrify AI Calorie Tracker](https://apps.apple.com/app/id6737628384) | iPhone calorie tracker that logs meals with AI. | 60% off first year, $49.99 → $19.99 |  | Dec 30 | [details](https://bf26-deals.pages.dev/deal/nutrifyaicalorietracker/) |
-| <img src="https://www.google.com/s2/favicons?domain=www.tappect.com&sz=32" width="16" height="16" alt=""> [Nomu - Intermittent Fasting](https://www.tappect.com/get/nomu) | Intermittent fasting timer with schedules and streaks. | 57% off first year, $29.99 → $12.99 |  | Dec 30 | [details](https://bf26-deals.pages.dev/deal/nomu/) |
-| <img src="https://www.google.com/s2/favicons?domain=apps.apple.com&sz=32" width="16" height="16" alt=""> [Nomu Intermittent Fasting](https://apps.apple.com/app/id6759592087) | Intermittent fasting tracker for iPhone. | 57% off first year, $29.99 → $12.99 |  | Dec 30 | [details](https://bf26-deals.pages.dev/deal/nomuintermittentfasting/) |
 | <img src="https://www.google.com/s2/favicons?domain=x.com&sz=32" width="16" height="16" alt=""> [Equip Foods](https://x.com/EquipFoods) | Protein and nutrition products. | 40% off subscriptions, 30% off one-time orders |  |  | [details](https://bf26-deals.pages.dev/deal/equipfoods/) |
 | <img src="https://www.google.com/s2/favicons?domain=namitheapp.com&sz=32" width="16" height="16" alt=""> [Nami](https://namitheapp.com) | Water tracker that grows a garden as you drink, for iPhone and Apple Watch. | 40% off lifetime | `40OFFLIFETIME` |  | [details](https://bf26-deals.pages.dev/deal/nami/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.factor75.com&sz=32" width="16" height="16" alt=""> [Factor](https://www.factor75.com/) | Prepared meal delivery service. | Up to $130 off plus free breakfast for a year |  |  | [details](https://bf26-deals.pages.dev/deal/factor/) |
@@ -174,6 +170,6 @@
 | <img src="https://www.google.com/s2/favicons?domain=apps.apple.com&sz=32" width="16" height="16" alt=""> [Duo Deck](https://apps.apple.com/app/id6839725494?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) |  | 50% OFF lifetime ($3.99 → $1.99) |  | Dec 31 | [details](https://bf26-deals.pages.dev/deal/duodeck/) |
 | <img src="https://www.google.com/s2/favicons?domain=apps.apple.com&sz=32" width="16" height="16" alt=""> [Steady: GLP-1 Tracker](https://apps.apple.com/app/id6761083351) |  | 50% OFF Premium Lifetime (one-time in-app purchase), no code needed. |  | Jan 1 | [details](https://bf26-deals.pages.dev/deal/steady/) |
 | <img src="https://www.google.com/s2/favicons?domain=apps.apple.com&sz=32" width="16" height="16" alt=""> [Oddball](https://apps.apple.com/app/id6839720335?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) |  | 33% OFF lifetime ($2.99 → $1.99) |  | Dec 31 | [details](https://bf26-deals.pages.dev/deal/oddball/) |
-| <img src="https://www.google.com/s2/favicons?domain=gridhound.app&sz=32" width="16" height="16" alt=""> [Grid Hound](https://gridhound.app/pricing/?utm_source=twf&utm_medium=deals&utm_campaign=holiday-2026) |  | 27% OFF one-time licence ($29 → $21.17) | `NEWYEAR27` | Jan 31 | [details](https://bf26-deals.pages.dev/deal/gridhound/) |
 | <img src="https://www.google.com/s2/favicons?domain=dropify.cloud&sz=32" width="16" height="16" alt=""> [Dropify](https://dropify.cloud/pricing?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) |  | $15 lifetime All Access (then $25) |  | Jan 15 | [details](https://bf26-deals.pages.dev/deal/dropify/) |
+| <img src="https://www.google.com/s2/favicons?domain=gridhound.app&sz=32" width="16" height="16" alt=""> [Grid Hound](https://gridhound.app/pricing/?utm_source=twf&utm_medium=deals&utm_campaign=holiday-2026) |  | only $9.99 one-time licence until January 31, then $29 |  | Jan 31 | [details](https://bf26-deals.pages.dev/deal/gridhound/) |
 | <img src="https://www.google.com/s2/favicons?domain=ismoke.pixelmatelabs.com&sz=32" width="16" height="16" alt=""> [iSmoke](https://ismoke.pixelmatelabs.com) |  | First year $49.99 (then $62.99/year) with code RBDISMOKE, entered in the app on the… | `RBDISMOKE` | Mar 31 | [details](https://bf26-deals.pages.dev/deal/ismoke/) |

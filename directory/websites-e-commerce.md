@@ -2,9 +2,9 @@
 
 [All categories](../README.md) · [Browse on the website](https://bf26-deals.pages.dev/c/websites-e-commerce/) · [Suggest a deal](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/new?template=deal.yml)
 
-**89 live deals**, 19 with promo codes. Biggest discounts first. Last built 2026-12-30.
+**88 live deals**, 18 with promo codes. Biggest discounts first. Last built 2026-12-31.
 
-- [Website Builders & No-Code](#website-builders--no-code) (20)
+- [Website Builders & No-Code](#website-builders--no-code) (19)
 - [WordPress Themes & Plugins](#wordpress-themes--plugins) (50)
 - [Forms & Surveys](#forms--surveys) (6)
 - [E-commerce & Payments](#e-commerce--payments) (12)
@@ -14,7 +14,6 @@
 
 | Product | What it is | Offer | Code | Ends | |
 |---|---|---|---|---|---|
-| <img src="https://www.google.com/s2/favicons?domain=dorik.com&sz=32" width="16" height="16" alt=""> [Dorik](https://dorik.com/) | No-code website builder with AI site generation. | 60% off | `BLACKFRIDAY2026` | Dec 30 | [details](https://bf26-deals.pages.dev/deal/dorik/) |
 | <img src="https://www.google.com/s2/favicons?domain=try.leadpages.com&sz=32" width="16" height="16" alt=""> [Leadpages](https://try.leadpages.com/iycxgq5f3u37-pricing) | Landing page and lead capture builder. | Up to 60% off annual plans |  |  | [details](https://bf26-deals.pages.dev/deal/leadpages/) |
 | <img src="https://www.google.com/s2/favicons?domain=sitely.app&sz=32" width="16" height="16" alt=""> [Sitely](https://sitely.app/blog/black-friday-2026.html) | Mac app for building websites without code. | What you get: 60% off Sitely. |  |  | [details](https://bf26-deals.pages.dev/deal/sitely/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.pixpa.com&sz=32" width="16" height="16" alt=""> [Pixpa](https://www.pixpa.com/?via=blfpixpa55) | No-code website builder for creatives with portfolios, blogs, stores and client galleries. | 55% off annual plans | `BLFPIXPA55` | Dec 31 | [details](https://bf26-deals.pages.dev/deal/pixpa/) |

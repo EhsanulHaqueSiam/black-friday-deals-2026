@@ -2,7 +2,7 @@
 
 [All categories](../README.md) · [Browse on the website](https://bf26-deals.pages.dev/c/ai-tools/) · [Suggest a deal](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/new?template=deal.yml)
 
-**76 live deals**, 26 with promo codes. Biggest discounts first. Last built 2026-12-30.
+**76 live deals**, 26 with promo codes. Biggest discounts first. Last built 2026-12-31.
 
 - [Chat & Assistants](#chat--assistants) (8)
 - [Writing & Content](#writing--content) (10)
@@ -22,7 +22,7 @@
 | <img src="https://www.google.com/s2/favicons?domain=1min.ai&sz=32" width="16" height="16" alt=""> [1minAI](https://1min.ai/) | Web platform with GPT, Gemini and other leading AI models in one place. | 86% off Advanced Business lifetime |  |  | [details](https://bf26-deals.pages.dev/deal/1minai/) |
 | <img src="https://www.google.com/s2/favicons?domain=nexos.ai&sz=32" width="16" height="16" alt=""> [nexos.ai](https://nexos.ai/) | Business AI workspace with access to many models under team controls. | 75% off annual plan |  |  | [details](https://bf26-deals.pages.dev/deal/nexos/) |
 | <img src="https://www.google.com/s2/favicons?domain=sintra.ai&sz=32" width="16" height="16" alt=""> [Sintra AI](https://sintra.ai/) | AI assistants for small business tasks like marketing and support. | 70% off 12-month plan |  |  | [details](https://bf26-deals.pages.dev/deal/sintraai/) |
-| <img src="https://www.google.com/s2/favicons?domain=outlier.host&sz=32" width="16" height="16" alt=""> [Outlier](https://outlier.host/pricing/?utm_source=github&utm_medium=deal-list&utm_campaign=holiday-2026) | Private local AI assistant for Apple silicon Macs. | One-time purchase $39 → $16.99 | `NEWYEAR27` | Jan 31 | [details](https://bf26-deals.pages.dev/deal/outlier/) |
+| <img src="https://www.google.com/s2/favicons?domain=outlier.host&sz=32" width="16" height="16" alt=""> [Outlier](https://outlier.host/pricing/?utm_source=github&utm_medium=deal-list&utm_campaign=holiday-2026) | Private local AI assistant for Apple silicon Macs. | One-time purchase $39 → $16.99 | `HOLIDAY` | Dec 31 | [details](https://bf26-deals.pages.dev/deal/outlier/) |
 | <img src="https://www.google.com/s2/favicons?domain=unlimitedai.tools&sz=32" width="16" height="16" alt=""> [UnlimitedAI](https://unlimitedai.tools/) | AI chat platform with access to multiple models. | 25% off UnlimitedAI on annual plans with code BLACKFRIDAY26. | `BLACKFRIDAY26` |  | [details](https://bf26-deals.pages.dev/deal/unlimitedai/) |
 | <img src="https://www.google.com/s2/favicons?domain=carry.md&sz=32" width="16" height="16" alt=""> [Carry](https://carry.md/#pricing) | Browser extension that saves ChatGPT, Claude and Gemini chats as Markdown files. | Lifetime license $79 → $59 | `BLACKFRIDAY20` |  | [details](https://bf26-deals.pages.dev/deal/carry/) |
 | <img src="https://www.google.com/s2/favicons?domain=getoffgridai.co&sz=32" width="16" height="16" alt=""> [Off Grid AI Pro](https://getoffgridai.co/pro/) | Private on-device AI for meeting notes, dictation, writing and chat. | Lifetime license $119 $34.99 | `CHRISTMAS` | Jan 2 | [details](https://bf26-deals.pages.dev/deal/offgridaipro/) |
