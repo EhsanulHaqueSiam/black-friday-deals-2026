@@ -2,14 +2,13 @@
 
 [All categories](../README.md) · [Browse on the website](https://bf26-deals.pages.dev/c/design/) · [Suggest a deal](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/new?template=deal.yml)
 
-**51 live deals**, 19 with promo codes. Biggest discounts first. Last built 2026-12-31.
+**48 live deals**, 18 with promo codes. Biggest discounts first. Last built 2027-01-01.
 
 - [UI Kits & Templates](#ui-kits--templates) (11)
 - [Icons, Fonts & Illustrations](#icons-fonts--illustrations) (3)
-- [Design & Prototyping Tools](#design--prototyping-tools) (19)
-- [Mockups & Screenshots](#mockups--screenshots) (1)
+- [Design & Prototyping Tools](#design--prototyping-tools) (18)
 - [Stock Photos, Video & Music](#stock-photos-video--music) (14)
-- [More](#more) (3)
+- [More](#more) (2)
 
 ## UI Kits & Templates
 
@@ -56,14 +55,7 @@
 | <img src="https://www.google.com/s2/favicons?domain=ps.miro-affiliate.com&sz=32" width="16" height="16" alt=""> [Miro](https://ps.miro-affiliate.com/deals) | Online whiteboard for team collaboration and diagrams. | 20% off annual business plans | `1AK2D5IC` `WELCOME20` |  | [details](https://bf26-deals.pages.dev/deal/miro/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.escapemotions.com&sz=32" width="16" height="16" alt=""> [Rebelle](https://www.escapemotions.com/) | Escape Motions painting apps: Rebelle, Flame Painter, Amberlight and Inspirit. | **Soon.** 20% off digital painting software |  |  | [details](https://bf26-deals.pages.dev/deal/rebelle/) |
 | <img src="https://www.google.com/s2/favicons?domain=affinity.serif.com&sz=32" width="16" height="16" alt=""> [Affinity Suite V2](https://affinity.serif.com/) | Serif's design, photo editing and publishing apps, now free under Canva. | Now free, AI features need a paid plan |  |  | [details](https://bf26-deals.pages.dev/deal/affinitysuitev2/) |
-| <img src="https://www.google.com/s2/favicons?domain=www.foxrenderfarm.com&sz=32" width="16" height="16" alt=""> [Fox Renderfarm](https://www.foxrenderfarm.com/) | Cloud render farm for 3D and VFX projects. | 50% extra GPU rendering coupons or 100% extra CPU coupons |  | Dec 31 | [details](https://bf26-deals.pages.dev/deal/foxrenderfarm/) |
 | <img src="https://www.google.com/s2/favicons?domain=truegrowth777.gumroad.com&sz=32" width="16" height="16" alt=""> [Swiss Grid System](https://truegrowth777.gumroad.com/l/swissdesignplugin) | 91 grid presets for Illustrator and InDesign. | $3 on Gumroad |  |  | [details](https://bf26-deals.pages.dev/deal/swissgridsystem/) |
-
-## Mockups & Screenshots
-
-| Product | What it is | Offer | Code | Ends | |
-|---|---|---|---|---|---|
-| <img src="https://www.google.com/s2/favicons?domain=giglabo.com&sz=32" width="16" height="16" alt=""> [Heretic Lazy Shot](https://giglabo.com/heretic/applications/heretic-lazy-shot?utm_source=mrs-black-friday-deals#pricing) | Screenshot tool with annotation, beautifying and an MCP server for AI agents. | 30% off every lifetime license: 1 device €14.99 → €10.49, 3 devices €29.99 → €20.99 | `BF2026` | Dec 31 | [details](https://bf26-deals.pages.dev/deal/hereticlazyshot/) |
 
 ## Stock Photos, Video & Music
 
@@ -88,6 +80,5 @@
 
 | Product | What it is | Offer | Code | Ends | |
 |---|---|---|---|---|---|
-| <img src="https://www.google.com/s2/favicons?domain=ssych.com&sz=32" width="16" height="16" alt=""> [ssych](https://ssych.com/library/pricing?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=christmas2026) |  | 40% OFF lifetime ($239 → $143.40) |  | Dec 31 | [details](https://bf26-deals.pages.dev/deal/ssych/) |
 | <img src="https://www.google.com/s2/favicons?domain=video2docs.com&sz=32" width="16" height="16" alt=""> [video2docs](https://video2docs.com/?utm_source=dev.express&utm_medium=github&utm_campaign=black-friday-2026) |  | 30% off | `BLACKFRIDAY30` |  | [details](https://bf26-deals.pages.dev/deal/video2docs/) |
 | <img src="https://www.google.com/s2/favicons?domain=spriteai.io&sz=32" width="16" height="16" alt=""> [SpriteAI.io](https://spriteai.io/christmas-sale) |  | 15% OFF the first year of annual plans |  | Jan 6 | [details](https://bf26-deals.pages.dev/deal/spriteai/) |

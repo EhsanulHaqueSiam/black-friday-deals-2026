@@ -2,14 +2,14 @@
 
 [All categories](../README.md) · [Browse on the website](https://bf26-deals.pages.dev/c/learning/) · [Suggest a deal](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/new?template=deal.yml)
 
-**129 live deals**, 49 with promo codes. Biggest discounts first. Last built 2026-12-31.
+**128 live deals**, 48 with promo codes. Biggest discounts first. Last built 2027-01-01.
 
 - [Online Course Platforms](#online-course-platforms) (32)
 - [Programming & Tech](#programming--tech) (32)
 - [Cybersecurity Certs & Training](#cybersecurity-certs--training) (27)
 - [Cloud & DevOps Certs](#cloud--devops-certs) (6)
 - [Languages](#languages) (5)
-- [Books & Ebooks](#books--ebooks) (20)
+- [Books & Ebooks](#books--ebooks) (19)
 - [Communities & Newsletters](#communities--newsletters) (7)
 
 ## Online Course Platforms
@@ -143,7 +143,6 @@
 
 | Product | What it is | Offer | Code | Ends | |
 |---|---|---|---|---|---|
-| <img src="https://www.google.com/s2/favicons?domain=getyourfirstclient.freelancerpath.com&sz=32" width="16" height="16" alt=""> [Get Your First Client](https://getyourfirstclient.freelancerpath.com/?ref=Awesome-Black-Friday-Cyber-Monday-deals&utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) | Guide and Notion templates for landing your first freelance client. | 50% off, $49.99 → $24.99 | `BLACK` | Dec 31 | [details](https://bf26-deals.pages.dev/deal/getyourfirstclient/) |
 | <img src="https://www.google.com/s2/favicons?domain=helion.pl&sz=32" width="16" height="16" alt=""> [Helion](https://helion.pl/promocja/2za1/35) | Polish publisher of tech books and ebooks. | 2 for 1 on books or 50% off ebooks | `2za1` |  | [details](https://bf26-deals.pages.dev/deal/helion/) |
 | <img src="https://www.google.com/s2/favicons?domain=javinpaul.gumroad.com&sz=32" width="16" height="16" alt=""> [Java Interview Bundle](https://javinpaul.gumroad.com/l/sowpfg) | Bundle of Java interview prep guides. | 50% off |  |  | [details](https://bf26-deals.pages.dev/deal/javainterviewbundle/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.packtpub.com&sz=32" width="16" height="16" alt=""> [Packt Publishing](https://www.packtpub.com/) | Library of 7,500+ tech ebooks and video courses. | 50% off eBooks | `CIPHERS50` |  | [details](https://bf26-deals.pages.dev/deal/packtpublishing/) |

@@ -2,14 +2,14 @@
 
 [All categories](../README.md) · [Browse on the website](https://bf26-deals.pages.dev/c/hardware-electronics/) · [Suggest a deal](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/new?template=deal.yml)
 
-**469 live deals**, 36 with promo codes. Biggest discounts first. Last built 2026-12-31.
+**468 live deals**, 36 with promo codes. Biggest discounts first. Last built 2027-01-01.
 
 - [Phones, Tablets & Computers](#phones-tablets--computers) (91)
 - [Audio](#audio) (43)
 - [Smart Home](#smart-home) (58)
 - [Accessories & Peripherals](#accessories--peripherals) (211)
 - [Cameras & Drones](#cameras--drones) (21)
-- [Retailer Sales](#retailer-sales) (45)
+- [Retailer Sales](#retailer-sales) (44)
 
 ## Phones, Tablets & Computers
 
@@ -494,7 +494,6 @@
 | <img src="https://www.google.com/s2/favicons?domain=www.zennioptical.com&sz=32" width="16" height="16" alt=""> [Zenni Black Friday](https://www.zennioptical.com/) | Online retailer of affordable prescription glasses. | Up to 30% off your order with code BFS. | `BFS` |  | [details](https://bf26-deals.pages.dev/deal/zenniblackfriday/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.demellierlondon.com&sz=32" width="16" height="16" alt=""> [DeMellier Black Friday](https://www.demellierlondon.com/) | London leather handbag brand. | 20% off bags, incl. the Stockholm, with code BF20. | `BF20` |  | [details](https://bf26-deals.pages.dev/deal/demellierblackfriday/) |
 | <img src="https://www.google.com/s2/favicons?domain=www2.hm.com&sz=32" width="16" height="16" alt=""> [H&M India Black Friday](https://www2.hm.com/en_in/seasonal/black-friday.html) | Fashion retailer for clothing and accessories in India. | Flat 20% off everything online in the Black Friday event |  |  | [details](https://bf26-deals.pages.dev/deal/hmindiablackfriday/) |
-| <img src="https://www.google.com/s2/favicons?domain=www.hackcloth.com&sz=32" width="16" height="16" alt=""> [HackCloth](https://www.hackcloth.com/) | Hacker-themed apparel and merch. | Free shipping + Buy 2 get 20% off storewide |  | Dec 31 | [details](https://bf26-deals.pages.dev/deal/hackcloth/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.amazon.in&sz=32" width="16" height="16" alt=""> [Amazon.in Black Friday Sale](https://www.amazon.in/blackfriday) | Indian online store for electronics, home, fashion and beauty. | Amazon India Black Friday Sale from Nov 27 on phones, electronics, home, fashion and… |  |  | [details](https://bf26-deals.pages.dev/deal/amazoninblackfridaysale/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.asus.com&sz=32" width="16" height="16" alt=""> [ASUS India Black Friday](https://www.asus.com/in/deals/asus-blackfriday-sale/) | ASUS India online store for Vivobook, Zenbook, TUF and ROG laptops. | Black Friday offers on Vivobook, Zenbook, TUF and ROG laptops at the ASUS India store. |  |  | [details](https://bf26-deals.pages.dev/deal/asusindiablackfriday/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.dell.com&sz=32" width="16" height="16" alt=""> [Dell India Black Friday](https://www.dell.com/en-in/shop/deals/lp/black-friday-laptop-computer-deals) | Dell India online store for laptops, desktops and accessories. | Black Friday Sale on Dell laptops, desktops and accessories at Dell India, with free… |  |  | [details](https://bf26-deals.pages.dev/deal/dellindiablackfriday/) |

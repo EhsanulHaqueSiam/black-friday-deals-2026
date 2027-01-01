@@ -2,12 +2,11 @@
 
 [All categories](../README.md) · [Browse on the website](https://bf26-deals.pages.dev/c/hosting-cloud/) · [Suggest a deal](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/new?template=deal.yml)
 
-**96 live deals**, 33 with promo codes. Biggest discounts first. Last built 2026-12-31.
+**94 live deals**, 32 with promo codes. Biggest discounts first. Last built 2027-01-01.
 
-- [Domains](#domains) (8)
+- [Domains](#domains) (7)
 - [Web & WordPress Hosting](#web--wordpress-hosting) (25)
 - [VPS & Cloud Servers](#vps--cloud-servers) (55)
-- [Databases](#databases) (1)
 - [Cloud Storage & Backup](#cloud-storage--backup) (6)
 - [Email Hosting](#email-hosting) (1)
 
@@ -16,7 +15,6 @@
 | Product | What it is | Offer | Code | Ends | |
 |---|---|---|---|---|---|
 | <img src="https://www.google.com/s2/favicons?domain=creatednames.com&sz=32" width="16" height="16" alt=""> [CreatedNames](https://CreatedNames.com) | Marketplace of premium brandable domain names. | 25% off premium domains |  |  | [details](https://bf26-deals.pages.dev/deal/creatednames/) |
-| <img src="https://www.google.com/s2/favicons?domain=sudos.com&sz=32" width="16" height="16" alt=""> [Sudos](https://sudos.com/pricing) | Domain portfolio management tool. | 25% off |  | Dec 31 | [details](https://bf26-deals.pages.dev/deal/sudos/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.godaddy.com&sz=32" width="16" height="16" alt=""> [GoDaddy .io domains](https://www.godaddy.com/domains/discount-domain-club) | .io domain name registration from GoDaddy. | $12.99 first year (was $59.99) |  |  | [details](https://bf26-deals.pages.dev/deal/godaddyiodomains/) |
 | <img src="https://www.google.com/s2/favicons?domain=customer.l53.net&sz=32" width="16" height="16" alt=""> [L53 .ggff.net domain](https://customer.l53.net/news/black-friday-special-offer-2026-get-a-free-domain-for-up-to-2-years) | Free .ggff.net domain registration from L53. | Free .ggff.net domain for up to 2 years | `kxu26bf8k2y` |  | [details](https://bf26-deals.pages.dev/deal/l53ggffnetdomain/) |
 | <img src="https://www.google.com/s2/favicons?domain=nicenic.com&sz=32" width="16" height="16" alt=""> [NiceNIC](https://nicenic.com/news/Black-Friday-2026-Get-VIP-COM-at-12-99-Without-the-1-500-Upfront-Deposit-42655) | Domain registrar. | VIP .com $12.99, .net rebate up to $3/domain |  |  | [details](https://bf26-deals.pages.dev/deal/nicenic/) |
@@ -113,12 +111,6 @@
 | <img src="https://www.google.com/s2/favicons?domain=lowendtalk.com&sz=32" width="16" height="16" alt=""> [TNAHosting](https://lowendtalk.com/discussion/comment/4983826/#Comment_4983826) | Storage VPS hosting with large disks. | Price: $69/year | `BF26FLASH8TB` |  | [details](https://bf26-deals.pages.dev/deal/tnahosting/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.vultr.com&sz=32" width="16" height="16" alt=""> [Vultr](https://www.vultr.com/?ref=9934693-9J) | Cloud servers, GPUs and managed databases. | $300 credit for 30 days, new customers |  |  | [details](https://bf26-deals.pages.dev/deal/vultr/) |
 | <img src="https://www.google.com/s2/favicons?domain=zgocloud.com&sz=32" width="16" height="16" alt=""> [ZgoCloud](https://zgocloud.com/) | Budget VPS hosting billed yearly. | VPS from $12.90/year |  |  | [details](https://bf26-deals.pages.dev/deal/zgocloud/) |
-
-## Databases
-
-| Product | What it is | Offer | Code | Ends | |
-|---|---|---|---|---|---|
-| <img src="https://www.google.com/s2/favicons?domain=apexhostmate.com&sz=32" width="16" height="16" alt=""> [APEX HostMate](https://apexhostmate.com/deals/year-end-sale?utm_source=awesome-bfcm&utm_medium=deal-list&utm_campaign=bf2026) | Managed Oracle APEX hosting with database and ORDS. | Up to 37.5% OFF the first term for new orders (AHM-256M, Germany): 6 months $62 $55.47… | `YEAREND15` `YEAREND30` `YEAREND50` | Dec 31 | [details](https://bf26-deals.pages.dev/deal/apexhostmate/) |
 
 ## Cloud Storage & Backup
 

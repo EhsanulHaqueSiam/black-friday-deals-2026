@@ -2,10 +2,10 @@
 
 [All categories](../README.md) · [Browse on the website](https://bf26-deals.pages.dev/c/entertainment/) · [Suggest a deal](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/new?template=deal.yml)
 
-**43 live deals**, 9 with promo codes. Biggest discounts first. Last built 2026-12-31.
+**42 live deals**, 9 with promo codes. Biggest discounts first. Last built 2027-01-01.
 
 - [Streaming Video](#streaming-video) (18)
-- [Music](#music) (8)
+- [Music](#music) (7)
 - [Audiobooks & Reading](#audiobooks--reading) (3)
 - [News & Magazines](#news--magazines) (14)
 
@@ -42,7 +42,6 @@
 | <img src="https://www.google.com/s2/favicons?domain=radiopromo.io&sz=32" width="16" height="16" alt=""> [RadioPromo.io](https://RadioPromo.io) | Finds radio stations playing music like yours to pitch. | 50% off your first month or year | `BLACKFRIDAY50` |  | [details](https://bf26-deals.pages.dev/deal/radiopromo/) |
 | <img src="https://www.google.com/s2/favicons?domain=apps.apple.com&sz=32" width="16" height="16" alt=""> [Soro for Sonos iOS app](https://apps.apple.com/us/app/soro-for-sonos/id1550457805) | Sonos controller app for iPhone with Shortcuts and Apple Music support. | 50% off |  |  | [details](https://bf26-deals.pages.dev/deal/soroforsonosiosapp/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.amazon.com&sz=32" width="16" height="16" alt=""> [Amazon Music Unlimited three months free](https://www.amazon.com/music/unlimited) | Music streaming service from Amazon. | 3 months free for eligible new subscribers, then $11.99/mo for Prime members or… |  | Jan 11 | [details](https://bf26-deals.pages.dev/deal/amazonmusicunlimitedthreemonthsfree/) |
-| <img src="https://www.google.com/s2/favicons?domain=www.spotify.com&sz=32" width="16" height="16" alt=""> [Spotify Premium](https://www.spotify.com/us/premium/) | Music and podcast streaming with ad-free and offline listening. | 3 months of Premium free, then $12.99/mo |  | Dec 31 | [details](https://bf26-deals.pages.dev/deal/spotifypremium/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.verci.xyz&sz=32" width="16" height="16" alt=""> [Verci](https://www.verci.xyz/) | Shows word-by-word synced lyrics on the Mac lock screen or Windows desktop. | $12.99 → $9.99 |  |  | [details](https://bf26-deals.pages.dev/deal/verci/) |
 
 ## Audiobooks & Reading

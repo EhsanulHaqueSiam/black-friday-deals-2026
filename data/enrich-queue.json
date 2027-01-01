@@ -16,14 +16,6 @@
   "deal": "30% OFF yearly plans (Yearly toggle on the pricing page), no code needed · 2027-01-01"
  },
  {
-  "id": "blackout",
-  "name": "Blackout",
-  "url": "https://blackoutapp.io/",
-  "section": "MacOS Apps > Menu Bar & More",
-  "about": "Turn off your MacBook's built-in screen with the lid open and work on your external monitor, while the keyboard, trackpad, Touch ID and camera stay in reach. Menu bar app that switches automatically when a monitor connects. macOS 15 or later, Apple silicon and Intel. One-time purchase.",
-  "deal": "40% OFF the lifetime licence ($9 → $5.40, one-time purchase) with code CHRISTMAS40, applied from this checkout link. Unlimited Macs, free 7-day trial. · 2026-12-31"
- },
- {
   "id": "builditomi",
   "name": "BuildItOmi",
   "url": "https://builditomi.com/2027?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026",
@@ -46,14 +38,6 @@
   "section": "✅ Productivity, Notes & Focus > ",
   "about": "Paste a video link and it files a Markdown note in a folder you choose, from the video's own captions or a summary on your own AI key",
   "deal": "50% OFF one-time licence key from clipverb.app · code NY50 at checkout · 🟢 Dec 1, 2026 - Jan 10, 2027"
- },
- {
-  "id": "crumb",
-  "name": "Crumb",
-  "url": "https://apps.apple.com/app/id6839725225?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026",
-  "section": "📱 Lifestyle, Health & Travel > ",
-  "about": "Recipe keeper for iPhone that saves recipes from websites, photos or text and shows them one step at a time while you cook",
-  "deal": "60% OFF lifetime ($4.99 → $1.99) · no code needed (US prices) · 🟢 Dec 24, 2026 - Dec 31, 2026"
  },
  {
   "id": "daylanes",
@@ -80,28 +64,12 @@
   "deal": "$15 lifetime All Access (then $25) · auto-applied, no code · 🟢 Dec 22, 2026 - Jan 15, 2027"
  },
  {
-  "id": "duodeck",
-  "name": "Duo Deck",
-  "url": "https://apps.apple.com/app/id6839725494?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026",
-  "section": "📱 Lifestyle, Health & Travel > ",
-  "about": "Question cards for couples on one iPhone, with would-you-rather pairs and a \"Know me\" quiz",
-  "deal": "50% OFF lifetime ($3.99 → $1.99) · no code needed (US prices) · 🟢 Dec 24, 2026 - Dec 31, 2026"
- },
- {
   "id": "gridhound",
   "name": "Grid Hound",
   "url": "https://gridhound.app/pricing/?utm_source=twf&utm_medium=deals&utm_campaign=holiday-2026",
   "section": "📱 Lifestyle, Health & Travel > ",
   "about": "Plans MGRS land-navigation lanes on Mac or Windows, with true-scale USGS prints on Mac · free to start",
   "deal": "only $9.99 one-time licence until January 31, then $29 · no code needed · 🟢 Dec 25, 2026 - Jan 31, 2027"
- },
- {
-  "id": "headroomformac",
-  "name": "Headroom for Mac",
-  "url": "https://headroomapp.shop",
-  "section": "MacOS Apps > Menu Bar & More",
-  "about": "Shows what fills your disk, what slows your Mac and what starts without asking, and fixes only what you tick: cleaner, byte-exact duplicate finder, disk space map, speed and battery history, security check, startup items and app permissions. Free download and scan. Apple Silicon, macOS 14 or later.",
-  "deal": "30% OFF Christmas sale, one-time purchase ($19 → $13.30), no code needed, up to 3 Macs. · 2026-12-31"
  },
  {
   "id": "image2ai",
@@ -118,22 +86,6 @@
   "section": "iOS Apps > Health & Fitness",
   "about": "A quit plan that adapts to your good days and bad days: cut down a little at a time (taper) or quit at once on a day you choose (cold turkey). Counts down to your next cigarette; a slip is logged, not punished. iPhone, Apple Watch and Android.",
   "deal": "First year $49.99 (then $62.99/year) with code RBDISMOKE, entered in the app on the plans screen. New subscribers. · 2027-03-31"
- },
- {
-  "id": "lailens",
-  "name": "LaiLens",
-  "url": "https://apps.apple.com/us/app/dual-camera-multicam-lailens/id6791878094",
-  "section": "iOS Apps > Photos & Videos",
-  "about": "iPhone dual-camera app that records your reaction and the scene in front of you at the same time. Free to download.",
-  "deal": "95% OFF Lifetime Pro $59.99 → $2.99 with code LAILENSPRO. Redeem in app: open the paywall and tap Redeem Code. · 2026-12-31"
- },
- {
-  "id": "leafyapp",
-  "name": "LeafyApp",
-  "url": "https://getleafyapp.com/?ref=twf-deals&utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026",
-  "section": "💻 Mac & Desktop Utilities > ",
-  "about": "Mac app that explains any word on your screen in the sentence it's in, even in a PDF or a video",
-  "deal": "83% OFF first year of Pro ($59.99 → $9.99), or first month $6.99 → $1.50 · auto-applied, no code · 🟢 Dec 22, 2026 - Dec 31, 2026"
  },
  {
   "id": "loupekit",
@@ -160,60 +112,12 @@
   "deal": "33% OFF Pro yearly ($29.99 → $19.99) · auto-applied, no code · 🟢 Dec 6, 2026 - Jan 3, 2027"
  },
  {
-  "id": "mightybench",
-  "name": "MightyBench",
-  "url": "https://mightybench.com",
-  "section": "MacOS Apps > Productivity",
-  "about": "105 private tools for Mac in one app: convert, compress and edit PDFs, images, video and audio, plus screen capture, OCR and developer tools. Everything runs on your Mac. One-time purchase.",
-  "deal": "25% OFF every plan with code HOLIDAY25, applied automatically at checkout: 1 Mac $19 $14.25, 3 Macs $29 $21.75, 5 Macs $39 $29.25, team plans too · 2026-12-31"
- },
- {
-  "id": "mopup",
-  "name": "Mopup",
-  "url": "https://mopup.online/?ref=blackfriday-awesome",
-  "section": "👨‍💻 Developer Tools > 💻 Developer macOS Apps",
-  "about": "Mac cleaner that knows developer leftovers: build caches, old node_modules, merged git worktrees, Docker data and dev servers coding agents left running. Also caches, duplicates and old apps. Free to scan.",
-  "deal": "50% OFF lifetime: $19.99 $9.99 one-time for every Mac you own, code HOLIDAY2026 applied automatically at checkout. Black Friday and holiday sale, until Dec 31, 2026"
- },
- {
-  "id": "northglow",
-  "name": "Northglow",
-  "url": "https://apps.apple.com/app/id6839725699?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026",
-  "section": "📱 Lifestyle, Health & Travel > ",
-  "about": "Aurora forecast for iPhone that combines aurora chance, cloud and darkness into one score for where you are",
-  "deal": "60% OFF lifetime ($4.99 → $1.99) · no code needed (US prices) · 🟢 Dec 24, 2026 - Dec 31, 2026"
- },
- {
-  "id": "oddball",
-  "name": "Oddball",
-  "url": "https://apps.apple.com/app/id6839720335?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026",
-  "section": "📱 Lifestyle, Health & Travel > ",
-  "about": "Imposter word game for 3 to 20 people passing one iPhone, offline and without ads",
-  "deal": "33% OFF lifetime ($2.99 → $1.99) · no code needed (US prices) · 🟢 Dec 24, 2026 - Dec 31, 2026"
- },
- {
-  "id": "ofox",
-  "name": "Ofox",
-  "url": "https://ofox.ai/promo/gpt-api-december-2026",
-  "section": "Developer Tools > APIs, Tools & SaaS",
-  "about": "Call GPT and Gemini models through one OpenAI-compatible API.",
-  "deal": "15% off eligible rates on 29 GPT models and text input/output for Gemini 4 Hydrogen and Argon. GPT-6.2 Sol text output drops from $10 to $8.50 per million tokens. · 2026-12-31"
- },
- {
   "id": "onbiomplus",
   "name": "Onbiom Plus",
   "url": "https://onbiom.com/pricing?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026",
   "section": "🔍 SEO & AI Search Visibility > ",
   "about": "Turn website search and AI visibility findings into a client proposal PDF",
   "deal": "100% OFF the first month of monthly Plus (then $19/mo) · code STUDIO100 · new customers, first 20 redemptions, card required · 🟢 Dec 30, 2026 - Jan 12, 2027"
- },
- {
-  "id": "pepehost",
-  "name": "PepeHost",
-  "url": "https://pepehost.eu/en/?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026",
-  "section": "🧑‍💻 Developer Tools > ",
-  "about": "Minecraft server hosting from Poland with weekly billing from €0.99 and a free 7-day test server",
-  "deal": "10% extra balance on top-ups · code PEPEHOST10 · 🟢 Dec 19, 2026 - Dec 31, 2026"
  },
  {
   "id": "scrabby",
@@ -232,36 +136,12 @@
   "deal": "30% OFF your first month or first year on any paid plan (from $2.10/mo) with code GITHUB30 (applied automatically via link). · 2027-01-31"
  },
  {
-  "id": "skylight",
-  "name": "Skylight: Your Weather",
-  "url": "https://apps.apple.com/us/app/skylight-your-weather/id6769922192",
-  "section": "iOS Apps > Other",
-  "about": "Weather app for iPhone, iPad and Apple Watch with next-hour rain, a 10-day outlook and live radar that labels observed and forecast frames.",
-  "deal": "50% OFF Skylight Ultra (one-time in-app purchase, no subscription), no code needed. · 2026-12-31"
- },
- {
   "id": "spriteai",
   "name": "SpriteAI.io",
   "url": "https://spriteai.io/christmas-sale",
   "section": "🎨 UI Kits, Icons & Design Assets > ",
   "about": "Create matching game sprites, icons and interface art for 2D games",
   "deal": "15% OFF the first year of annual plans · plus a $19 Holiday Pack (800 non-expiring credits) · auto-applied · 🟢 Dec 22, 2026 - Jan 6, 2027"
- },
- {
-  "id": "squatpulse",
-  "name": "SquatPulse",
-  "url": "https://apps.apple.com/us/app/squatpulse-squat-counter/id6805304192",
-  "section": "iOS Apps > Health & Fitness",
-  "about": "iPhone squat counter that counts reps automatically with the phone in your pocket or on camera. Free to download.",
-  "deal": "80% OFF Lifetime Pro $9.99 → $1.99 with code GOODREVIEW. Redeem via the gift button at the top-right of the paywall, or in the App Store. · 2026-12-31"
- },
- {
-  "id": "ssych",
-  "name": "ssych",
-  "url": "https://ssych.com/library/pricing?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=christmas2026",
-  "section": "🎨 UI Kits, Icons & Design Assets > ",
-  "about": "React and shadcn/ui components for trading, fintech and dashboard screens: 110 free, 28 Pro and 15 full screens",
-  "deal": "40% OFF lifetime ($239 → $143.40) · no code needed · 🟢 Dec 25, 2026 - Dec 31, 2026"
  },
  {
   "id": "steady",
@@ -280,22 +160,6 @@
   "deal": "60% off · Code BLACKFRIDAY2026. Tailwind CSS page sections in HTML and React, sold as a yearly or one-time plan"
  },
  {
-  "id": "taskadegenesis",
-  "name": "Taskade Genesis",
-  "url": "https://www.taskade.com/pricing",
-  "section": "🤖 AI Tools > ✨ Other AI tools",
-  "about": "Describe a CRM, client portal, or booking page in plain words. Taskade builds and hosts the app.",
-  "deal": "30% OFF the first payment for new subscribers with code CYBER at checkout. Yearly Starter, Pro, Business, and Max qualify (e.g. Pro $120 $84 for the first year). The $70 minimum also allows Max monthly; monthly Starter, Pro, and Business, E"
- },
- {
-  "id": "tidymac",
-  "name": "Tidy Mac",
-  "url": "https://tidymac.space/pricing/?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=xmas2026",
-  "section": "🧹 Disk, Files & Backup > ",
-  "about": "Mac storage cleaner that splits System Data into named parts, maps every folder and sends deletes to the Trash with Undo · free to download and scan",
-  "deal": "66% OFF one-time licence for 2 Macs ($29 → $9.99) · code SANTA (auto-applied) · first 20 buyers · 🟢 Dec 9, 2026 - Dec 31, 2026"
- },
- {
   "id": "transcriptsocial",
   "name": "TranscriptSocial",
   "url": "https://transcriptsocial.io/pricing?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026",
@@ -310,22 +174,6 @@
   "section": "👨‍💻 Developer Tools > 💻 Tools & Services",
   "about": "YouTube transcripts for people, apps and AI agents: a free transcript tool, a bulk downloader for whole channels and playlists, a transcript API, and an MCP server for Claude, ChatGPT and Cursor. 150+ languages, with AI transcription for videos without captions.",
   "deal": "20% OFF all plans (first 3 months) and all one-time credit packs with code BF2026: Starter $9 $7.20/mo (4,000 transcripts), 5,000-credit pack $19 $15.20, 20,000-credit pack $45 $36. Until Jan 5, 2027"
- },
- {
-  "id": "tritake",
-  "name": "TriTake",
-  "url": "https://apps.apple.com/us/app/tritake-vlog-teleprompter/id6837666594",
-  "section": "iOS Apps > Photos & Videos",
-  "about": "iPhone vlog camera that records vertical, wide and square video in one take, with a teleprompter. Free to download.",
-  "deal": "93% OFF Lifetime Pro $39.99 → $2.99 with code TRITAKEPROLIFETIME. Redeem in app via the paywall Redeem Code button. · 2026-12-31"
- },
- {
-  "id": "truckersheetworks",
-  "name": "TruckerSheetWorks",
-  "url": "https://truckersheetworks.gumroad.com/l/lquvha?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026",
-  "section": "💼 Business & Operations > ",
-  "about": "Spreadsheet bundle for truck owner-operators: load profit calculator, cost-per-mile tracker and IFTA fuel tax tracker for Excel and Google Sheets",
-  "deal": "20% OFF the Owner-Operator Complete Toolkit ($59 → $47.20) · code DECEMBER20 · 🟢 Dec 1, 2026 - Dec 31, 2026"
  },
  {
   "id": "unmiss",
@@ -358,13 +206,5 @@
   "section": "Software & SaaS: Mac & Desktop Apps, Utilities, Black Friday & Cyber Monday 2026 Deals > ",
   "about": "",
   "deal": "50% off · Code BFCM2026. PDF viewer component for Vue apps, with an optional annotation plug-in. Perpetual license"
- },
- {
-  "id": "webcull",
-  "name": "WebCull",
-  "url": "https://webcull.com/offers",
-  "section": "Productivity > Other",
-  "about": "Organize research links in folders, search saved page content and share a Collection by URL.",
-  "deal": "50% OFF Lifetime Premium ($299 to $149) or 5 years ($150 to $75). One payment, for yourself or as a gift. · 2026-12-31"
  }
 ]

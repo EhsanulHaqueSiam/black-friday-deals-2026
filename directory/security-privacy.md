@@ -2,11 +2,11 @@
 
 [All categories](../README.md) · [Browse on the website](https://bf26-deals.pages.dev/c/security-privacy/) · [Suggest a deal](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/new?template=deal.yml)
 
-**46 live deals**, 7 with promo codes. Biggest discounts first. Last built 2026-12-31.
+**45 live deals**, 6 with promo codes. Biggest discounts first. Last built 2027-01-01.
 
 - [VPN](#vpn) (17)
 - [Password Managers](#password-managers) (3)
-- [Antivirus & Security Suites](#antivirus--security-suites) (15)
+- [Antivirus & Security Suites](#antivirus--security-suites) (14)
 - [Privacy & Data Removal](#privacy--data-removal) (7)
 - [Secure Email & Storage](#secure-email--storage) (4)
 
@@ -55,7 +55,6 @@
 | <img src="https://www.google.com/s2/favicons?domain=www.eset.com&sz=32" width="16" height="16" alt=""> [ESET](https://www.eset.com/us/home/) | Antivirus and internet security for home devices. | 50% off home security plans |  |  | [details](https://bf26-deals.pages.dev/deal/eset/) |
 | <img src="https://www.google.com/s2/favicons?domain=offer.intego.com&sz=32" width="16" height="16" alt=""> [Intego ONE Mac security suite](https://offer.intego.com/MacGMPBBF_g2biyw6xv) | Mac antivirus, firewall and privacy suite. | About 50% off, €66 for 2 years |  |  | [details](https://bf26-deals.pages.dev/deal/integoonemacsecuritysuite/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.malwarebytes.com&sz=32" width="16" height="16" alt=""> [Malwarebytes](https://www.malwarebytes.com/) | Anti-malware and device protection. | Up to 50% off Premium and Ultimate plans |  |  | [details](https://bf26-deals.pages.dev/deal/malwarebytes/) |
-| <img src="https://www.google.com/s2/favicons?domain=www.vulnsy.com&sz=32" width="16" height="16" alt=""> [Vulnsy](https://www.vulnsy.com/) | Vulnerability scanning and security testing platform. | 50% off Pro for 6 months | `BLACKFRIDAY` | Dec 31 | [details](https://bf26-deals.pages.dev/deal/vulnsy/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.exploitpack.com&sz=32" width="16" height="16" alt=""> [Exploit Pack](https://www.exploitpack.com/products/exploit-pack) | Exploit development and penetration testing framework with 46,000+ exploits. | 20% off plus lifetime upgrade, €1,200 → €960 | `LIFETIME` |  | [details](https://bf26-deals.pages.dev/deal/exploitpack/) |
 | <img src="https://www.google.com/s2/favicons?domain=x.com&sz=32" width="16" height="16" alt=""> [Alias Robotics CSI PRO](https://x.com/AliasRobotics) | Cybersecurity AI for security testing. | Monthly 350 → 199 EUR first month | `BLACKFRIDAY` `BLACKYEAR` |  | [details](https://bf26-deals.pages.dev/deal/aliasroboticscsipro/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.malwarebytes.com&sz=32" width="16" height="16" alt=""> [Malwarebytes Black Friday](https://www.malwarebytes.com/black-friday) | Antivirus and malware protection with an optional VPN. | Standard for $29.99 (3 devices) or Plus with VPN for $39.99 for the first year. ($29.99) |  |  | [details](https://bf26-deals.pages.dev/deal/malwarebytesblackfriday/) |
