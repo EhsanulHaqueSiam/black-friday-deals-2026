@@ -499,8 +499,8 @@
     ],
     "pricing": "subscription",
     "description": "One-prompt app builder with hosted apps, tasks, Taskade EVE agents, and automations.",
-    "headline": "30% off first invoice on yearly plans",
-    "deal": "30% off the first invoice on a yearly plan for new subscribers with code CYBER on the payment page at https://www.taskade.com/pricing. Qualifies: yearly Starter, Pro, Business, or Max; Max monthly also qualifies. Monthly Starter, Pro, and Business do not qualify. Not Enterprise or one-time license. Pro is $10/mo billed yearly before the code. 500 uses. Until Dec 31, 2026, 11:59 PM Pacific.",
+    "headline": "30% off the first year of yearly plans",
+    "deal": "30% off the first year of a yearly Starter, Pro, Business or Max plan for new subscribers. Code CYBER at checkout. Until Dec 31, 2026.",
     "codes": [
       "CYBER"
     ],
