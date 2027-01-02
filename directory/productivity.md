@@ -2,7 +2,7 @@
 
 [All categories](../README.md) · [Browse on the website](https://bf26-deals.pages.dev/c/productivity/) · [Suggest a deal](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/new?template=deal.yml)
 
-**46 live deals**, 10 with promo codes. Biggest discounts first. Last built 2027-01-01.
+**45 live deals**, 10 with promo codes. Biggest discounts first. Last built 2027-01-02.
 
 - [Notes & Writing](#notes--writing) (7)
 - [Tasks & Projects](#tasks--projects) (6)
@@ -11,7 +11,7 @@
 - [Reading & Knowledge](#reading--knowledge) (4)
 - [Email & Communication](#email--communication) (5)
 - [Documents & PDFs](#documents--pdfs) (9)
-- [More](#more) (9)
+- [More](#more) (8)
 
 ## Notes & Writing
 
@@ -90,7 +90,6 @@
 | Product | What it is | Offer | Code | Ends | |
 |---|---|---|---|---|---|
 | <img src="https://www.google.com/s2/favicons?domain=tailkits.com&sz=32" width="16" height="16" alt=""> [Tailkits UI](https://tailkits.com/ui/?utm_source=dev.express&utm_medium=github&utm_campaign=black-friday-2026) |  | 60% off | `BLACKFRIDAY2026` |  | [details](https://bf26-deals.pages.dev/deal/tailkitsui/) |
-| <img src="https://www.google.com/s2/favicons?domain=trydeals.online&sz=32" width="16" height="16" alt=""> [Mac Toolkit](https://trydeals.online/) |  | 58% OFF holiday bundle: $44.98 $18.99 for all four, tax included, no code needed |  | Jan 1 | [details](https://bf26-deals.pages.dev/deal/mactoolkit/) |
 | <img src="https://www.google.com/s2/favicons?domain=clipverb.app&sz=32" width="16" height="16" alt=""> [Clipverb](https://clipverb.app/?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) |  | 50% OFF one-time licence key from clipverb.app | `NY50` | Jan 10 | [details](https://bf26-deals.pages.dev/deal/clipverb/) |
 | <img src="https://www.google.com/s2/favicons?domain=apps.apple.com&sz=32" width="16" height="16" alt=""> [Scrabby: Transcribe Interviews](https://apps.apple.com/app/apple-store/id6835217364?pt=129192922&ct=twf&mt=8&utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) |  | 50% OFF the one-time unlock |  | Jan 10 | [details](https://bf26-deals.pages.dev/deal/scrabby/) |
 | <img src="https://www.google.com/s2/favicons?domain=unmiss.app&sz=32" width="16" height="16" alt=""> [Unmiss](https://unmiss.app) |  | 50% OFF the first year of Unmiss Plus (yearly) with code DEALS50 | `DEALS50` | Jan 30 | [details](https://bf26-deals.pages.dev/deal/unmiss/) |

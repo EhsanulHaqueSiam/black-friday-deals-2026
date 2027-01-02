@@ -2,12 +2,12 @@
 
 [All categories](../README.md) · [Browse on the website](https://bf26-deals.pages.dev/c/photo-video-audio/) · [Suggest a deal](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/new?template=deal.yml)
 
-**66 live deals**, 9 with promo codes. Biggest discounts first. Last built 2027-01-01.
+**62 live deals**, 9 with promo codes. Biggest discounts first. Last built 2027-01-02.
 
-- [Video Editing](#video-editing) (6)
+- [Video Editing](#video-editing) (5)
 - [Screen Recording](#screen-recording) (4)
-- [Photo Editing](#photo-editing) (13)
-- [Music & Audio Production](#music--audio-production) (33)
+- [Photo Editing](#photo-editing) (11)
+- [Music & Audio Production](#music--audio-production) (32)
 - [Podcasts & Transcription](#podcasts--transcription) (9)
 - [More](#more) (1)
 
@@ -17,7 +17,6 @@
 |---|---|---|---|---|---|
 | <img src="https://www.google.com/s2/favicons?domain=www.capcut.com&sz=32" width="16" height="16" alt=""> [CapCut](https://www.capcut.com/tools/capcut-black-friday-sale) | Video editor with AI captions, background removal and templates for short-form video. | 90% off first year of Pro |  |  | [details](https://bf26-deals.pages.dev/deal/capcut/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.movavi.com&sz=32" width="16" height="16" alt=""> [Movavi](https://www.movavi.com/) | Video editing and multimedia software suite for Windows and Mac. | Up to 80% off Unlimited |  |  | [details](https://bf26-deals.pages.dev/deal/movavi/) |
-| <img src="https://www.google.com/s2/favicons?domain=aiteleprompterapp.com&sz=32" width="16" height="16" alt=""> [AI Teleprompter](https://aiteleprompterapp.com) | Voice-following teleprompter for iPhone and iPad. | 50% OFF Annual first year and Lifetime, November 20, 2026 – January 1, 2027 |  | Jan 1 | [details](https://bf26-deals.pages.dev/deal/aiteleprompter/) |
 | <img src="https://www.google.com/s2/favicons?domain=junglesoftware.com&sz=32" width="16" height="16" alt=""> [Jungle Software](https://junglesoftware.com) | Filmmaking software like Gorilla production scheduling. | 50% off the first year of annual plans |  |  | [details](https://bf26-deals.pages.dev/deal/junglesoftware/) |
 | <img src="https://www.google.com/s2/favicons?domain=fayazmodz.gumroad.com&sz=32" width="16" height="16" alt=""> [AI Roto](https://fayazmodz.gumroad.com/l/ai-roto) | Offline automatic rotoscoping add-on for Blender. | 30% off |  |  | [details](https://bf26-deals.pages.dev/deal/airoto/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.doza.ai&sz=32" width="16" height="16" alt=""> [Doza Assist](https://www.doza.ai) | AI story editing assistant and multicam auto editing for Final Cut Pro. | 30% off Assist and Cuts, 30% off Studio year one |  |  | [details](https://bf26-deals.pages.dev/deal/dozaassist/) |
@@ -36,14 +35,12 @@
 | Product | What it is | Offer | Code | Ends | |
 |---|---|---|---|---|---|
 | <img src="https://www.google.com/s2/favicons?domain=skylum.evyy.net&sz=32" width="16" height="16" alt=""> [Luminar Neo](https://skylum.evyy.net/c/6191520/3326669/3255) | AI photo editor with sky replacement and relighting. | Up to 77% off lifetime licenses |  |  | [details](https://bf26-deals.pages.dev/deal/luminarneo/) |
-| <img src="https://www.google.com/s2/favicons?domain=batchmark.dispatchcat.com&sz=32" width="16" height="16" alt=""> [BatchMark](https://batchmark.dispatchcat.com/holiday-sale/) | Batch watermarks, frames and photo stories for up to 100 photos at once, on device. | 50% off lifetime, $79.99 → $39.99 |  | Jan 1 | [details](https://bf26-deals.pages.dev/deal/batchmark/) |
 | <img src="https://www.google.com/s2/favicons?domain=apps.apple.com&sz=32" width="16" height="16" alt=""> [HEIC to JPG – Pics2PDF](https://apps.apple.com/app/id6748744676) | Image converter that turns HEIC and other images into JPG, PNG or PDF. | 50% OFF Lifetime unlock, $9.99 → $4.99 |  |  | [details](https://bf26-deals.pages.dev/deal/heictojpg/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.aiarty.com&sz=32" width="16" height="16" alt=""> [Aiarty Image Enhancer](https://www.aiarty.com/ai-image-enhancer/buy.htm) | Offline AI photo upscaler and detail restorer for desktop. | Up to 49% off a lifetime image enhancer license | `BF26-EXTRA` |  | [details](https://bf26-deals.pages.dev/deal/aiartyimageenhancer/) |
 | <img src="https://www.google.com/s2/favicons?domain=realmacsoftware.com&sz=32" width="16" height="16" alt=""> [Squash 3](https://realmacsoftware.com/store) | Image compression and resizing app for Mac. | What you get: 40% off Squash 3. |  |  | [details](https://bf26-deals.pages.dev/deal/squash3/) |
 | <img src="https://www.google.com/s2/favicons?domain=specialalbum.com&sz=32" width="16" height="16" alt=""> [Special Album](https://specialalbum.com/?utm_source=gostudio-curated-deals&utm_medium=github&utm_campaign=bfcm2026) | Personalised digital photo albums for special occasions. | 25% off all plans | `BLACKFRIDAY25` |  | [details](https://bf26-deals.pages.dev/deal/specialalbum/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.adobe.com&sz=32" width="16" height="16" alt=""> [Adobe Lightroom](https://www.adobe.com/products/photoshop-lightroom.html) | Photo editing and organizing app for photographers. | $119.88 → $64.99 for 1 TB photo editing, 12 months |  |  | [details](https://bf26-deals.pages.dev/deal/adobelightroom/) |
 | <img src="https://www.google.com/s2/favicons?domain=affinity.serif.com&sz=32" width="16" height="16" alt=""> [Affinity](https://affinity.serif.com/en-gb/photo/#buy) | Affinity photo editing, design and layout apps with a perpetual license. | Lifetime V2 license 607 PLN → 304 PLN |  |  | [details](https://bf26-deals.pages.dev/deal/affinity/) |
-| <img src="https://www.google.com/s2/favicons?domain=apps.apple.com&sz=32" width="16" height="16" alt=""> [BeMuze Pro: Photo Art](https://apps.apple.com/app/apple-store/id6811112925?pt=441710&ct=bf-github&mt=8) | Mac app that turns a photo into patterns, collages and printable art without AI. | One-time purchase $49.99 → $39.99 |  | Jan 1 | [details](https://bf26-deals.pages.dev/deal/bemuzepro/) |
 | <img src="https://www.google.com/s2/favicons?domain=cullstack.com&sz=32" width="16" height="16" alt=""> [Cullstack](https://cullstack.com) | Photo culling app that rates and sorts shots in place and flags blinks and blur on-device. | Pro license $119 instead of $179 |  | Jan 2 | [details](https://bf26-deals.pages.dev/deal/cullstack/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.on1.com&sz=32" width="16" height="16" alt=""> [ON1](https://www.on1.com/landing/bfriday/) | Photo editor and Lightroom alternative. | Perpetual license 530 → 265 PLN |  |  | [details](https://bf26-deals.pages.dev/deal/on1/) |
 | <img src="https://www.google.com/s2/favicons?domain=apps.apple.com&sz=32" width="16" height="16" alt=""> [Sortroom: Photo Organizer](https://apps.apple.com/app/apple-store/id6816434231?pt=129234321&ct=bfdeals-mrs&mt=8) | Photo organizer for Mac that labels places and finds duplicates without importing. | Launch price: Pro Lifetime $39.99 once, no subscription |  |  | [details](https://bf26-deals.pages.dev/deal/sortroom/) |
@@ -79,7 +76,6 @@
 | <img src="https://www.google.com/s2/favicons?domain=www.synchroarts.com&sz=32" width="16" height="16" alt=""> [Synchro Arts](https://www.synchroarts.com/) | Vocal alignment and tuning plugins like VocAlign and RePitch. | $199 → $119 for the Pro vocal alignment plugin |  |  | [details](https://bf26-deals.pages.dev/deal/synchroarts/) |
 | <img src="https://www.google.com/s2/favicons?domain=apps.apple.com&sz=32" width="16" height="16" alt=""> [Mid East Drummer](https://apps.apple.com/app/id1326542395) | Middle Eastern percussion groove app. | 30% off |  |  | [details](https://bf26-deals.pages.dev/deal/mideastdrummer/) |
 | <img src="https://www.google.com/s2/favicons?domain=viral-audio.com&sz=32" width="16" height="16" alt=""> [Viral Audio](https://viral-audio.com/) | Kontakt instrument libraries. | 30% off all libraries |  |  | [details](https://bf26-deals.pages.dev/deal/viralaudio/) |
-| <img src="https://www.google.com/s2/favicons?domain=www.ableton.com&sz=32" width="16" height="16" alt=""> [Ableton Live 12](https://www.ableton.com/) | Digital audio workstation for recording, producing and performing music. | 20% off all licenses, free upgrade to Live 13 |  | Jan 1 | [details](https://bf26-deals.pages.dev/deal/abletonlive12/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.inletaudio.com&sz=32" width="16" height="16" alt=""> [Inlet Audio](https://www.inletaudio.com/collections/instruments) | Sampled string and woodwind instruments. | Up to 20% off bundles |  |  | [details](https://bf26-deals.pages.dev/deal/inletaudio/) |
 | <img src="https://www.google.com/s2/favicons?domain=noiseengineering.us&sz=32" width="16" height="16" alt=""> [Noise Engineering](https://noiseengineering.us/collections/all/) | Eurorack modules and plugins. | 15% off modules and plugins |  |  | [details](https://bf26-deals.pages.dev/deal/noiseengineering/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.arturia.com&sz=32" width="16" height="16" alt=""> [Arturia](https://www.arturia.com/) | Software synths and vintage instrument emulations. | $199 → $99 for the synth, $699 → $349 for the collection |  |  | [details](https://bf26-deals.pages.dev/deal/arturia/) |

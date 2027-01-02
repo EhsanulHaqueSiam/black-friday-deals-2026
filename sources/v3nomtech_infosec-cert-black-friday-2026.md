@@ -20,7 +20,7 @@
 > Prices, codes and dates change without notice. **Always confirm on the vendor's checkout page before you pay.** Spot something wrong or a new deal? [Open an issue](../../issues/new/choose) or send a PR.
 
 <!-- DEALS:START -->
-**13 live** · **0 upcoming** · **14 not announced yet** · 24 expired — _statuses auto-refreshed Jan 01, 2027_
+**13 live** · **0 upcoming** · **14 not announced yet** · 24 expired — _statuses auto-refreshed Jan 02, 2027_
 
 ## ⭐ Featured deals
 
@@ -39,10 +39,10 @@
 
 | Status | Vendor | Offer | Discount | Code | Ends | Verified |
 |---|---|---|---|---|---|---|
+| 🔥 Ending soon | **[Modern Security](https://www.modernsecurity.io/courses/ai-security-certification)** | AI Security Certification<br><sub>ℹ️ Hands-on AI Security training from trainers who presented at Northsec, Defcon and Blackhat. Code msec-bf20 at checkout; offer ends Jan 4, 2027.</sub> | 20% off | `msec-bf20` | Jan 04, 2027 | ✔️ vendor |
+| 🔥 Ending soon | **[OffSec](https://www.offsec.com/products/learn-one/)** | Learn One annual subscription (one 200/300-level course + labs + 2 exam attempts)<br><sub>OSCP+, OSEP, OSWE, OSED, OSWA, OSDA, OSTH, OSIR</sub><br><sub>ℹ️ "Level 20" anniversary promo, auto-applied. Ends Jan 4, 23:59 EST. New and existing individual learners only (not org admins). Learn One only — Course + Cert Bundle ($1,749) and CyberCore ($899) are full price.</sub> | $550 off (20%) — $2,749 → $2,199/year | _auto_ | Jan 04, 2027 | ✔️ vendor |
 | ✅ Live | **[CyberWarFare Labs](https://cyberwarfare.live/bundles)** | 40+ red/blue/cloud/AI-security certification courses + themed bundles<br><sub>CRTA, AI-RTA, MCRTA, CRTS v2, CARTS, AzRTS, GCRTS, CCDA, CTIA</sub><br><sub>ℹ️ No code needed for bundles/courses. Extra 10% off carts ≥ $99 and 20% off ≥ $149 (code required). Premium Membership $1,999 → $1,499, All Access $1,799 → $999 (code given at checkout). End date not published.</sub> | Up to 91% off — most courses $9, cloud red team $49, bundles $29–$149 | _auto_ | — | ✔️ vendor |
 | ✅ Live | **[HackTricks Training](https://hacktricks-training.com/bundles/)** | Cloud red team course bundles (AWS / GCP / Azure)<br><sub>ARTE, ARTA, GRTE, GRTA, AzRTE, AzRTA</sub><br><sub>ℹ️ Prices in EUR. End date not published. Community lists also report 20% off single courses and 15% off labs & exams — not shown on the vendor site.</sub> | Extra 10% off bundles on top of the 25% bundle discount (e.g. €4,396 → €2,857) | _auto_ | — | ✔️ vendor |
-| ✅ Live | **[Modern Security](https://www.modernsecurity.io/courses/ai-security-certification)** | AI Security Certification<br><sub>ℹ️ Hands-on AI Security training from trainers who presented at Northsec, Defcon and Blackhat. Code msec-bf20 at checkout; offer ends Jan 4, 2027.</sub> | 20% off | `msec-bf20` | Jan 04, 2027 | ✔️ vendor |
-| ✅ Live | **[OffSec](https://www.offsec.com/products/learn-one/)** | Learn One annual subscription (one 200/300-level course + labs + 2 exam attempts)<br><sub>OSCP+, OSEP, OSWE, OSED, OSWA, OSDA, OSTH, OSIR</sub><br><sub>ℹ️ "Level 20" anniversary promo, auto-applied. Ends Jan 4, 23:59 EST. New and existing individual learners only (not org admins). Learn One only — Course + Cert Bundle ($1,749) and CyberCore ($899) are full price.</sub> | $550 off (20%) — $2,749 → $2,199/year | _auto_ | Jan 04, 2027 | ✔️ vendor |
 | ✅ Live | **[RedTeamLeaders](https://courses.redteamleaders.com/catalog)** | Hacking labs and certifications<br><sub>ℹ️ Prices in BRL (R$). End date not published (community lists say Nov 30).</sub> | 50% off | `BLACKFRIDAY50` | — | ✔️ vendor |
 | ✅ Live | **[The SecOps Group (PentestingExams)](https://pentestingexams.com/offer)** | All pentesting certification exams<br><sub>CAPen, CNPen, C-APIPen, CAPenX, CRTeamerX, C-ADPenX, CCPenX-AWS</sub><br><sub>ℹ️ End date not published.</sub> | 90% off — $330 exams → $33, $528 exams → $53 | `BF-90` | — | ✔️ vendor |
 | ✅ Live | **[VantagePoint](https://vantagepoint.enciphers.com/)** | All hacking labs and certifications<br><sub>ℹ️ No code needed. Vendor doesn't publish an end date (blogs report Nov 30 or Dec 15).</sub> | 70% off | _auto_ | — | ✔️ vendor |

@@ -2,16 +2,16 @@
 
 [All categories](../README.md) · [Browse on the website](https://bf26-deals.pages.dev/c/health-lifestyle/) · [Suggest a deal](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/new?template=deal.yml)
 
-**108 live deals**, 23 with promo codes. Biggest discounts first. Last built 2027-01-01.
+**105 live deals**, 22 with promo codes. Biggest discounts first. Last built 2027-01-02.
 
 - [Fitness & Workouts](#fitness--workouts) (14)
 - [Health & Mental Wellbeing](#health--mental-wellbeing) (12)
 - [Food & Nutrition](#food--nutrition) (5)
-- [Travel & Navigation](#travel--navigation) (23)
-- [Family, Kids & Relationships](#family-kids--relationships) (3)
+- [Travel & Navigation](#travel--navigation) (22)
+- [Family, Kids & Relationships](#family-kids--relationships) (2)
 - [Hobbies & Home](#hobbies--home) (42)
 - [Weather & Misc](#weather--misc) (5)
-- [More](#more) (4)
+- [More](#more) (3)
 
 ## Fitness & Workouts
 
@@ -66,7 +66,6 @@
 | <img src="https://www.google.com/s2/favicons?domain=www.stacksocial.com&sz=32" width="16" height="16" alt=""> [aloSIM Travel eSIM Data Credit](https://www.stacksocial.com/sales/alosim-traveler-s-mobile-data-plan-pay-34-99-for-50-credit) | Prepaid travel eSIM mobile data credit. | 62% off | `GET25` |  | [details](https://bf26-deals.pages.dev/deal/alosimtravelesimdatacredit/) |
 | <img src="https://www.google.com/s2/favicons?domain=mokobara.com&sz=32" width="16" height="16" alt=""> [Mokobara Black Friday Sale](https://mokobara.com/) | Suitcases, backpacks and travel bags brand. | Up to 60% off suitcases, backpacks and travel bags in the Black Friday sale. |  |  | [details](https://bf26-deals.pages.dev/deal/mokobarablackfridaysale/) |
 | <img src="https://www.google.com/s2/favicons?domain=x.com&sz=32" width="16" height="16" alt=""> [Dryads Pathfinder](https://x.com/DryadsOutdoors) | Outdoor maps and trail planning app. | 50% off the subscription |  |  | [details](https://bf26-deals.pages.dev/deal/dryadspathfinder/) |
-| <img src="https://www.google.com/s2/favicons?domain=fardelapp.com&sz=32" width="16" height="16" alt=""> [Fardel](https://fardelapp.com/?ref=Awesome-Black-Friday-Cyber-Monday) | iPhone trip planner with packing lists, itineraries, shared costs and offline guides. | 50% off Pro lifetime, $79.99 → $39.99 |  | Jan 1 | [details](https://bf26-deals.pages.dev/deal/fardel/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.ncl.com&sz=32" width="16" height="16" alt=""> [Norwegian Cruise Line Black Friday](https://www.ncl.com/cruise-deals) | Cruise line with sailings to the Caribbean, Europe, Alaska and more. | 50% off all cruises plus Free at Sea perks, with bonus offers during the sale. |  |  | [details](https://bf26-deals.pages.dev/deal/norwegiancruiselineblackfriday/) |
 | <img src="https://www.google.com/s2/favicons?domain=tripsy.app&sz=32" width="16" height="16" alt=""> [Tripsy Pro](https://tripsy.app/black-friday) | Trip planner app that organizes itineraries, flights and bookings. | 50% off Tripsy Pro lifetime license. |  |  | [details](https://bf26-deals.pages.dev/deal/tripsypro/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.uniworld.com&sz=32" width="16" height="16" alt=""> [Uniworld Black Friday](https://www.uniworld.com/us/) | Luxury river cruise line. | 50% off the second guest on select 2027 river cruises. |  |  | [details](https://bf26-deals.pages.dev/deal/uniworldblackfriday/) |
@@ -92,7 +91,6 @@
 | Product | What it is | Offer | Code | Ends | |
 |---|---|---|---|---|---|
 | <img src="https://www.google.com/s2/favicons?domain=x.com&sz=32" width="16" height="16" alt=""> [Commitr](https://x.com/CommitrApp) | College baseball recruiting tool. | 50% off your first Pro payment |  |  | [details](https://bf26-deals.pages.dev/deal/commitr/) |
-| <img src="https://www.google.com/s2/favicons?domain=saventify.com&sz=32" width="16" height="16" alt=""> [Saventify](https://saventify.com) | Digital invitations with instant sending and RSVP tracking. | 37% off | `BF26` | Jan 1 | [details](https://bf26-deals.pages.dev/deal/saventify/) |
 | <img src="https://www.google.com/s2/favicons?domain=apps.apple.com&sz=32" width="16" height="16" alt=""> [Seesaw](https://apps.apple.com/app/id6755359501) | iPhone app for couples with date night ideas. | Free, normally $2.99 |  |  | [details](https://bf26-deals.pages.dev/deal/seesaw/) |
 
 ## Hobbies & Home
@@ -156,7 +154,6 @@
 
 | Product | What it is | Offer | Code | Ends | |
 |---|---|---|---|---|---|
-| <img src="https://www.google.com/s2/favicons?domain=apps.apple.com&sz=32" width="16" height="16" alt=""> [Steady: GLP-1 Tracker](https://apps.apple.com/app/id6761083351) |  | 50% OFF Premium Lifetime (one-time in-app purchase), no code needed. |  | Jan 1 | [details](https://bf26-deals.pages.dev/deal/steady/) |
 | <img src="https://www.google.com/s2/favicons?domain=dropify.cloud&sz=32" width="16" height="16" alt=""> [Dropify](https://dropify.cloud/pricing?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) |  | $15 lifetime All Access (then $25) |  | Jan 15 | [details](https://bf26-deals.pages.dev/deal/dropify/) |
 | <img src="https://www.google.com/s2/favicons?domain=gridhound.app&sz=32" width="16" height="16" alt=""> [Grid Hound](https://gridhound.app/pricing/?utm_source=twf&utm_medium=deals&utm_campaign=holiday-2026) |  | only $9.99 one-time licence until January 31, then $29 |  | Jan 31 | [details](https://bf26-deals.pages.dev/deal/gridhound/) |
 | <img src="https://www.google.com/s2/favicons?domain=ismoke.pixelmatelabs.com&sz=32" width="16" height="16" alt=""> [iSmoke](https://ismoke.pixelmatelabs.com) |  | First year $49.99 (then $62.99/year) with code RBDISMOKE, entered in the app on the… | `RBDISMOKE` | Mar 31 | [details](https://bf26-deals.pages.dev/deal/ismoke/) |

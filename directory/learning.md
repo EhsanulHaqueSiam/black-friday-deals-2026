@@ -2,7 +2,7 @@
 
 [All categories](../README.md) · [Browse on the website](https://bf26-deals.pages.dev/c/learning/) · [Suggest a deal](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/new?template=deal.yml)
 
-**128 live deals**, 48 with promo codes. Biggest discounts first. Last built 2027-01-01.
+**128 live deals**, 48 with promo codes. Biggest discounts first. Last built 2027-01-02.
 
 - [Online Course Platforms](#online-course-platforms) (32)
 - [Programming & Tech](#programming--tech) (32)

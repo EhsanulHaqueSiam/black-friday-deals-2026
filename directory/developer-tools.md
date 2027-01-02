@@ -2,7 +2,7 @@
 
 [All categories](../README.md) · [Browse on the website](https://bf26-deals.pages.dev/c/developer-tools/) · [Suggest a deal](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/new?template=deal.yml)
 
-**33 live deals**, 13 with promo codes. Biggest discounts first. Last built 2027-01-01.
+**34 live deals**, 14 with promo codes. Biggest discounts first. Last built 2027-01-02.
 
 - [Git, CI & DevOps](#git-ci--devops) (3)
 - [Testing & Debugging](#testing--debugging) (5)
@@ -11,7 +11,7 @@
 - [Boilerplates & Starter Kits](#boilerplates--starter-kits) (6)
 - [Backend, APIs & Infra](#backend-apis--infra) (6)
 - [Monitoring & Analytics](#monitoring--analytics) (3)
-- [More](#more) (3)
+- [More](#more) (4)
 
 ## Git, CI & DevOps
 
@@ -83,5 +83,6 @@
 | Product | What it is | Offer | Code | Ends | |
 |---|---|---|---|---|---|
 | <img src="https://www.google.com/s2/favicons?domain=loupekit.com&sz=32" width="16" height="16" alt=""> [LoupeKit](https://loupekit.com/pricing/?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=lifetime-launch) |  | 60% OFF lifetime licence (€49.99 → €19.99) |  | Jan 5 | [details](https://bf26-deals.pages.dev/deal/loupekit/) |
+| <img src="https://www.google.com/s2/favicons?domain=okyono.gumroad.com&sz=32" width="16" height="16" alt=""> [Lost ACK CI](https://okyono.gumroad.com/l/lost-ack-ci/ack2027?utm_source=twf-github&utm_medium=deal-list&utm_campaign=newyear2027) |  | 50% OFF one-time purchase ($39 → $19.50) | `ACK2027` | Jan 10 | [details](https://bf26-deals.pages.dev/deal/lostackci/) |
 | <img src="https://www.google.com/s2/favicons?domain=sendtern.com&sz=32" width="16" height="16" alt=""> [Sendtern](https://sendtern.com/pricing?promo=GITHUB30) |  | 30% OFF your first month or first year on any paid plan (from $2.10/mo) with code… | `GITHUB30` | Jan 31 | [details](https://bf26-deals.pages.dev/deal/sendtern/) |
 | <img src="https://www.google.com/s2/favicons?domain=transcript-yt.com&sz=32" width="16" height="16" alt=""> [TranscriptYT](https://transcript-yt.com/pricing) |  | 20% OFF all plans (first 3 months) and all one-time credit packs with code BF2026:… | `BF2026` | Jan 5 | [details](https://bf26-deals.pages.dev/deal/transcriptyt/) |

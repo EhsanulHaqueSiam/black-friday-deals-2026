@@ -2,9 +2,9 @@
 
 [All categories](../README.md) · [Browse on the website](https://bf26-deals.pages.dev/c/mac-desktop-utilities/) · [Suggest a deal](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/new?template=deal.yml)
 
-**52 live deals**, 20 with promo codes. Biggest discounts first. Last built 2027-01-01.
+**51 live deals**, 19 with promo codes. Biggest discounts first. Last built 2027-01-02.
 
-- [Menu Bar & Dock](#menu-bar--dock) (10)
+- [Menu Bar & Dock](#menu-bar--dock) (9)
 - [Windows & Screens](#windows--screens) (2)
 - [Clipboard, Launchers & Keyboard](#clipboard-launchers--keyboard) (8)
 - [Files, Storage & System](#files-storage--system) (31)
@@ -17,7 +17,6 @@
 | <img src="https://www.google.com/s2/favicons?domain=chirpy.pro&sz=32" width="16" height="16" alt=""> [Chirpy](https://chirpy.pro/) | Productivity utility app with a lifetime license option. | 50% off Chirpy lifetime license. |  |  | [details](https://bf26-deals.pages.dev/deal/chirpy/) |
 | <img src="https://www.google.com/s2/favicons?domain=bjango.com&sz=32" width="16" height="16" alt=""> [iStat Menus](https://bjango.com/mac/istatmenus/?utm_source=dev.express&utm_medium=github&utm_campaign=black-friday-2026) | Mac menu bar system monitor for CPU, GPU, memory, disk and network. | 50% off |  |  | [details](https://bf26-deals.pages.dev/deal/istatmenus/) |
 | <img src="https://www.google.com/s2/favicons?domain=magicdock.app&sz=32" width="16" height="16" alt=""> [Magic Dock](https://magicdock.app/) | Dock customization utility for Mac. | 50% off: $7.50 instead of $15. |  |  | [details](https://bf26-deals.pages.dev/deal/magicdock/) |
-| <img src="https://www.google.com/s2/favicons?domain=www.koingosw.com&sz=32" width="16" height="16" alt=""> [MenuGlide](https://www.koingosw.com/blog/?action=view&id=722) | Menu bar utility for Mac from Koingo Software. | 50% off MenuGlide with code KOINGO50, until Jan 1. | `KOINGO50` | Jan 1 | [details](https://bf26-deals.pages.dev/deal/menuglide/) |
 | <img src="https://www.google.com/s2/favicons?domain=notchnook.pro&sz=32" width="16" height="16" alt=""> [NotchNook Pro](https://notchnook.pro/) | Turns the MacBook notch into a widget and file shelf. | 50% off NotchNook Pro lifetime or monthly. |  |  | [details](https://bf26-deals.pages.dev/deal/notchnookpro/) |
 | <img src="https://www.google.com/s2/favicons?domain=indiegoodies.com&sz=32" width="16" height="16" alt=""> [SaveMode](https://indiegoodies.com/savemode) | Blocks selected Mac apps from using data when connected to a mobile hotspot. | 50% off the Mac utility for limiting hotspot data use | `INDIEGOODIESBF26` |  | [details](https://bf26-deals.pages.dev/deal/savemode/) |
 | <img src="https://www.google.com/s2/favicons?domain=dockgroups.com&sz=32" width="16" height="16" alt=""> [DockGroups](https://dockgroups.com/?utm_source=dev.express&utm_medium=github&utm_campaign=black-friday-2026) | Groups apps into folders on the Mac Dock. | 25% off | `3V97KSM1` |  | [details](https://bf26-deals.pages.dev/deal/dockgroups/) |

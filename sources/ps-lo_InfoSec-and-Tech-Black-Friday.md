@@ -13,9 +13,9 @@ Even if something makes the list, do your due diligence so you aren't getting sc
 
 **Legend:** 💖 training I've taken and liked · ✨ gear or services I've used · ~~struck through~~ means the deal has ended
 
-**13 active deals** of 152 listed
+**7 active deals** of 152 listed
 
-_Last updated: Dec 31, 2026 08:19 PST_
+_Last updated: Jan 1, 2027 08:36 PST_
 
 _Building something with this list? There's a [JSON feed](#machine-readable-feed)._
 
@@ -37,9 +37,6 @@ _Building something with this list? There's a [JSON feed](#machine-readable-feed
 
 | Vendor | Deal | Code | Dates | Focus | Notes |
 |---|---|---|---|---|---|
-| [AppSecD](https://dedsecops.com/pricing) | 30% off all paid plans — Starter $20 → $14/mo, Team $50 → $35/mo, Premium $200 → $140/mo, Scale $500 → $350/mo; plus a free 14-day evaluation, no card | — | Nov 17 – Dec 31 | Blue | All-in-one application security — SAST (20+ languages), DAST, SCA, secret scanning, IaC/container/Kubernetes/API testing, deduplicated with AI triage and gated in the pull request. Auto-applied at checkout, no code. · via [@ssecurityy](https://github.com/ssecurityy) |
-| [Taskade](https://www.taskade.com/pricing) | 30% off the first invoice on a yearly plan for new subscribers | `CYBER` | Dec 31 (11:59 PM Pacific) | Dev / General | Taskade Genesis turns one prompt into a hosted app; Taskade EVE agents, tasks, and automations run in one workspace. Type CYBER on the payment page at checkout. Yearly Starter, Pro, Business, and Max qualify (Max monthly OK); monthly Starter, Pro, and Business do not. Not Enterprise or one-time licenses. 500 uses. Submitted by the Taskade team. · via [@johnxie](https://github.com/johnxie) |
-| [Vulnsy](https://www.vulnsy.com/) | 50% off Pro for 6 months | `BLACKFRIDAY` | Dec 31 | Red |  |
 | [Scanify](https://scanify.to/pricing) | Christmas: 30% off monthly Pro; $6.99/month for 3 months, then $10/month | `CHRISTMASPRO`<br>`CHRISTMAS`<br>`CHRISTMASPASS` | Dec 4 – Jan 9, 2027 (23:59 UTC) | Blue | Link, file, QR code and IP checker. Also 50% off Lifetime Pro ($59 to $29.50) and the 7-day pass ($5 to $2.50). Monthly renews at $10/month after 3 months; cancel anytime. · via [@techkar1m](https://github.com/techkar1m) |
 | [Scarlet Shark](https://scarletshark.com/promo/cybermonday2026.html) | 100% OFF Basic plan for 5 months | `CyberMonday2026` | Nov 24 – Jan 30, 2027 | Blue / Security | via [@greenspark0](https://github.com/greenspark0) |
 | [HOL Guard](https://hol.org/guard) | 30% off with code PROTECT-YOUR-AGENT | `PROTECT-YOUR-AGENT` | Ongoing | Blue / AI | Firewall for any AI agent: checks agent tool calls before they run and blocks destructive deletes, malicious package installs, and leaks of private keys and credentials. Year-round code, no published end date. Submitted by the HOL team. · via [@wondermuse](https://github.com/wondermuse) |
@@ -74,12 +71,14 @@ _Building something with this list? There's a [JSON feed](#machine-readable-feed
 | ~~[Hex-Rays](https://hex-rays.com/cyber-week-2026)~~ | ~~50% off IDA Pro (individuals), 30% off IDA Pro (companies)~~ | ~~`CYBER50`~~<br>~~`CYBER30`~~ | Ended Dec 6 | Red / Blue | IDA Pro Disassembler · via [@h0ng10](https://github.com/h0ng10) |
 | ~~[ProWebLook](https://proweblook.com/pricing)~~ | ~~30% off API credit packs and subscriptions.~~ | ~~`BFCM2026`~~ | Ended Dec 16 | Blue / OSINT / Dev | OSINT and verification APIs + 19 tool remote MCP server. · via [@dubeychandan996](https://github.com/dubeychandan996) |
 | ~~[ExposureDrift](https://exposuredrift.com)~~ | ~~Early-user pre-launch offer: 50% off for a full year for the first 100 users + 15-day risk-free trial. Launches Dec 14 (end date is a placeholder)~~ | — | Ended Dec 30 | Blue | Continuous attack surface management - JS secret scanning, outside-in API inventory and exposure monitoring. Free DNS, headers/TLS audits and CVE/ransomware trackers available now. · via [@rxrsec](https://github.com/rxrsec) |
+| ~~[AppSecD](https://dedsecops.com/pricing)~~ | ~~30% off all paid plans — Starter $20 → $14/mo, Team $50 → $35/mo, Premium $200 → $140/mo, Scale $500 → $350/mo; plus a free 14-day evaluation, no card~~ | — | Ended Dec 31 | Blue | All-in-one application security — SAST (20+ languages), DAST, SCA, secret scanning, IaC/container/Kubernetes/API testing, deduplicated with AI triage and gated in the pull request. Auto-applied at checkout, no code. · via [@ssecurityy](https://github.com/ssecurityy) |
+| ~~[Taskade](https://www.taskade.com/pricing)~~ | ~~30% off the first invoice on a yearly plan for new subscribers~~ | ~~`CYBER`~~ | Ended Dec 31 | Dev / General | Taskade Genesis turns one prompt into a hosted app; Taskade EVE agents, tasks, and automations run in one workspace. Type CYBER on the payment page at checkout. Yearly Starter, Pro, Business, and Max qualify (Max monthly OK); monthly Starter, Pro, and Business do not. Not Enterprise or one-time licenses. 500 uses. Submitted by the Taskade team. · via [@johnxie](https://github.com/johnxie) |
+| ~~[Vulnsy](https://www.vulnsy.com/)~~ | ~~50% off Pro for 6 months~~ | ~~`BLACKFRIDAY`~~ | Ended Dec 31 | Red |  |
 
 ## Courses & Training
 
 | Vendor | Deal | Code | Dates | Focus | Notes |
 |---|---|---|---|---|---|
-| [AppSec.training](https://appsec.training) | 50% off | `blackfriday` | Dec 31 | Security | via [@GHULI3V](https://github.com/GHULI3V) |
 | [OffSec](https://portal.offsec.com/checkout/?view=learn-one) 💖 | $550 off Learn One Courses | — | Jan 4, 2027 | Red / Blue / AI | Learn One is a year of access to one course with 2 exam attempts. [OffSec Promo Page](https://learn.offsec.com/level-20-promo). |
 | [Antisyphon Training](https://www.antisyphontraining.com/events/category/pay-forward-what-you-can/list/) 💖 | Not a black Friday Sale, but pay what you can on select courses year round | — | Ongoing | Red/Blue/AI | Live courses from the Black Hills InfoSec and others. Pay what you can on select classes, year-round. |
 | ~~[Whizlabs](https://www.whizlabs.com/black-friday/)~~ | ~~Up to 60% off Premium and Elite plans~~ | — | Ended Nov 28 | Cloud | Cloud and IT certification prep with practice tests and hands-on labs. No code. |
@@ -133,6 +132,7 @@ _Building something with this list? There's a [JSON feed](#machine-readable-feed
 | ~~[Level Effect](https://www.leveleffect.com/pricing)~~ | ~~About 17% off the first year of Adventurer ($243.60) or Guardian ($663.60)~~ | — | Ended Dec 7 | Blue | Vendor advertises 30% off, but that's against monthly billing; against the normal yearly price it's about 17%. Renews at $295 or $805. |
 | ~~[7ASecurity](https://7asecurity.com/)~~ | ~~50% off self-paced courses~~ | ~~`BFCM50`~~ | Ended Dec 10 | Red / AppSec | Mobile and web app security training from a pentest firm. |
 | ~~[White Knight Labs](https://whiteknightlabs.com/)~~ 💖 | ~~50% off Certification Courses and 6/12 month Academy Passes~~ | ~~`WKLBLACKFRIDAY26`~~ | Ended Dec 18 | Red | Offensive focused training and certifications |
+| ~~[AppSec.training](https://appsec.training)~~ | ~~50% off~~ | ~~`blackfriday`~~ | Ended Dec 31 | Security | via [@GHULI3V](https://github.com/GHULI3V) |
 
 ## Practical Labs
 
@@ -196,9 +196,9 @@ _Building something with this list? There's a [JSON feed](#machine-readable-feed
 
 | Vendor | Deal | Code | Dates | Notes |
 |---|---|---|---|---|
-| [Allow Some Deny All](https://shop.allowsomedenyall.com) | 10% off orders of $20–$25; 20% off orders over $25 | — | Dec 31 | Discounts apply automatically at checkout. Free standard shipping on orders over $25; $2 otherwise. Cybersecurity, hacker culture, wardriving, privacy, and biohacking stickers. |
-| [HackCloth](https://www.hackcloth.com/) | Free shipping + Buy 2 get 20% off storewide | — | Dec 31 |  |
 | ~~[Geeksoutfit](https://www.geeksoutfit.com/)~~ | ~~multiple codes 10% - 30% off + free gifts~~ | ~~`BF10`~~<br>~~`BF20`~~<br>~~`BF30`~~ | Ended Nov 29 |  |
+| ~~[Allow Some Deny All](https://shop.allowsomedenyall.com)~~ | ~~10% off orders of $20–$25; 20% off orders over $25~~ | — | Ended Dec 31 | Discounts apply automatically at checkout. Free standard shipping on orders over $25; $2 otherwise. Cybersecurity, hacker culture, wardriving, privacy, and biohacking stickers. |
+| ~~[HackCloth](https://www.hackcloth.com/)~~ | ~~Free shipping + Buy 2 get 20% off storewide~~ | — | Ended Dec 31 |  |
 
 ## Games
 

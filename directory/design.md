@@ -2,13 +2,13 @@
 
 [All categories](../README.md) · [Browse on the website](https://bf26-deals.pages.dev/c/design/) · [Suggest a deal](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/new?template=deal.yml)
 
-**48 live deals**, 18 with promo codes. Biggest discounts first. Last built 2027-01-01.
+**49 live deals**, 19 with promo codes. Biggest discounts first. Last built 2027-01-02.
 
 - [UI Kits & Templates](#ui-kits--templates) (11)
 - [Icons, Fonts & Illustrations](#icons-fonts--illustrations) (3)
 - [Design & Prototyping Tools](#design--prototyping-tools) (18)
 - [Stock Photos, Video & Music](#stock-photos-video--music) (14)
-- [More](#more) (2)
+- [More](#more) (3)
 
 ## UI Kits & Templates
 
@@ -80,5 +80,6 @@
 
 | Product | What it is | Offer | Code | Ends | |
 |---|---|---|---|---|---|
+| <img src="https://www.google.com/s2/favicons?domain=motionmart.store&sz=32" width="16" height="16" alt=""> [Motionmart](https://motionmart.store/pricing?promo=DESIGN50&utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) |  | 50% OFF the first month of All-access | `DESIGN50` | Feb 28 | [details](https://bf26-deals.pages.dev/deal/motionmart/) |
 | <img src="https://www.google.com/s2/favicons?domain=video2docs.com&sz=32" width="16" height="16" alt=""> [video2docs](https://video2docs.com/?utm_source=dev.express&utm_medium=github&utm_campaign=black-friday-2026) |  | 30% off | `BLACKFRIDAY30` |  | [details](https://bf26-deals.pages.dev/deal/video2docs/) |
 | <img src="https://www.google.com/s2/favicons?domain=spriteai.io&sz=32" width="16" height="16" alt=""> [SpriteAI.io](https://spriteai.io/christmas-sale) |  | 15% OFF the first year of annual plans |  | Jan 6 | [details](https://bf26-deals.pages.dev/deal/spriteai/) |

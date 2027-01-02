@@ -2,7 +2,7 @@
 
 [All categories](../README.md) · [Browse on the website](https://bf26-deals.pages.dev/c/ai-tools/) · [Suggest a deal](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/new?template=deal.yml)
 
-**66 live deals**, 21 with promo codes. Biggest discounts first. Last built 2027-01-01.
+**64 live deals**, 21 with promo codes. Biggest discounts first. Last built 2027-01-02.
 
 - [Chat & Assistants](#chat--assistants) (7)
 - [Writing & Content](#writing--content) (8)
@@ -10,9 +10,9 @@
 - [Voice & Audio](#voice--audio) (7)
 - [Coding & Agents](#coding--agents) (6)
 - [Automation & Workflows](#automation--workflows) (6)
-- [Research & Learning](#research--learning) (3)
+- [Research & Learning](#research--learning) (2)
 - [AI APIs & Credits](#ai-apis--credits) (2)
-- [More](#more) (5)
+- [More](#more) (4)
 
 ## Chat & Assistants
 
@@ -104,7 +104,6 @@
 
 | Product | What it is | Offer | Code | Ends | |
 |---|---|---|---|---|---|
-| <img src="https://www.google.com/s2/favicons?domain=www.outdoo.ai&sz=32" width="16" height="16" alt=""> [Outdoo AI](https://www.outdoo.ai/) | AI roleplay and coaching for sales teams. | 20% off annual plans |  | Jan 1 | [details](https://bf26-deals.pages.dev/deal/outdooai/) |
 | <img src="https://www.google.com/s2/favicons?domain=x.com&sz=32" width="16" height="16" alt=""> [Plagiarism checker (plagiarismisbad)](https://x.com/plagiarismisbad) | Plagiarism and originality checker for teachers. | 15% off your first 3 months |  |  | [details](https://bf26-deals.pages.dev/deal/plagiarismchecker/) |
 | <img src="https://www.google.com/s2/favicons?domain=partners.dub.co&sz=32" width="16" height="16" alt=""> [Poppy AI](https://partners.dub.co/poppy-ai/apply) | Visual canvas for AI-assisted research and content creation. | $25 off first purchase |  |  | [details](https://bf26-deals.pages.dev/deal/poppyai/) |
 
@@ -120,7 +119,6 @@
 | Product | What it is | Offer | Code | Ends | |
 |---|---|---|---|---|---|
 | <img src="https://www.google.com/s2/favicons?domain=onbiom.com&sz=32" width="16" height="16" alt=""> [Onbiom Plus](https://onbiom.com/pricing?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) |  | 100% OFF the first month of monthly Plus (then $19/mo) | `STUDIO100` | Jan 12 | [details](https://bf26-deals.pages.dev/deal/onbiomplus/) |
-| <img src="https://www.google.com/s2/favicons?domain=builditomi.com&sz=32" width="16" height="16" alt=""> [BuildItOmi](https://builditomi.com/2027?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=bfcm2026) |  | 90% OFF one month or one year of any plan, paid once with no renewal (Plus $200 → $20… |  | Jan 1 | [details](https://bf26-deals.pages.dev/deal/builditomi/) |
 | <img src="https://www.google.com/s2/favicons?domain=daylanes.app&sz=32" width="16" height="16" alt=""> [Daylanes](https://daylanes.app/?utm_source=dev.express&utm_medium=github&utm_campaign=black-friday-2026) |  | 50% off | `BLACKFRIDAY` |  | [details](https://bf26-deals.pages.dev/deal/daylanes/) |
 | <img src="https://www.google.com/s2/favicons?domain=agentmash.ai&sz=32" width="16" height="16" alt=""> [Agentmash](https://agentmash.ai?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=newyear2027) |  | 30% OFF first payment on Agentmash Pro | `NEWYEAR30` | Jan 5 | [details](https://bf26-deals.pages.dev/deal/agentmash/) |
-| <img src="https://www.google.com/s2/favicons?domain=aimakevideo.com&sz=32" width="16" height="16" alt=""> [aiMakeVideo](https://aimakevideo.com/pricing) |  | 30% OFF yearly plans (Yearly toggle on the pricing page), no code needed |  | Jan 1 | [details](https://bf26-deals.pages.dev/deal/aimakevideo/) |
+| <img src="https://www.google.com/s2/favicons?domain=builditomi.com&sz=32" width="16" height="16" alt=""> [BuildItOmi](https://builditomi.com/sale?utm_source=awesome-black-friday-deals&utm_medium=github&utm_campaign=jan2027) |  | A year of Plus for $20, or a month for $5 with $100 of API usage |  | Jan 6 | [details](https://bf26-deals.pages.dev/deal/builditomi/) |

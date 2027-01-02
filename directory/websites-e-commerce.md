@@ -2,9 +2,9 @@
 
 [All categories](../README.md) · [Browse on the website](https://bf26-deals.pages.dev/c/websites-e-commerce/) · [Suggest a deal](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/new?template=deal.yml)
 
-**81 live deals**, 14 with promo codes. Biggest discounts first. Last built 2027-01-01.
+**80 live deals**, 13 with promo codes. Biggest discounts first. Last built 2027-01-02.
 
-- [Website Builders & No-Code](#website-builders--no-code) (15)
+- [Website Builders & No-Code](#website-builders--no-code) (14)
 - [WordPress Themes & Plugins](#wordpress-themes--plugins) (47)
 - [Forms & Surveys](#forms--surveys) (6)
 - [E-commerce & Payments](#e-commerce--payments) (12)
@@ -24,7 +24,6 @@
 | <img src="https://www.google.com/s2/favicons?domain=webflow.com&sz=32" width="16" height="16" alt=""> [Webflow](https://webflow.com/) | Visual web design and development platform with hosting and CMS. | Up to 50% off annual |  |  | [details](https://bf26-deals.pages.dev/deal/webflow/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.wix.com&sz=32" width="16" height="16" alt=""> [Wix](https://www.wix.com/lp-en/website-builder) | Website builder with hosting and e-commerce. | Up to 50% off select Premium plans |  |  | [details](https://bf26-deals.pages.dev/deal/wix/) |
 | <img src="https://www.google.com/s2/favicons?domain=blackfriday.systeme.io&sz=32" width="16" height="16" alt=""> [Systeme.io](https://blackfriday.systeme.io/) | All-in-one funnel builder, email marketing and course platform. | 40% off, Startup $170/yr |  |  | [details](https://bf26-deals.pages.dev/deal/systeme/) |
-| <img src="https://www.google.com/s2/favicons?domain=pageai.pro&sz=32" width="16" height="16" alt=""> [Page AI](https://pageai.pro) | AI website generator that designs pages and writes the code. | 37% off | `BF26` | Jan 1 | [details](https://bf26-deals.pages.dev/deal/pageai/) |
 | <img src="https://www.google.com/s2/favicons?domain=uichemy.com&sz=32" width="16" height="16" alt=""> [UiChemy](https://uichemy.com/pricing/) | Turns Figma or AI briefs into editable Elementor and Gutenberg sites. | Up to 30% off Composer Lifetime plans |  |  | [details](https://bf26-deals.pages.dev/deal/uichemy/) |
 | <img src="https://www.google.com/s2/favicons?domain=durable.com&sz=32" width="16" height="16" alt=""> [Durable](https://durable.com/pricing) | AI website builder with CRM and booking tools for small businesses. | Save 15% with annual billing |  |  | [details](https://bf26-deals.pages.dev/deal/durable/) |
 | <img src="https://www.google.com/s2/favicons?domain=www.clickfunnels.com&sz=32" width="16" height="16" alt=""> [ClickFunnels](https://www.clickfunnels.com/pricing?aff=plans) | Sales funnel and landing page builder. | Scale plan $99 for 3 months |  |  | [details](https://bf26-deals.pages.dev/deal/clickfunnels/) |

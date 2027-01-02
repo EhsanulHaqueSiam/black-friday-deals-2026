@@ -2,7 +2,7 @@
 
 > Black Friday and Cyber Monday 2026 deals on AI tools, developer tools and APIs, creator and design tools, and productivity software. Every deal is checked on the vendor's own page, with the source linked.
 
-**11 deals** · **1 lifetime deals** · Every deal re-checked on the vendor's page 2027-01-01; ended deals removed
+**9 deals** · Every deal re-checked on the vendor's page 2027-01-01; ended deals removed
 
 ⭐ Star this repo to find it again next November. Know a deal that's missing? [Add it](CONTRIBUTING.md), it takes two minutes.
 
@@ -11,7 +11,7 @@
 ## Contents
 
 - [AI tools](#ai-tools) (3)
-- [Developer tools & APIs](#developer-tools--apis) (5)
+- [Developer tools & APIs](#developer-tools--apis) (3)
 - [Creator, video & design](#creator-video--design) (0)
 - [Productivity, SEO & marketing](#productivity-seo--marketing) (3)
 
@@ -27,11 +27,9 @@
 
 | Tool | What it does | Deal | Code | Ends |
 |---|---|---|---|---|
-| [AdverseMonitor](https://adversemonitor.com/) | Dashboard and read API for searching publicly posted cyber-incident claims by domain. | 40% to 60% off the first year of yearly MSSP plans (MSSP Pro $1,396, was $3,490) ([source](https://adversemonitor.com/black-friday)) | No code needed | 2027-01-01 |
 | [APXY](https://apxy.dev/) | Local HTTP/HTTPS debugging proxy with CLI and MCP so coding agents can check the requests their code sends. | 30% off APXY Pro, $69.30 one-time for 3 devices (was $99) ([source](https://apxy.dev/)) | `APXY2026` | not stated |
 | [Compresto](https://compresto.app) | Video, image and PDF compression app for macOS. | 30% off every plan ([source](https://compresto.app/pricing)) | `HOLIDAY26` | not stated |
 | [Layerwise](https://layerwise.app) | Build and ship full-stack apps with database, login, email and storage built in. | 20% off any plan for 12 months ([source](https://layerwise.app/pricing)) | `BLACKFRIDAY2026` | not stated |
-| [Scanify](https://scanify.to) | URL, file and IP scanner for phishing and malware checks. | 50% off Lifetime Pro, $14.50 once (was $29) ([source](https://scanify.to/checkout?plan=lifetime&code=HOLIDAY)) | `HOLIDAY` | 2027-01-01 |
 
 ## Creator, video & design
 

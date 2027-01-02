@@ -2,7 +2,7 @@
 
 [All categories](../README.md) · [Browse on the website](https://bf26-deals.pages.dev/c/hardware-electronics/) · [Suggest a deal](https://github.com/EhsanulHaqueSiam/black-friday-deals-2026/issues/new?template=deal.yml)
 
-**468 live deals**, 36 with promo codes. Biggest discounts first. Last built 2027-01-01.
+**468 live deals**, 36 with promo codes. Biggest discounts first. Last built 2027-01-02.
 
 - [Phones, Tablets & Computers](#phones-tablets--computers) (91)
 - [Audio](#audio) (43)
